@@ -131,6 +131,12 @@ async function sync() {
       schemaJson,  // Article schema + optionally FAQPage schema from Airtable
     };
   });
+  // Slugs merged into another article and 301-redirected in client/public/.htaccess.
+  // Their Airtable records stay as an archive but are not published.
+  const REDIRECTED_SLUGS = new Set(['tanie-pozycjonowanie']);
+  for (let i = blogData.length - 1; i >= 0; i--) {
+    if (REDIRECTED_SLUGS.has(blogData[i].slug)) blogData.splice(i, 1);
+  }
   fs.writeFileSync(path.join(dataPath, 'articles.json'), JSON.stringify(blogData, null, 2));
 
   // articles-metadata.json — read by BlogPage and BlogArticle components

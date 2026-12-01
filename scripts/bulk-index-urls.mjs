@@ -49,7 +49,6 @@ const URLS_TO_INDEX = [
   `${DOMAIN}/blog/seo-dla-prawnika-widocznosc-z-poszanowaniem-kea-i-krrp`,
   `${DOMAIN}/blog/seo-dla-sklepu-internetowego`,
   `${DOMAIN}/blog/seo-pod-ai-overviews`,
-  `${DOMAIN}/blog/tanie-pozycjonowanie`,
 ];
 
 /**
