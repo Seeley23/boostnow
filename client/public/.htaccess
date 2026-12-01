@@ -4,6 +4,9 @@ Options -MultiViews
 DirectorySlash Off
 RewriteEngine On
 
+# Wpisy połączone z innymi (301 przed regułą plików, bo stare pliki mogą zostać na FTP).
+RewriteRule ^blog/tanie-pozycjonowanie/?$ /blog/tanie-pozycjonowanie-stron [R=301,L]
+
 # Nie przepisuj istniejących plików.
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
