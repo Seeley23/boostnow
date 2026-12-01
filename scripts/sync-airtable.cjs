@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { cleanBlogData } = require('./blog-links.cjs');
 
 const AIRTABLE_API_KEY = process.env.AIRTABLE_API_KEY;
 const AIRTABLE_BASE_ID = 'appB0MrrpweuNvlQd';
@@ -131,12 +132,13 @@ async function sync() {
       schemaJson,  // Article schema + optionally FAQPage schema from Airtable
     };
   });
-  // Slugs merged into another article and 301-redirected in client/public/.htaccess.
-  // Their Airtable records stay as an archive but are not published.
-  const REDIRECTED_SLUGS = new Set(['tanie-pozycjonowanie']);
-  for (let i = blogData.length - 1; i >= 0; i--) {
-    if (REDIRECTED_SLUGS.has(blogData[i].slug)) blogData.splice(i, 1);
-  }
+  // Merged articles (shared/blog-redirects.json) are dropped; internal links
+  // are pointed at pages that exist (scripts/blog-links.cjs).
+  const cleaned = cleanBlogData(blogData);
+  blogData.length = 0;
+  blogData.push(...cleaned.articles);
+  blogData.forEach((a, i) => { a.id = i + 1; });
+  if (cleaned.unresolved.length) console.warn('Nieznane linki /blog/ w treści:', cleaned.unresolved.join(', '));
   fs.writeFileSync(path.join(dataPath, 'articles.json'), JSON.stringify(blogData, null, 2));
 
   // articles-metadata.json — read by BlogPage and BlogArticle components
