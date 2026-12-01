@@ -22,6 +22,19 @@ describe("Smarthost static deployment contract", () => {
     expect(htaccess).not.toContain("manus");
   });
 
+  it("redirects old blog URLs only to pages that exist", () => {
+    const htaccess = readProjectFile("client/public/.htaccess");
+    const articles = JSON.parse(readProjectFile("client/src/data/blog/articles.json"));
+    const live = new Set<string>([
+      "/blog",
+      "/olsztyn",
+      ...articles.map((a: { slug: string }) => `/blog/${a.slug}`),
+    ]);
+    const targets = Array.from(htaccess.matchAll(/^RewriteRule \^blog\/\S+ (\/\S*) \[R=301,L\]$/gm), (m) => m[1]);
+    expect(targets.length).toBeGreaterThan(10);
+    for (const t of targets) expect(live, `missing redirect target ${t}`).toContain(t);
+  });
+
   it("keeps the production Vite build independent from the Manus runtime plugin", () => {
     const viteConfig = readProjectFile("vite.config.ts");
     expect(viteConfig).not.toContain("vite-plugin-manus-runtime");
