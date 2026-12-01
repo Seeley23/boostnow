@@ -41,7 +41,7 @@ function validate(f: Fields): Errors {
   return e;
 }
 
-function GeoForm() {
+export function GeoForm({ location = "pozycjonowanie_geo" }: { location?: string } = {}) {
   const [f, setF] = useState<Fields>({ name: "", email: "", siteUrl: "", message: "", consent: false });
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle");
@@ -72,7 +72,7 @@ function GeoForm() {
         consent: true,
         website,
       });
-      trackFormSubmit("geo_form", { form_location: "pozycjonowanie_geo", has_message: !!f.message.trim() });
+      trackFormSubmit("geo_form", { form_location: location, has_message: !!f.message.trim() });
       setStatus("done");
     } catch (err) {
       setServerMessage(err instanceof Error ? err.message : "Nie udało się wysłać.");

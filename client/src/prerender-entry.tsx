@@ -20,6 +20,7 @@ import PolitykaPrywatnosci from "./pages/PolitykaPrywatnosci";
 import PolitykaCookies from "./pages/PolitykaCookies";
 import AiCommerceAuditPage from "./pages/AiCommerceAuditPage";
 import GeoServicePage from "./pages/GeoServicePage";
+import OlsztynPage from "./pages/OlsztynPage";
 
 const PAGES: Record<string, ComponentType> = {
   "/aio": AIOPage,
@@ -31,6 +32,7 @@ const PAGES: Record<string, ComponentType> = {
   "/polityka-cookies": PolitykaCookies,
   "/audyt-ai-dla-sklepu": AiCommerceAuditPage,
   "/pozycjonowanie-geo": GeoServicePage,
+  "/olsztyn": OlsztynPage,
 };
 
 export function render(route: string): string | null {

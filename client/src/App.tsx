@@ -23,6 +23,7 @@ import DynamicPage from "./pages/DynamicPage";
 import AuthorPage from "./pages/AuthorPage";
 import AiCommerceAuditPage from "./pages/AiCommerceAuditPage";
 import GeoServicePage from "./pages/GeoServicePage";
+import OlsztynPage from "./pages/OlsztynPage";
 
 function Router() {
   return (
@@ -43,6 +44,7 @@ function Router() {
       {/* Must stay above /:slug, which would otherwise catch it. */}
       <Route path={"/audyt-ai-dla-sklepu"} component={AiCommerceAuditPage} />
       <Route path={"/pozycjonowanie-geo"} component={GeoServicePage} />
+      <Route path={"/olsztyn"} component={OlsztynPage} />
 
       <Route path={"/:slug"} component={DynamicPage} />
       
