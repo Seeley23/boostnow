@@ -7,6 +7,7 @@ import articleFilesMap from '../data/blog/article-files.json';
 import { renderMarkdown } from '@shared/markdown';
 import { AUDIT_ARTICLE_LINKS, AUDIT_CTA_HEADING, AUDIT_CTA_TEXT, AUDIT_URL_PATH } from '@shared/auditLinks';
 import { GEO_ARTICLE_CTA } from '@shared/geoService';
+import { AUTHOR, credentialLabel } from '@shared/author';
 import Navigation from './Navigation';
 import Footer from './Footer';
 
@@ -282,11 +283,19 @@ const BlogArticle: React.FC = () => {
 
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.3 }} className="bg-[#141829] border border-[#2a2f3e] rounded-lg p-6 mb-8">
               <div className="flex items-start gap-4">
-                <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#c7ff4e] to-[#00c88a] flex-shrink-0" />
+                <img src={AUTHOR.photoSmall} alt={`${AUTHOR.name}, ${AUTHOR.role}`} width={80} height={80} loading="lazy" decoding="async" className="w-20 h-20 rounded-full object-cover flex-shrink-0 border-2 border-[#c7ff4e]/40" />
                 <div>
-                  <h4 className="text-lg font-bold text-white font-playfair">Mateusz Nowotka</h4>
-                  <p className="text-[#9aa0b3] text-sm mb-3">Founder & CEO BoostNow | Decision Science Specialist | 3 lata doświadczenia w SEO i GEO</p>
-                  <a href="https://www.linkedin.com/in/mateusz-nowotka-34aa1018a/" target="_blank" rel="noopener noreferrer" className="text-[#c7ff4e] hover:text-white transition-colors text-sm">LinkedIn →</a>
+                  <p className="text-xs uppercase tracking-wide text-[#9aa0b3] mb-1">Autor</p>
+                  <h4 className="text-lg font-bold text-white font-playfair">
+                    <Link href={AUTHOR.path} className="hover:text-[#c7ff4e] transition-colors">{AUTHOR.name}</Link>
+                  </h4>
+                  <p className="text-[#c9cdd6] text-sm font-medium">{AUTHOR.role}</p>
+                  <p className="text-[#9aa0b3] text-sm mt-2">{AUTHOR.bio}</p>
+                  <p className="text-[#9aa0b3] text-sm mt-2"><span className="text-[#c9cdd6]">Certyfikaty:</span> {AUTHOR.credentials.map(credentialLabel).join(' · ')}</p>
+                  <div className="mt-3 flex gap-4 text-sm">
+                    <Link href={AUTHOR.path} className="text-[#c7ff4e] hover:text-white transition-colors">O autorze →</Link>
+                    <a href={AUTHOR.linkedin} target="_blank" rel="noopener noreferrer" className="text-[#c7ff4e] hover:text-white transition-colors">LinkedIn →</a>
+                  </div>
                 </div>
               </div>
             </motion.div>
