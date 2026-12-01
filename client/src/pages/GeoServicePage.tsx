@@ -11,7 +11,9 @@ import { submitForm } from "@/lib/submitForm";
 import { trackFormSubmit } from "@/lib/analytics";
 import { PAPER, ui } from "@/components/audit/auditUi";
 import {
+  GEO_AGENCY,
   GEO_ANSWER,
+  GEO_CHECK,
   GEO_FAQ,
   GEO_FORM,
   GEO_FORM_ID,
@@ -228,6 +230,60 @@ export default function GeoServicePage() {
                 </li>
               ))}
             </ol>
+          </div>
+        </section>
+
+        <section className={`${ui.section} bg-white`} aria-labelledby="geo-agency">
+          <div className={ui.container}>
+            <h2 id="geo-agency" className={ui.h2}>{GEO_AGENCY.h2}</h2>
+            <p className={`mt-5 ${ui.body}`}>{GEO_AGENCY.intro}</p>
+            <div className="mt-8 space-y-7">
+              {GEO_AGENCY.items.map((it) => (
+                <div key={it.q}>
+                  <h3 className="font-heading text-xl font-bold">{it.q}</h3>
+                  <p className={`mt-2 ${ui.body}`}>{it.a}</p>
+                </div>
+              ))}
+            </div>
+            <p className="mt-8">
+              <Link href={GEO_AGENCY.more.href} className={`font-semibold underline underline-offset-2 ${ui.focus}`}>
+                {GEO_AGENCY.more.label}
+              </Link>
+            </p>
+          </div>
+        </section>
+
+        <section className={ui.section} aria-labelledby="geo-check">
+          <div className={ui.wide}>
+            <h2 id="geo-check" className={ui.h2}>{GEO_CHECK.h2}</h2>
+            {/* Phones: one card per question, so the BoostNow column is never off-screen. */}
+            <ul className="mt-6 space-y-4 md:hidden">
+              {GEO_CHECK.rows.map((r) => (
+                <li key={r[0]} className="rounded-xl border border-[#dcd8cf] bg-white p-5">
+                  <p className="font-semibold">{r[0]}</p>
+                  <p className="mt-2 text-[#3a3e48]"><span className="font-semibold">{GEO_CHECK.head[1]}:</span> {r[1]}</p>
+                  <p className="mt-1 text-[#3a3e48]"><span className="font-semibold">{GEO_CHECK.head[2]}:</span> {r[2]}</p>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-6 hidden overflow-x-auto rounded-xl border border-[#dcd8cf] bg-white md:block">
+              <table className="w-full border-collapse text-left text-[0.975rem]">
+                <thead>
+                  <tr className="border-b border-[#dcd8cf] bg-[#f7f5f0]">
+                    {GEO_CHECK.head.map((h) => <th key={h} scope="col" className="px-4 py-3 font-semibold">{h}</th>)}
+                  </tr>
+                </thead>
+                <tbody>
+                  {GEO_CHECK.rows.map((r) => (
+                    <tr key={r[0]} className="border-b border-[#ece9e2] last:border-0">
+                      <th scope="row" className="px-4 py-3 font-semibold">{r[0]}</th>
+                      <td className="px-4 py-3 text-[#3a3e48]">{r[1]}</td>
+                      <td className="px-4 py-3 text-[#3a3e48]">{r[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
         </section>
 

@@ -20,7 +20,7 @@ RewriteRule ^blog/pozycjonowanie-geo-jak-by-cytowanym-przez-chatgpt-perplexity-i
 RewriteRule ^blog/seo-pod-ai-overviews--jak-by-cytowanym-przez-google-ai-2026/?$ /blog/seo-pod-ai-overviews [R=301,L]
 RewriteRule ^blog/widoczno-w-chatgpt--jak-pojawi-si-w-odpowiedziach-chatgpt-2026/?$ /blog/jak-pojawic-sie-w-chatgpt [R=301,L]
 RewriteRule ^blog/pozycjonowanie-w-ai--jak-pojawi-si-w-chatgpt-gemini-i-perplexity-2026/?$ /blog/pozycjonowanie-w-ai [R=301,L]
-RewriteRule ^blog/generative-engine-optimization-geo--przewodnik-dla-firm-2026/?$ /blog/generative-engine-optimization [R=301,L]
+RewriteRule ^blog/generative-engine-optimization-geo--przewodnik-dla-firm-2026/?$ /blog/geo-co-to-jest [R=301,L]
 RewriteRule ^blog/agencja-seo-olsztyn/?$ /olsztyn [R=301,L]
 RewriteRule ^blog/pozycjonowanie-stron-www-dywity/?$ /blog/pozycjonowanie-stron-www-dywity-seo-dla-istniejacych-stron-firm-satelitarnych-2026 [R=301,L]
 RewriteRule ^blog/marketing-internetowy-firm-dobre-miasto/?$ /blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026 [R=301,L]

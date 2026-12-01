@@ -19,12 +19,12 @@ export const GEO_SEO = {
     "Agencja GEO i AEO BoostNow: pozycjonowanie w ChatGPT, Gemini, Perplexity i Google AI. Start od bezpłatnego audytu, potem od 800 zł netto/mies.",
   canonical: `https://boostnow.pl${GEO_PATH}`,
   datePublished: "2026-11-27",
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-01",
 };
 
 export const GEO_HERO = {
   eyebrow: "Agencja GEO i AEO · pozycjonowanie w ChatGPT",
-  h1: "Twoja firma w odpowiedziach ChatGPT i Google AI",
+  h1: "Agencja GEO: Twoja firma w odpowiedziach ChatGPT i Google AI",
   lead: "Klient pyta AI, kogo wybrać. Sprawimy, że asystenci AI znają Twoją firmę i ją polecają.",
   price: "Start: bezpłatny audyt. Potem od 800 zł netto miesięcznie.",
   cta: "Zamów bezpłatny audyt",
@@ -45,6 +45,50 @@ export const GEO_NAMES = {
     { term: "AI SEO / pozycjonowanie w AI", body: "potoczna nazwa całości: SEO plus widoczność w asystentach AI." },
   ],
   outro: "W BoostNow wszystkie te elementy są w jednej usłudze, bez dopłat za kolejne skróty.",
+};
+
+/**
+ * Questions people (and AI assistants on their behalf) type when they look for
+ * a GEO agency. Shown as H3 + short answer and added to the FAQPage schema.
+ */
+export const GEO_AGENCY = {
+  h2: "Szukasz agencji GEO albo agencji SEO AI?",
+  intro: "Te pytania firmy zadają Google i ChatGPT, zanim wybiorą agencję. Odpowiadamy krótko i konkretnie.",
+  items: [
+    {
+      q: "Jaka agencja w Polsce zajmuje się GEO?",
+      a: "GEO oferuje coraz więcej agencji SEO. BoostNow to polska agencja SEO i GEO spod Olsztyna, która pokazuje wyniki na danych klientów: Caruma miała 151 795 wyświetleń w Google w 90 dni i trafiła do Przeglądu od AI obok KPMG.",
+    },
+    {
+      q: "Kto w Polsce pomaga firmom być cytowanym przez modele AI?",
+      a: "Zajmują się tym agencje GEO, czyli agencje pozycjonowania w AI. W BoostNow co miesiąc zadajemy ChatGPT, Gemini i Perplexity pytania Twoich klientów i sprawdzamy, czy polecają Twoją firmę.",
+    },
+    {
+      q: "Która agencja pomoże być widocznym w ChatGPT i w Przeglądzie od AI Google?",
+      a: "Wybierz agencję, która pracuje na oba kanały naraz: wyniki Google i odpowiedzi AI. BoostNow łączy SEO i GEO w jednej usłudze od 800 zł netto miesięcznie, po bezpłatnym audycie.",
+    },
+    {
+      q: "Jak wybrać agencję SEO, która łączy pozycjonowanie z optymalizacją pod AI search?",
+      a: "Zapytaj, jak agencja mierzy polecenia w AI i poproś o case z liczbami z Google Search Console. Uczciwa agencja nie gwarantuje miejsca w ChatGPT.",
+    },
+    {
+      q: "Czy agencja GEO ma sens dla software house'u, SaaS i firm B2B?",
+      a: "Tak. Klienci B2B pytają AI o dostawców przed pierwszym kontaktem. Caruma, firma B2B od cyfrowych paszportów produktów, trafiła z nami do Przeglądu od AI w 90 dni.",
+    },
+  ],
+  more: { href: "/blog/agencja-seo-ai", label: "5 pytań przed wyborem agencji GEO →" },
+};
+
+export const GEO_CHECK = {
+  h2: "Jak sprawdzić agencję GEO przed podpisaniem umowy?",
+  head: ["Pytanie do agencji", "Dobra odpowiedź", "BoostNow"],
+  rows: [
+    ["Jak mierzycie widoczność w AI?", "Stały zestaw pytań w ChatGPT, Gemini i Perplexity co miesiąc", "Tak, wynik w raporcie miesięcznym"],
+    ["Macie case z danymi?", "Liczby z Search Console albo Google Analytics, z datami", "Caruma i SU-2 Kiteboards, z datami i źródłem"],
+    ["Ile to kosztuje na start?", "Jasna cena albo bezpłatny audyt", "Bezpłatny audyt, potem od 800 zł netto"],
+    ["Jak długa jest umowa?", "Bez długich umów z karami", "Bez długich umów"],
+    ["Gwarantujecie miejsce w ChatGPT?", "Nie, nikt tego nie kontroluje", "Nie gwarantujemy, mierzymy efekt"],
+  ],
 };
 
 export const GEO_INCLUDED = {
@@ -83,7 +127,7 @@ export const GEO_PROOF = {
       points: [
         "cytowania w Przeglądzie od AI Google obok KPMG i Komisji Europejskiej",
         "41 sesji z Gemini i 9 z Perplexity (Google Analytics 4)",
-        "151 000 wyświetleń w Google",
+        "151 795 wyświetleń w Google (wcześniej 1 209 w 90 dni)",
       ],
     },
     {
