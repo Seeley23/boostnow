@@ -1,4 +1,5 @@
 import fs from "fs";
+import { authorPersonSchema } from "../shared/author";
 import path from "path";
 import { FAQ as AUDIT_FAQ, SEO as AUDIT_SEO } from "../client/src/components/audit/auditCopy";
 import { GEO_FAQ, GEO_FORM_ID, GEO_SEO } from "../shared/geoService";
@@ -42,12 +43,20 @@ function findArticlesMetadata(): any[] {
 
 const ORG = { "@type": "Organization", name: "BoostNow", url: BASE };
 
-const FOUNDER = {
-  "@type": "Person",
-  name: "Mateusz Nowotka",
-  jobTitle: "CEO",
-  url: BASE + "/mateusz-nowotka",
-};
+// Articles come from Airtable with older, thinner author objects. Replace any
+// Person named like our author with the full one (photo, credentials), so all
+// articles carry the same E-E-A-T data without editing every record.
+const AUTHOR_PERSON = authorPersonSchema();
+function withAuthor(node: any): any {
+  if (Array.isArray(node)) return node.map(withAuthor);
+  if (!node || typeof node !== "object") return node;
+  if (node["@type"] === "Person" && node.name === AUTHOR_PERSON.name) return AUTHOR_PERSON;
+  const out: any = {};
+  for (const [k, v] of Object.entries(node)) out[k] = withAuthor(v);
+  return out;
+}
+
+const FOUNDER = authorPersonSchema();
 
 // /audyt-ai-dla-sklepu: one @graph built from the page copy, so the FAQ and
 // texts in JSON-LD always match what the page shows.
@@ -242,6 +251,7 @@ function buildMetaMap(): Record<string, PageMeta> {
           ? [a.schemaJson] // keep @graph wrapper intact as one script
           : [a.schemaJson];
     }
+    if (schema) schema = schema.map(withAuthor);
     articlesMeta[routePath] = {
       title: (a.seoTitle && a.seoTitle !== a.title ? a.seoTitle : a.title) || "BoostNow Blog",
       description: a.meta_description || "",
@@ -279,7 +289,7 @@ function buildMetaMap(): Record<string, PageMeta> {
     "/mateusz-nowotka": {
       title: "Mateusz Nowotka – Ekspert GEO & SEO | BoostNow",
       description:
-        "Mateusz Nowotka – założyciel BoostNow, ekspert Generative Engine Optimization (GEO), SEO i AI Marketing. 3 lata doświadczenia w pozycjonowaniu firm w Polsce.",
+        "Mateusz Nowotka – założyciel i CEO BoostNow. Ponad 4 lata w marketingu, od 3 lat SEO i GEO: pozycjonowanie firm w Google i w ChatGPT. Certyfikaty Google i PARP.",
       canonical: BASE + "/mateusz-nowotka",
     },
     "/glossary": {

@@ -3,39 +3,9 @@ import { Link } from "wouter";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { AUTHOR, authorPersonSchema } from "@shared/author";
 
-const AUTHOR = {
-  name: "Mateusz Nowotka",
-  title: "Założyciel i Ekspert GEO/SEO",
-  company: "BoostNow",
-  url: "https://boostnow.pl/mateusz-nowotka",
-  linkedin: "https://www.linkedin.com/in/mateusz-nowotka-34aa1018a/",
-  email: "kontakt@boostnow.pl",
-};
-
-const personSchema = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: AUTHOR.name,
-  jobTitle: AUTHOR.title,
-  url: AUTHOR.url,
-  email: AUTHOR.email,
-  sameAs: [AUTHOR.linkedin, "https://www.linkedin.com/company/boostnowmarketing"],
-  worksFor: {
-    "@type": "Organization",
-    name: AUTHOR.company,
-    url: "https://boostnow.pl",
-  },
-  knowsAbout: [
-    "SEO",
-    "Generative Engine Optimization (GEO)",
-    "Answer Engine Optimization (AEO)",
-    "AI Optimization",
-    "Content Marketing",
-    "Conversion Rate Optimization",
-    "E-commerce Marketing",
-  ],
-};
+const personSchema = { "@context": "https://schema.org", ...authorPersonSchema() };
 
 export default function AuthorPage() {
   return (
@@ -44,7 +14,7 @@ export default function AuthorPage() {
         <title>Mateusz Nowotka – Ekspert GEO & SEO | BoostNow</title>
         <meta
           name="description"
-          content="Mateusz Nowotka – założyciel BoostNow, ekspert w dziedzinie Generative Engine Optimization (GEO), SEO i AI Marketing. 3 lata doświadczenia w pozycjonowaniu firm w Polsce."
+          content="Mateusz Nowotka – założyciel i CEO BoostNow. Ponad 4 lata w marketingu, od 3 lat SEO i GEO: pozycjonowanie firm w Google i w ChatGPT. Certyfikaty Google i PARP."
         />
         <link rel="canonical" href="https://boostnow.pl/mateusz-nowotka" />
         <script type="application/ld+json">{JSON.stringify(personSchema)}</script>
@@ -66,12 +36,16 @@ export default function AuthorPage() {
         <article>
           <header className="mb-10">
             <div className="flex items-center gap-6 mb-6">
-              <div className="w-20 h-20 rounded-full bg-primary/10 border border-primary/20 flex items-center justify-center text-3xl font-bold text-primary">
-                MN
-              </div>
+              <img
+                src={AUTHOR.photo}
+                alt={`${AUTHOR.name}, ${AUTHOR.role}`}
+                width={128}
+                height={128}
+                className="w-32 h-32 rounded-full object-cover border-2 border-primary/30"
+              />
               <div>
                 <h1 className="text-3xl font-heading font-bold text-foreground">{AUTHOR.name}</h1>
-                <p className="text-primary font-medium mt-1">{AUTHOR.title} · {AUTHOR.company}</p>
+                <p className="text-primary font-medium mt-1">{AUTHOR.role}</p>
               </div>
             </div>
 
@@ -89,11 +63,26 @@ export default function AuthorPage() {
             <div>
               <h2 className="text-xl font-heading font-semibold text-foreground mb-3">O mnie</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Jestem założycielem agencji <strong className="text-foreground">BoostNow</strong> i specjalizuję się
-                w pozycjonowaniu firm w Google oraz w wyszukiwarkach AI — ChatGPT, Perplexity i Gemini.
-                Pomagam markom być widocznymi nie tylko w klasycznych wynikach wyszukiwania, ale też w odpowiedziach
-                generowanych przez modele językowe (GEO – Generative Engine Optimization).
+                Jestem założycielem agencji <strong className="text-foreground">BoostNow</strong>. W marketingu pracuję ponad 4 lata,
+                od 3 lat pozycjonuję firmy w Google i w odpowiedziach ChatGPT, Gemini i Perplexity (GEO – Generative Engine Optimization).
               </p>
+              <p className="text-muted-foreground leading-relaxed mt-3">
+                Prowadziłem wdrożenia dla Carumy (cyfrowe paszporty produktów, B2B): między 20 lutego a 20 maja 2026 strona miała
+                151 795 wyświetleń w Google wobec 1 209 w poprzednich 90 dniach i trafiła do Przeglądu od AI Google obok KPMG.
+                Sklep SU-2 Kiteboards w 120 dni doszedł do TOP 1 w Google na świecie na frazy zakupowe.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="text-xl font-heading font-semibold text-foreground mb-3">Certyfikaty</h2>
+              <ul className="space-y-2 text-muted-foreground">
+                {AUTHOR.credentials.map((c) => (
+                  <li key={c.name}>
+                    • <strong className="text-foreground">{c.name}</strong>
+                    {c.issuer ? ` – ${c.issuer}` : ""}
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div>

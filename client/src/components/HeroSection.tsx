@@ -80,9 +80,9 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
               <div>
                 <div className="flex items-center gap-2 mb-1">
                   <Zap className="w-4 h-4 text-primary" />
-                  <span className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-foreground">3 lata</span>
+                  <span className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-foreground">4+ lata</span>
                 </div>
-                <span className="text-xs sm:text-sm text-muted-foreground">Doświadczenia</span>
+                <span className="text-xs sm:text-sm text-muted-foreground">Doświadczenia w marketingu</span>
               </div>
             </motion.div>
           </div>
