@@ -391,6 +391,7 @@ Klient pyta ChatGPT o magazyn do wynajęcia. AI poleca trzy firmy, nie Ciebie.
 - [Skąd ChatGPT wie, który magazyn polecić?](#zrodla)
 - [Co musi być na stronie self storage?](#strona)
 - [Jak sprawdzić, czy ChatGPT poleca Twój magazyn?](#test)
+- [Czego nie zrobisz w jedno popołudnie?](#praca)
 - [Gdzie operatorzy self storage tracą polecenia?](#pulapka)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla-lista)
@@ -458,9 +459,9 @@ Strona self storage musi odpowiadać na pytania o rozmiar, cenę, dostęp i bezp
 
 Ceny w tabeli są tylko przykładem formatu. Wpisz swoje.
 
-Do tego dodaj w kodzie strony dane firmy: nazwę, adres, telefon i godziny (LocalBusiness Schema). To krótki fragment kodu, który robot czyta bez zgadywania.
-
 Na końcu strony dodaj pytania i odpowiedzi, np. „Co mogę przechowywać w boksie?” i „Czy mogę zmienić boks na większy?”.
+
+**Nie wiesz, czego brakuje na Twojej stronie magazynu?** W bezpłatnym audycie porównamy ją z tą tabelą i z firmami, które AI poleca. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
 
 ---
 
@@ -469,8 +470,7 @@ Na końcu strony dodaj pytania i odpowiedzi, np. „Co mogę przechowywać w bok
 Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wyszukiwanie w sieci, żeby AI korzystało z aktualnych stron.
 
 1. Zapisz 5 pytań z sekcji wyżej, ze swoim miastem.
-2. Zadaj każde w nowej rozmowie w ChatGPT, Gemini i Perplexity.
-3. Zapisz, które firmy
+2. 
 
 ---
 
@@ -1004,6 +1004,7 @@ Mały sklep z niszy może wygrać w ChatGPT z dużym marketem. Jest warunek.
 - [Co musi być w sklepie, żeby AI go poleciło?](#sklep)
 - [Jak SU-2 Kiteboards trafiło do odpowiedzi AI?](#su2)
 - [Jak sprawdzić, czy ChatGPT poleca Twój sklep?](#test)
+- [Czego nie zrobisz w jedno popołudnie?](#praca)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla-lista)
 
@@ -1059,9 +1060,11 @@ Sklep musi mieć treść, której nie ma u konkurencji, i dane produktów czytel
 | Tabele porównań | model A vs model B | odpowiada na „czym się różni” |
 | Product Schema | cena, dostępność, oceny w kodzie | robot czyta dane bez zgadywania |
 | Opinie z konkretami | „pasuje przy wzroście 180 cm” | daje AI argumenty |
-| Dostęp robotów | OAI-SearchBot w robots.txt | bez tego ChatGPT nie widzi sklepu |
+| Dostęp robotów AI | roboty ChatGPT i Google wpuszczone do sklepu | bez tego ChatGPT nie widzi sklepu |
 
 **Opis skopiowany od producenta to najczęstszy błąd sklepów.** Ten sam tekst ma wtedy setki innych stron.
+
+**Nie wiesz, czego brakuje w Twoim sklepie?** W bezpłatnym audycie porównamy go z tą tabelą i ze sklepami, które AI poleca. [Zamów bezpłatny audyt →](/audyt-ai-dla-sklepu)
 
 ---
 
@@ -1082,11 +1085,7 @@ Konkurowaliśmy z markami, które mają dekady historii. **Wygrała dokładnoś�
 
 ## Jak sprawdzić, czy ChatGPT poleca Twój sklep? {#test}
 
-Sprawdzisz to w 10 minut, zadając ChatGPT pytania doradcze swoich klientów. Włącz wyszukiwanie w sieci.
-
-1. Zapisz 5 pytań typu „jaki produkt dla mnie”.
-2. Zadaj każde w nowej rozmowie w ChatGPT, Gemini i Perplexity.
-3. Zapisz, które sklepy i produkty AI 
+Sprawdzisz 
 
 ---
 

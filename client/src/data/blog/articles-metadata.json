@@ -483,7 +483,7 @@
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój self storage? Co podać na stronie, jak sprawdzić polecenia AI i gdzie operatorzy tracą klientów.",
     "semantic_anchors": "self storage chatgpt",
     "target_industry": "General",
-    "word_count": 1082,
+    "word_count": 1228,
     "slug": "self-storage-w-chatgpt",
     "date": "2026-12-01",
     "schemaJson": {
@@ -538,7 +538,7 @@
               "name": "Jak sprawić, żeby ChatGPT polecał mój self storage?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Podaj na stronie rozmiary boksów, ceny, adres, godziny dostępu i zabezpieczenia w zwykłym tekście. Wpuść robota OAI-SearchBot w pliku robots.txt. Zadbaj o opinie w Google i te same dane firmy w katalogach."
+                "text": "Podaj na stronie rozmiary boksów, ceny, adres, godziny dostępu i zabezpieczenia w zwykłym tekście. Sprawdź, czy roboty AI mają dostęp do strony. Zadbaj o opinie w Google i te same dane firmy w katalogach."
               }
             },
             {
@@ -1403,7 +1403,7 @@
     "meta_description": "Jak sklep specjalistyczny trafia do poleceń ChatGPT? Własne opisy, poradniki i Product Schema. Case SU-2 Kiteboards: TOP 1 w 120 dni.",
     "semantic_anchors": "sklep w chatgpt",
     "target_industry": "General",
-    "word_count": 884,
+    "word_count": 1058,
     "slug": "sklep-specjalistyczny-w-chatgpt",
     "date": "2026-12-01",
     "schemaJson": {
@@ -1458,7 +1458,7 @@
               "name": "Jak sprawić, żeby ChatGPT polecał mój sklep?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Napisz własne opisy produktów i poradniki wyboru pod pytania klientów. Dodaj Product Schema z ceną i dostępnością. Wpuść robota OAI-SearchBot w pliku robots.txt."
+                "text": "Napisz własne opisy produktów i poradniki wyboru pod pytania klientów. Dodaj dane produktów w kodzie strony. Sprawdź, czy roboty AI mają dostęp do strony."
               }
             },
             {
@@ -2932,7 +2932,7 @@
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twoją firmę fotowoltaiczną lub od pomp ciepła? Co podać na stronie i jak sprawdzić polecenia AI.",
     "semantic_anchors": "firma fotowoltaiczna w chatgpt",
     "target_industry": "General",
-    "word_count": 959,
+    "word_count": 1127,
     "slug": "fotowoltaika-w-chatgpt",
     "date": "2026-12-01",
     "schemaJson": {
@@ -2987,7 +2987,7 @@
               "name": "Jak sprawić, żeby ChatGPT polecał moją firmę fotowoltaiczną?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Podaj na stronie obszar działania, ceny przykładowych instalacji, marki sprzętu, gwarancje i realizacje z mocą w kW. Wpuść robota OAI-SearchBot w pliku robots.txt. Zadbaj o opinie w Google z nazwą miejscowości."
+                "text": "Podaj na stronie obszar działania, ceny przykładowych instalacji, marki sprzętu, gwarancje i realizacje z mocą w kW. Sprawdź, czy roboty AI mają dostęp do strony. Zadbaj o opinie w Google z nazwą miejscowości."
               }
             },
             {
@@ -3527,7 +3527,7 @@
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twoją firmę transportową? Ładunki, flota, trasy i certyfikaty na stronie. Test poleceń AI w 10 minut.",
     "semantic_anchors": "firma transportowa w chatgpt",
     "target_industry": "General",
-    "word_count": 921,
+    "word_count": 1091,
     "slug": "firma-transportowa-w-chatgpt",
     "date": "2026-12-01",
     "schemaJson": {
@@ -3582,7 +3582,7 @@
               "name": "Jak sprawić, żeby ChatGPT polecał moją firmę transportową?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Opisz na stronie rodzaje ładunków, flotę, kierunki, licencje i sposób wyceny. Wpuść robota OAI-SearchBot w pliku robots.txt. Dodaj wersję strony w języku klientów zagranicznych."
+                "text": "Opisz na stronie rodzaje ładunków, flotę, kierunki, licencje i sposób wyceny. Sprawdź, czy roboty AI mają dostęp do strony. Dodaj wersję strony w języku klientów zagranicznych."
               }
             },
             {
@@ -4504,7 +4504,7 @@
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twoją kancelarię albo biuro rachunkowe? Specjalizacje, ludzie z uprawnieniami, ceny i YMYL.",
     "semantic_anchors": "kancelaria w chatgpt",
     "target_industry": "General",
-    "word_count": 975,
+    "word_count": 1139,
     "slug": "kancelaria-w-chatgpt",
     "date": "2026-12-01",
     "schemaJson": {
@@ -4559,7 +4559,7 @@
               "name": "Jak sprawić, żeby ChatGPT polecał moją kancelarię?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Utwórz osobne podstrony dla specjalizacji, przedstaw prawników z numerami wpisu i podaj zasady wyceny. Wpuść robota OAI-SearchBot w pliku robots.txt. Zadbaj o opinie w Google i spójne dane w katalogach."
+                "text": "Utwórz osobne podstrony dla specjalizacji, przedstaw prawników z numerami wpisu i podaj zasady wyceny. Sprawdź, czy roboty AI mają dostęp do strony. Zadbaj o opinie w Google i spójne dane w katalogach."
               }
             },
             {
@@ -5499,7 +5499,7 @@
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój gabinet? Co podać na stronie, jak pisać o zdrowiu (YMYL) i jak sprawdzić polecenia AI.",
     "semantic_anchors": "gabinet w chatgpt",
     "target_industry": "General",
-    "word_count": 998,
+    "word_count": 1156,
     "slug": "gabinet-w-chatgpt",
     "date": "2026-12-01",
     "schemaJson": {
@@ -5554,7 +5554,7 @@
               "name": "Jak sprawić, żeby ChatGPT polecał mój gabinet?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Podaj na stronie specjalistów z nazwiskami, zakres leczenia, ceny, adres i sposób zapisu. Wpuść robota OAI-SearchBot w pliku robots.txt. Zadbaj o opinie w Google i te same dane w katalogach medycznych."
+                "text": "Podaj na stronie specjalistów z nazwiskami, zakres leczenia, ceny, adres i sposób zapisu. Sprawdź, czy roboty AI mają dostęp do strony. Zadbaj o opinie w Google i te same dane w katalogach medycznych."
               }
             },
             {
