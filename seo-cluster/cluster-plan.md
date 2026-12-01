@@ -260,3 +260,34 @@ Cel 50 fraz na TOP 1 jest liczony z tych 85 fraz. Najbliżej są pytania o agenc
 ## Pomiar
 
 Co 2-4 tygodnie: te same frazy w Search Console, liczba fraz z pozycją ≤ 1,5. Start: grudzień 2026.
+
+## Wyniki Google na żywo (Serply, 1.12.2026)
+
+85 fraz, top 10 wyników organicznych, Google z ustawieniem na Polskę (gl=pl), desktop, jedno zapytanie na frazę. Surowe dane: Composio `/mnt/files/serp.json`.
+
+### Najważniejsze wnioski
+
+1. **Search Console zawyża pozycje.** W Google na żywo BoostNow jest w top 10 tylko na 1 z 85 fraz („jak pojawić się w odpowiedziach chatgpt”, strona główna, 8. miejsce). Search Console pokazuje dla wielu z nich pozycje 2–10. To średnia z wszystkich wyświetleń, także z personalizowanych wyników i z Przeglądu od AI oraz Trybu AI. Długie pytania typu „jaka agencja w polsce…” to najpewniej wyszukiwania, które robi AI. Cel „TOP 1” liczymy dalej w Search Console, ale klasyczne wyniki Google są dalej, niż sugerowały dane.
+2. **Na frazy zakupowe TOP 1 zajmują strony ofert, nie artykuły.** Frazy o agencjach: 18 z 20 to oferta albo strona główna. Olsztyn 7 z 7, Poznań 8 z 9, kancelarie 4 z 4, tanie pozycjonowanie 4 z 4. Wpis na blogu przegrywa z ofertą na takie frazy. Wniosek: frazy „agencja / cena / miasto” kierujemy na strony ofertowe (/pozycjonowanie-geo, /olsztyn), a wpisy linkują do nich.
+3. **Olsztyn: połączenie było słuszne.** Frazy mają 6–7 wspólnych wyników z 10, więc jedna strona (/olsztyn) to właściwa decyzja.
+4. **llms.txt: jedna strona.** „llms.txt” i „llms txt” mają 8 wspólnych wyników z 10.
+5. **Agencja GEO i „co to jest GEO” zostają osobno.** Średnio 0,6 wspólnego wyniku, czyli inne intencje.
+6. **Długie pytania mają osobne wyniki** (średnio 1 wspólny wynik). Konkurenci wygrywają je stronami z pytaniem w tytule, np. epr.pl „kto w Polsce pomaga firmom być cytowanym przez modele AI”. Wniosek: najważniejsze pytania jako nagłówki H2/H3 z krótką odpowiedzią, a nie osobne wpisy.
+7. **YouTube** pojawia się w wynikach o ChatGPT i o sklepach (5–7 razy na grupę). Krótkie wideo to dodatkowy kanał.
+
+### Główni konkurenci (liczba wystąpień w top 10)
+
+| Grupa | Domeny |
+|---|---|
+| Agencja GEO i AI SEO | widoczni.com (13), sembility.com (13), mbridge.pl (7), agencjawhites.pl (6), adsfox.pl (6) |
+| Co to jest GEO | sempire.pl (6), agencjawhites.pl (5), widoczni.com (5), agencjakuznia.pl (5) |
+| Olsztyn | devagroup.pl (7), pikseo.pl (6), studioa7.pl (6), wenet.pl (5), sunrisesystem.pl (5) |
+| Poznań | verseo.pl (8), internet-plus.pl (7), widoczni.com (6), webmetric.com (5) |
+| Wizytówka i Local Pack | semcore.pl (6), artefakt.pl (4), widoczni.com (4) |
+| Kancelarie | adspectra.pl (4), pracowniatresci.com (3), levicki.pl (3) |
+
+### Zmiany w planie po danych z Google
+
+- **Agencja GEO:** strona docelowa dla fraz z „agencja” to /pozycjonowanie-geo (oferta). /blog/agencja-seo-ai zostaje dla pytań „jak wybrać / kto w Polsce” i linkuje do oferty.
+- **Poznań:** wpis ma już charakter oferty (cena, zakres, formularz). Kolejny test: czy osobna strona ofertowa /pozycjonowanie-poznan wyprzedzi wpis. Decyzja po 4 tygodniach danych z Search Console.
+- **Pomiar:** raz w miesiącu te same 85 zapytań w Serply (85 kredytów) i porównanie z tym plikiem.
