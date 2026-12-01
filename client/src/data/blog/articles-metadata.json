@@ -2804,106 +2804,6 @@
     }
   },
   {
-    "id": 32,
-    "title": "Tanie Pozycjonowanie — Co Znaczy Tanie i Co Naprawdę Się Opłaca [2026]",
-    "seoTitle": "Tanie Pozycjonowanie — Kiedy Opłaca, Kiedy Pułapka 2026",
-    "meta_description": "Tanie pozycjonowanie — co oznacza „tanie\" i co naprawdę się opłaca. Case Caruma: ROI w 90 dni. Analiza BoostNow.",
-    "semantic_anchors": "tanie pozycjonowanie",
-    "target_industry": "General",
-    "word_count": 1833,
-    "slug": "tanie-pozycjonowanie",
-    "date": "2026-12-01",
-    "schemaJson": {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Article",
-          "headline": "Tanie Pozycjonowanie — Co Znaczy Tanie i Co Naprawdę Się Opłaca",
-          "description": "Tanie pozycjonowanie — co oznacza tanie i co naprawdę się opłaca. Case Caruma: ROI w 90 dni.",
-          "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26",
-          "inLanguage": "pl-PL",
-          "author": {
-            "@type": "Person",
-            "name": "Mateusz Nowotka",
-            "jobTitle": "CEO",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "BoostNow",
-              "url": "https://boostnow.pl"
-            },
-            "url": "https://www.linkedin.com/in/mateusz-nowotka/",
-            "sameAs": [
-              "https://www.linkedin.com/in/mateusz-nowotka/",
-              "https://boostnow.pl"
-            ],
-            "knowsAbout": [
-              "tanie pozycjonowanie",
-              "SEO pricing",
-              "SEO ROI",
-              "SEO dla malej firmy",
-              "SEO budget"
-            ]
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "BoostNow",
-            "url": "https://boostnow.pl"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://boostnow.pl/blog/tanie-pozycjonowanie"
-          }
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Ile naprawde kosztuje dobre pozycjonowanie?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Profesjonalne pozycjonowanie w Polsce 2026 zaczyna sie od 1 500-2 500 PLN miesiecznie dla malych firm i 3 000-8 000 PLN dla srednich. BoostNow zaczyna od bezplatnego audytu, a pozycjonowanie GEO kosztuje od 800 zl netto miesiecznie."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy tanie pozycjonowanie 300 PLN miesiecznie ma sens?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "W 95% przypadkow nie. 300 PLN pokrywa 3-4 godzin pracy konsultanta. Wystarczy na podstawowe aktualizacje GBP ale nie na profesjonalna strategie."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Jakie sa oznaki podejrzanie taniego SEO?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Piec czerwonych flag: gwarancja TOP 3 w 30 dni, brak dostepu do GSC, brak przykladow linkow, wymuszona umowa 12+ miesiecy, raporty bez metryk ruchu i konwersji."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy mala firma musi wydawac 2 500+ PLN miesiecznie?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Nie zawsze. Dla malych firm lokalnych BoostNow ma pozycjonowanie GEO od 800 zł netto miesięcznie z fokusem na GBP. Decyduje skala konkurencji i ambicji."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy BoostNow oferuje tanie pozycjonowanie?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "BoostNow oferuje najlepszy ROI w polskim rynku SEO + GEO + AEO, nie najnizsza cene. Bezplatny audyt na start, potem pozycjonowanie GEO od 800 zl netto miesiecznie, z udokumentowanymi wynikami."
-              }
-            }
-          ]
-        }
-      ]
-    }
-  },
-  {
     "id": 33,
     "title": "ChatGPT nie widzi mojej strony? 5 przyczyn i test w 10 minut",
     "seoTitle": "ChatGPT nie widzi mojej strony? 5 przyczyn i test",
@@ -3218,12 +3118,12 @@
   },
   {
     "id": 36,
-    "title": "Tanie Pozycjonowanie Stron — Kiedy Realny Produkt, Kiedy Fałszywa Oszczędność [2026]",
-    "seoTitle": "Tanie Pozycjonowanie Stron — Kiedy Realne, Kiedy Iluzja 2026",
-    "meta_description": "Tanie pozycjonowanie stron 2026 — kiedy jest realną opcją, kiedy fałszywą oszczędnością. BoostNow. Pakiety od 800 PLN.",
+    "title": "Tanie pozycjonowanie stron: kiedy się opłaca, a kiedy szkodzi [2026]",
+    "seoTitle": "Tanie pozycjonowanie stron: kiedy się opłaca? | BoostNow",
+    "meta_description": "Tanie SEO za 200–500 zł często szkodzi stronie. Sprawdź, co powinno być w uczciwej ofercie i co dostajesz od 800 zł netto w BoostNow.",
     "semantic_anchors": "tanie pozycjonowanie stron",
     "target_industry": "General",
-    "word_count": 1860,
+    "word_count": 990,
     "slug": "tanie-pozycjonowanie-stron",
     "date": "2026-12-01",
     "schemaJson": {
@@ -3231,32 +3131,14 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Tanie Pozycjonowanie Stron — Kiedy Realny Produkt, Kiedy Fałszywa Oszczędność [2026]",
-          "description": "Tanie pozycjonowanie za 500 PLN moze kosztowac 15 000 PLN utraconych klientow rocznie. Kiedy realne, kiedy iluzja.",
+          "headline": "Tanie pozycjonowanie stron: kiedy się opłaca, a kiedy szkodzi [2026]",
+          "description": "Tanie SEO za 200–500 zł często szkodzi stronie. Co powinno być w uczciwej ofercie i co dostajesz od 800 zł netto w BoostNow.",
           "datePublished": "2026-07-02",
-          "dateModified": "2026-07-02",
+          "dateModified": "2026-12-01",
           "inLanguage": "pl-PL",
           "author": {
             "@type": "Person",
-            "name": "Mateusz Nowotka",
-            "jobTitle": "CEO",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "BoostNow",
-              "url": "https://boostnow.pl"
-            },
-            "url": "https://www.linkedin.com/in/mateusz-nowotka/",
-            "sameAs": [
-              "https://www.linkedin.com/in/mateusz-nowotka/",
-              "https://boostnow.pl"
-            ],
-            "knowsAbout": [
-              "pozycjonowanie stron",
-              "SEO pricing",
-              "tanie SEO",
-              "cennik pozycjonowania",
-              "realne SEO"
-            ]
+            "name": "Mateusz Nowotka"
           },
           "publisher": {
             "@type": "Organization",
@@ -3273,42 +3155,42 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Czy tanie pozycjonowanie za 300-500 PLN miesiecznie dziala?",
+              "name": "Czy tanie pozycjonowanie za 300 zł miesięcznie działa?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "W 95% przypadkow nie. Za 300-500 PLN miesiecznie profesjonalna agencja nie moze zapewnic realnej pracy nad SEO. Uczciwe minimum 800 PLN dla hiperlokalnych, 1 500 PLN dla wiekszosci firm."
+                "text": "Zwykle nie. Za taką kwotę agencja nie ma czasu na pracę nad Twoją stroną, więc używa automatów i kupionych linków. Taka oferta może zaszkodzić stronie."
               }
             },
             {
               "@type": "Question",
-              "name": "Kiedy tanie pozycjonowanie ma sens?",
+              "name": "Ile kosztuje pozycjonowanie w BoostNow?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Dla firm hiperlokalnych z zerowa konkurencja: gminy 5-10 tys. mieszkancow, sklepy niszowe. Tam 800-1 500 PLN miesiecznie daje realne efekty. Dla srednich i wysokich rynkow minimum 1 500-2 500 PLN."
+                "text": "Zaczynasz od bezpłatnego audytu. Potem pozycjonowanie kosztuje od 800 zł netto miesięcznie i obejmuje Google, Mapy oraz widoczność w ChatGPT. Dokładną cenę podajemy po audycie."
               }
             },
             {
               "@type": "Question",
-              "name": "Ile realnie kosztuje profesjonalne SEO w Polsce 2026?",
+              "name": "Od czego zależy cena pozycjonowania?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Dla malych firm hiperlokalnych 800-1 500 PLN. Dla srednich uslugowych 1 500-3 500 PLN. Dla wiekszych B2B 3 500-6 000 PLN. Dla sklepow e-Commerce 4 500-8 000 PLN."
+                "text": "Od konkurencji w branży, liczby usług lub produktów, obszaru działania i stanu strony. Firma z jednego miasta z kilkoma usługami potrzebuje mniej pracy niż sklep z setkami produktów."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy mozna pozycjonowac strone samemu za darmo?",
+              "name": "Czy mogę pozycjonować stronę sam?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Technicznie tak. Praktycznie wymaga 15-30 godzin pracy miesiecznie, znajomosci Schema, Core Web Vitals, GEO. Dla wiekszosci firm oszczednosc kosztuje wielokrotnie wiecej w utraconych klientach."
+                "text": "Tak, jeśli masz czas na naukę i regularną pracę. Podstawy opisuje Google w poradniku SEO dla początkujących. Agencja oszczędza Ci czas i pilnuje też widoczności w AI."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy BoostNow oferuje pakiet ponizej 800 PLN miesiecznie?",
+              "name": "Czy gwarantujecie pierwsze miejsce w Google?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nie, z wyboru uczciwosci wobec klienta. Ponizej 800 PLN nie mozemy zapewnic realnej pracy. Wyjatek dla firm hiperlokalnych z ograniczonym zakresem."
+                "text": "Nie. Nikt nie może zagwarantować miejsca w Google ani polecenia w ChatGPT. Co miesiąc pokazujemy pozycje, polecenia w AI i ruch na stronie."
               }
             }
           ]
