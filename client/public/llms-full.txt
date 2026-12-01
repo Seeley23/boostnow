@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2026-11-27
+> Generated: 2026-12-01
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -12,7 +12,7 @@
 
 ### llms.txt — Co to Jest i Jak Dodać do Swojej Strony 2026
 URL: https://boostnow.pl/blog/llms-txt
-Date: 2026-11-27
+Date: 2026-12-01
 
 GPTBot indeksuje Twoją stronę co miesiąc. Bez llms.txt nie wie, co jest na niej ważne dla cytowań AI.
 
@@ -75,7 +75,7 @@ BoostNow wdraża llms.txt jako część kompleksowej strategii GEO dla klientów
 
 ### Jak pojawić się w ChatGPT? Test w 10 minut i 6 kroków dla firmy
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt
-Date: 2026-11-27
+Date: 2026-12-01
 
 Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 
@@ -172,7 +172,7 @@ Zaloguj
 
 ### Agencja SEO Blisko Centrum Olsztyna — Strategia dla Firm z Serca Miasta [2026]
 URL: https://boostnow.pl/blog/agencja-seo-blisko-centrum-olsztyna-strategia-dla-firm-z-serca-miasta-2026
-Date: 2026-11-27
+Date: 2026-12-01
 
 Centrum Olsztyna to Stare Miasto, Rynek, 11 Listopada — najwyższa gęstość biznesowa. Konkurencja SEO? Chaotyczna.
 
@@ -231,7 +231,7 @@ Nie każda firma w centrum korzysta z SEO tak samo. Cztery kategorie z najwyższ
 
 ### Jak pojawić się w Google AI Mode (Trybie AI)? 5 kroków dla firmy
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-google-ai-mode
-Date: 2026-11-27
+Date: 2026-12-01
 
 Tryb AI Google odpowiada na pytanie, zanim klient zobaczy listę stron.
 
@@ -326,7 +326,7 @@ Wystarczy 5 minut i jedno pytanie, które zadaje Twój klient.
 
 ### Agencja SEO Olsztyn — Czysty SEO + GEO + AEO dla Firm z Warmii [2026]
 URL: https://boostnow.pl/blog/agencja-seo-olsztyn-czysty-seo-geo-aeo-dla-firm-z-warmii-2026
-Date: 2026-11-27
+Date: 2026-12-01
 
 Prowadzisz reklamy sam lub przez inną agencję, ale SEO ciągle nie działa? Potrzebujesz **czystej agencji SEO**, nie full-service marketingu.
 
@@ -380,9 +380,103 @@ Czysta agencja SEO to optymalny wybór dla pięciu profili firm z Olsztyna. Spra
 
 ---
 
+### Self storage w ChatGPT: jak sprawić, żeby AI polecało Twój magazyn
+URL: https://boostnow.pl/blog/self-storage-w-chatgpt
+Date: 2026-12-01
+
+Klient pyta ChatGPT o magazyn do wynajęcia. AI poleca trzy firmy, nie Ciebie.
+
+**Spis treści:**
+- [O co klienci pytają ChatGPT, szukając self storage?](#pytania)
+- [Skąd ChatGPT wie, który magazyn polecić?](#zrodla)
+- [Co musi być na stronie self storage?](#strona)
+- [Jak sprawdzić, czy ChatGPT poleca Twój magazyn?](#test)
+- [Gdzie operatorzy self storage tracą polecenia?](#pulapka)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla-lista)
+
+---
+
+> **Krótka odpowiedź**
+> Żeby ChatGPT polecał Twój self storage, strona musi podawać to, o co pytają klienci: rozmiary boksów, ceny za miesiąc, adres, godziny dostępu i zabezpieczenia. Robot wyszukiwarki ChatGPT (OAI-SearchBot) musi mieć dostęp do strony. Pomagają też opinie w Google i spójne dane firmy w katalogach. Efekt sprawdzisz, zadając ChatGPT pytania swoich klientów.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Ktoś się przeprowadza i nie ma gdzie trzymać mebli. Zamiast przeglądać dziesięć stron, pyta ChatGPT.
+
+AI odpowiada listą kilku magazynów z cenami i adresami. Twojego na niej nie ma, choć jest bliżej i taniej.
+
+Dlaczego AI pomija Twoją firmę? Najczęściej nie widzi na stronie odpowiedzi na pytanie klienta.
+
+---
+
+## O co klienci pytają ChatGPT, szukając self storage? {#pytania}
+
+Klienci pytają ChatGPT o konkretną sytuację, a nie o hasło „self storage”. Wpisują całe zdania z miastem, rozmiarem i terminem.
+
+Przykłady takich pytań:
+- „gdzie przechowam meble na 3 miesiące w Olsztynie”;
+- „ile kosztuje boks 5 m² w Warszawie”;
+- „magazyn z dostępem 24/7 blisko Mokotowa”;
+- „gdzie firma może przechować towar sezonowy”;
+- „self storage czy kontener, co się bardziej opłaca”.
+
+**Każde z tych pytań wymaga innej odpowiedzi na stronie.** Jeśli strona ma tylko hasło „wynajem magazynów”, AI nie ma czego zacytować.
+
+---
+
+## Skąd ChatGPT wie, który magazyn polecić? {#zrodla}
+
+ChatGPT szuka w internecie, zanim odpowie na pytanie o lokalną firmę. OpenAI podaje, że do wyników wyszukiwania ChatGPT trafiają strony dostępne dla robota OAI-SearchBot.
+
+Google działa podobnie w Przeglądzie od AI i Trybie AI. Strona musi być w indeksie Google i móc wyświetlać się z opisem.
+
+AI składa odpowiedź z kilku źródeł naraz:
+- Twojej strony, jeśli robot ją widzi;
+- wizytówki Google z opiniami;
+- katalogów i porównywarek magazynów;
+- artykułów i forów, w których ktoś wspomina Twoją firmę.
+
+Dlaczego to ważne? **Dane muszą być takie same we wszystkich tych miejscach.** Inna cena na stronie i w katalogu to dla AI sygnał, że nie wiadomo, której wierzyć.
+
+---
+
+## Co musi być na stronie self storage? {#strona}
+
+Strona self storage musi odpowiadać na pytania o rozmiar, cenę, dostęp i bezpieczeństwo. Najlepiej w tabeli, którą AI łatwo przeczyta.
+
+| Co podać | Przykład | Po co AI tej informacji |
+|---|---|---|
+| Rozmiary boksów | 1, 3, 5, 10, 15 m² | odpowiada na „jaki boks na meble z kawalerki” |
+| Cena za miesiąc | od 150 zł za boks 3 m² | odpowiada na „ile kosztuje” |
+| Adres i dojazd | ulica, parking, wjazd dla busa | dopasowuje magazyn do dzielnicy |
+| Godziny dostępu | 24/7 z kodem PIN | odpowiada na „dostęp całodobowy” |
+| Zabezpieczenia | monitoring, alarm, ubezpieczenie | odpowiada na „czy to bezpieczne” |
+| Minimalny okres | od 1 miesiąca | odpowiada na „na krótko” |
+| Oferta dla firm | faktura VAT, przyjmowanie dostaw | odpowiada na pytania B2B |
+
+Ceny w tabeli są tylko przykładem formatu. Wpisz swoje.
+
+Do tego dodaj w kodzie strony dane firmy: nazwę, adres, telefon i godziny (LocalBusiness Schema). To krótki fragment kodu, który robot czyta bez zgadywania.
+
+Na końcu strony dodaj pytania i odpowiedzi, np. „Co mogę przechowywać w boksie?” i „Czy mogę zmienić boks na większy?”.
+
+---
+
+## Jak sprawdzić, czy ChatGPT poleca Twój magazyn? {#test}
+
+Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wyszukiwanie w sieci, żeby AI korzystało z aktualnych stron.
+
+1. Zapisz 5 pytań z sekcji wyżej, ze swoim miastem.
+2. Zadaj każde w nowej rozmowie w ChatGPT, Gemini i Perplexity.
+3. Zapisz, które firmy
+
+---
+
 ### Pozycjonowanie Wrocław — Niedoinwestowany Rynek SEO
 URL: https://boostnow.pl/blog/pozycjonowanie-wroclaw-niedoinwestowany-rynek-seo
-Date: 2026-11-27
+Date: 2026-12-01
 
 Wrocław to trzecia gospodarka w Polsce. 700 000 mieszkańców. I jeden z najsłabiej obsłużonych rynków SEO.
 
@@ -451,7 +545,7 @@ Cztery pytania które oddzielają poważne agencje od reszty.
 
 ### SEO dla Kliniki — Pacjenci Szukają Specjalistów w Google
 URL: https://boostnow.pl/blog/seo-dla-kliniki-pacjenci-szukaja-specjalistow-w-google
-Date: 2026-11-27
+Date: 2026-12-01
 
 Pacjent wpisuje w Google nazwę specjalizacji i miasto. Trzy pierwsze gabinety dostają zapis. Reszta — nie.
 
@@ -511,7 +605,7 @@ BoostNow wdraża pięcioobszarową strategię dla placówek medycznych.
 
 ### Pozycjonowanie Stron Poznań — Jak Firma z Poznania Trafia do TOP Google [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026
-Date: 2026-11-27
+Date: 2026-12-01
 
 Poznań ma Allegro, Beyond.pl i 530 000 mieszkańców. Większość lokalnych firm nie ma pozycjonowania. Okazja zamyka się.
 
@@ -561,7 +655,7 @@ SU-2 Kiteboards osiągnęły TOP 1 i TOP 2 globalnie w 120 dni. RudStudio — pa
 
 ### Optymalizacja SEO — Co Naprawdę Optymalizować w 2026
 URL: https://boostnow.pl/blog/optymalizacja-seo
-Date: 2026-11-27
+Date: 2026-12-01
 
 Optymalizacja SEO to nie checklista 50 zadań. To 4 warstwy, które muszą zagrać razem.
 
@@ -617,7 +711,7 @@ Pełna optymalizacja SEO obejmuje cztery warstwy zintegrowane operacyjnie. Brak 
 
 ### Agencja SEO Barczewo — Pięć Kryteriów Wyboru Wykonawcy Pozycjonowania [2026]
 URL: https://boostnow.pl/blog/agencja-seo-barczewo-pozycjonowanie
-Date: 2026-11-27
+Date: 2026-12-01
 
 Klienci pytają ChatGPT „jaką agencję SEO polecasz w Barczewie". W odpowiedziach AI będzie tylko ta, która wdrożyła GEO.
 
@@ -666,7 +760,7 @@ W okolicach Barczewa i Olsztyna działa kilkadziesiąt agencji oferujących SEO.
 
 ### Generative Engine Optimization (GEO) — Definicja, Badania i Wdrożenie [2026]
 URL: https://boostnow.pl/blog/generative-engine-optimization
-Date: 2026-11-27
+Date: 2026-12-01
 
 ChatGPT odpowiada na 800 milionów zapytań tygodniowo. Twoja firma nie pojawia się w żadnej z tych odpowiedzi.
 
@@ -711,7 +805,7 @@ Kluczowy wkład pracy Princeton: zidentyfikowanie **9 wymiarów optymalizacji**,
 
 ### Ile Kosztuje Strona Internetowa w 2026? Pełny Cennik + Ukryty Koszt
 URL: https://boostnow.pl/blog/ile-kosztuje-strona-internetowa
-Date: 2026-11-27
+Date: 2026-12-01
 
 Strona za 2 000 PLN bez pozycjonowania = 0 zł zwrotu. Większość firm płaci dwa razy.
 
@@ -762,7 +856,7 @@ Uczciwa wycena strony internetowej obejmuje siedem komponentów, których każdy
 
 ### Ile kosztuje pozycjonowanie w 2026? Cennik i ceny agencji
 URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie
-Date: 2026-11-27
+Date: 2026-12-01
 
 500 zł czy 15 000 zł miesięcznie? Różnicę widać dopiero w zakresie umowy.
 
@@ -853,7 +947,7 @@ O cenie decyduje pięć rzeczy:
 
 ### Pozycjonowanie GEO — Praktyczna Strategia dla Firm B2B w Polsce [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-geo
-Date: 2026-11-27
+Date: 2026-12-01
 
 Polski rynek pozycjonowania GEO jest pusty. Pierwsze firmy budują monopol cytowań w ChatGPT — zanim konkurencja w ogóle zrozumie temat.
 
@@ -898,9 +992,107 @@ Trzecia: **frazy GEO w Polsce mają
 
 ---
 
+### Sklep specjalistyczny w ChatGPT: jak nisza wygrywa z dużymi sklepami
+URL: https://boostnow.pl/blog/sklep-specjalistyczny-w-chatgpt
+Date: 2026-12-01
+
+Mały sklep z niszy może wygrać w ChatGPT z dużym marketem. Jest warunek.
+
+**Spis treści:**
+- [Dlaczego sklep niszowy ma szansę w ChatGPT?](#szansa)
+- [O co klienci pytają ChatGPT przed zakupem?](#pytania)
+- [Co musi być w sklepie, żeby AI go poleciło?](#sklep)
+- [Jak SU-2 Kiteboards trafiło do odpowiedzi AI?](#su2)
+- [Jak sprawdzić, czy ChatGPT poleca Twój sklep?](#test)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla-lista)
+
+---
+
+> **Krótka odpowiedź**
+> Sklep specjalistyczny trafia do poleceń ChatGPT, gdy odpowiada na pytania doradcze klientów: jak wybrać, jaki rozmiar, co do czego pasuje. Potrzebne są własne opisy produktów, poradniki, dane produktu w kodzie strony (Product Schema) i dostęp robota ChatGPT. Sklep SU-2 Kiteboards z BoostNow w 120 dni doszedł do TOP 1 w Google i do odpowiedzi AI.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Duże sklepy mają tysiące produktów i ogromne budżety na reklamy. W zwykłym Google trudno z nimi wygrać.
+
+W ChatGPT zasady są inne. Klient nie wpisuje hasła, tylko opisuje swoją sytuację i prosi o radę.
+
+Kto wygrywa takie pytanie? Ten, kto zna niszę lepiej i pisze o niej konkretnie.
+
+---
+
+## Dlaczego sklep niszowy ma szansę w ChatGPT? {#szansa}
+
+Sklep niszowy ma szansę w ChatGPT, bo AI szuka najlepszej odpowiedzi, a nie największego sklepu. Specjalista odpowiada na pytania doradcze dokładniej niż market.
+
+Google opisuje, że AI rozbija pytanie klienta na kilka mniejszych wyszukiwań. Każde mniejsze pytanie to szansa dla strony, która zna odpowiedź.
+
+**Market ma kartę produktu z opisem producenta. Sklep niszowy może mieć poradnik, tabelę rozmiarów i porównanie.**
+
+---
+
+## O co klienci pytają ChatGPT przed zakupem? {#pytania}
+
+Klienci pytają ChatGPT o wybór, dopasowanie i porównanie. Rzadko o samą nazwę produktu.
+
+Przykłady takich pytań:
+- „jaka deska do kitesurfingu dla początkującego, 80 kg”;
+- „kawa do ekspresu kolbowego, mało kwaśna, gdzie kupić”;
+- „karma dla kota z nietolerancją kurczaka, polski sklep”;
+- „buty trailowe na szerokie stopy, co wybrać”;
+- „czym się różni model A od modelu B”.
+
+Każde takie pytanie to temat na poradnik albo sekcję w kategorii.
+
+---
+
+## Co musi być w sklepie, żeby AI go poleciło? {#sklep}
+
+Sklep musi mieć treść, której nie ma u konkurencji, i dane produktów czytelne dla robotów. Bez tego AI wybierze większy sklep.
+
+| Co dodać | Przykład | Po co |
+|---|---|---|
+| Własne opisy produktów | dla kogo, do czego, czego unikać | AI nie cytuje tekstu producenta, który mają setki sklepów |
+| Poradniki wyboru | „jak dobrać rozmiar deski” | odpowiada na pytania doradcze |
+| Tabele porównań | model A vs model B | odpowiada na „czym się różni” |
+| Product Schema | cena, dostępność, oceny w kodzie | robot czyta dane bez zgadywania |
+| Opinie z konkretami | „pasuje przy wzroście 180 cm” | daje AI argumenty |
+| Dostęp robotów | OAI-SearchBot w robots.txt | bez tego ChatGPT nie widzi sklepu |
+
+**Opis skopiowany od producenta to najczęstszy błąd sklepów.** Ten sam tekst ma wtedy setki innych stron.
+
+---
+
+## Jak SU-2 Kiteboards trafiło do odpowiedzi AI? {#su2}
+
+Sklep SU-2 Kiteboards w 120 dni z BoostNow doszedł do TOP 1 i TOP 2 w Google na świecie. Chodzi o angielskie frazy zakupowe.
+
+W tym samym czasie sklep:
+- pojawił się 4 razy w jednej odpowiedzi Przeglądu od AI Google;
+- zajął TOP 1 w panelu bocznym Przeglądu od AI z obrazkiem na 4 frazach zakupowych;
+- zaczął pojawiać się w odpowiedziach ChatGPT i Perplexity.
+
+Co zrobiliśmy: własne opisy produktów, opisy kategorii, Product Schema, poradniki pod pytania klientów i dodanie sklepu do Bing Webmaster Tools.
+
+Konkurowaliśmy z markami, które mają dekady historii. **Wygrała dokładność treści, a nie wielkość sklepu.**
+
+---
+
+## Jak sprawdzić, czy ChatGPT poleca Twój sklep? {#test}
+
+Sprawdzisz to w 10 minut, zadając ChatGPT pytania doradcze swoich klientów. Włącz wyszukiwanie w sieci.
+
+1. Zapisz 5 pytań typu „jaki produkt dla mnie”.
+2. Zadaj każde w nowej rozmowie w ChatGPT, Gemini i Perplexity.
+3. Zapisz, które sklepy i produkty AI 
+
+---
+
 ### Agencja SEO AI — Czym Się Różni od Tradycyjnej Agencji SEO [2026]
 URL: https://boostnow.pl/blog/agencja-seo-ai
-Date: 2026-11-27
+Date: 2026-12-01
 
 Tradycyjna agencja SEO walczy o pozycje w Google. Agencja SEO AI walczy o cytowania w ChatGPT, Perplexity i Google AI Mode. Różnica decyduje o tym, czy Twoja firma istnieje dla 40% klientów w 2026.
 
@@ -960,7 +1152,7 @@ Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny c
 
 ### Pozycjonowanie Stron WWW Dywity — SEO dla Istniejących Stron Firm Satelitarnych [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-www-dywity-seo-dla-istniejacych-stron-firm-satelitarnych-2026
-Date: 2026-11-27
+Date: 2026-12-01
 
 Masz już stronę dla firmy z Dywit, ale nie generuje klientów? Pozycjonowanie zmieni to w 2-4 tygodnie.
 
@@ -1015,7 +1207,7 @@ BoostNow przeprowadził dziesiątki audytów istniejących stron firm z Warmii-M
 
 ### SEO dla Hoteli — Zbieraj Rezerwacje Bezpośrednie, Płać Mniej OTA
 URL: https://boostnow.pl/blog/seo-dla-hoteli-zbieraj-rezerwacje-bezposrednie-plac-mniej-ota
-Date: 2026-11-27
+Date: 2026-12-01
 
 Booking pobiera 15-20% od każdej rezerwacji. Twój hotel z SEO płaci 0%. To różnica liczona w setkach tysięcy złotych rocznie.
 
@@ -1079,7 +1271,7 @@ Caruma osiągnęła 151 000 wyświetleń w 90 dni — dla hotelu z aktywnym popy
 
 ### Agencja Marketingowa Olsztyn — Pełen Stack SEO + GEO + Ads dla Firm z Miasta [2026]
 URL: https://boostnow.pl/blog/agencja-marketingowa-olsztyn-pelen-stack-seo-geo-ads-dla-firm-z-miasta-2026
-Date: 2026-11-27
+Date: 2026-12-01
 
 Agencja marketingowa w Olsztynie to nie „drogą alternatywa dla Warszawy". To bliższa jakość z niższymi stawkami.
 
@@ -1126,7 +1318,7 @@ Pełna oferta agencji marketingowej dla firm z Olsztyna w 2026 obejmuje sześć 
 
 ### Prowadzenie Social Media Olsztyn — Strategia dla Firm z Miasta i Regionu [2026]
 URL: https://boostnow.pl/blog/prowadzenie-social-media-olsztyn-strategia-dla-firm-z-miasta-i-regionu-2026
-Date: 2026-11-27
+Date: 2026-12-01
 
 Twoje social media firmy z Olsztyna dostają 200 wyświetleń na post. Konkurencja — 20 000. Różnica: strategia.
 
@@ -1179,7 +1371,7 @@ Nie każda platforma pasuje do każdej firmy. Tabela pokazuje które platformy s
 
 ### SEO dla sklepu internetowego: jak SU-2 doszło do TOP 1 w 120 dni
 URL: https://boostnow.pl/blog/seo-dla-sklepu-internetowego
-Date: 2026-11-27
+Date: 2026-12-01
 
 Twój sklep płaci za każde kliknięcie z reklam. Kliknięcie z wyników Google jest bezpłatne.
 
@@ -1281,7 +1473,7 @@ Zadaj agencji cztery pytania:
 
 ### Pozycjonowanie Wizytówki Google — Jak Twoja Firma Trafia do Local Pack [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wizytowki-google
-Date: 2026-11-27
+Date: 2026-12-01
 
 Google Local Pack zbiera 46% kliknięć lokalnych. Twojej firmy tam nie ma — klienci idą do konkurencji.
 
@@ -1330,7 +1522,7 @@ Google nie publikuje pełnej dokumentacji algorytmu Local Pack, ale na podstawie
 
 ### Pozycjonowanie Warszawa — Jak Firma z Warszawy Trafia do TOP Google
 URL: https://boostnow.pl/blog/pozycjonowanie-warszawa-jak-firma-z-warszawy-trafia-do-top-google
-Date: 2026-11-27
+Date: 2026-12-01
 
 Warszawa to najbardziej zatłoczony rynek SEO w Polsce. Twoja firma może go zdominować — albo zniknąć.
 
@@ -1390,7 +1582,7 @@ Kompleksowe pozycjonowanie firmy z Warszawy obejmuje pięć obszarów. Każdy ma
 
 ### Tworzenie Stron Internetowych Barczewo — Strony dla Firm Lokalnych [2026]
 URL: https://boostnow.pl/blog/tworzenie-stron-internetowych-barczewo-strony-dla-firm-lokalnych-2026
-Date: 2026-11-27
+Date: 2026-12-01
 
 Strona w Barczewie za 2 000 PLN bez SEO = 2 000 PLN straconych. Strona z SEO + GEO od dnia 1 = inwestycja zwracająca się w 6 miesięcy.
 
@@ -1438,7 +1630,7 @@ Pięć decyzji, które musisz podjąć zanim ktokolwiek zacznie projektować str
 
 ### Co to AI SEO i Dlaczego 42% Zapytań Omija Twój Wynik?
 URL: https://boostnow.pl/blog/ai-seo
-Date: 2026-11-27
+Date: 2026-12-01
 
 Sprawdź swoje statystyki Google: ile zapytań, które kiedyś prowadziły do Twojej strony, zostaje teraz w AI Overview bez kliknięcia? Dla większości firm B2B to 30-50%. To nie jest spadek SEO. To migracja zapytań do AI.
 
@@ -1498,7 +1690,7 @@ AI SEO i klasyczne SEO używają częściowo wspólnych technicznych podstaw (Co
 
 ### Marketing Internetowy dla Firm w Dobrym Mieście — Strategia 2026
 URL: https://boostnow.pl/blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026
-Date: 2026-11-27
+Date: 2026-12-01
 
 Dobre Miasto to 10 000 mieszkańców i 700 lat historii. Marketing większości firm? Wciąż offline.
 
@@ -1551,7 +1743,7 @@ Firmy z Dobrego Miasta mogą wybrać jedną z dwóch strategii — lub połączy
 
 ### Co To Jest SEO — Przewodnik dla Właścicieli Firm 2026
 URL: https://boostnow.pl/blog/co-to-jest-seo
-Date: 2026-11-27
+Date: 2026-12-01
 
 Twoja konkurencja zbiera klientów z Google. Ty? To może się zmienić.
 
@@ -1615,7 +1807,7 @@ Jeśli Twoja firma jest poza pierwszą dziesiątką — tracisz praktycznie wsz
 
 ### SEO 2026 — Pełna Mapa Dyscypliny: Od Podstaw do GEO i AEO
 URL: https://boostnow.pl/blog/seo
-Date: 2026-11-27
+Date: 2026-12-01
 
 SEO nie umarło. Ewoluowało. Firmy, które tego nie wiedzą, tracą 40% rynku do AI search.
 
@@ -1665,7 +1857,7 @@ Pełna strategia SEO w 2026 obejmuje cztery warstwy. Brak jednej powoduje **niem
 
 ### SEO dla Prawnika — Widoczność z Poszanowaniem KEA i KRRP
 URL: https://boostnow.pl/blog/seo-dla-prawnika-widocznosc-z-poszanowaniem-kea-i-krrp
-Date: 2026-11-27
+Date: 2026-12-01
 
 Klient z problemem prawnym szuka w Google. Pierwsza kancelaria w wynikach dostaje zapytanie. Reszta — nigdy o nim nie wie.
 
@@ -1724,162 +1916,6 @@ BoostNow wdraża pięcioobszarową strategię dla kancelarii prawnych.
 **Obszar 4: Content informacyjno-edukacyjny.** Artykuły wyjaśniające procedury, terminy, koszty (ogólne, nie konkretne dla potencjalnych klientów). Budują autorytet bez naruszania KEA.
 
 **Obszar 5: GEO i AE
-
----
-
-### Tanie Pozycjonowanie — Co Znaczy Tanie i Co Naprawdę Się Opłaca [2026]
-URL: https://boostnow.pl/blog/tanie-pozycjonowanie
-Date: 2026-11-27
-
-Tanie pozycjonowanie 200 PLN miesięcznie — strata pieniędzy. Dobre 2 500 PLN — wielokrotny zwrot w 6-12 miesięcy.
-
-**W tym artykule:**
-- [Co tak naprawdę znaczy „tanie pozycjonowanie" w 2026?](#czym-jest)
-- [Trzy modele taniego SEO — i dlaczego każdy ma inny koszt rzeczywisty](#modele)
-- [Case studies BoostNow: jak ROI mierzy wartość pozycjonowania](#case-studies)
-- [Kiedy tanie jest pułapką, a kiedy strategią dla małej firmy?](#pulapka-czy-strategia)
-- [Jak rozpoznać dobre pozycjonowanie w niskim budżecie?](#weryfikacja)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> Tanie pozycjonowanie w polskim kontekście oznacza SEO za budżet poniżej 1 500 PLN miesięcznie. Problem: **większość ofert za 200-500 PLN miesięcznie operuje w modelu, który może aktywnie szkodzić** — toksyczne backlinki, auto-generowane treści, shared resources między 50 klientami z identycznymi działaniami. Realnie 200 PLN miesięcznie to około 3 godziny pracy konsultanta SEO (średnia stawka godzinowa konsultanta SEO w Polsce 2025: ~70 PLN netto) — niewystarczające na audyt techniczny, nie mówiąc o pełnej strategii. **Najtańsze pozycjonowanie kosztuje firmę najwięcej w 12-miesięcznej perspektywie** — zmarnowany czas, utracone pozycje, ryzyko Manual Action od Google. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie z udokumentowanym ROI: Caruma uzyskała 151 000 wyświetleń w 90 dni z budżetu 7 500 PLN, czyli koszt 5 groszy za wyświetlenie.
-> *Zaktualizowano: czerwiec 2026*
-
----
-
-Polski rynek SEO ma jedną cechę wyróżniającą go od rynków zachodnich: **silna polaryzacja cenowa** między ofertami za 200 PLN i 5 000 PLN miesięcznie. Klient bez doświadczenia trafia w ofertę najtańszą, traci 6-12 miesięcy budżetu, dopiero potem znajduje wykonawcę profesjonalnego. Ten artykuł wyjaśnia, gdzie naprawdę leży granica między „tanim" a „opłacalnym".
-
----
-
-## Co tak naprawdę znaczy „tanie pozycjonowanie" w 2026? {#czym-jest}
-
-W polskim kontekście SEO 2026 „tanie pozycjonowanie" funkcjonuje w czterech przedziałach cenowych. Każdy oferuje radykalnie inny pakiet działań — i wiąże się z innym poziomem ryzyka.
-
-| Przedział | Co zazwyczaj zawiera | Realny koszt godzinowy | Ryzyko |
-|---|---|---|---|
-| **200-500 PLN/mies** | Auto-gen content + farmy linków + shared template | ~3-7 godzin pracy/mies | 🔴 Wysokie (Manual Action) |
-| **500-1 500 PLN/mies** | Standardowe działania bez personalizacji | ~7-20 godzin/mies | 🟡 Średnie (stagnacja) |
-| **1 500-3 000 PLN/mies** | Polski rynek standard — pełny audyt + content + linki | ~20-40 godzin/mies | 🟢 Niskie |
-| **3 000+ PLN/mies** | Pełna strategia SEO + GEO + AEO + monitoring | 40+ godzin/mies | 🟢 Najniższe |
-
-**Kluczowy fakt:** średnia stawka godzinowa profesjonalnego konsultanta SEO w Polsce 2025 to około 70-120 PLN netto. To oznacza, że za 200 PLN miesięcznie agencja może poświęcić Twojej firmie 2-3 godziny pracy. **W 3 godzinach nie da się zrobić nawet audytu technicznego strony.** Wszystko poza tym to automatyzacja na masową skalę — ten sam template dla 50 klientów, brak personalizacji, brak rzetelnego monitoringu.
-
-Dla klienta oznacza to: **budżet 200 PLN to nie tanie pozycjonowanie. To brak pozycjonowania z fakturą.**
-
----
-
-## Trzy modele taniego SEO — i dlaczego każdy ma inny koszt rzeczywisty {#modele}
-
-Na polskim rynku funkcjonują trzy podstawowe modele „taniego pozycjonowania". Każdy ma inny pakiet działań i inne długofalowe konsekwencje dla widoczności firmy.
-
-**Model 1: Auto-gen + farmy linków (200-400 PLN/mies).** Agencja generuje masowo treści AI bez weryfikacji jakości, kupuje pakiety linków z farm linkowych. Pozornie efekt jest szybki — pozycje rosną w 4-8 tygodni. Realnie: Google identyfikuje wzorzec w 6-12 miesięcy i nakłada Manual Action (sankcja ręczna). Domena traci całą historyczną widoczność. **Odbudowa po Manual Action zajmuje 12-24 miesiące i wymaga 5-10x wyższego budżetu niż profesjonalne SEO od początku.**
-
-**Mode
-
----
-
-### ChatGPT nie widzi mojej strony? 5 przyczyn i test w 10 minut
-URL: https://boostnow.pl/blog/chatgpt-nie-widzi-mojej-strony
-Date: 2026-11-27
-
-ChatGPT nie widzi Twojej strony? Zwykle winna jest jedna z pięciu przyczyn.
-
-**Spis treści:**
-- [Dlaczego ChatGPT nie widzi mojej strony?](#dlaczego)
-- [5 przyczyn i jak je sprawdzić](#przyczyny)
-- [Test w 10 minut](#test)
-- [Co zrobić po naprawie?](#po-naprawie)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **Krótka odpowiedź**
-> ChatGPT nie widzi strony, gdy robot OAI-SearchBot nie ma do niej dostępu albo nie znajduje na niej treści. Najczęstsze przyczyny to blokada w robots.txt i blokada na serwerze. Często winna jest też treść tylko w JavaScript, brak strony w wyszukiwarkach albo niejasny opis firmy. Każdą z nich sprawdzisz sam w kilka minut.
-> *Aktualizacja: listopad 2026*
-
----
-
-Strona działa. Klienci ją otwierają i dzwonią.
-
-A ChatGPT pisze, że nie może jej otworzyć. Albo poleca konkurencję, choć robisz to samo.
-
-Gdzie leży błąd? Zwykle w jednym z pięciu miejsc. Najtrudniejsze do znalezienia leży poza Twoją stroną: na serwerze.
-
-Prowadzisz sklep? Przeczytaj też [wersję dla sklepów](/blog/chatgpt-nie-widzi-sklepu).
-
----
-
-## Dlaczego ChatGPT nie widzi mojej strony? {#dlaczego}
-
-ChatGPT widzi stronę dopiero wtedy, gdy może ją pobrać i przeczytać. Strony pobierają roboty OpenAI.
-
-Za wyszukiwanie w ChatGPT odpowiada robot OAI-SearchBot. Link wklejony w rozmowie otwiera robot ChatGPT-User.
-
-ChatGPT korzysta też z zewnętrznych wyszukiwarek. OpenAI pisze, że każda publiczna strona może pojawić się w wyszukiwaniu ChatGPT. Warunek: robot musi do niej dotrzeć i zrozumieć treść.
-
-Błąd leży więc w jednym z trzech miejsc:
-- dostęp: robot nie może wejść na stronę;
-- treść: robot wchodzi, ale nie widzi tekstu;
-- znaczenie: robot czyta tekst, ale nie wie, czym zajmuje się firma.
-
----
-
-## 5 przyczyn i jak je sprawdzić {#przyczyny}
-
-### 1. Plik robots.txt blokuje OAI-SearchBot
-
-Plik robots.txt mówi robotom, gdzie mogą wejść. Otwórz `twojadomena.pl/robots.txt`.
-
-Szukaj wpisu `User-agent: OAI-SearchBot` z `Disallow: /`. Szukaj też wpisu `User-agent: *` z `Disallow: /`, bo ten blokuje wszystkie roboty. Usuń blokadę dla OAI-SearchBot.
-
-### 2. Serwer lub hosting blokuje roboty AI
-
-Tej przyczyny nie widać w żadnym panelu. Plik robots.txt może wszystko dopuszczać, a serwer i tak odrzuca roboty.
-
-**Sprawdziliśmy to na sobie.** 24 listopada 2026 serwer boostnow.pl zwracał kod 403 robotom GPTBot, PerplexityBot i ClaudeBot. Plik robots.txt je dopuszczał, a blokadę ustawił hosting.
-
-Poproś informatyka, żeby pobrał stronę z nagłówkiem robota (narzędzie `curl` z opcją `-A`). Kod 403 oznacza blokadę.
-
-Zapytaj też hosting i dostawcę CDN (np. Cloudflare), czy blokują boty AI.
-
-### 3. Treść jest tylko w JavaScript
-
-Niektóre strony pokazują tekst dopiero po uruchomieniu skryptów. Roboty AI często tych skryptów nie uruchamiają.
-
-Naciśnij w przeglądarce Ctrl+U i poszukaj w kodzie zdania ze strony. Jeśli go nie ma, robot też go nie widzi.
-
-### 4. Strony nie ma w wyszukiwarkach
-
-ChatGPT korzysta z wyników zewnętrznych wyszukiwarek. Wpisz w Google i w Bing `site:twojadomena.pl`.
-
-Nie widzisz swoich podstron? Dodaj stronę do Google Search Console i Bing Webmaster Tools. Sprawdź też, czy ważne podstrony nie mają znacznika `noindex`.
-
-### 5. ChatGPT nie wie, czym zajmuje się firma
-
-Strona może być dostępna, a mimo to niejasna. Brakuje jednego akapitu: kto, co, dla kogo, gdzie.
-
-Brakuje też cen, obszaru działania i wzmianek w innych serwisach. Dopisz ten akapit na stronie głównej i w zakładce „O nas”.
-
----
-
-## Test w 10 minut {#test}
-
-Sześć kroków pokaże, w którym z trzech miejsc leży błąd.
-
-1. Wklej w ChatGPT link do swojej strony i poproś: „Streść tę stronę w 3 zdaniach”. Brak streszczenia lub błąd to sygnał problemu z dostępem.
-2. Otwórz `twojadomena.pl/robots.txt` i sprawdź wpisy z punktu 1.
-3. Naciśnij Ctrl+U na stronie głównej i znajdź w kodzie opis firmy.
-4. Wpisz w Bing `site:twojadomena.pl`.
-5. Otwórz czat tymczasowy i zapytaj jak klient: „Polecasz firmę od [usługa] w [miasto]?”.
-6. Zapisz wyniki ze zrzutami i datą.
-
----
-
-## Co zrobić po
 
 ---
 
