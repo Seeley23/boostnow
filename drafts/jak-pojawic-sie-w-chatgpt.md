@@ -5,6 +5,7 @@ Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 - [Test: czy ChatGPT poleca Twoją firmę (10 minut)](#test)
 - [6 kroków, żeby pojawić się w ChatGPT](#kroki)
 - [Ile to trwa i jak mierzyć efekt?](#pomiar)
+- [Jak pojawić się w ChatGPT w Twojej branży?](#branze)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
@@ -12,7 +13,7 @@ Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 
 > **Krótka odpowiedź**
 > Żeby pojawić się w ChatGPT, firma potrzebuje trzech rzeczy. Po pierwsze: strony, którą robot OpenAI może przeczytać. Po drugie: jasnego opisu oferty w treści strony. Po trzecie: wzmianek o firmie w innych serwisach. ChatGPT szuka w sieci przez zewnętrzne wyszukiwarki, więc widoczność w Google i Bing też się liczy.
-> *Aktualizacja: listopad 2026*
+> *Aktualizacja: grudzień 2026*
 
 ---
 
@@ -115,6 +116,20 @@ Mierz trzy rzeczy: wynik testu z pytaniami, ruch z AI w GA4 i odpowiedzi „Ską
 
 ---
 
+## Jak pojawić się w ChatGPT w Twojej branży? {#branze}
+
+Klienci każdej branży pytają ChatGPT inaczej, więc kroki trzeba dopasować. Opisaliśmy to osobno dla kilku branż:
+- [Gabinet: dentysta, fizjoterapeuta, psycholog](/blog/gabinet-w-chatgpt);
+- [Kancelaria i biuro rachunkowe](/blog/kancelaria-w-chatgpt);
+- [Sklep specjalistyczny](/blog/sklep-specjalistyczny-w-chatgpt);
+- [Firma fotowoltaiczna](/blog/fotowoltaika-w-chatgpt);
+- [Firma transportowa](/blog/firma-transportowa-w-chatgpt);
+- [Self storage](/blog/self-storage-w-chatgpt).
+
+Nie ma Twojej branży? Sprawdzimy ją w bezpłatnym audycie. [Zamów bezpłatny audyt GEO →](/pozycjonowanie-geo#formularz)
+
+---
+
 ## Najczęściej zadawane pytania {#faq}
 
 **Jak pojawić się w ChatGPT?**
@@ -128,6 +143,9 @@ Nie. GPTBot zbiera dane do uczenia modeli. Wyszukiwanie w ChatGPT obsługuje rob
 
 **Ile czasu trwa pojawienie się w ChatGPT?**
 Nie ma stałego terminu. Zależy to od dostępu robotów, treści strony i wzmianek o firmie. Mierz efekt co miesiąc tym samym testem z pytaniami klientów.
+
+**Jak być cytowanym przez ChatGPT?**
+ChatGPT cytuje strony, które jasno odpowiadają na pytanie i podają źródła. Pisz krótkie odpowiedzi na pytania klientów, dodawaj liczby ze źródłem i podpisuj teksty imieniem autora. Robot OAI-SearchBot musi mieć dostęp do strony.
 
 **Jak sprawdzić, czy ChatGPT poleca moją firmę?**
 Otwórz czat tymczasowy i zadaj pytanie klienta, bez nazwy swojej firmy, np. „Polecasz firmę od [usługa] w [miasto]?”. Powtórz pytanie kilka razy i zapisz wynik.
@@ -148,7 +166,7 @@ Otwórz czat tymczasowy i zadaj pytanie klienta, bez nazwy swojej firmy, np. „
 
 Test pokazuje, czy ChatGPT Cię poleca. Nie pokazuje, dlaczego Cię pomija. Sprawdzimy to i wskażemy, co poprawić najpierw.
 
-**[Napisz do nas →](/kontakt)** · Prowadzisz sklep? **[Bezpłatny audyt sklepu pod ChatGPT i AI →](/audyt-ai-dla-sklepu)**
+**[Zamów bezpłatny audyt GEO →](/pozycjonowanie-geo#formularz)** · Prowadzisz sklep? **[Bezpłatny audyt sklepu pod ChatGPT i AI →](/audyt-ai-dla-sklepu)**
 
 ---
 
@@ -156,3 +174,5 @@ Test pokazuje, czy ChatGPT Cię poleca. Nie pokazuje, dlaczego Cię pomija. Spra
 *[ChatGPT nie widzi mojej strony? →](/blog/chatgpt-nie-widzi-mojej-strony)*
 *[Jak pojawić się w Trybie AI Google →](/blog/jak-pojawic-sie-w-google-ai-mode)*
 *[Co to jest GEO →](/blog/geo-co-to-jest)*
+*[llms.txt: co to jest →](/blog/llms-txt)*
+*[Agencja SEO AI: jak wybrać →](/blog/agencja-seo-ai)*
