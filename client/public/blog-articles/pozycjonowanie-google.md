@@ -93,7 +93,7 @@ Agencje SEO które w 2026 nadal piszą „teksty pod algorytm 2 000 słów z gę
 
 Cztery pytania oddzielają agencje z aktualną metodyką od tych operujących na technikach sprzed 2020 roku.
 
-1. **„Pokażcie konkretne pozycje TOP 10 z historiczną stabilnością 12+ miesięcy."** Profesjonalna agencja pokaże klientow z długotrwałą pozycją, nie „skoki" z Manual Action lub algorytmem za horyzontem. BoostNow: Caruma utrzymuje TOP 1-2 globalnie od 9+ miesięcy.
+1. **„Pokażcie wyniki z Search Console z datami."** Profesjonalna agencja poda nazwę klienta, okres i liczby, a nie same zrzuty pozycji. BoostNow: Caruma miała 151 795 wyświetleń w Google między 20 lutego a 20 maja 2026, wobec 1 209 w poprzednich 90 dniach.
 2. **„Jak adaptowaliście strategię do Helpful Content Update i AI Overview?"** Agencja która nie potrafi opisać konkretnych zmian w metodyce 2022-2026 prawdopodobnie nie zaktualizowała praktyk.
 3. **„Czy oferujecie integrację SEO + Local + AI Overview optimization + GEO?"** W 2026 oferta wyłącznie „klasycznego SEO" pomija 4 z 5 kanałów Google. BoostNow standardowo integruje wszystkie pięć.
 4. **„Jak budujecie Person Schema dla autorów content klienta?"** Profesjonalna odpowiedź wymienia konkretne pola JSON-LD (jobTitle, affiliation, knowsAbout, sameAs, alumniOf) i opisuje wpływ na E-E-A-T. Brak odpowiedzi = brak aktualnej metodyki.
