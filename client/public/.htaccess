@@ -4,8 +4,28 @@ Options -MultiViews
 DirectorySlash Off
 RewriteEngine On
 
-# Wpisy połączone z innymi (301 przed regułą plików, bo stare pliki mogą zostać na FTP).
+# Jedna domena: www -> bez www.
+RewriteCond %{HTTP_HOST} ^www\.boostnow\.pl$ [NC]
+RewriteRule ^(.*)$ https://boostnow.pl/$1 [R=301,L]
+
+# Stare adresy wpisów (301 przed regułą plików, bo stare pliki mogą zostać na FTP).
+# Cele muszą istnieć: sprawdza to server/smarthost-migration.test.ts.
 RewriteRule ^blog/tanie-pozycjonowanie/?$ /blog/tanie-pozycjonowanie-stron [R=301,L]
+RewriteRule ^blog/1/?$ /blog/llms-txt [R=301,L]
+RewriteRule ^blog/2/?$ /blog/jak-pojawic-sie-w-chatgpt [R=301,L]
+RewriteRule ^blog/agencja-seo-ai--czym-si-rni-od-tradycyjnej-agencji-seo-2026/?$ /blog/agencja-seo-ai [R=301,L]
+RewriteRule ^blog/aeo--co-to-jest-answer-engine-optimization-i-jak-dziaa-2026/?$ /blog/aeo-co-to-jest [R=301,L]
+RewriteRule ^blog/geo-pozycjonowanie--co-to-jest-i-jak-wdroy-w-polsce-2026/?$ /blog/pozycjonowanie-geo [R=301,L]
+RewriteRule ^blog/pozycjonowanie-geo-jak-by-cytowanym-przez-chatgpt-perplexity-i-gemini-2026/?$ /blog/pozycjonowanie-geo [R=301,L]
+RewriteRule ^blog/seo-pod-ai-overviews--jak-by-cytowanym-przez-google-ai-2026/?$ /blog/seo-pod-ai-overviews [R=301,L]
+RewriteRule ^blog/widoczno-w-chatgpt--jak-pojawi-si-w-odpowiedziach-chatgpt-2026/?$ /blog/jak-pojawic-sie-w-chatgpt [R=301,L]
+RewriteRule ^blog/pozycjonowanie-w-ai--jak-pojawi-si-w-chatgpt-gemini-i-perplexity-2026/?$ /blog/pozycjonowanie-w-ai [R=301,L]
+RewriteRule ^blog/generative-engine-optimization-geo--przewodnik-dla-firm-2026/?$ /blog/generative-engine-optimization [R=301,L]
+RewriteRule ^blog/agencja-seo-olsztyn/?$ /olsztyn [R=301,L]
+RewriteRule ^blog/pozycjonowanie-stron-www-dywity/?$ /blog/pozycjonowanie-stron-www-dywity-seo-dla-istniejacych-stron-firm-satelitarnych-2026 [R=301,L]
+RewriteRule ^blog/marketing-internetowy-firm-dobre-miasto/?$ /blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026 [R=301,L]
+# Pozostałe numeryczne adresy /blog/N wskazywały kolejne wpisy, które zmieniły kolejność.
+RewriteRule ^blog/[0-9]+/?$ /blog [R=301,L]
 
 # Nie przepisuj istniejących plików.
 RewriteCond %{REQUEST_FILENAME} -f
@@ -17,6 +37,12 @@ RewriteRule ^$ /index.html [L]
 # Strony wyrenderowane statycznie: <trasa>/index.html (scripts/prerender-site.ts).
 RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
 RewriteRule ^(.+?)/?$ /$1/index.html [L]
+
+# Wpis bez wyrenderowanej strony nie istnieje: 404 zamiast pustej powłoki z kodem 200.
+# Wyjątek: wpis zbudowany w React bez prerenderu.
+ErrorDocument 404 /spa.html
+RewriteCond %{REQUEST_URI} !^/blog/jak-zwiekszac-konwersje-ecommerce/?$
+RewriteRule ^blog/.+ - [R=404,L]
 
 # Pozostałe trasy React/Wouter: goła powłoka SPA (bez canonical i bez treści strony głównej).
 RewriteRule ^ /spa.html [L]
