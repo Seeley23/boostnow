@@ -8,6 +8,7 @@ import { renderMarkdown } from '@shared/markdown';
 import { AUDIT_ARTICLE_LINKS, AUDIT_CTA_HEADING, AUDIT_CTA_TEXT, AUDIT_URL_PATH } from '@shared/auditLinks';
 import { GEO_ARTICLE_CTA } from '@shared/geoService';
 import { AUTHOR, credentialLabel } from '@shared/author';
+import { OLSZTYN_ARTICLE_LINK } from '@shared/olsztynPage';
 import Navigation from './Navigation';
 import Footer from './Footer';
 
@@ -299,6 +300,13 @@ const BlogArticle: React.FC = () => {
                 </div>
               </div>
             </motion.div>
+
+            {id && OLSZTYN_ARTICLE_LINK.match.test(id) && (
+              <div className="bg-[#141829] border border-[#c7ff4e]/40 rounded-lg p-6 mb-8">
+                <p className="text-white font-bold mb-2">{OLSZTYN_ARTICLE_LINK.text}</p>
+                <Link href={OLSZTYN_ARTICLE_LINK.href} className="text-[#c7ff4e] hover:text-white transition-colors font-semibold">{OLSZTYN_ARTICLE_LINK.cta}</Link>
+              </div>
+            )}
 
             {id && AUDIT_ARTICLE_LINKS[id] && (
               <div className="bg-[#141829] border border-[#c7ff4e]/40 rounded-lg p-8 mb-8">

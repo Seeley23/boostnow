@@ -3,6 +3,7 @@ import { authorPersonSchema } from "../shared/author";
 import path from "path";
 import { FAQ as AUDIT_FAQ, SEO as AUDIT_SEO } from "../client/src/components/audit/auditCopy";
 import { GEO_FAQ, GEO_FORM_ID, GEO_SEO } from "../shared/geoService";
+import { OLSZTYN_FAQ, OLSZTYN_SEO } from "../shared/olsztynPage";
 
 const BASE = "https://boostnow.pl";
 
@@ -194,6 +195,52 @@ const GEO_SCHEMA = {
   ],
 };
 
+// /olsztyn: local service page (one @graph from the page copy).
+const OLSZTYN_URL = OLSZTYN_SEO.canonical;
+const OLSZTYN_SCHEMA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": OLSZTYN_URL + "#business",
+      name: "BoostNow – agencja SEO i GEO Olsztyn",
+      url: OLSZTYN_URL,
+      description: OLSZTYN_SEO.description,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "ul. Marii Konopnickiej 11",
+        postalCode: "11-040",
+        addressLocality: "Dobre Miasto",
+        addressRegion: "warmińsko-mazurskie",
+        addressCountry: "PL",
+      },
+      areaServed: ["Olsztyn", "Barczewo", "Dywity", "Stawiguda", "Olsztynek", "Dobre Miasto"].map((name) => ({ "@type": "City", name })),
+      founder: { "@id": BASE + "/mateusz-nowotka#person" },
+      sameAs: ["https://www.linkedin.com/company/boostnowmarketing"],
+      makesOffer: [
+        { "@type": "Offer", name: "Bezpłatny audyt widoczności w Google i AI", price: "0", priceCurrency: "PLN" },
+        {
+          "@type": "Offer",
+          name: "Pozycjonowanie w Google i ChatGPT (SEO + GEO)",
+          priceSpecification: { "@type": "UnitPriceSpecification", minPrice: 800, priceCurrency: "PLN", unitText: "miesiąc", valueAddedTaxIncluded: false },
+        },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": OLSZTYN_URL + "#faq",
+      mainEntity: OLSZTYN_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Strona główna", item: BASE + "/" },
+        { "@type": "ListItem", position: 2, name: "Agencja SEO Olsztyn", item: OLSZTYN_URL },
+      ],
+    },
+  ],
+};
+
 function serviceSchema(name: string, description: string, routePath: string): any {
   return {
     "@context": "https://schema.org",
@@ -273,6 +320,12 @@ function buildMetaMap(): Record<string, PageMeta> {
       description: AUDIT_SEO.description,
       canonical: AUDIT_SEO.canonical,
       schema: [AUDIT_SCHEMA],
+    },
+    "/olsztyn": {
+      title: OLSZTYN_SEO.title,
+      description: OLSZTYN_SEO.description,
+      canonical: OLSZTYN_SEO.canonical,
+      schema: [OLSZTYN_SCHEMA],
     },
     "/pozycjonowanie-geo": {
       title: GEO_SEO.title,
