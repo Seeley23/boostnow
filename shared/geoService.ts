@@ -14,16 +14,16 @@ export const GEO_ARTICLE_CTA = {
 };
 
 export const GEO_SEO = {
-  title: "Pozycjonowanie GEO: Twoja firma w ChatGPT od 800 zł | BoostNow",
+  title: "Agencja GEO: pozycjonowanie w ChatGPT od 800 zł | BoostNow",
   description:
-    "Pozycjonowanie GEO od BoostNow: Twoja firma w odpowiedziach ChatGPT, Gemini, Perplexity i Google AI. Start od bezpłatnego audytu, potem od 800 zł netto/mies.",
+    "Agencja GEO i AEO BoostNow: pozycjonowanie w ChatGPT, Gemini, Perplexity i Google AI. Start od bezpłatnego audytu, potem od 800 zł netto/mies.",
   canonical: `https://boostnow.pl${GEO_PATH}`,
   datePublished: "2026-11-27",
   dateModified: "2026-11-27",
 };
 
 export const GEO_HERO = {
-  eyebrow: "Pozycjonowanie GEO",
+  eyebrow: "Agencja GEO i AEO · pozycjonowanie w ChatGPT",
   h1: "Twoja firma w odpowiedziach ChatGPT i Google AI",
   lead: "Klient pyta AI, kogo wybrać. Sprawimy, że asystenci AI znają Twoją firmę i ją polecają.",
   price: "Start: bezpłatny audyt. Potem od 800 zł netto miesięcznie.",
@@ -32,7 +32,20 @@ export const GEO_HERO = {
 };
 
 export const GEO_ANSWER =
-  "Pozycjonowanie GEO to praca nad tym, żeby ChatGPT, Gemini, Perplexity i Tryb AI Google polecały Twoją firmę. BoostNow zaczyna od bezpłatnego audytu: sprawdzamy, kogo AI poleca zamiast Ciebie. Potem poprawiamy stronę, treści i wzmianki o firmie. Pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie.";
+  "BoostNow to agencja GEO: pozycjonowanie GEO to praca nad tym, żeby ChatGPT, Gemini, Perplexity i Tryb AI Google polecały Twoją firmę. BoostNow zaczyna od bezpłatnego audytu: sprawdzamy, kogo AI poleca zamiast Ciebie. Potem poprawiamy stronę, treści i wzmianki o firmie. Pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie.";
+
+export const GEO_NAMES = {
+  h2: "GEO, AEO, LLMO, AI SEO: czym się różnią?",
+  intro:
+    "To różne nazwy tej samej pracy: żeby asystenci AI znali Twoją firmę i ją polecali. Agencja GEO, agencja AEO i agencja AI SEO robią to samo, różnią się nazwą.",
+  items: [
+    { term: "GEO (Generative Engine Optimization)", body: "pozycjonowanie w odpowiedziach ChatGPT, Gemini, Perplexity i Trybu AI Google." },
+    { term: "AEO (Answer Engine Optimization)", body: "nacisk na krótkie odpowiedzi, które AI i Google cytują wprost, np. w Przeglądzie od AI." },
+    { term: "LLMO (Large Language Model Optimization)", body: "inna nazwa GEO, częstsza w materiałach anglojęzycznych." },
+    { term: "AI SEO / pozycjonowanie w AI", body: "potoczna nazwa całości: SEO plus widoczność w asystentach AI." },
+  ],
+  outro: "W BoostNow wszystkie te elementy są w jednej usłudze, bez dopłat za kolejne skróty.",
+};
 
 export const GEO_INCLUDED = {
   h2: "Co robimy w ramach pozycjonowania GEO?",
@@ -62,6 +75,7 @@ export const GEO_INCLUDED = {
 
 export const GEO_PROOF = {
   h2: "Jakie wyniki dało GEO naszym klientom?",
+  caseLink: { href: "/blog/case-study-caruma", label: "Pełne case study Carumy z danymi z Search Console →" },
   cases: [
     {
       name: "Caruma (cyfrowe paszporty produktów, B2B)",
@@ -119,6 +133,14 @@ export const GEO_FAQ = [
   {
     q: "Ile kosztuje pozycjonowanie GEO w BoostNow?",
     a: "Audyt na start jest bezpłatny. Pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. Dokładną cenę podajemy po audycie.",
+  },
+  {
+    q: "Ile kosztuje pozycjonowanie w ChatGPT?",
+    a: "W BoostNow pozycjonowanie w ChatGPT jest częścią pozycjonowania GEO: od 800 zł netto miesięcznie, po bezpłatnym audycie. Inne agencje często doliczają AI do pakietu SEO jako dodatek.",
+  },
+  {
+    q: "Czym różni się agencja GEO od agencji AEO?",
+    a: "Praktycznie niczym. GEO i AEO to dwie nazwy pracy nad widocznością w odpowiedziach AI. Ważniejsze od nazwy są wyniki z datami i liczbami, np. z Google Search Console.",
   },
   {
     q: "Czy gwarantujecie, że ChatGPT poleci moją firmę?",
