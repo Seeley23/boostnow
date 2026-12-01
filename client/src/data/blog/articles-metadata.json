@@ -2436,69 +2436,79 @@
   },
   {
     "id": 28,
-    "title": "SEO dla Prawnika — Widoczność z Poszanowaniem KEA i KRRP",
-    "seoTitle": "SEO dla Prawnika — Kancelaria z Widocznością w Google 2026",
-    "meta_description": "SEO dla prawnika i kancelarii — widoczność dla klientów szukających pomocy prawnej. Z poszanowaniem KEA i KRRP. Analiza BoostNow.",
-    "semantic_anchors": "SEO dla prawnika",
+    "title": "SEO dla prawnika i kancelarii: Google, Mapy i ChatGPT [2026]",
+    "seoTitle": "SEO dla prawnika i kancelarii: od 800 zł | BoostNow",
+    "meta_description": "SEO dla kancelarii zgodne z etyką zawodu: specjalizacje, profil prawnika, wizytówka i ChatGPT. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
+    "semantic_anchors": "seo dla prawników",
     "target_industry": "General",
-    "word_count": 1020,
+    "word_count": 876,
     "slug": "seo-dla-prawnika-widocznosc-z-poszanowaniem-kea-i-krrp",
     "date": "2026-12-01",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Service",
-          "name": "SEO dla prawnika",
-          "description": "SEO + GEO + AEO dla kancelarii prawnych z poszanowaniem KEA i KRRP.",
-          "provider": {
+          "@type": "Article",
+          "headline": "SEO dla prawnika i kancelarii: Google, Mapy i ChatGPT [2026]",
+          "description": "SEO dla kancelarii zgodne z etyką zawodu: specjalizacje, profil prawnika, wizytówka i ChatGPT. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
+          "datePublished": "2026-06-02",
+          "dateModified": "2026-12-01",
+          "inLanguage": "pl-PL",
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka"
+          },
+          "publisher": {
             "@type": "Organization",
             "name": "BoostNow",
             "url": "https://boostnow.pl"
           },
-          "serviceType": "Legal SEO"
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/seo-dla-prawnika-widocznosc-z-poszanowaniem-kea-i-krrp"
+          }
         },
         {
           "@type": "FAQPage",
           "mainEntity": [
             {
               "@type": "Question",
+              "name": "Czy SEO kancelarii jest zgodne z etyką adwokacką?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak, jeśli opiera się na rzetelnej informacji: opisie specjalizacji, wyjaśnieniu procedur i odpowiedziach na pytania. Treści nie mogą obiecywać wyniku sprawy. Szczegóły reguluje kodeks etyki Twojego samorządu."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "Ile kosztuje SEO dla kancelarii?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "SEO dla kancelarii kosztuje 2 500-12 000 PLN miesiecznie. Wyzsze stawki ze wzgledu na wymogi merytoryczne i YMYL."
+                "text": "W BoostNow zaczynasz od bezpłatnego audytu, potem od 800 zł netto miesięcznie. Cena zależy od liczby specjalizacji, miast i konkurencji."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy SEO kancelarii narusza KEA?",
+              "name": "Jak pozycjonować kancelarię adwokacką?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nie — jesli wdrozone profesjonalnie. SEO informacyjne jest zgodne z KEA i zasadami KRRP. BoostNow pracuje wylacznie w ramach regulacji."
+                "text": "Stwórz osobne podstrony dla specjalizacji z miastem, podpisuj teksty imieniem prawnika i zadbaj o wizytówkę Google. Odpowiadaj na pytania klientów w treściach informacyjnych."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak dlugo trwa SEO kancelarii?",
+              "name": "Czy mała kancelaria może wyprzedzić dużą w Google?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pierwsze efekty 4-6 miesiecy. Pelne rezultaty 12-18 miesiecy. Frazy specjalistyczne moga dac efekty szybciej."
+                "text": "Tak, w swojej specjalizacji. Mała kancelaria z dobrze opisaną niszą, np. prawem spadkowym, często wyprzedza dużą kancelarię na frazy z tą niszą i miastem."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy mala kancelaria moze konkurowac z duzymi?",
+              "name": "Czy kancelaria może pojawić się w ChatGPT?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak — przez specjalizacje. Mala kancelaria z gleboka specjalizacja moze zdominowac swoja nisze."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy GEO ma sens dla kancelarii?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Tak. Klienci pytaja ChatGPT i Perplexity o prawnika. Pierwsze kancelarie w AI search buduja trwala widocznosc."
+                "text": "Tak. ChatGPT poleca kancelarie, o których znajduje w sieci jasne informacje i opinie. Opisaliśmy to w artykule o kancelarii w ChatGPT."
               }
             }
           ]
@@ -3284,12 +3294,12 @@
   },
   {
     "id": 37,
-    "title": "Pozycjonowanie Lokalne — Strategia dla Firm B2B i Lokalnych w Polsce [2026]",
-    "seoTitle": "Pozycjonowanie Lokalne — GBP + Local Pack + AI Search 2026",
-    "meta_description": "Pozycjonowanie lokalne 2026 — GBP + Local Pack + AI search dla firm B2B i usługowych. Case Caruma: 151k wyświetleń w 90 dni. BoostNow.",
+    "title": "Pozycjonowanie lokalne: Google, Mapy i ChatGPT. Cena od 800 zł [2026]",
+    "seoTitle": "Pozycjonowanie lokalne: Google, Mapy i ChatGPT | BoostNow",
+    "meta_description": "Co to jest pozycjonowanie lokalne, co obejmuje i ile kosztuje? Wizytówka, strona z miastem, opinie i ChatGPT. BoostNow: bezpłatny audyt, potem od 800 zł.",
     "semantic_anchors": "pozycjonowanie lokalne",
     "target_industry": "General",
-    "word_count": 1771,
+    "word_count": 918,
     "slug": "pozycjonowanie-lokalne",
     "date": "2026-12-01",
     "schemaJson": {
@@ -3297,33 +3307,14 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Pozycjonowanie Lokalne — Strategia dla Firm B2B i Lokalnych w Polsce 2026",
-          "description": "Pozycjonowanie lokalne: GBP + Local Pack + AI search. Case Caruma: 151k wyświetleń w 90 dni.",
+          "headline": "Pozycjonowanie lokalne: Google, Mapy i ChatGPT. Cena od 800 zł [2026]",
+          "description": "Co to jest pozycjonowanie lokalne, co obejmuje i ile kosztuje? Wizytówka, strona z miastem, opinie i ChatGPT. BoostNow: bezpłatny audyt, potem od 800 zł.",
           "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26",
+          "dateModified": "2026-12-01",
           "inLanguage": "pl-PL",
           "author": {
             "@type": "Person",
-            "name": "Mateusz Nowotka",
-            "jobTitle": "CEO",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "BoostNow",
-              "url": "https://boostnow.pl"
-            },
-            "url": "https://www.linkedin.com/in/mateusz-nowotka/",
-            "sameAs": [
-              "https://www.linkedin.com/in/mateusz-nowotka/",
-              "https://boostnow.pl"
-            ],
-            "knowsAbout": [
-              "pozycjonowanie lokalne",
-              "Local SEO",
-              "Google Business Profile",
-              "Local Pack",
-              "GEO lokalne",
-              "NAP consistency"
-            ]
+            "name": "Mateusz Nowotka"
           },
           "publisher": {
             "@type": "Organization",
@@ -3343,7 +3334,7 @@
               "name": "Co to jest pozycjonowanie lokalne?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pozycjonowanie lokalne to dyscyplina SEO ukierunkowana na widocznosc firmy dla zapytan z intencja geograficzna. Obejmuje trzy filary: Google Business Profile, klasyczne SEO lokalne i GEO/AEO."
+                "text": "Pozycjonowanie lokalne to SEO dla wyszukiwań z miastem albo z okolicą. Obejmuje wizytówkę Google, stronę z usługami i miastem, opinie oraz widoczność w ChatGPT."
               }
             },
             {
@@ -3351,31 +3342,31 @@
               "name": "Ile kosztuje pozycjonowanie lokalne?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pozycjonowanie lokalne kosztuje 1 500-8 000 PLN miesiecznie zaleznie od miasta i branzy. BoostNow zaczyna od bezplatnego audytu, a pozycjonowanie GEO kosztuje od 800 zl netto miesiecznie."
+                "text": "Zwykle od 800 do 2 500 zł netto miesięcznie dla małej firmy. W BoostNow zaczynasz od bezpłatnego audytu, potem od 800 zł netto miesięcznie."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak dlugo trwa pozycjonowanie lokalne?",
+              "name": "Czym różni się pozycjonowanie lokalne od pozycjonowania wizytówki?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "GBP 4-8 tygodni. Klasyczne SEO lokalne 3-12 miesiecy zaleznie od miasta. GEO/AEO 7-30 dni dla Perplexity, 4-12 tygodni dla AI Overview."
+                "text": "Pozycjonowanie wizytówki dotyczy tylko Map Google. Pozycjonowanie lokalne obejmuje też stronę, frazy z miastem w zwykłych wynikach i polecenia w ChatGPT."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy mala firma moze konkurowac lokalnie z duzymi?",
+              "name": "Czy mała firma może wyprzedzić dużą sieć w wynikach lokalnych?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak. Local Pack wybiera firmy wedlug Relevance, Distance i Prominence. Mala firma z 200 opiniami 4.7 i poprawnym GBP wyprzedza duza siec z 5 opiniami."
+                "text": "Tak. Google ocenia trafność, odległość i rozpoznawalność, a nie wielkość firmy. Mała firma z kompletną wizytówką i dobrymi opiniami może wyprzedzić sieć z zaniedbanym profilem."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy potrzebuje GEO jesli mam dobre Local SEO?",
+              "name": "Czy pozycjonowanie lokalne obejmuje ChatGPT?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "W 2026 tak. Klienci pytaja ChatGPT i Perplexity polecasz firme w miasto. Firma bez GEO nie pojawia sie w odpowiedziach niezaleznie od pozycji w Google."
+                "text": "W BoostNow tak. Co miesiąc zadajemy ChatGPT, Gemini i Perplexity pytania Twoich klientów i sprawdzamy, czy polecają Twoją firmę."
               }
             }
           ]

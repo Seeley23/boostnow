@@ -1,151 +1,142 @@
-76% klientów lokalnych szuka usługi w Google przed pierwszym kontaktem. Strona bez Local SEO — nie istnieje dla tej grupy.
+Klient szuka firmy blisko siebie. Wybiera z tego, co pokaże mu Google, Mapa albo ChatGPT.
 
-**W tym artykule:**
-- [Co to jest pozycjonowanie lokalne i kiedy ma sens?](#czym-jest)
-- [Trzy filary pozycjonowania lokalnego: GBP + Local Pack + AI search](#trzy-filary)
-- [Case studies BoostNow: jak Local SEO + GEO buduje widoczność dla firm B2B](#case-studies)
-- [Jak BoostNow projektuje strategię pozycjonowania lokalnego?](#strategia)
-- [Czym pozycjonowanie lokalne różni się w różnych polskich miastach?](#miasta)
+**Spis treści:**
+- [Co to jest pozycjonowanie lokalne?](#czym-jest)
+- [Gdzie klienci szukają lokalnych firm?](#kanaly)
+- [Co obejmuje pozycjonowanie lokalne?](#zakres)
+- [Ile kosztuje pozycjonowanie lokalne?](#cena)
+- [Ile trwa pozycjonowanie lokalne?](#czas)
+- [Pozycjonowanie lokalne w Twoim mieście](#miasta)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie lokalne to strategia widoczności firmy w Google, Google Maps i wyszukiwarkach AI dla zapytań z intencją lokalną — typu „dentysta Warszawa", „kancelaria Kraków", „hotel Wrocław". Obejmuje trzy zintegrowane warstwy: **Google Business Profile** (Local Pack zbiera 46% kliknięć lokalnych wg BrightLocal 2025), **klasyczne SEO** (frazy z geo-modyfikatorem) i **GEO** (cytowania w ChatGPT, Perplexity, Gemini, Google AI Overview dla pytań „polecasz firmę w [miasto]"). W 2026 firma lokalna bez pełnej strategii w tych trzech warstwach traci 70-80% potencjalnych klientów pierwszego ekranu. BoostNow wdraża pozycjonowanie lokalne dla firm w Warszawie, Krakowie, Wrocławiu, Katowicach, Poznaniu i całej Polsce — z udokumentowanymi case studies pokazującymi efekty w 90-120 dni.
-> *Zaktualizowano: czerwiec 2026*
+> **Krótka odpowiedź**
+> Pozycjonowanie lokalne to praca nad tym, żeby firma pojawiała się klientom z jej okolicy: w Mapach Google, w zwykłych wynikach na frazy z miastem i w odpowiedziach ChatGPT. Obejmuje wizytówkę Google, stronę z usługami i miastem, opinie oraz te same dane firmy w całej sieci. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie lokalne kosztuje od 800 zł netto miesięcznie.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
-Dla większości firm B2B i usługowych w Polsce 60-80% przychodu pochodzi od klientów z najbliższej okolicy. To oznacza, że **pozycjonowanie lokalne ma wyższą priorytetowość niż ogólne SEO** — bo bezpośrednio dociera do klientów, którzy są gotowi kupić teraz. Mimo to większość polskich agencji SEO traktuje Local SEO jako dodatek do oferty — nie jako pełną dyscyplinę z trzema integralnymi warstwami.
+Mechanik, dentysta albo kancelaria nie potrzebują klientów z całej Polski. Potrzebują tych z kilku kilometrów.
+
+Ci klienci wpisują usługę i miasto. Coraz częściej pytają też ChatGPT, kogo polecić.
+
+Pozycjonowanie lokalne sprawia, że w każdym z tych miejsc trafiają na Ciebie.
 
 ---
 
-## Co to jest pozycjonowanie lokalne i kiedy ma sens? {#czym-jest}
+## Co to jest pozycjonowanie lokalne? {#czym-jest}
 
-Pozycjonowanie lokalne to dyscyplina SEO ukierunkowana na widoczność firmy dla zapytań z intencją geograficzną — wykrywaną przez Google z dwóch sygnałów: jawnego (użytkownik wpisuje nazwę miasta, np. „fryzjer Warszawa") lub ukrytego (Google rozpoznaje, że zapytanie z lokalizacji użytkownika prawdopodobnie ma intencję lokalną, nawet bez nazwy miasta). Dla obu typów Google aktywuje Local Pack — blok trzech firm prezentowany **nad** klasycznymi wynikami organicznymi.
+Pozycjonowanie lokalne to SEO dla wyszukiwań z miastem albo z okolicą, np. „fizjoterapeuta Olsztyn” czy „mechanik blisko mnie”. Google pokazuje przy nich mapę z firmami i wyniki stron z danego miasta.
 
-Pozycjonowanie lokalne ma sens dla **większości firm B2B i usługowych** w Polsce. Wyjątek: czysto online biznes obsługujący klientów globalnie bez komponentu fizycznego (np. SaaS, agencje cyfrowe operujące zdalnie). Dla wszystkich pozostałych — klinik, kancelarii, hoteli, restauracji, sklepów stacjonarnych, usług naprawczych, firm budowlanych — brak pozycjonowania lokalnego oznacza utratę większości klientów z najbliższej okolicy.
+Ma sens dla każdej firmy, która obsługuje klientów na miejscu: gabinetów, kancelarii, warsztatów, sklepów stacjonarnych i usług domowych.
 
-Kluczowa zmiana 2024-2026: **AI search dodaje czwarty kanał do trzech klasycznych warstw Local SEO.** ChatGPT, Perplexity i Gemini coraz częściej odpowiadają na pytania „jaką firmę polecasz w [miasto] do [usługa]". Firma bez optymalizacji pod te zapytania nie istnieje w odpowiedzi AI — nawet jeśli rankuje TOP 1 w Google.
-
----
-
-## Trzy filary pozycjonowania lokalnego: GBP + Local Pack + AI search {#trzy-filary}
-
-Pełna strategia pozycjonowania lokalnego w 2026 opiera się na trzech zintegrowanych filarach. Każdy obsługuje inną część klientów, ale wszystkie wymagają wzajemnej koordynacji. Tabela pokazuje co który filar realizuje.
-
-| Filar | Co obsługuje | Sygnał #1 | Udział klientów lokalnych |
-|---|---|---|---|
-| **Google Business Profile** | Local Pack (mapa 3 firm), Google Maps, Knowledge Graph | Opinie + NAP consistency + autorytet | ~46% kliknięć |
-| **Klasyczne SEO lokalne** | Pozycje organiczne dla fraz z geo-modyfikatorem | Backlinki lokalne + on-page | ~30% kliknięć |
-| **GEO + AEO** | Cytowania w ChatGPT, Perplexity, Gemini, Google AI Overview | Person Schema + FAQ + chunki | ~20-25% (rosnąco) |
-
-**Filar 1: Google Business Profile (GBP).** Profil w Google Maps, blok Local Pack, panel Knowledge Graph. **46% kliknięć dla zapytań lokalnych trafia do Local Pack** (BrightLocal, 2025) — zanim użytkownik dotrze do pozycji organicznych poniżej. Wymaga pełnej konfiguracji profilu, NAP consistency w 30+ katalogach, regularnych postów, zarządzania opiniami z poszanowaniem RODO i specyfiki branży.
-
-**Filar 2: Klasyczne SEO lokalne.** Optymalizacja pod frazy z geo-modyfikatorem („usługa + miasto", „usługa + dzielnica", „usługa + województwo"). Link building z lokalnych portali (miasto.pl, gazety regionalne, izby gospodarcze). Lokalne strony docelowe jeśli firma działa w wielu miastach.
-
-**Filar 3: GEO + AEO.** Cytowania w AI search dla zapytań „polecasz [usługę] w [miasto]". W 2026 najmniej zajęty filar — większość polskich agencji SEO go nie oferuje. **Pierwsze firmy lokalne w tym kanale budują monopol cytowań** którego konkurencja nie nadrobi przez kwartały.
+Firma, która sprzedaje tylko online na całą Polskę, potrzebuje raczej zwykłego SEO. [Co to jest SEO →](/blog/co-to-jest-seo)
 
 ---
 
-## Case studies BoostNow: jak Local SEO + GEO buduje widoczność dla firm B2B {#case-studies}
+## Gdzie klienci szukają lokalnych firm? {#kanaly}
 
-Trzy udokumentowane case studies BoostNow pokazują skuteczność zintegrowanej strategii Local SEO + GEO. Choć dwa z trzech klientów to firmy operujące globalnie, ich mechanizmy są wprost przenaszalne na polskie firmy lokalne.
+Klienci szukają lokalnych firm w trzech miejscach. Każde wymaga trochę innej pracy.
 
-**Caruma (B2B Digital Product Passport, 90 dni od zera):** 151 000 wyświetleń organicznych Google (+12 421%), 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, cytowania w Google AI Overview **obok KPMG i Komisji Europejskiej**, 41 sesji w Gemini, 9 w Perplexity. Caruma operuje globalnie, ale mechanizmy GEO + Author Entity Schema działają identycznie dla firm lokalnych — z **proporcjonalnie szybszymi efektami** dzięki niższej konkurencji lokalnej.
+| Miejsce | Co widzi klient | Od czego zależy |
+|---|---|---|
+| Mapa Google (Local Pack) | trzy firmy z oceną i przyciskiem „Zadzwoń” | wizytówka, opinie, odległość |
+| Zwykłe wyniki Google | strony firm na frazy z miastem | strona usługi z miastem, linki |
+| ChatGPT, Gemini, Tryb AI | kilka poleconych firm | treść strony, opinie, wzmianki w sieci |
 
-**SU-2 Kiteboards (e-commerce sportowy, 120 dni):** TOP 1 i TOP 2 organicznie globalnie EN, 4-krotne cytowanie w jednym Google AI Overview, TOP 1 panel boczny AI Overview z obrazkiem na 4 frazach zakupowych. Model: synchronizacja Bing index (dla ChatGPT) + Google + Knowledge Graph + opinie. **Identyczny mechanizm dla hotelu, kliniki czy sklepu lokalnego** — odzyskiwanie klientów z Local Pack i AI search.
-
-**RudStudio (fashion / sustainability):** panel boczny Google AI Overview obok Carbonfact, Renoon i ADEC Innovations. Mniejsza skala wolumenu ale potwierdzenie, że **GEO dla firm lokalnych działa w niszowych sektorach** — dokładnie tam, gdzie polskie małe firmy B2B mogą zbudować niepodważalną widoczność.
-
-Dla polskich firm lokalnych BoostNow projektuje strategie obejmujące każdy z trzech filarów — z naciskiem na ten, którego brakuje najbardziej w danej branży.
-
----
-
-## Jak BoostNow projektuje strategię pozycjonowania lokalnego? {#strategia}
-
-BoostNow wdraża strategię pozycjonowania lokalnego w pięciu zintegrowanych obszarach. Każdy projektowany indywidualnie dla branży klienta — nie ma uniwersalnego szablonu, bo różne branże wymagają różnej hierarchii filarów.
-
-**Obszar 1: Audyt obecnej widoczności lokalnej.** Czy klient jest w Local Pack dla kluczowych fraz? Jak rankuje organicznie? Czy ChatGPT i Perplexity go cytują? Punkt wyjścia dla strategii, nie szablonowa lista czynności.
-
-**Obszar 2: Google Business Profile.** Pełna konfiguracja, audyt NAP w 30+ katalogach, strategia kategorii konkurentów rankujących w Local Pack, kalendarz postów, zarządzanie opiniami z poszanowaniem regulacji branży (medycyna, prawo, finanse).
-
-**Obszar 3: Frazy lokalne i specjalistyczne.** Hybryd strategii: szerokie frazy lokalne („usługa + miasto") plus długi ogon specjalistyczny („usługa + dzielnica + specjalizacja"). Większa konwersja na długim ogonie, większy volume na szerokich.
-
-**Obszar 4: Link building lokalny.** Wzmianki w portalach miejskich, branżowych mediach regionalnych, izbach gospodarczych, partnerstwa z lokalnymi wydarzeniami. Budują autorytet domeny w kontekście geograficznym.
-
-**Obszar 5: GEO i AEO lokalne.** Optymalizacja pod cytowania w ChatGPT, Perplexity, Google AI Overview dla zapytań lokalnych. Wymaga Person Schema autora, FAQ Schema, autonomicznych chunków, llms.txt. **Najmniej zajęty filar w Polsce w 2026** — największe okno okazji.
-
-Klienci BoostNow nie dostają checklist „zrób X, Y, Z". Dostają zintegrowaną architekturę — z miesięcznym raportowaniem efektów w każdym filarze.
-
-→ [Sprawdź strategię pozycjonowania lokalnego dla Twojej firmy — bezpłatna analiza](/kontakt)
+O samej mapie piszemy osobno: [Local Pack: jak trafić do mapy 3 firm →](/blog/pozycjonowanie-wizytowki-google)
 
 ---
 
-## Czym pozycjonowanie lokalne różni się w różnych polskich miastach? {#miasta}
+## Co obejmuje pozycjonowanie lokalne? {#zakres}
 
-Konkurencja lokalna w SEO różni się dramatycznie między polskimi miastami. Tabela pokazuje różnice wpływające na strategię i czas do efektów.
+Pozycjonowanie lokalne obejmuje wizytówkę, stronę, opinie i obecność w AI. Kolejność prac ustalamy po audycie.
 
-| Miasto | Lokalna konkurencja SEO | Typowy czas do pierwszych efektów | Specyfika |
-|---|---|---|---|
-| **Warszawa** | Bardzo wysoka | 6-12 miesięcy | Najwyższa siła nabywcza, najtrudniejsze frazy |
-| **Kraków** | Średnia | 3-5 miesięcy | Silny rynek IT i turystyka |
-| **Wrocław** | Średnia | 4-6 miesięcy | SSC/BPO + IT, niższa konkurencja niż WAW |
-| **Katowice / Aglomeracja śląska** | Niska | 3-5 miesięcy | Najniższa konkurencja vs wielkość rynku |
-| **Poznań** | Niska-średnia | 3-5 miesięcy | Silny IT (Allegro), MTP |
+1. **Wizytówka Google:** kategoria, usługi, zdjęcia, godziny i regularne aktualności.
+2. **Strona z usługą i miastem:** osobna podstrona dla każdej ważnej usługi, z ceną i obszarem działania.
+3. **Opinie:** prośba o opinię po każdej usłudze i odpowiedź na każdą opinię.
+4. **Te same dane firmy w sieci:** nazwa, adres i telefon w katalogach i na stronie.
+5. **Lokalne wzmianki:** portale miejskie, izby gospodarcze, partnerzy z okolicy.
+6. **Widoczność w AI:** co miesiąc zadajemy ChatGPT pytania klientów, np. „dobry dentysta w Olsztynie”.
 
-Dla każdego z tych miast BoostNow ma osobny artykuł ze szczególową strategią — zlinkowany poniżej. Dodatkowo obsługujemy firmy z Gdańska, Łodzi, Szczecina, Lublina i innych miast Polski.
+**Chcesz wiedzieć, co blokuje Twoją firmę?** Sprawdzimy to w bezpłatnym audycie. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
+
+---
+
+## Ile kosztuje pozycjonowanie lokalne? {#cena}
+
+Pozycjonowanie lokalne małej firmy kosztuje zwykle od 800 do 2 500 zł netto miesięcznie. Cena zależy od konkurencji w mieście, liczby usług i liczby lokalizacji.
+
+W BoostNow zaczynasz od bezpłatnego audytu. Potem pozycjonowanie lokalne kosztuje od 800 zł netto miesięcznie i obejmuje wizytówkę, stronę oraz widoczność w ChatGPT. Dokładną cenę podajemy po audycie.
+
+Przedziały cen z całego rynku: [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
+
+---
+
+## Ile trwa pozycjonowanie lokalne? {#czas}
+
+Pierwsze zmiany w Mapach Google zwykle widać po kilku tygodniach od uzupełnienia wizytówki. Pozycje na frazy z miastem rosną wolniej, zwykle przez kilka miesięcy.
+
+Z naszych wdrożeń: pierwsze cytowania w Perplexity pojawiają się po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Sklep SU-2 Kiteboards z Olsztyna doszedł z nami do TOP 1 w Google w 120 dni.
+
+Czas zależy od konkurencji. W dużym mieście trwa to dłużej niż w małej gminie.
+
+---
+
+## Pozycjonowanie lokalne w Twoim mieście {#miasta}
+
+Każde miasto ma inną konkurencję. Opisaliśmy kilka z nich osobno:
+- [Pozycjonowanie w Olsztynie: Google, Mapy i ChatGPT](/olsztyn);
+- [Pozycjonowanie stron w Poznaniu](/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026);
+- [Pozycjonowanie w Warszawie](/blog/pozycjonowanie-warszawa-jak-firma-z-warszawy-trafia-do-top-google);
+- [Pozycjonowanie w Krakowie](/blog/pozycjonowanie-krakow-niedoinwestowany-rynek-seo-w-polsce);
+- [Pozycjonowanie we Wrocławiu](/blog/pozycjonowanie-wroclaw-niedoinwestowany-rynek-seo);
+- [Pozycjonowanie w Katowicach](/blog/pozycjonowanie-katowice-2-miliony-klientow-niska-konkurencja).
+
+Firmy z innych miast obsługujemy zdalnie. Google ocenia Twoją wizytówkę i stronę, a nie adres agencji.
 
 ---
 
 ## Najczęściej zadawane pytania {#faq}
 
 **Co to jest pozycjonowanie lokalne?**
-Pozycjonowanie lokalne to dyscyplina SEO ukierunkowana na widoczność firmy dla zapytań z intencją geograficzną („dentysta Warszawa", „kancelaria Kraków"). Obejmuje trzy filary: Google Business Profile, klasyczne SEO lokalne i GEO/AEO. **Pełna strategia wymaga wszystkich trzech** — brak jednego oznacza utratę 30-50% klientów lokalnych. → [Pozycjonowanie wizytówki Google →](/blog/pozycjonowanie-wizytowki-google)
+Pozycjonowanie lokalne to SEO dla wyszukiwań z miastem albo z okolicą. Obejmuje wizytówkę Google, stronę z usługami i miastem, opinie oraz widoczność w ChatGPT.
 
 **Ile kosztuje pozycjonowanie lokalne?**
-Pozycjonowanie lokalne kosztuje 1 500-8 000 PLN miesięcznie w zależności od miasta, branży i zakresu (ile filarów). BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. Najwyższe stawki dla Warszawy, niższe dla Krakowa, Wrocławia, Poznania, najniższe dla aglomeracji śląskiej. → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
+Zwykle od 800 do 2 500 zł netto miesięcznie dla małej firmy. W BoostNow zaczynasz od bezpłatnego audytu, potem od 800 zł netto miesięcznie.
 
-**Jak długo trwa pozycjonowanie lokalne?**
-Google Business Profile: pierwsze efekty 4-8 tygodni. Klasyczne SEO lokalne: 3-12 miesięcy zależnie od miasta. GEO/AEO: Perplexity 7-30 dni, ChatGPT 30 dni, AI Overview 4-12 tygodni. **GEO daje efekty 4-6 miesięcy szybciej niż klasyczne SEO** — to poważna przewaga dla startupów i nowych lokalizacji. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
+**Czym różni się pozycjonowanie lokalne od pozycjonowania wizytówki?**
+Pozycjonowanie wizytówki dotyczy tylko Map Google. Pozycjonowanie lokalne obejmuje też stronę, frazy z miastem w zwykłych wynikach i polecenia w ChatGPT.
 
-**Czy mała firma może konkurować lokalnie z dużymi?**
-Tak. Pozycjonowanie lokalne **nie nagradza wyłącznie autorytetu domeny**. Local Pack wybiera firmy według Relevance, Distance i Prominence — mała firma z 200 opiniami 4.7★ i poprawnym GBP wyprzedza dużą sieć z 5 opiniami. GEO dodatkowo wyrównuje pole gry. → [Co to jest SEO →](/blog/co-to-jest-seo)
+**Czy mała firma może wyprzedzić dużą sieć w wynikach lokalnych?**
+Tak. Google ocenia trafność, odległość i rozpoznawalność, a nie wielkość firmy. Mała firma z kompletną wizytówką i dobrymi opiniami może wyprzedzić sieć z zaniedbanym profilem.
 
-**Czy potrzebuję GEO jeśli mam dobre Local SEO?**
-W 2026 — tak. Klienci coraz częściej pytają ChatGPT i Perplexity „jaką firmę polecasz w [miasto]" zamiast Google. Firma bez GEO nie pojawia się w tych odpowiedziach niezależnie od pozycji w Google. To 20-25% klientów lokalnych obsługiwanych przez AI search w 2026 — rosnąco. → [Co to jest GEO →](/blog/geo-co-to-jest)
+**Czy pozycjonowanie lokalne obejmuje ChatGPT?**
+W BoostNow tak. Co miesiąc zadajemy ChatGPT, Gemini i Perplexity pytania Twoich klientów i sprawdzamy, czy polecają Twoją firmę.
 
 ---
 
 ## Źródła {#zrodla}
 
-1. BrightLocal (2025). *Local Consumer Review Survey 2025.* https://brightlocal.com
-2. Whitespark (2025). *Local Search Ranking Factors 2025.* https://whitespark.ca/local-search-ranking-factors
-3. Google Search Central (2025). *Local SEO Guidelines.* https://developers.google.com/search/docs/local
-4. Moz (2025). *Local SEO Learning Center.* https://moz.com/learn/seo/local
-5. Search Engine Land (2025). *Local Pack CTR and AI Overview Study.* https://searchengineland.com
+1. Google. *Tips to improve your local ranking on Google.* https://support.google.com/business/answer/7091
+2. Google. *Guidelines for representing your business on Google.* https://support.google.com/business/answer/3038177
+3. Google Search Central. *LocalBusiness structured data.* https://developers.google.com/search/docs/appearance/structured-data/local-business
+4. Dane własne BoostNow: Google Search Console klienta SU-2 Kiteboards (2026).
 
 ---
 
-## Pozycjonowanie lokalne to nie wybór między filarami — to integracja wszystkich trzech
+## Sprawdź, czy klienci z okolicy znajdują Twoją firmę
 
-**Konkurencja w 2026 wybiera między GBP a SEO a GEO. Firma z wszystkimi trzema zsynchronizowanymi filarami zbiera klientów pierwszego ekranu — inni dzielą się resztą.**
+W bezpłatnym audycie sprawdzimy Twoją wizytówkę, stronę i odpowiedzi ChatGPT. Wskażemy, co poprawić najpierw.
 
-Klienci BoostNow z udokumentowanymi wynikami widoczności lokalnej i globalnej:
-- ✓ **Caruma** — 151k wyświetleń w 90 dni, AI Overview obok KPMG i Komisji Europejskiej
-- ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni, 4× cytowania w jednym AI Overview
-- ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact i Renoon
-
-**[ZAREZERWUJ BEZPŁATNĄ KONSULTACJĘ →](/kontakt)**
-Jedno spotkanie. Audyt obecnej widoczności lokalnej + plan działania. Zero zobowiązań.
+**[Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)**
 
 ---
 
-*Powiązane artykuły:*
-*[Pozycjonowanie Warszawa →](/seo-warszawa)*
-*[Pozycjonowanie Kraków →](/seo-krakow)*
-*[Pozycjonowanie Wrocław →](/seo-wroclaw)*
-*[Pozycjonowanie Katowice →](/seo-katowice)*
-*[Pozycjonowanie stron Poznań →](/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026)*
-*[Pozycjonowanie wizytówki Google →](/blog/pozycjonowanie-wizytowki-google)*
+*Powiązane:*
+*[Local Pack i wizytówka Google →](/blog/pozycjonowanie-wizytowki-google)*
+*[Pozycjonowanie w Olsztynie →](/olsztyn)*
+*[Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)*
+*[Jak pojawić się w ChatGPT →](/blog/jak-pojawic-sie-w-chatgpt)*

@@ -1,122 +1,132 @@
-Klient z problemem prawnym szuka w Google. Pierwsza kancelaria w wynikach dostaje zapytanie. Reszta — nigdy o nim nie wie.
+Klient z problemem prawnym najpierw szuka w Google albo pyta ChatGPT.
 
-**W tym artykule:**
-- [Czym SEO dla prawnika różni się od pozycjonowania innych usług?](#czym-jest)
+**Spis treści:**
+- [Czym SEO dla kancelarii różni się od SEO innych firm?](#czym-jest)
 - [Co decyduje o widoczności kancelarii w Google?](#czynniki)
-- [Jak BoostNow podchodzi do SEO dla kancelarii?](#zakres)
-- [Jak wybrać agencję SEO rozumiejącą specyfikę prawniczą?](#agencja)
+- [Jak pozycjonujemy kancelarie?](#zakres)
+- [Ile kosztuje SEO dla kancelarii?](#cena)
+- [Jak wybrać agencję SEO dla kancelarii?](#wybor)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> SEO dla prawnika to pozycjonowanie strony kancelarii lub indywidualnego prawnika w Google z uwzględnieniem regulacji Kodeksu Etyki Adwokackiej (KEA) i zasad Krajowej Rady Radców Prawnych (KRRP). Klient szukający pomocy prawnej rozpoczyna od Google w 76% przypadków (Statista, 2025). Kancelaria musi być widoczna w trzech kanałach: Google organiczny, Google Maps i AI search (ChatGPT, Perplexity). BoostNow buduje strategie SEO zgodne z etyką zawodową — informacyjne, merytoryczne, bez agresywnej sprzedaży zakazanej przepisami.
-> *Zaktualizowano: czerwiec 2026*
+> **Krótka odpowiedź**
+> SEO dla prawnika to pozycjonowanie strony kancelarii w Google, w Mapach Google i w odpowiedziach ChatGPT, zgodne z zasadami etyki adwokatów i radców prawnych. Działa przez treści informacyjne, profil prawnika z kompetencjami, wizytówkę Google i frazy ze specjalizacją oraz miastem. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
-Kancelaria bez SEO funkcjonuje wyłącznie z polecenia. To działa, ale ogranicza skalę. Klient szukający pomocy prawnej w nowym mieście, w specjalizacji w której Twoja kancelaria jest mocna, ale nie ma o tym pojęcia — to każdego dnia stracone zapytanie. SEO to zmienia bez naruszania KEA.
+Kancelaria, która żyje z poleceń, ma stałych klientów. Nowych z internetu nie dostaje.
+
+Klient wpisuje „adwokat sprawy spadkowe Olsztyn” albo pyta ChatGPT, do kogo pójść. Wybiera z tego, co zobaczy.
+
+SEO sprawia, że widzi Twoją kancelarię. Nie wymaga przy tym agresywnej reklamy.
 
 ---
 
-## Czym SEO dla prawnika różni się od pozycjonowania innych usług? {#czym-jest}
+## Czym SEO dla kancelarii różni się od SEO innych firm? {#czym-jest}
 
-SEO dla prawnika ma trzy specyficzne cechy. Pierwsza: **regulacje KEA i KRRP.** Adwokaci nie mogą stosować reklamy w klasycznym rozumieniu — SEO musi być informacyjne, edukacyjne, bez porównań do innych kancelarii czy agresywnych CTA. Druga: **YMYL.** Google traktuje porady prawne podobnie do medycznych — wymaga wysokiego autorytetu autora i precyzji merytorycznej.
+SEO dla kancelarii różni się trzema rzeczami: zasadami etyki zawodu, wymaganiami Google wobec porad prawnych i wagą specjalizacji.
 
-Trzecia: **frazy specjalistyczne.** „Kancelaria Warszawa" jest ekstremalnie konkurencyjne. „Adwokat sprawy spadkowe wspólnota majątkowa Warszawa" — niska konkurencja, wysoka konwersja. Strategia SEO dla prawnika musi być zbudowana wokół specjalizacji.
+- **Etyka zawodu:** informacja o kancelarii musi być rzetelna i nie może obiecywać wyniku sprawy. Zasady opisują Kodeks Etyki Adwokackiej i Kodeks Etyki Radcy Prawnego.
+- **Porady prawne a Google:** Google szczególnie ocenia wiarygodność treści, które mogą wpłynąć na czyjeś pieniądze albo sytuację prawną. Liczy się autor z imieniem i kompetencjami.
+- **Specjalizacja:** „kancelaria Warszawa” to bardzo trudna fraza. „Adwokat rozwód z orzekaniem o winie Olsztyn” jest łatwiejsza i daje klienta z konkretną sprawą.
 
-Dla kancelarii oznacza to: dobre SEO buduje zaufanie i autorytet — nie krzyczy promocją. To zgodne z etyką zawodową.
+**SEO informacyjne pasuje do etyki zawodu.** Wyjaśniasz procedury i odpowiadasz na pytania, zamiast reklamować się hasłami.
 
 ---
 
 ## Co decyduje o widoczności kancelarii w Google? {#czynniki}
 
-Widoczność kancelarii w Google zależy od pięciu kluczowych czynników. **Pierwszy: autorytet autora.** Strony podpisane przez konkretnego adwokata z pełną Person Schema (jobTitle: Adwokat, alumniOf: konkretny uniwersytet, ORA wpis) rankują znacząco wyżej.
+O widoczności kancelarii decydują autor, specjalizacja, wizytówka i treści odpowiadające na pytania klientów.
 
-Drugi: **specjalizacja merytoryczna.** Kancelaria pozycjonowana w 50 obszarach prawa — niska konwersja. Kancelaria pozycjonowana w 3 specjalizacjach z głęboką merytoryką — wysoka konwersja. Trzeci: **Google Moja Firma + opinie klientów.** 65% klientów sprawdza opinie kancelarii w Google przed kontaktem (BrightLocal, 2025).
+| Czynnik | Co zrobić |
+|---|---|
+| Autor z kompetencjami | podpisuj teksty imieniem prawnika, z tytułem zawodowym i specjalizacją |
+| Specjalizacja | osobna podstrona dla każdej specjalizacji, z miastem |
+| Wizytówka Google | kategoria zgodna ze specjalizacją, opinie i odpowiedzi na nie |
+| Treści informacyjne | procedury, terminy, koszty postępowania, najczęstsze pytania |
+| Widoczność w AI | jasne odpowiedzi, które ChatGPT może zacytować |
 
-Czwarty: **content edukacyjny.** Artykuły wyjaśniające procedury prawne, FAQ na pytania klientów, glosariusze prawne. Budują autorytet i pozyskują klientów na etapie wyszukiwania informacji.
-
-Piąty: **GEO i AEO.** Klienci pytają ChatGPT „Od jakiego prawnika zacząć w [problem]". Pierwsze kancelarie w AI search budują trwałą przewagę.
-
----
-
-## Jak BoostNow podchodzi do SEO dla kancelarii? {#zakres}
-
-BoostNow wdraża pięcioobszarową strategię dla kancelarii prawnych.
-
-**Obszar 1: Author Entity Schema dla każdego prawnika.** Person Schema z jobTitle (Adwokat/Radca Prawny), alumniOf, knowsAbout (specjalizacje), wpis ORA/OIRP, sameAs (LinkedIn, profil w Izbie).
-
-**Obszar 2: Frazy specjalistyczne + lokalne.** Strategia głęboka, nie szeroka. Lepiej dominować 5 specjalizacji niż być widocznym dla 50.
-
-**Obszar 3: Google Moja Firma + zarządzanie opiniami.** Z poszanowaniem tajemnicy adwokackiej — żadnych szczegółów spraw klientów w odpowiedziach.
-
-**Obszar 4: Content informacyjno-edukacyjny.** Artykuły wyjaśniające procedury, terminy, koszty (ogólne, nie konkretne dla potencjalnych klientów). Budują autorytet bez naruszania KEA.
-
-**Obszar 5: GEO i AEO dla kancelarii.** Cytowania w ChatGPT, Perplexity, Google AI Overview — nowy kanał pozyskania klientów z najniższą obecną konkurencją.
-
-BoostNow pracuje wyłącznie w ramach regulacji zawodu prawnika — żadnych nieetycznych praktyk SEO.
+Odpowiadając na opinie, nie podawaj szczegółów sprawy. Obowiązuje Cię tajemnica zawodowa także w internecie.
 
 ---
 
-## Jak wybrać agencję SEO rozumiejącą specyfikę prawniczą? {#agencja}
+## Jak pozycjonujemy kancelarie? {#zakres}
 
-Cztery pytania które oddzielają agencje rozumiejące regulacje zawodu prawnika od ogólnych dostawców SEO.
+Pozycjonujemy kancelarie w Google, w Mapach i w ChatGPT jednocześnie. Kolejność prac ustalamy po audycie.
 
-1. **„Czy znacie KEA i zasady KRRP?"** Agencja która obiecuje „agresywną sprzedaż" lub gwarancje wyników sprawy naraz Twoją kancelarię na konsekwencje. BoostNow pracuje wyłącznie w ramach etyki zawodowej.
-2. **„Jak budujecie autorytet poszczególnych adwokatów?"** Profesjonalna odpowiedź: Person Schema z pełnymi danymi, sameAs do ORA/OIRP, publikacje, prelekcje.
-3. **„Jak zarządzacie opiniami z poszanowaniem tajemnicy adwokackiej?"** Strategia odpowiedzi musi unikać jakichkolwiek detali spraw klientów.
-4. **„Czy oferujecie GEO i AEO dla kancelarii?"** Pierwsze kancelarie w AI search mają trwałą przewagę w pozyskiwaniu klientów.
+1. **Audyt:** sprawdzamy frazy ze specjalizacją i miastem, wizytówkę oraz to, kogo poleca ChatGPT.
+2. **Profil prawnika:** opis kompetencji na stronie i w danych strukturalnych (Person Schema).
+3. **Podstrony specjalizacji:** jedna specjalizacja, jedna podstrona, z miastem i odpowiedziami na pytania klientów.
+4. **Wizytówka Google:** właściwa kategoria, usługi i odpowiedzi na opinie bez szczegółów spraw.
+5. **Pomiar co miesiąc:** pozycje, ruch i to, czy AI poleca Twoją kancelarię.
 
-→ [Zarezerwuj bezpłatną konsultację SEO dla Twojej kancelarii](/kontakt)
+Jak kancelaria trafia do poleceń ChatGPT, opisaliśmy osobno: [Kancelaria w ChatGPT →](/blog/kancelaria-w-chatgpt)
+
+---
+
+## Ile kosztuje SEO dla kancelarii? {#cena}
+
+W BoostNow zaczynasz od bezpłatnego audytu. Potem pozycjonowanie kancelarii kosztuje od 800 zł netto miesięcznie.
+
+Cena zależy od liczby specjalizacji, miast i konkurencji. Kancelaria z jedną specjalizacją w średnim mieście potrzebuje mniej pracy niż kancelaria z pięcioma w Warszawie. Dokładną cenę podajemy po audycie.
+
+Więcej o cenach: [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
+
+---
+
+## Jak wybrać agencję SEO dla kancelarii? {#wybor}
+
+Agencję wybierzesz dobrze, jeśli zapytasz o cztery rzeczy.
+
+1. **Czy znacie zasady etyki adwokatów i radców prawnych?** Agencja nie powinna proponować porównań z innymi kancelariami ani obietnic wyniku sprawy.
+2. **Jak pokażecie kompetencje prawnika?** Szukaj konkretów: profil autora, podpisane teksty, dane strukturalne.
+3. **Jak odpowiadacie na opinie?** Odpowiedź nie może zdradzać szczegółów sprawy.
+4. **Czy mierzycie polecenia w ChatGPT?** Klienci pytają dziś także AI.
+
+**Chcesz sprawdzić, czy Google i ChatGPT polecają Twoją kancelarię?** [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
 
 ---
 
 ## Najczęściej zadawane pytania {#faq}
 
+**Czy SEO kancelarii jest zgodne z etyką adwokacką?**
+Tak, jeśli opiera się na rzetelnej informacji: opisie specjalizacji, wyjaśnieniu procedur i odpowiedziach na pytania. Treści nie mogą obiecywać wyniku sprawy. Szczegóły reguluje kodeks etyki Twojego samorządu.
+
 **Ile kosztuje SEO dla kancelarii?**
-SEO dla kancelarii kosztuje 2 500-12 000 PLN miesięcznie w zależności od liczby specjalizacji i miast. Wyższe stawki niż standard SEO ze względu na wymogi merytoryczne i YMYL. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
+W BoostNow zaczynasz od bezpłatnego audytu, potem od 800 zł netto miesięcznie. Cena zależy od liczby specjalizacji, miast i konkurencji.
 
-**Czy SEO kancelarii narusza KEA?**
-Nie — jeśli wdrożone profesjonalnie. SEO informacyjne (artykuły wyjaśniające procedury, FAQ klientów, opis specjalizacji) jest zgodne z KEA i zasadami KRRP. BoostNow nie wdraża treści które mogłyby naruszać etykę zawodową. → [Bezpłatna konsultacja →](/kontakt)
+**Jak pozycjonować kancelarię adwokacką?**
+Stwórz osobne podstrony dla specjalizacji z miastem, podpisuj teksty imieniem prawnika i zadbaj o wizytówkę Google. Odpowiadaj na pytania klientów w treściach informacyjnych.
 
-**Jak długo trwa SEO kancelarii?**
-Pierwsze efekty 4-6 miesięcy. Pełne rezultaty 12-18 miesięcy. Frazy specjalistyczne mogą dać efekty szybciej dzięki niższej konkurencji. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
+**Czy mała kancelaria może wyprzedzić dużą w Google?**
+Tak, w swojej specjalizacji. Mała kancelaria z dobrze opisaną niszą, np. prawem spadkowym, często wyprzedza dużą kancelarię na frazy z tą niszą i miastem.
 
-**Czy mała kancelaria może konkurować z dużymi?**
-Tak — przez specjalizację. Duża kancelaria nie może być „ekspertem we wszystkim". Mała kancelaria z głęboką specjalizacją (np. spadki, prawo budowlane, IP) może zdominować swoją niszę. → [Co to jest SEO →](/blog/co-to-jest-seo)
-
-**Czy GEO ma sens dla kancelarii?**
-Tak. Klienci coraz częściej pytają ChatGPT i Perplexity „jaki adwokat zająłby się moim problemem". Pierwsze kancelarie w AI search budują trwałą widoczność. → [Co to jest GEO →](/blog/geo-co-to-jest)
+**Czy kancelaria może pojawić się w ChatGPT?**
+Tak. ChatGPT poleca kancelarie, o których znajduje w sieci jasne informacje i opinie. Opisaliśmy to w artykule o kancelarii w ChatGPT.
 
 ---
 
 ## Źródła {#zrodla}
 
-1. Statista (2025). *Legal Services Online Search Behavior.* https://statista.com
-2. Naczelna Rada Adwokacka (2025). *Kodeks Etyki Adwokackiej.* https://nra.pl
-3. Krajowa Rada Radców Prawnych (2025). *Zasady etyki radcy prawnego.* https://kirp.pl
-4. BrightLocal (2025). *Legal Services Local Search Study.* https://brightlocal.com
-5. Google Search Quality Guidelines (2025). *YMYL Topics.* https://developers.google.com/search/docs
+1. Naczelna Rada Adwokacka. *Kodeks Etyki Adwokackiej.* https://www.adwokatura.pl
+2. Krajowa Izba Radców Prawnych. *Kodeks Etyki Radcy Prawnego.* https://kirp.pl
+3. Google Search Central. *Creating helpful, reliable, people-first content.* https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+4. Google. *Tips to improve your local ranking on Google.* https://support.google.com/business/answer/7091
 
 ---
 
-## Klienci szukają prawnika w Google — czy znajdują Twoją kancelarię?
+## Sprawdź, czy klienci znajdują Twoją kancelarię
 
-**76% klientów rozpoczyna od Google. SEO informacyjne buduje autorytet w sposób zgodny z etyką zawodową — nie krzyczy promocją.**
+W bezpłatnym audycie sprawdzimy Twoją stronę, wizytówkę i odpowiedzi ChatGPT na pytania Twoich klientów. Wskażemy, co poprawić najpierw.
 
-Klienci BoostNow z udokumentowanymi wynikami:
-- ✓ **Caruma** — 151k wyświetleń w 90 dni, AI Overview obok KPMG
-- ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni
-- ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact
-
-**[ZAREZERWUJ BEZPŁATNĄ KONSULTACJĘ →](/kontakt)**
-Jedno spotkanie. Konkretny plan. Pełne poszanowanie KEA i KRRP.
+**[Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)**
 
 ---
 
 *Powiązane:*
-*[Audyt SEO →](/blog/audyt-seo)*
-*[Co to jest SEO →](/blog/co-to-jest-seo)*
-*[Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)*
+*[Kancelaria w ChatGPT →](/blog/kancelaria-w-chatgpt)*
+*[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*
+*[Local Pack i wizytówka Google →](/blog/pozycjonowanie-wizytowki-google)*
