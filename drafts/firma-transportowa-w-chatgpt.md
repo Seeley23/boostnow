@@ -6,6 +6,7 @@ Spedytor szuka przewoźnika chłodni i pyta ChatGPT. Dostaje listę firm bez Two
 - [Co musi być na stronie firmy transportowej?](#strona)
 - [Dlaczego firmy transportowe są w AI niewidoczne?](#pulapka)
 - [Jak sprawdzić, czy ChatGPT poleca Twoją firmę?](#test)
+- [Czego nie zrobisz w jedno popołudnie?](#praca)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla-lista)
 
@@ -64,7 +65,7 @@ Strona firmy transportowej musi odpowiadać na pytania: co wozicie, czym, dokąd
 | Wycena | czas odpowiedzi, co podać w zapytaniu | „jak szybko dostanę ofertę” |
 | Kontakt | dyspozytor, języki obsługi | „czy mówią po niemiecku” |
 
-Do tego dodaj w kodzie strony dane firmy i obszar działania (Organization Schema z polem areaServed).
+**Nie wiesz, czego brakuje na stronie Twojej firmy?** W bezpłatnym audycie porównamy ją z tą tabelą i z firmami, które AI poleca. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
 
 ---
 
@@ -88,6 +89,22 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wys
 
 Źródła pokazują, gdzie bywa konkurencja: katalogi przewoźników, portale branżowe, artykuły.
 
+**Nie ma Cię na liście? To najczęstszy wynik.** Zrobimy test za Ciebie: 20 pytań w ChatGPT, Gemini i Perplexity oraz źródła, z których AI bierze konkurencję. [Zamów bezpłatny test →](/pozycjonowanie-geo#formularz)
+
+---
+
+## Czego nie zrobisz w jedno popołudnie? {#praca}
+
+Jednorazowa poprawka strony nie wystarczy, bo AI sprawdza wiele źródeł i odświeża odpowiedzi. Polecenia trzeba budować i pilnować co miesiąc.
+
+Ta praca składa się z czterech części:
+- **te same dane w wielu miejscach:** katalogi przewoźników, portale branżowe, wizytówka Google, także w wersjach językowych;
+- **nowe treści pod kolejne pytania klientów,** bo klienci co miesiąc pytają AI o coś innego;
+- **co miesiąc ten sam zestaw pytań** w ChatGPT, Gemini i Perplexity, żeby wiedzieć, czy AI nadal poleca Twoją firmę;
+- **pomiar efektu:** ile osób weszło na stronę z ChatGPT i ilu z nich zadzwoniło.
+
+Tym zajmujemy się w ramach pozycjonowania GEO. Zaczynamy od bezpłatnego audytu, potem od 800 zł netto miesięcznie.
+
 ---
 
 ## Jakie wyniki daje GEO w praktyce? {#wyniki}
@@ -103,7 +120,7 @@ Caruma działa na rynku międzynarodowym, po angielsku. Ten sam model pasuje do 
 ## Najczęściej zadawane pytania {#faq}
 
 **Jak sprawić, żeby ChatGPT polecał moją firmę transportową?**
-Opisz na stronie rodzaje ładunków, flotę, kierunki, licencje i sposób wyceny. Wpuść robota OAI-SearchBot w pliku robots.txt. Dodaj wersję strony w języku klientów zagranicznych.
+Opisz na stronie rodzaje ładunków, flotę, kierunki, licencje i sposób wyceny. Sprawdź, czy roboty AI mają dostęp do strony. Dodaj wersję strony w języku klientów zagranicznych.
 
 **Czy firma transportowa potrzebuje strony po angielsku?**
 Tak, jeśli wozi za granicę. Klienci z innych krajów pytają AI w swoim języku. Strona tylko po polsku nie odpowiada na ich pytania.

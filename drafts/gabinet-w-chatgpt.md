@@ -6,6 +6,7 @@ Pacjent pyta ChatGPT, do kogo iść z bólem kręgosłupa. Poleca trzy gabinety.
 - [Co musi być na stronie gabinetu?](#strona)
 - [Jak pisać o zdrowiu, żeby AI ufało stronie?](#ymyl)
 - [Jak sprawdzić, czy ChatGPT poleca Twój gabinet?](#test)
+- [Czego nie zrobisz w jedno popołudnie?](#praca)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla-lista)
 
@@ -70,7 +71,7 @@ Strona gabinetu musi odpowiadać na pytania: kto leczy, co leczy, ile to kosztuj
 | Godziny | z sobotami i wieczorami | „przyjmuje w sobotę” |
 | NFZ czy prywatnie | jasna informacja | „czy na NFZ” |
 
-Do tego dodaj w kodzie strony dane gabinetu: nazwę, adres, telefon i godziny (Schema MedicalClinic albo Dentist). To krótki fragment kodu, który robot czyta bez zgadywania.
+**Nie wiesz, czego brakuje na stronie Twojego gabinetu?** W bezpłatnym audycie porównamy ją z tą tabelą i z firmami, które AI poleca. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
 
 ---
 
@@ -96,6 +97,22 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich pacjentów. Włącz wy
 
 Źródła pokazują, skąd AI bierze wiedzę o konkurencji. Twój gabinet musi pojawić się w tych samych miejscach.
 
+**Nie ma Cię na liście? To najczęstszy wynik.** Zrobimy test za Ciebie: 20 pytań w ChatGPT, Gemini i Perplexity oraz źródła, z których AI bierze konkurencję. [Zamów bezpłatny test →](/pozycjonowanie-geo#formularz)
+
+---
+
+## Czego nie zrobisz w jedno popołudnie? {#praca}
+
+Jednorazowa poprawka strony nie wystarczy, bo AI sprawdza wiele źródeł i odświeża odpowiedzi. Polecenia trzeba budować i pilnować co miesiąc.
+
+Ta praca składa się z czterech części:
+- **te same dane w wielu miejscach:** katalogi lekarzy, serwisy rezerwacji, wizytówka Google i mapy;
+- **nowe treści pod kolejne pytania pacjentów,** bo pacjenci co miesiąc pytają AI o coś innego;
+- **co miesiąc ten sam zestaw pytań** w ChatGPT, Gemini i Perplexity, żeby wiedzieć, czy AI nadal poleca Twój gabinet;
+- **pomiar efektu:** ile osób weszło na stronę z ChatGPT i ilu z nich zadzwoniło.
+
+Tym zajmujemy się w ramach pozycjonowania GEO. Zaczynamy od bezpłatnego audytu, potem od 800 zł netto miesięcznie.
+
 ---
 
 ## Jakie wyniki daje GEO w praktyce? {#wyniki}
@@ -111,7 +128,7 @@ Więcej o samym SEO gabinetu przeczytasz w artykule [SEO dla kliniki](/blog/seo-
 ## Najczęściej zadawane pytania {#faq}
 
 **Jak sprawić, żeby ChatGPT polecał mój gabinet?**
-Podaj na stronie specjalistów z nazwiskami, zakres leczenia, ceny, adres i sposób zapisu. Wpuść robota OAI-SearchBot w pliku robots.txt. Zadbaj o opinie w Google i te same dane w katalogach medycznych.
+Podaj na stronie specjalistów z nazwiskami, zakres leczenia, ceny, adres i sposób zapisu. Sprawdź, czy roboty AI mają dostęp do strony. Zadbaj o opinie w Google i te same dane w katalogach medycznych.
 
 **Czy lekarz może pozycjonować gabinet w ChatGPT?**
 Tak, jeśli strona informuje, a nie reklamuje. Rzeczowy opis usług, cennik i podpisane artykuły nie są reklamą w rozumieniu zasad etyki. W razie wątpliwości sprawdź zasady swojego samorządu zawodowego.

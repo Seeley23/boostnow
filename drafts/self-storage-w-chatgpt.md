@@ -5,6 +5,7 @@ Klient pyta ChatGPT o magazyn do wynajęcia. AI poleca trzy firmy, nie Ciebie.
 - [Skąd ChatGPT wie, który magazyn polecić?](#zrodla)
 - [Co musi być na stronie self storage?](#strona)
 - [Jak sprawdzić, czy ChatGPT poleca Twój magazyn?](#test)
+- [Czego nie zrobisz w jedno popołudnie?](#praca)
 - [Gdzie operatorzy self storage tracą polecenia?](#pulapka)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla-lista)
@@ -72,9 +73,9 @@ Strona self storage musi odpowiadać na pytania o rozmiar, cenę, dostęp i bezp
 
 Ceny w tabeli są tylko przykładem formatu. Wpisz swoje.
 
-Do tego dodaj w kodzie strony dane firmy: nazwę, adres, telefon i godziny (LocalBusiness Schema). To krótki fragment kodu, który robot czyta bez zgadywania.
-
 Na końcu strony dodaj pytania i odpowiedzi, np. „Co mogę przechowywać w boksie?” i „Czy mogę zmienić boks na większy?”.
+
+**Nie wiesz, czego brakuje na Twojej stronie magazynu?** W bezpłatnym audycie porównamy ją z tą tabelą i z firmami, które AI poleca. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
 
 ---
 
@@ -88,7 +89,21 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wys
 
 Źródła są najcenniejsze. Pokazują, skąd AI bierze wiedzę o konkurencji. Tam musi pojawić się także Twoja firma.
 
-Ruch z ChatGPT widać w Google Analytics 4 jako wejścia ze źródła „chatgpt.com”.
+**Nie ma Cię na liście? To najczęstszy wynik.** Zrobimy test za Ciebie: 20 pytań w ChatGPT, Gemini i Perplexity oraz źródła, z których AI bierze konkurencję. [Zamów bezpłatny test →](/pozycjonowanie-geo#formularz)
+
+---
+
+## Czego nie zrobisz w jedno popołudnie? {#praca}
+
+Jednorazowa poprawka strony nie wystarczy, bo AI sprawdza wiele źródeł i odświeża odpowiedzi. Polecenia trzeba budować i pilnować co miesiąc.
+
+Ta praca składa się z czterech części:
+- **te same dane w wielu miejscach:** katalogi magazynów, porównywarki, wizytówka Google i mapy;
+- **nowe treści pod kolejne pytania klientów,** bo klienci co miesiąc pytają AI o coś innego;
+- **co miesiąc ten sam zestaw pytań** w ChatGPT, Gemini i Perplexity, żeby wiedzieć, czy AI nadal poleca Twój magazyn;
+- **pomiar efektu:** ile osób weszło na stronę z ChatGPT i ilu z nich zadzwoniło.
+
+Tym zajmujemy się w ramach pozycjonowania GEO. Zaczynamy od bezpłatnego audytu, potem od 800 zł netto miesięcznie.
 
 ---
 
@@ -115,7 +130,7 @@ Sklep SU-2 Kiteboards w 120 dni doszedł do TOP 1 w Google na świecie na frazy 
 ## Najczęściej zadawane pytania {#faq}
 
 **Jak sprawić, żeby ChatGPT polecał mój self storage?**
-Podaj na stronie rozmiary boksów, ceny, adres, godziny dostępu i zabezpieczenia w zwykłym tekście. Wpuść robota OAI-SearchBot w pliku robots.txt. Zadbaj o opinie w Google i te same dane firmy w katalogach.
+Podaj na stronie rozmiary boksów, ceny, adres, godziny dostępu i zabezpieczenia w zwykłym tekście. Sprawdź, czy roboty AI mają dostęp do strony. Zadbaj o opinie w Google i te same dane firmy w katalogach.
 
 **Czy ChatGPT korzysta z opinii w Google?**
 ChatGPT szuka w sieci i może cytować strony z opiniami o firmie. Przegląd od AI Google korzysta z indeksu Google. Opinie z konkretami, np. „czysto, dostęp z kodem o każdej porze”, dają AI gotowe argumenty.

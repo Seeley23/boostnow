@@ -6,6 +6,7 @@ Klient pyta ChatGPT, kto zamontuje mu pompę ciepła. Twojej firmy nie wymienia.
 - [Co musi być na stronie firmy fotowoltaicznej?](#strona)
 - [Dlaczego realizacje z liczbami działają najlepiej?](#realizacje)
 - [Jak sprawdzić, czy ChatGPT poleca Twoją firmę?](#test)
+- [Czego nie zrobisz w jedno popołudnie?](#praca)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla-lista)
 
@@ -66,7 +67,7 @@ Strona firmy OZE musi odpowiadać na pytania o cenę, sprzęt, teren i gwarancj�
 
 Ceny dotacji i programów zmieniają się często. Przy każdym opisie dotacji podaj datę aktualizacji.
 
-Do tego dodaj w kodzie strony dane firmy i obszar działania (LocalBusiness Schema z polem areaServed).
+**Nie wiesz, czego brakuje na stronie Twojej firmy?** W bezpłatnym audycie porównamy ją z tą tabelą i z firmami, które AI poleca. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
 
 ---
 
@@ -90,6 +91,22 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wys
 
 Źródła pokazują, gdzie musi pojawić się Twoja firma: katalogi wykonawców, portale branżowe, opinie.
 
+**Nie ma Cię na liście? To najczęstszy wynik.** Zrobimy test za Ciebie: 20 pytań w ChatGPT, Gemini i Perplexity oraz źródła, z których AI bierze konkurencję. [Zamów bezpłatny test →](/pozycjonowanie-geo#formularz)
+
+---
+
+## Czego nie zrobisz w jedno popołudnie? {#praca}
+
+Jednorazowa poprawka strony nie wystarczy, bo AI sprawdza wiele źródeł i odświeża odpowiedzi. Polecenia trzeba budować i pilnować co miesiąc.
+
+Ta praca składa się z czterech części:
+- **te same dane w wielu miejscach:** katalogi wykonawców, portale OZE, wizytówka Google i mapy;
+- **nowe treści pod kolejne pytania klientów,** bo klienci co miesiąc pytają AI o coś innego;
+- **co miesiąc ten sam zestaw pytań** w ChatGPT, Gemini i Perplexity, żeby wiedzieć, czy AI nadal poleca Twoją firmę;
+- **pomiar efektu:** ile osób weszło na stronę z ChatGPT i ilu z nich zadzwoniło.
+
+Tym zajmujemy się w ramach pozycjonowania GEO. Zaczynamy od bezpłatnego audytu, potem od 800 zł netto miesięcznie.
+
 ---
 
 ## Jakie wyniki daje GEO w praktyce? {#wyniki}
@@ -103,7 +120,7 @@ Caruma, nasz klient B2B, między 20 lutego a 20 maja 2026 miała 151 795 wyświe
 ## Najczęściej zadawane pytania {#faq}
 
 **Jak sprawić, żeby ChatGPT polecał moją firmę fotowoltaiczną?**
-Podaj na stronie obszar działania, ceny przykładowych instalacji, marki sprzętu, gwarancje i realizacje z mocą w kW. Wpuść robota OAI-SearchBot w pliku robots.txt. Zadbaj o opinie w Google z nazwą miejscowości.
+Podaj na stronie obszar działania, ceny przykładowych instalacji, marki sprzętu, gwarancje i realizacje z mocą w kW. Sprawdź, czy roboty AI mają dostęp do strony. Zadbaj o opinie w Google z nazwą miejscowości.
 
 **Czy firma OZE powinna podawać ceny na stronie?**
 Tak, przynajmniej ceny przykładowe, np. instalacja 6 kW z montażem. Klienci pytają AI o koszt jako pierwszy. Firma bez cen daje AI mniej do zacytowania niż konkurent z cennikiem.

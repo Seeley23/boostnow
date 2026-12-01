@@ -6,6 +6,7 @@ Przedsiębiorca pyta ChatGPT o biuro rachunkowe. Twoja firma nie pada w odpowied
 - [Co musi być na stronie kancelarii i biura rachunkowego?](#strona)
 - [Jak pisać o prawie i podatkach, żeby AI ufało stronie?](#ymyl)
 - [Jak sprawdzić, czy ChatGPT poleca Twoją firmę?](#test)
+- [Czego nie zrobisz w jedno popołudnie?](#praca)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla-lista)
 
@@ -69,9 +70,9 @@ Strona musi odpowiadać na pytania: kto pomoże, w czym, za ile i jak zacząć. 
 | Obszar | miasto, obsługa zdalna | „blisko mnie albo online” |
 | Pierwszy krok | konsultacja, wymagane dokumenty | „jak zacząć współpracę” |
 
-Do tego dodaj w kodzie strony dane firmy (Schema LegalService albo AccountingService). To krótki fragment kodu, który robot czyta bez zgadywania.
-
 Adwokaci i radcy prawni mają ograniczenia w reklamie. Rzeczowa informacja o specjalizacji i cenach jest bezpieczna. Więcej w artykule [SEO dla prawnika](/blog/seo-dla-prawnika-widocznosc-z-poszanowaniem-kea-i-krrp).
+
+**Nie wiesz, czego brakuje na stronie Twojej kancelarii?** W bezpłatnym audycie porównamy ją z tą tabelą i z firmami, które AI poleca. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
 
 ---
 
@@ -95,6 +96,22 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wys
 
 Źródła pokazują, gdzie musi pojawić się Twoja kancelaria: katalogi, rejestry, artykuły branżowe.
 
+**Nie ma Cię na liście? To najczęstszy wynik.** Zrobimy test za Ciebie: 20 pytań w ChatGPT, Gemini i Perplexity oraz źródła, z których AI bierze konkurencję. [Zamów bezpłatny test →](/pozycjonowanie-geo#formularz)
+
+---
+
+## Czego nie zrobisz w jedno popołudnie? {#praca}
+
+Jednorazowa poprawka strony nie wystarczy, bo AI sprawdza wiele źródeł i odświeża odpowiedzi. Polecenia trzeba budować i pilnować co miesiąc.
+
+Ta praca składa się z czterech części:
+- **te same dane w wielu miejscach:** katalogi prawników i biur rachunkowych, rejestry zawodowe, wizytówka Google;
+- **nowe treści pod kolejne pytania klientów,** bo klienci co miesiąc pytają AI o coś innego;
+- **co miesiąc ten sam zestaw pytań** w ChatGPT, Gemini i Perplexity, żeby wiedzieć, czy AI nadal poleca Twoją kancelarię;
+- **pomiar efektu:** ile osób weszło na stronę z ChatGPT i ilu z nich zadzwoniło.
+
+Tym zajmujemy się w ramach pozycjonowania GEO. Zaczynamy od bezpłatnego audytu, potem od 800 zł netto miesięcznie.
+
 ---
 
 ## Jakie wyniki daje GEO w praktyce? {#wyniki}
@@ -110,7 +127,7 @@ Strona trafiła do Przeglądu od AI Google obok KPMG i Komisji Europejskiej. To 
 ## Najczęściej zadawane pytania {#faq}
 
 **Jak sprawić, żeby ChatGPT polecał moją kancelarię?**
-Utwórz osobne podstrony dla specjalizacji, przedstaw prawników z numerami wpisu i podaj zasady wyceny. Wpuść robota OAI-SearchBot w pliku robots.txt. Zadbaj o opinie w Google i spójne dane w katalogach.
+Utwórz osobne podstrony dla specjalizacji, przedstaw prawników z numerami wpisu i podaj zasady wyceny. Sprawdź, czy roboty AI mają dostęp do strony. Zadbaj o opinie w Google i spójne dane w katalogach.
 
 **Czy biuro rachunkowe powinno podawać ceny na stronie?**
 Tak, przynajmniej ceny od albo zasady wyceny, np. według liczby dokumentów. Klienci pytają AI o koszt księgowości jako pierwszy. Biuro bez cen daje AI mniej do zacytowania.
