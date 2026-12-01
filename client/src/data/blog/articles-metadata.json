@@ -540,37 +540,37 @@
   },
   {
     "id": 7,
-    "title": "Pozycjonowanie Stron Poznań — Jak Firma z Poznania Trafia do TOP Google [2026]",
-    "seoTitle": "Pozycjonowanie Stron Poznań — Agencja SEO + GEO 2026",
-    "meta_description": "Pozycjonowanie stron Poznań — SEO + GEO dla firm poznańskich i Wielkopolski. Case Caruma: 151k wyświetleń w 90 dni. Analiza BoostNow.",
+    "title": "Pozycjonowanie stron Poznań: cena od 800 zł, Google i ChatGPT [2026]",
+    "seoTitle": "Pozycjonowanie stron Poznań: od 800 zł | BoostNow",
+    "meta_description": "Ile kosztuje pozycjonowanie stron w Poznaniu? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
     "semantic_anchors": "pozycjonowanie stron poznań",
     "target_industry": "General",
-    "word_count": 1287,
+    "word_count": 929,
     "slug": "pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026",
     "date": "2026-12-01",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Service",
-          "name": "Pozycjonowanie stron Poznań",
-          "description": "SEO + GEO + AEO dla firm z Poznania i Wielkopolski. Case Caruma: 151k wyświetleń w 90 dni.",
-          "provider": {
+          "@type": "Article",
+          "headline": "Pozycjonowanie stron Poznań: cena od 800 zł, Google i ChatGPT [2026]",
+          "description": "Ile kosztuje pozycjonowanie stron w Poznaniu? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
+          "datePublished": "2026-06-26",
+          "dateModified": "2026-12-01",
+          "inLanguage": "pl-PL",
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka"
+          },
+          "publisher": {
             "@type": "Organization",
             "name": "BoostNow",
             "url": "https://boostnow.pl"
           },
-          "areaServed": [
-            {
-              "@type": "City",
-              "name": "Poznań"
-            },
-            {
-              "@type": "AdministrativeArea",
-              "name": "Wielkopolska"
-            }
-          ],
-          "serviceType": "SEO"
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026"
+          }
         },
         {
           "@type": "FAQPage",
@@ -580,39 +580,39 @@
               "name": "Ile kosztuje pozycjonowanie stron w Poznaniu?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pozycjonowanie stron Poznan kosztuje 1 200-5 500 PLN miesiecznie. BoostNow zaczyna od bezplatnego audytu, a pozycjonowanie GEO kosztuje od 800 zl netto miesiecznie."
+                "text": "Zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak dlugo trwa pozycjonowanie firmy z Poznania?",
+              "name": "Czy obsługujecie firmy z Poznania zdalnie?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pierwsze efekty 3-5 miesiecy. Pelne rezultaty 6-12 miesiecy. Caruma osiagnela globalna widocznosc w 90 dni."
+                "text": "Tak. Pracujemy zdalnie z firmami z całej Polski. Spotkania odbywają się online, a raport dostajesz co miesiąc."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy BoostNow obsluguje firmy spoza Poznania w Wielkopolsce?",
+              "name": "Kiedy zobaczę efekty pozycjonowania?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak. Obslugujemy firmy z Kalisza, Konina, Leszna, Pily, Gniezna i calej Wielkopolski."
+                "text": "Z naszych wdrożeń: pierwsze cytowania w Perplexity po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Sklep SU-2 Kiteboards doszedł do TOP 1 w Google w 120 dni."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy mala firma z Poznania ma sens robic SEO?",
+              "name": "Czy pozycjonujecie sklepy internetowe z Poznania?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak. Niska lokalna konkurencja oznacza ze mala firma z dobrym SEO + GEO moze wyprzedzic znacznie wiekszych konkurentow."
+                "text": "Tak. Pozycjonujemy sklepy w Google i w odpowiedziach ChatGPT. Zaczynamy od bezpłatnego audytu sklepu."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy GEO ma sens dla firmy lokalnej z Poznania?",
+              "name": "Czy gwarantujecie pierwsze miejsce w Google?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak. ChatGPT i Perplexity odpowiadaja na pytania polecasz uslugi w Poznaniu. W tym kanale lokalna konkurencja jest niemal zerowa."
+                "text": "Nie. Nikt nie może zagwarantować miejsca w Google ani polecenia w ChatGPT. Co miesiąc pokazujemy pozycje, polecenia w AI i ruch na stronie."
               }
             }
           ]
@@ -1226,12 +1226,12 @@
   },
   {
     "id": 14,
-    "title": "Agencja SEO AI — Czym Się Różni od Tradycyjnej Agencji SEO [2026]",
-    "seoTitle": "Agencja SEO AI — SEO + GEO + AEO dla Polskich Firm",
-    "meta_description": "Agencja SEO AI — SEO + GEO + AEO w jednym pakiecie. Case Caruma: cytowania AI obok KPMG w 90 dni. Bezpłatna analiza BoostNow.",
+    "title": "Agencja SEO AI: kto w Polsce robi GEO i jak wybrać agencję [2026]",
+    "seoTitle": "Agencja SEO AI i GEO: jak wybrać? Od 800 zł | BoostNow",
+    "meta_description": "Agencja SEO AI pozycjonuje firmę w Google i w ChatGPT. 5 pytań przed wyborem agencji GEO, case Caruma i cena: bezpłatny audyt, potem od 800 zł netto.",
     "semantic_anchors": "agencja seo ai",
     "target_industry": "General",
-    "word_count": 1317,
+    "word_count": 1029,
     "slug": "agencja-seo-ai",
     "date": "2026-12-01",
     "schemaJson": {
@@ -1239,34 +1239,14 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Agencja SEO AI — Czym Się Różni od Tradycyjnej Agencji SEO",
-          "description": "Agencja SEO AI łączy SEO + GEO + AEO. Case Caruma: cytowania w AI Overview obok KPMG w 90 dni.",
+          "headline": "Agencja SEO AI: kto w Polsce robi GEO i jak wybrać agencję [2026]",
+          "description": "Agencja SEO AI pozycjonuje firmę w Google i w ChatGPT. 5 pytań przed wyborem agencji GEO, case Caruma i cena: bezpłatny audyt, potem od 800 zł netto.",
           "datePublished": "2026-05-26",
-          "dateModified": "2026-06-02",
+          "dateModified": "2026-12-01",
           "inLanguage": "pl-PL",
           "author": {
             "@type": "Person",
-            "name": "Mateusz Nowotka",
-            "jobTitle": "CEO",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "BoostNow",
-              "url": "https://boostnow.pl"
-            },
-            "url": "https://www.linkedin.com/in/mateusz-nowotka/",
-            "sameAs": [
-              "https://www.linkedin.com/in/mateusz-nowotka/",
-              "https://boostnow.pl"
-            ],
-            "knowsAbout": [
-              "agencja SEO AI",
-              "SEO",
-              "GEO",
-              "AEO",
-              "AI search",
-              "ChatGPT optimization",
-              "Google AI Mode"
-            ]
+            "name": "Mateusz Nowotka"
           },
           "publisher": {
             "@type": "Organization",
@@ -1283,42 +1263,42 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Co to jest agencja SEO AI?",
+              "name": "Jaka agencja w Polsce zajmuje się GEO?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Agencja SEO AI laczy klasyczne SEO z GEO i AEO w jednej strategii. Obsluguje Google (60%) + AI search (40%)."
+                "text": "GEO oferuje coraz więcej agencji SEO. BoostNow łączy SEO i GEO i pokazuje wyniki na danych klientów, np. Caruma: 151 795 wyświetleń w Google w 90 dni i Przegląd od AI obok KPMG."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy agencja SEO AI jest drozsza?",
+              "name": "Czym różni się agencja GEO od agencji AEO?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nie. BoostNow zaczyna od bezplatnego audytu, a pozycjonowanie GEO kosztuje od 800 zl netto miesiecznie."
+                "text": "Niczym istotnym. GEO i AEO to dwie nazwy pracy nad widocznością w odpowiedziach AI. Część agencji używa jednej nazwy, część drugiej."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy moja firma potrzebuje agencji SEO AI?",
+              "name": "Czy agencja SEO AI zastąpi klasyczne SEO?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "W 2026 wiekszosc firm B2B i e-commerce potrzebuje pelnej strategii SEO + GEO + AEO. Dla 80% firm tradycyjne SEO to juz niepelna oferta."
+                "text": "Nie. GEO opiera się na tych samych fundamentach co SEO: dobrej stronie, treści i zaufaniu. Agencja SEO AI robi oba rodzaje pracy naraz."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak szybko widac efekty?",
+              "name": "Po jakim czasie widać efekty?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "GEO i AEO daja pierwsze efekty szybciej niz klasyczne SEO. Perplexity 7-30 dni, ChatGPT 30 dni, Google AI Overview 4-12 tygodni. Caruma 90 dni."
+                "text": "Z naszych wdrożeń: pierwsze cytowania w Perplexity po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Wyniki zależą od branży i punktu startu."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy moge zmienic obecna agencje SEO na agencje SEO AI?",
+              "name": "Ile kosztuje pozycjonowanie w ChatGPT?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak. Audyt pokazuje konkretne luki: brak Person Schema, brak monitoringu Perplexity, brak optymalizacji pod ChatGPT."
+                "text": "W BoostNow zaczynasz od bezpłatnego audytu. Pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. Dokładną cenę podajemy po audycie."
               }
             }
           ]

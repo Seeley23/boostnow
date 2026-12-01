@@ -1,122 +1,142 @@
-Poznań ma Allegro, Beyond.pl i 530 000 mieszkańców. Większość lokalnych firm nie ma pozycjonowania. Okazja zamyka się.
+Agencja nie musi mieć biura w Poznaniu. Musi pokazać wyniki.
 
-**W tym artykule:**
-- [Czym pozycjonowanie stron Poznań różni się od ogólnego SEO?](#czym-jest)
-- [Jak BoostNow przeprowadził Caruma do TOP 1-2 globalnie — model dla Poznania](#caruma)
-- [Co BoostNow optymalizuje dla firm poznańskich?](#zakres)
-- [Jak wybrać agencję SEO dla firmy z Poznania?](#agencja)
+**Spis treści:**
+- [Ile kosztuje pozycjonowanie stron w Poznaniu?](#cena)
+- [Co obejmuje pozycjonowanie firmy z Poznania?](#zakres)
+- [Czy agencja musi być z Poznania?](#zdalnie)
+- [Jakie wyniki pokazujemy klientom?](#wyniki)
+- [Pozycjonowanie sklepów internetowych z Poznania](#sklepy)
+- [Jak wybrać agencję SEO w Poznaniu?](#wybor)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie stron Poznań to SEO i GEO dla firm z Poznania i Wielkopolski — piątego co do wielkości miasta w Polsce z 530 000 mieszkańców, silnym hubem IT (Allegro HQ, Beyond.pl, Capgemini, Roche), i Międzynarodowymi Targami Poznańskimi przyciągającymi tysiące gości biznesowych rocznie. **Lokalna konkurencja SEO w Poznaniu jest znacząco niższa niż w Warszawie**, mimo że gospodarka i siła nabywcza pozostałe w czołówce kraju. Firma która wdroży kompletną strategię SEO + GEO teraz może osiągnąć topowe pozycje dla swojej branży w 3-5 miesięcy. BoostNow doprowadził Caruma (B2B Digital Product Passport) do TOP 1-2 organicznie globalnie w 90 dni — z cytowaniami w Google AI Overview obok KPMG i Komisji Europejskiej. Dla rynku poznańskiego ten sam model strategii daje efekty proporcjonalnie szybciej.
-> *Zaktualizowano: czerwiec 2026*
+> **Krótka odpowiedź**
+> Pozycjonowanie stron w Poznaniu kosztuje zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie. Pracujemy zdalnie: Google, Mapy Google i polecenia w ChatGPT. Sklep SU-2 Kiteboards doszedł z nami do TOP 1 w Google w 120 dni.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
-Poznań to silna gospodarka z paradoksalną sytuacją SEO. Allegro — największy polski sklep — ma tu siedzibę. Beyond.pl, Capgemini, Roche zatrudniają tysiące osób. MTP ściąga miliony gości biznesowych rocznie. A większość lokalnych firm B2B i usługowych **nie ma profesjonalnego pozycjonowania**. To okno okazji które zamknie się w ciągu 12-24 miesięcy.
+Klient z Poznania wpisuje „dentysta Jeżyce” albo pyta ChatGPT, jaki sklep poleca. Widzi kilka firm.
+
+Jeśli Twojej nie ma na liście, klient wybiera kogoś innego.
+
+Pozycjonowanie sprawia, że jesteś na tej liście w Google, w Mapach i w odpowiedziach AI.
 
 ---
 
-## Czym pozycjonowanie stron Poznań różni się od ogólnego SEO? {#czym-jest}
+## Ile kosztuje pozycjonowanie stron w Poznaniu? {#cena}
 
-Pozycjonowanie stron Poznań ma trzy specyficzne cechy odróżniające go od ogólnego SEO. Pierwsza: **silny rynek IT i fintech** — Allegro, Beyond.pl, STX Next i ponad 70 firm IT zatrudnia tysiące specjalistów o wysokiej sile nabywczej. Te osoby szukają usług lokalnych w Google: kancelarii, klinik, gastronomii premium, sklepów specjalistycznych. Frazy te mają wysokie CPC, ale **niską konkurencję SEO**.
+Pozycjonowanie stron w Poznaniu kosztuje od 800 do kilku tysięcy złotych netto miesięcznie. Cena zależy od konkurencji w branży, liczby usług i stanu strony.
 
-Druga cecha: **Międzynarodowe Targi Poznańskie generują sezonowy popyt B2B.** Hotelarze, restauratorzy, firmy usługowe i sklepy specjalistyczne, które rankują w Google podczas tygodni targowych (Polagra, ITM Industry, Drema), zarabiają wielokrotnie więcej niż konkurencja niewidoczna w tych zapytaniach.
+| Rodzaj firmy | Zakres | Koszt miesięczny (netto) |
+|---|---|---|
+| Mała firma usługowa | jedno miasto, kilka usług, wizytówka Google | 800–2 500 zł |
+| Średnia firma lub B2B | kilka regionów, więcej usług | 2 500–6 000 zł |
+| Sklep internetowy | kategorie, produkty, poradniki | od 4 000 zł |
 
-Trzecia: **Wielkopolska to drugi co do wielkości województwo według PKB w Polsce.** Poznań to centrum, ale lokalne firmy z Kalisza, Konina, Leszna, Piły mogą również korzystać z regionalnej strategii „Poznań + okolice". BoostNow projektuje strategie obejmujące całą Wielkopolskę.
+Przedziały pochodzą z naszej analizy ofert agencji w Polsce. [Ile kosztuje pozycjonowanie: pełny cennik →](/blog/ile-kosztuje-pozycjonowanie)
 
----
-
-## Jak BoostNow przeprowadził Caruma do TOP 1-2 globalnie — model dla Poznania {#caruma}
-
-Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny dowód, że kompleksowa strategia SEO + GEO działa od zera do dominacji nawet przy bardzo silnej konkurencji. **W 90 dni od wdrożenia: 151 000 wyświetleń organicznych Google (+12 421%), 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.**
-
-Caruma operuje globalnie w niszowym sektorze B2B z bardzo silnymi konkurentami (KPMG, Komisja Europejska, globalne kancelarie compliance). Dla firm poznańskich z **lokalną konkurencją znacznie niższą niż w Warszawie** ten sam model strategii daje efekty proporcjonalnie szybciej. Pierwsze topowe pozycje są osiągalne w 3-5 miesięcy zamiast 6-12 miesięcy charakterystycznych dla stolicy.
-
-SU-2 Kiteboards osiągnęły TOP 1 i TOP 2 globalnie w 120 dni. RudStudio — panel boczny Google AI Overview obok Carbonfact i Renoon. Te wzorce skalujemy do polskich firm lokalnych — z Poznania, Wielkopolski i innych regionów.
+W BoostNow zaczynasz od bezpłatnego audytu. Potem pozycjonowanie kosztuje od 800 zł netto miesięcznie, a dokładną cenę podajemy po audycie.
 
 ---
 
-## Co BoostNow optymalizuje dla firm poznańskich? {#zakres}
+## Co obejmuje pozycjonowanie firmy z Poznania? {#zakres}
 
-BoostNow wdraża pięcioobszarową strategię dla każdej firmy z Poznania — od podstaw SEO po pełne GEO i AEO.
+Pozycjonowanie firmy z Poznania obejmuje stronę, wizytówkę Google i widoczność w AI. Kolejność prac ustalamy po audycie.
 
-**Obszar 1: Frazy lokalne i specjalistyczne.** „Poznań", „Wielkopolska", dzielnice (Stare Miasto, Jeżyce, Wilda, Grębocin) plus frazy specjalistyczne typu „kancelaria prawo IT Poznań" — niższa konkurencja, wyższa konwersja. Dla branż sezonowych — strategia obejmuje frazy targowe MTP.
-
-**Obszar 2: Google Moja Firma (Google Business Profile).** Pełna konfiguracja profilu, regularne posty, opinie, zdjęcia. Klucz do Local Pack dla 530 000 mieszkańców i milionów gości biznesowych.
-
-**Obszar 3: SEO techniczne strony.** Core Web Vitals, indeksacja, struktura on-page, Schema markup. Strony powolne tracą klientów już na poziomie pierwszego kliknięcia — niezależnie od pozycji.
-
-**Obszar 4: Link building lokalny.** Wzmianki w portalach poznańskich (Poznań.pl, MMPoznań, Gazeta Poznańska), branżowych mediach Wielkopolski, partnerstwa z lokalnymi izbami gospodarczymi. Budują autorytet domeny w kontekcie regionalnym.
-
-**Obszar 5: GEO i AEO lokalne.** Cytowania w ChatGPT, Perplexity, Google AI Overview dla zapytań „polecasz [usługę] w Poznaniu". Pierwsze poznańskie firmy w tym kanale budują trwałą widoczność — bo modele AI uczą się cytować te same zaufane źródła wielokrotnie.
-
-BoostNow obsługuje również firmy z całej Wielkopolski: Kalisz, Konin, Leszno, Piła, Gniezno.
+- **Frazy z Poznaniem i dzielnicami:** „usługa + Poznań”, „usługa + Jeżyce” albo „usługa + Grunwald”, tam gdzie klienci tak szukają;
+- **wizytówka Google:** kompletne dane, zdjęcia, opinie i te same dane firmy na stronie;
+- **strona:** szybkość, opisy usług, ceny i odpowiedzi na pytania klientów;
+- **ChatGPT, Gemini i Perplexity:** treści i wzmianki, z których AI bierze polecenia;
+- **raport co miesiąc:** pozycje, ruch i to, czy AI poleca Twoją firmę.
 
 ---
 
-## Jak wybrać agencję SEO dla firmy z Poznania? {#agencja}
+## Czy agencja musi być z Poznania? {#zdalnie}
 
-W Poznaniu działa kilkadziesiąt agencji SEO. Cztery pytania które oddzielają poważne agencje od marketingu sprzedażowego.
+Nie, agencja nie musi być z Poznania. Google i ChatGPT oceniają Twoją stronę i wizytówkę, a nie adres agencji.
 
-1. **„Pokażcie konkretne case studies z liczbami."** BoostNow: Caruma — 151k wyświetleń w 90 dni, SU-2 — TOP 1 globalnie. Bez konkretnych liczb = ryzyko.
-2. **„Czy oferujecie SEO + GEO + AEO razem?"** W 2026 oferta bez GEO i AEO jest niekompletna — 40% wyszukiwań trafia do AI search. BoostNow standardowo wdraża wszystkie trzy warstwy.
-3. **„Jak raportujecie wyniki?"** Profesjonalna agencja daje pełny dostęp do Google Search Console + GA4 + miesięczny raport z konkretnymi liczbami. Brak dostępu = ostrzeżenie.
-4. **„Czy mam długą umowę?"** BoostNow nie wiąże klientów długimi kontraktami. Wyniki muszą obronić się same.
+BoostNow ma siedzibę pod Olsztynem i pracuje z firmami z całej Polski zdalnie. Spotykamy się online, a raport dostajesz co miesiąc.
 
-→ [Zarezerwuj bezpłatną konsultację SEO dla Twojej firmy z Poznania](/kontakt)
+Ważniejsze od adresu agencji jest to, czy zna Twój rynek. Dlatego w audycie sprawdzamy konkurentów z Poznania w Google, w Mapach i w odpowiedziach AI.
+
+---
+
+## Jakie wyniki pokazujemy klientom? {#wyniki}
+
+Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics. Dwa przykłady:
+
+- **SU-2 Kiteboards (sklep):** TOP 1 w Google w 120 dni i 4 razy w jednym Przeglądzie od AI;
+- **Caruma (B2B):** 151 795 wyświetleń w Google w 90 dni, wcześniej 1 209.
+
+[Case study Carumy →](/blog/case-study-caruma)
+
+**Chcesz wiedzieć, gdzie jest Twoja firma?** W bezpłatnym audycie sprawdzimy Google, Mapy i ChatGPT. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
+
+---
+
+## Pozycjonowanie sklepów internetowych z Poznania {#sklepy}
+
+Sklep internetowy z Poznania konkuruje z całą Polską, nie tylko z Poznaniem. Dlatego pozycjonowanie sklepu opiera się na kategoriach, opisach produktów i poradnikach.
+
+Klienci sklepów coraz częściej pytają ChatGPT, co kupić. Sprawdzimy, czy AI poleca Twój sklep. [Bezpłatny audyt sklepu pod ChatGPT →](/audyt-ai-dla-sklepu)
+
+Więcej: [SEO dla sklepu internetowego →](/blog/seo-dla-sklepu-internetowego)
+
+---
+
+## Jak wybrać agencję SEO w Poznaniu? {#wybor}
+
+Agencję SEO wybierzesz dobrze, jeśli zadasz cztery pytania przed podpisaniem umowy.
+
+1. **Czy dostanę dostęp do Google Search Console?** Bez dostępu nie sprawdzisz wyników.
+2. **Pokażecie case z liczbami?** Poproś o dane z Search Console, nie o zrzut jednej pozycji.
+3. **Czy zajmujecie się też ChatGPT i Przeglądem od AI?** Klienci pytają dziś także AI.
+4. **Jak długa jest umowa?** Długa umowa z karami chroni agencję, a nie Ciebie.
+
+Google pisze wprost, że nikt nie może zagwarantować pierwszego miejsca. Obietnica gwarancji to sygnał ostrzegawczy.
 
 ---
 
 ## Najczęściej zadawane pytania {#faq}
 
 **Ile kosztuje pozycjonowanie stron w Poznaniu?**
-Pozycjonowanie stron Poznań kosztuje 1 200-5 500 PLN miesięcznie w zależności od branży i zakresu. Niższe stawki niż w Warszawie ze względu na niższą lokalną konkurencję, wyższe niż w mniejszych miastach z powodu wyższych standardów poznańskiego rynku. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
+Zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie.
 
-**Jak długo trwa pozycjonowanie firmy z Poznania?**
-Dzięki niższej lokalnej konkurencji niż w Warszawie pierwsze efekty pojawiają się zazwyczaj 3-5 miesięcy. Pełne rezultaty dla średnio konkurencyjnych branż — 6-12 miesięcy. Caruma osiągnęła globalną widoczność w 90 dni — dla rynku poznańskiego efekty mogą być proporcjonalnie szybsze. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
+**Czy obsługujecie firmy z Poznania zdalnie?**
+Tak. Pracujemy zdalnie z firmami z całej Polski. Spotkania odbywają się online, a raport dostajesz co miesiąc.
 
-**Czy BoostNow obsługuje firmy spoza Poznania w Wielkopolsce?**
-Tak. Obsługujemy firmy z Kalisza, Konina, Leszna, Piły, Gniezna i całej Wielkopolski. Strategie lokalne dostosowujemy do specyfiki miasta i branży. → [Bezpłatna analiza →](/kontakt)
+**Kiedy zobaczę efekty pozycjonowania?**
+Z naszych wdrożeń: pierwsze cytowania w Perplexity po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Sklep SU-2 Kiteboards doszedł do TOP 1 w Google w 120 dni.
 
-**Czy mała firma z Poznania ma sens robić SEO?**
-Tak — szczególnie w Poznaniu. Niska lokalna konkurencja oznacza, że mała firma z dobrym SEO + GEO może wyprzedzić znacznie większych konkurentów. Klucz: kompletna strategia, nie pojedyncze działania. → [Co to jest SEO →](/blog/co-to-jest-seo)
+**Czy pozycjonujecie sklepy internetowe z Poznania?**
+Tak. Pozycjonujemy sklepy w Google i w odpowiedziach ChatGPT. Zaczynamy od bezpłatnego audytu sklepu.
 
-**Czy GEO ma sens dla firmy lokalnej z Poznania?**
-Tak. ChatGPT i Perplexity coraz częściej odpowiadają na pytania „polecasz [usługę] w Poznaniu". W tym kanale lokalna konkurencja jest niemal zerowa — pierwsze firmy w GEO mają monopol cytowań. → [Co to jest GEO →](/blog/geo-co-to-jest)
+**Czy gwarantujecie pierwsze miejsce w Google?**
+Nie. Nikt nie może zagwarantować miejsca w Google ani polecenia w ChatGPT. Co miesiąc pokazujemy pozycje, polecenia w AI i ruch na stronie.
 
 ---
 
 ## Źródła {#zrodla}
 
-1. BrightLocal (2025). *Local Consumer Review Survey 2025.* https://brightlocal.com
-2. Google Search Central (2025). *Local SEO Guidelines.* https://developers.google.com/search/docs/local
-3. Statistics Poland (2025). *Greater Poland Voivodeship Statistics.* https://stat.gov.pl
-4. Search Engine Land (2025). *Local Pack CTR Study.* https://searchengineland.com
-5. Ahrefs (2024). *Local SEO Ranking Factors.* https://ahrefs.com/blog/local-seo
+1. Google Search Central. *Do you need an SEO?* https://developers.google.com/search/docs/fundamentals/do-i-need-seo
+2. Google. *Tips to improve your local ranking on Google.* https://support.google.com/business/answer/7091
+3. Dane własne BoostNow: Google Search Console klientów Caruma i SU-2 Kiteboards (2026).
 
 ---
 
-## Poznań ma silne firmy — i słabe SEO. Pierwsze, które to zmienią, będą dominować
+## Sprawdź, gdzie jest Twoja firma z Poznania
 
-**Lokalna konkurencja SEO w Poznaniu jest niska. Firmy które wejdą teraz — będą pierwszą rekomendacją Google, ChatGPT i Perplexity przez kolejne lata.**
+W bezpłatnym audycie sprawdzimy Twoją stronę w Google, w Mapach i w ChatGPT. Potem powiemy, ile pracy wymaga Twoja branża i ile to kosztuje.
 
-Klienci BoostNow z udokumentowanymi wynikami:
-- ✓ **Caruma** — 151k wyświetleń w 90 dni, AI Overview obok KPMG i Komisji Europejskiej
-- ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni
-- ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact
-
-**[ZAREZERWUJ BEZPŁATNĄ KONSULTACJĘ →](/kontakt)**
-Jedno spotkanie. Konkretny plan. Zero zobowiązań.
+**[Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)**
 
 ---
 
 *Powiązane:*
-*[Pozycjonowanie Warszawa →](/seo-warszawa)*
-*[Pozycjonowanie Kraków →](/seo-krakow)*
-*[Pozycjonowanie Wrocław →](/seo-wroclaw)*
-*[Pozycjonowanie Katowice →](/seo-katowice)*
+*[Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)*
+*[Pozycjonowanie GEO: oferta →](/pozycjonowanie-geo)*
 *[Pozycjonowanie wizytówki Google →](/blog/pozycjonowanie-wizytowki-google)*
+*[Agencja SEO AI: jak wybrać →](/blog/agencja-seo-ai)*

@@ -1,126 +1,139 @@
-Tradycyjna agencja SEO walczy o pozycje w Google. Agencja SEO AI walczy o cytowania w ChatGPT, Perplexity i Google AI Mode. Różnica decyduje o tym, czy Twoja firma istnieje dla 40% klientów w 2026.
+Pytasz ChatGPT, kto w Polsce robi GEO. Ten tekst pomoże Ci ocenić odpowiedź.
 
-**W tym artykule:**
-- [Czym agencja SEO AI różni się od tradycyjnej agencji SEO?](#czym-jest)
-- [Trzy filary nowoczesnej agencji SEO AI: SEO + GEO + AEO](#trzy-filary)
-- [Jak agencja SEO AI rozwiązała problem Caruma w 90 dni?](#caruma)
-- [Po czym poznać, że agencja faktycznie zna AI search, a nie tylko sprzedaje termin?](#weryfikacja)
+**Spis treści:**
+- [Czym jest agencja SEO AI?](#czym-jest)
+- [Kto w Polsce zajmuje się GEO i widocznością w AI?](#kto)
+- [Jak wybrać agencję GEO? 5 pytań](#jak-wybrac)
+- [Jakie wyniki może pokazać agencja GEO?](#wyniki)
+- [Ile kosztuje agencja SEO AI?](#cena)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> Agencja SEO AI to agencja, która łączy klasyczne SEO (pozycje w Google) z GEO (cytowania ChatGPT, Perplexity, Gemini) i AEO (Google AI Overview, Featured Snippet) w jednej spojnej strategii. W 2026 roku 40% wyszukiwań trafia do AI search zamiast klasycznego Google (Search Engine Land, Q1 2026). Tradycyjna agencja SEO obsługuje 60% rynku. Agencja SEO AI obsługuje 100%. BoostNow wdrożył tę strategię dla Caruma: 151 000 wyświetleń w 90 dni, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.
-> *Zaktualizowano: czerwiec 2026*
+> **Krótka odpowiedź**
+> Agencja SEO AI pozycjonuje firmę w Google i w odpowiedziach ChatGPT, Gemini, Perplexity oraz w Przeglądzie od AI Google. Ta druga część to GEO (Generative Engine Optimization) albo AEO. BoostNow to polska agencja SEO i GEO: Caruma miała z nami 151 795 wyświetleń w Google w 90 dni i trafiła do Przeglądu od AI obok KPMG. Zaczynamy od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
-Zanim podpiszesz umowę z jakąkolwiek agencją SEO, zadaj jedno pytanie: „Ile z 40% wyszukiwań trafiających do AI obsługujecie?” Większość agencji odpowie ciszką lub ogólnikami. To dlatego, że klasyczne SEO opracowane w 2010-2020 nie radzi sobie z AI search z 2025-2026. Agencja SEO AI to nie buzzword — to konieczność strategiczna.
+Klient coraz częściej nie wpisuje hasła w Google. Pyta ChatGPT: „jaką firmę polecasz?”.
+
+AI podaje kilka nazw. Reszta firm dla tego klienta nie istnieje.
+
+Agencja SEO AI walczy o to, żeby Twoja firma była na tej krótkiej liście.
 
 ---
 
-## Czym agencja SEO AI różni się od tradycyjnej agencji SEO? {#czym-jest}
+## Czym jest agencja SEO AI? {#czym-jest}
 
-Agencja SEO AI działa w trzech kanałach widoczności jednocześnie, podczas gdy tradycyjna agencja SEO obsługuje wyłącznie pozycje w Google. Różnica nie jest stylistyczna — jest strategiczna. **Modele AI (ChatGPT, Perplexity, Gemini, Google AI Mode) wybierają cytowania na podstawie innych sygnałów niż Google.** Backlinki nie wystarczą. Liczy się autorytet encji autora, autonomia fragmentów treści, świeżość publikacji i obecność marki w źródłach autorytatywnych dla AI.
+Agencja SEO AI to agencja, która pracuje jednocześnie na pozycje w Google i na polecenia w asystentach AI. Te dwa kanały mają wspólne fundamenty, ale różne zasady.
 
-Tradycyjna agencja SEO nie ma w warsztacie: Person Schema z `jobTitle` i `knowsAbout`, llms.txt, indeksacji w Bing dla ChatGPT, monitoringu cytowań w Perplexity, ani strategii pod Google AI Overview. **Bez tych elementów firma jest niewidoczna dla 40% wyszukiwań w 2026.**
+| | Klasyczna agencja SEO | Agencja SEO AI (SEO + GEO) |
+|---|---|---|
+| Cel | pozycja w wynikach Google | pozycja w Google i polecenie w odpowiedzi AI |
+| Gdzie mierzy | Google Search Console | Search Console i regularne pytania do ChatGPT, Gemini, Perplexity |
+| Treść | strony pod frazy | strony pod frazy i krótkie odpowiedzi, które AI może zacytować |
+| Zaufanie | linki do strony | linki, autor z kompetencjami, wzmianki o marce w innych źródłach |
 
-Dla Twojej firmy oznacza to konkretną rzecz: tradycyjne SEO daje Ci dostęp do mniejszej, kurczacej się części rynku. Agencja SEO AI daje pełną widoczność.
-
----
-
-## Trzy filary nowoczesnej agencji SEO AI: SEO + GEO + AEO {#trzy-filary}
-
-Pełna strategia agencji SEO AI opiera się na trzech filarach — każdy obsługuje inną część rynku wyszukiwań w 2026. Tabela pokazuje co który filar realizuje.
-
-| Filar | Co obsługuje | Sygnał #1 | Udział rynku |
-|---|---|---|---|
-| **SEO** (klasyczne) | Pozycje w Google SERP | Backlinki + autorytet domeny | 60% wyszukiwań |
-| **GEO** (Generative Engine Optimization) | Cytowania ChatGPT, Perplexity, Gemini | Autorytet encji + chunki | ~25% wyszukiwań |
-| **AEO** (Answer Engine Optimization) | Google AI Overview, Featured Snippet | FAQ Schema + Direct Answer | ~15% wyszukiwań |
-
-Tradycyjna agencja SEO obsługuje wyłącznie pierwszy filar. **Agencja SEO AI integruje wszystkie trzy w jednej strategii** — bo bez tej integracji występują konflikty (np. dobra optymalizacja pod backlinki bez Person Schema niszczy widoczność w GEO).
-
-Koordynacja trzech filarów wymaga doświadczenia, którego nie da się zbudować z miesiąca na miesiąc. Agencje, które dopiero „dodają GEO do oferty” w 2026, uczą się na klientach.
+Nazwy się mieszają: GEO, AEO, LLMO, AI SEO. Chodzi o to samo: o widoczność w odpowiedziach generowanych przez AI. [Co to jest GEO →](/blog/geo-co-to-jest)
 
 ---
 
-## Jak agencja SEO AI rozwiązała problem Caruma w 90 dni? {#caruma}
+## Kto w Polsce zajmuje się GEO i widocznością w AI? {#kto}
 
-Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny case study pokazujący różnicę między tradycyjnym SEO a podejściem agencji SEO AI. Klient startował od zera — nowa domena, brak ruchu organicznego, brak rozpoznawalności marki w AI.
+GEO w Polsce oferuje coraz więcej agencji SEO, ale niewiele z nich pokazuje wyniki w AI na danych klienta. Przed wyborem poproś o konkretny case z liczbami.
 
-**Wyniki w 90 dni po wdrożeniu strategii SEO + GEO + AEO przez BoostNow:**
-- 151 000 wyświetleń organicznych w Google (+12 421% od zera)
-- 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%)
-- TOP 1-2 organicznie na 5+ frazach globalnych EN
-- Cytowania w Google AI Overview obok **KPMG i Komisji Europejskiej**
-- Aktywne cytowania w Gemini (41 sesji), Perplexity (9 sesji)
-- Dominacja kategorii DPP (fashion, textiles, batteries, electronics)
+BoostNow to agencja spod Olsztyna, która łączy SEO z GEO. Pracujemy z firmami B2B, sklepami i usługami lokalnymi w całej Polsce, także zdalnie.
 
-Takie wyniki nie są możliwe dla tradycyjnej agencji SEO — bo część metryki (cytowania AI, Gemini sessions) nie istnieje w jej narzędziach. **Bez monitoringu AI nie wiesz nawet, czy strategia działa.**
+Co pokazujemy klientom:
+- **Caruma (B2B):** 151 795 wyświetleń w Google w 90 dni i Przegląd od AI obok KPMG;
+- **SU-2 Kiteboards (sklep z Olsztyna):** TOP 1 w Google w 120 dni, 4 razy w jednej odpowiedzi Przeglądu od AI;
+- **RudStudio (moda):** panel boczny Przeglądu od AI obok Carbonfact i Renoon.
 
-SU-2 Kiteboards (e-commerce, 120 dni) i RudStudio (fashion) potwierdzają powtarzalność modelu BoostNow w różnych branżach.
+**Chcesz wiedzieć, kogo AI poleca w Twojej branży?** Sprawdzimy to w bezpłatnym audycie. [Zamów bezpłatny audyt GEO →](/pozycjonowanie-geo#formularz)
 
 ---
 
-## Po czym poznać, że agencja faktycznie zna AI search, a nie tylko sprzedaje termin? {#weryfikacja}
+## Jak wybrać agencję GEO? 5 pytań {#jak-wybrac}
 
-W 2026 większość agencji SEO doda do oferty hasło „SEO AI” — ale tylko część z nich faktycznie potrafi to dowieźć. Cztery pytania pozwalają oddzielić ekspertów od marketingu sprzedażowego.
+Dobrą agencję GEO poznasz po tym, że mierzy polecenia w AI i pokazuje je na danych. Zadaj te pytania na pierwszym spotkaniu.
 
-1. **„Pokażcie konkretny raport monitorowania cytowań AI dla klienta.”** Profesjonalna agencja SEO AI ma w narzędziach widoczność cytowań w ChatGPT, Perplexity, Gemini, Google AI Overview — z liczbami. Brak takiego raportu = brak realnego doświadczenia.
-2. **„Jak wdrażacie Person Schema z `jobTitle` i `knowsAbout`?”** Profesjonalna odpowiedź wymienia konkretne pola JSON-LD i opisuje wpływ na E-E-A-T. Ogólniki = brak praktyki.
-3. **„Jak optymalizujecie pod Bing index dla ChatGPT web-search?”** ChatGPT nie korzysta z Google — korzysta z Bing. Agencja, która tego nie wie, nie zna AI search.
-4. **„Pokażcie udokumentowane case studies z cytowaniami w AI Overview.”** BoostNow: Caruma obok KPMG i Komisji Europejskiej, SU-2 — 4x w jednym AI Overview, RudStudio — obok Carbonfact. Konkretne nazwy, weryfikowalne. Bez tego = ryzyko.
+1. **Jak mierzycie widoczność w AI?** Dobra odpowiedź: stały zestaw pytań klientów zadawany co miesiąc w ChatGPT, Gemini i Perplexity, z zapisem wyników.
+2. **Pokażecie case z liczbami z Search Console albo Google Analytics?** Bez danych klienta trudno ocenić efekt.
+3. **Czy roboty AI mają dostęp do mojej strony?** Agencja powinna sprawdzić robots.txt i roboty takie jak OAI-SearchBot.
+4. **Co zrobicie z treścią?** Szukaj konkretów: krótkie odpowiedzi na pytania klientów, źródła przy liczbach, autor z imieniem.
+5. **Czy gwarantujecie miejsce w ChatGPT?** Prawidłowa odpowiedź brzmi „nie”. Nikt nie kontroluje odpowiedzi AI.
 
-→ [Sprawdź strategię SEO AI dopasowaną do Twojej firmy — bezpłatna konsultacja](/kontakt)
+---
+
+## Jakie wyniki może pokazać agencja GEO? {#wyniki}
+
+Agencja GEO może pokazać trzy rzeczy: wzrost wyświetleń w Google, obecność w Przeglądzie od AI i wizyty z asystentów AI. Wszystkie da się sprawdzić w danych.
+
+Przykład Carumy, 20 lutego – 20 maja 2026:
+
+| Wskaźnik | 90 dni przed | 90 dni z BoostNow |
+|---|---|---|
+| Wyświetlenia w Google | 1 209 | 151 795 |
+| Kliknięcia z Google | 35 | 379 |
+| Sesje z Gemini | – | 41 |
+| Sesje z Perplexity | – | 9 |
+
+Źródło: Google Search Console i Google Analytics 4 klienta. [Pełne case study Carumy →](/blog/case-study-caruma)
+
+Badanie z Princeton i IIT Delhi pokazało, że cytaty, liczby i źródła w treści zwiększają szansę na cytowanie przez AI. Na tym opiera się praca nad treścią w GEO.
+
+---
+
+## Ile kosztuje agencja SEO AI? {#cena}
+
+W BoostNow zaczynasz od bezpłatnego audytu widoczności w Google i w AI. Potem pozycjonowanie kosztuje od 800 zł netto miesięcznie.
+
+Cena zależy od konkurencji w branży i liczby usług. Dokładną kwotę podajemy po audycie. Nie wiążemy klientów długimi umowami.
+
+Więcej o cenach agencji w Polsce: [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
 
 ---
 
 ## Najczęściej zadawane pytania {#faq}
 
-**Co to jest agencja SEO AI?**
-Agencja SEO AI to agencja łącząca klasyczne SEO z GEO (Generative Engine Optimization) i AEO (Answer Engine Optimization) w jednej zintegrowanej strategii. Obsługuje pełny rynek wyszukiwań — Google (60%) + AI search (40%). → [Co to jest GEO →](/blog/geo-co-to-jest)
+**Jaka agencja w Polsce zajmuje się GEO?**
+GEO oferuje coraz więcej agencji SEO. BoostNow łączy SEO i GEO i pokazuje wyniki na danych klientów, np. Caruma: 151 795 wyświetleń w Google w 90 dni i Przegląd od AI obok KPMG.
 
-**Czy agencja SEO AI jest droższa niż tradycyjna?**
-Nie. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie, czyli mniej niż średnia rynkowa za samo SEO. Różnica polega na zakresie: dostajesz pełną widoczność zamiast 60% rynku. → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
+**Czym różni się agencja GEO od agencji AEO?**
+Niczym istotnym. GEO i AEO to dwie nazwy pracy nad widocznością w odpowiedziach AI. Część agencji używa jednej nazwy, część drugiej.
 
-**Czy moja firma potrzebuje agencji SEO AI, czy wystarczy tradycyjna?**
-W 2026 — większość firm B2B i e-commerce potrzebuje pełnej strategii SEO + GEO + AEO. Wyjątek: hyperlokalne usługi bez komponentu informacyjnego (np. mechanik samochodowy w małym mieście). Dla 80% firm tradycyjne SEO to już niepełna oferta. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
+**Czy agencja SEO AI zastąpi klasyczne SEO?**
+Nie. GEO opiera się na tych samych fundamentach co SEO: dobrej stronie, treści i zaufaniu. Agencja SEO AI robi oba rodzaje pracy naraz.
 
-**Jak szybko widać efekty współpracy z agencją SEO AI?**
-GEO i AEO dają pierwsze efekty szybciej niż klasyczne SEO. Perplexity reaguje w czasie rzeczywistym (7-30 dni). ChatGPT — 30 dni. Google AI Overview — 4-12 tygodni. Caruma osiągnęła pełną widoczność w 90 dni. → [Jak pojawić się w ChatGPT →](/blog/jak-pojawic-sie-w-chatgpt)
+**Po jakim czasie widać efekty?**
+Z naszych wdrożeń: pierwsze cytowania w Perplexity po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Wyniki zależą od branży i punktu startu.
 
-**Czy mogę zmienić obecną agencję SEO na agencję SEO AI?**
-Tak — i wielu klientów BoostNow robi to po sprawdzeniu, że obecna agencja nie obsługuje AI search. Audyt pokazuje konkretne luki: brak Person Schema, brak monitoringu Perplexity, brak optymalizacji pod ChatGPT. → [Bezpłatny audyt SEO + GEO →](/kontakt)
+**Ile kosztuje pozycjonowanie w ChatGPT?**
+W BoostNow zaczynasz od bezpłatnego audytu. Pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. Dokładną cenę podajemy po audycie.
 
 ---
 
 ## Źródła {#zrodla}
 
-1. Kanu, A. et al. (2024). *GEO: Generative Engine Optimization.* Princeton University. https://arxiv.org/abs/2311.09735
-2. Search Engine Land (2026). *State of AI Search Q1 2026.* https://searchengineland.com
-3. OpenAI (2025). *ChatGPT Usage Statistics Q4 2025.* https://openai.com/index/chatgpt
-4. Google Search Central (2025). *AI Mode Quality Guidelines.* https://developers.google.com/search/docs
-5. Perplexity AI (2025). *About Perplexity.* https://www.perplexity.ai/about
+1. Aggarwal, P. i in. (2024). *GEO: Generative Engine Optimization.* KDD 2024. https://arxiv.org/abs/2311.09735
+2. Google Search Central. *AI features and your website.* https://developers.google.com/search/docs/appearance/ai-features
+3. OpenAI. *Overview of OpenAI Crawlers.* https://developers.openai.com/api/docs/bots
+4. Dane własne BoostNow: Google Search Console i Google Analytics 4 klientów Caruma i SU-2 Kiteboards (2026).
 
 ---
 
-## Tradycyjne SEO to wczorajsza strategia w 2026 — sprawdź co tracisz miesięcznie
+## Sprawdź, czy ChatGPT poleca Twoją firmę
 
-**Każdy miesiąc bez GEO i AEO to 40% rynku wyszukiwań oddanych konkurencji. To liczone w klientach, nie metaforach.**
+Zadamy AI pytania Twoich klientów i pokażemy, kogo poleca zamiast Ciebie. Audyt jest bezpłatny.
 
-Klienci BoostNow z pełną strategią agencji SEO AI:
-- ✓ **Caruma** — cytowania w Google AI Overview obok KPMG i Komisji Europejskiej w 90 dni
-- ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni, 4x cytowania w jednym AI Overview
-- ✓ **RudStudio** — panel boczny Google AI Overview obok Carbonfact i Renoon
-
-**[ZAREZERWUJ BEZPŁATNĄ KONSULTACJĘ →](/kontakt)**
-Jedno spotkanie. Konkretny plan. Zero zobowiązań.
+**[Zamów bezpłatny audyt GEO →](/pozycjonowanie-geo#formularz)**
 
 ---
 
-*Powiązane artykuły:*
+*Powiązane:*
+*[Pozycjonowanie GEO: oferta →](/pozycjonowanie-geo)*
 *[Co to jest GEO →](/blog/geo-co-to-jest)*
-*[AEO co to jest →](/blog/aeo-co-to-jest)*
-*[Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)*
+*[Jak pojawić się w ChatGPT →](/blog/jak-pojawic-sie-w-chatgpt)*
+*[Case study Caruma →](/blog/case-study-caruma)*
