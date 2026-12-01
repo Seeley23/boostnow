@@ -6,6 +6,7 @@ Mały sklep z niszy może wygrać w ChatGPT z dużym marketem. Jest warunek.
 - [Co musi być w sklepie, żeby AI go poleciło?](#sklep)
 - [Jak SU-2 Kiteboards trafiło do odpowiedzi AI?](#su2)
 - [Jak sprawdzić, czy ChatGPT poleca Twój sklep?](#test)
+- [Czego nie zrobisz w jedno popołudnie?](#praca)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla-lista)
 
@@ -61,9 +62,11 @@ Sklep musi mieć treść, której nie ma u konkurencji, i dane produktów czytel
 | Tabele porównań | model A vs model B | odpowiada na „czym się różni” |
 | Product Schema | cena, dostępność, oceny w kodzie | robot czyta dane bez zgadywania |
 | Opinie z konkretami | „pasuje przy wzroście 180 cm” | daje AI argumenty |
-| Dostęp robotów | OAI-SearchBot w robots.txt | bez tego ChatGPT nie widzi sklepu |
+| Dostęp robotów AI | roboty ChatGPT i Google wpuszczone do sklepu | bez tego ChatGPT nie widzi sklepu |
 
 **Opis skopiowany od producenta to najczęstszy błąd sklepów.** Ten sam tekst ma wtedy setki innych stron.
+
+**Nie wiesz, czego brakuje w Twoim sklepie?** W bezpłatnym audycie porównamy go z tą tabelą i ze sklepami, które AI poleca. [Zamów bezpłatny audyt →](/audyt-ai-dla-sklepu)
 
 ---
 
@@ -90,14 +93,28 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania doradcze swoich klientów. W�
 2. Zadaj każde w nowej rozmowie w ChatGPT, Gemini i Perplexity.
 3. Zapisz, które sklepy i produkty AI poleca oraz jakie strony podaje jako źródła.
 
-Ruch z ChatGPT widać w Google Analytics 4 jako wejścia ze źródła „chatgpt.com”.
+**Nie ma Cię na liście? To najczęstszy wynik.** Zrobimy test za Ciebie: 20 pytań w ChatGPT, Gemini i Perplexity oraz źródła, z których AI bierze konkurencję. [Zamów bezpłatny test →](/audyt-ai-dla-sklepu)
+
+---
+
+## Czego nie zrobisz w jedno popołudnie? {#praca}
+
+Jednorazowa poprawka strony nie wystarczy, bo AI sprawdza wiele źródeł i odświeża odpowiedzi. Polecenia trzeba budować i pilnować co miesiąc.
+
+Ta praca składa się z czterech części:
+- **te same dane w wielu miejscach:** porównywarki, Google Merchant Center, Bing i wizytówka Google;
+- **nowe treści pod kolejne pytania klientów,** bo klienci co miesiąc pytają AI o coś innego;
+- **co miesiąc ten sam zestaw pytań** w ChatGPT, Gemini i Perplexity, żeby wiedzieć, czy AI nadal poleca Twój sklep;
+- **pomiar efektu:** ile osób weszło do sklepu z ChatGPT i ile z nich kupiło.
+
+Tym zajmujemy się w ramach pozycjonowania GEO. Zaczynamy od bezpłatnego audytu, potem od 800 zł netto miesięcznie.
 
 ---
 
 ## Najczęściej zadawane pytania {#faq}
 
 **Jak sprawić, żeby ChatGPT polecał mój sklep?**
-Napisz własne opisy produktów i poradniki wyboru pod pytania klientów. Dodaj Product Schema z ceną i dostępnością. Wpuść robota OAI-SearchBot w pliku robots.txt.
+Napisz własne opisy produktów i poradniki wyboru pod pytania klientów. Dodaj dane produktów w kodzie strony. Sprawdź, czy roboty AI mają dostęp do strony.
 
 **Czy mały sklep może wygrać w ChatGPT z dużym?**
 Tak, w swojej niszy. AI wybiera najlepszą odpowiedź na pytanie, a specjalista odpowiada dokładniej niż market. SU-2 Kiteboards wyprzedziło w Google marki z dekadami historii.
