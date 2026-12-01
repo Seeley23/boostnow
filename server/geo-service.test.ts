@@ -6,7 +6,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { HelmetProvider } from "react-helmet-async";
 import { Router } from "wouter";
 import GeoServicePage from "../client/src/pages/GeoServicePage";
-import { GEO_ARTICLE_CTA, GEO_FAQ, GEO_FORM_ID, GEO_PATH, GEO_SEO } from "../shared/geoService";
+import { GEO_AGENCY, GEO_ARTICLE_CTA, GEO_FAQ, GEO_FORM_ID, GEO_PATH, GEO_SEO } from "../shared/geoService";
 import { getMetaForPath } from "./page-meta";
 
 const root = path.resolve(import.meta.dirname, "..");
@@ -34,6 +34,15 @@ describe("/pozycjonowanie-geo service page", () => {
     for (const f of GEO_FAQ) {
       expect(json).toContain(f.q);
       expect(html).toContain(f.q);
+    }
+  });
+
+  it("answers the 'which GEO agency' questions as H3 and in the FAQ schema", () => {
+    expect(html).toMatch(/<h1[^>]*>Agencja GEO/);
+    const json = JSON.stringify(getMetaForPath(GEO_PATH).schema);
+    for (const it of GEO_AGENCY.items) {
+      expect(html).toContain(`>${it.q.replace("'", "&#x27;")}</h3>`);
+      expect(json).toContain(it.q);
     }
   });
 

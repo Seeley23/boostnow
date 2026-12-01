@@ -2,7 +2,7 @@ import fs from "fs";
 import { authorPersonSchema } from "../shared/author";
 import path from "path";
 import { FAQ as AUDIT_FAQ, SEO as AUDIT_SEO } from "../client/src/components/audit/auditCopy";
-import { GEO_FAQ, GEO_FORM_ID, GEO_SEO } from "../shared/geoService";
+import { GEO_AGENCY, GEO_FAQ, GEO_FORM_ID, GEO_SEO } from "../shared/geoService";
 import { OLSZTYN_FAQ, OLSZTYN_SEO } from "../shared/olsztynPage";
 
 const BASE = "https://boostnow.pl";
@@ -178,7 +178,7 @@ const GEO_SCHEMA = {
     {
       "@type": "FAQPage",
       "@id": GEO_URL + "#faq",
-      mainEntity: GEO_FAQ.map((f) => ({
+      mainEntity: [...GEO_AGENCY.items, ...GEO_FAQ].map((f) => ({
         "@type": "Question",
         name: f.q,
         acceptedAnswer: { "@type": "Answer", text: f.a },
