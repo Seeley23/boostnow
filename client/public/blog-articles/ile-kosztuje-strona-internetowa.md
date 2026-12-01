@@ -100,7 +100,7 @@ Uczciwy zakres rynkowy dla małej firmy usługowej w 2026: **5 000 – 15 000 PL
 Technicznie tak — platformy typu Wix, Squarespace, WordPress.com pozwalają zbudować stronę bez kodu od 50-300 PLN/mies. **Praktycznie: strona „do-it-yourself" często nie spełnia podstaw SEO** (Schema, Core Web Vitals, struktura URL, indeksacja). Wynik: piękna strona, której Google nie pokazuje. Różnica między „zbudowałem sam" a „zbudowała profesjonalna agencja" widoczna w analityce po 6 miesiącach. → [Co to jest SEO →](/blog/co-to-jest-seo)
 
 **Ile kosztuje sklep internetowy?**
-Sklep internetowy w 2026: **8 000 – 30 000 PLN** za budowę (WooCommerce, PrestaShop, Shopify), zależnie od liczby produktów i integracji. Plus 1 000-5 000 PLN/rok platforma (Shopify) lub hosting (WooCommerce). **E-commerce wymaga 70% budżetu na pozycjonowanie w pierwszym roku** — sklep bez SEO/GEO konkuruje cenowo z Allegro i nie wygrywa. Klient BoostNow SU-2 Kiteboards osiągnął TOP 1 i TOP 2 globalnie EN w 120 dni od launchu. → [Pozycjonowanie sklepu internetowego →](/blog/pozycjonowanie-sklepu-internetowego)
+Sklep internetowy w 2026: **8 000 – 30 000 PLN** za budowę (WooCommerce, PrestaShop, Shopify), zależnie od liczby produktów i integracji. Plus 1 000-5 000 PLN/rok platforma (Shopify) lub hosting (WooCommerce). **E-commerce wymaga 70% budżetu na pozycjonowanie w pierwszym roku** — sklep bez SEO/GEO konkuruje cenowo z Allegro i nie wygrywa. Klient BoostNow SU-2 Kiteboards osiągnął TOP 1 i TOP 2 globalnie EN w 120 dni od launchu. → [Pozycjonowanie sklepu internetowego →](/blog/seo-dla-sklepu-internetowego)
 
 **Jak długo trwa budowa strony internetowej?**
 Landing page szablonowy: 2-4 tygodnie. Custom WordPress dla firmy: 6-10 tygodni. Sklep internetowy: 8-16 tygodni. Aplikacja webowa: 4-9 miesięcy. **Plus 2-4 tygodnie na launch SEO + GEO** — etap, którego większość agencji web dev nie planuje, a który decyduje o ROI strony. → [Pozycjonowanie GEO →](/blog/pozycjonowanie-geo)
@@ -136,7 +136,7 @@ Jedno spotkanie. Plan strona + pozycjonowanie + GEO. Zero zobowiązań.
 
 *Powiązane artykuły:*
 *[Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)*
-*[Pozycjonowanie sklepu internetowego →](/blog/pozycjonowanie-sklepu-internetowego)*
+*[Pozycjonowanie sklepu internetowego →](/blog/seo-dla-sklepu-internetowego)*
 *[Pozycjonowanie GEO →](/blog/pozycjonowanie-geo)*
 *[Co to jest SEO →](/blog/co-to-jest-seo)*
 *[Pozycjonowanie wizytówki Google →](/blog/pozycjonowanie-wizytowki-google)*

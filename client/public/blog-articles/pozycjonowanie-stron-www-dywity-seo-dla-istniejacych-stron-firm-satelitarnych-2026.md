@@ -98,10 +98,10 @@ Konkretne wyniki zależą od stanu wyjściowego strony. Dlatego BoostNow zaczyna
 ## Najczęściej zadawane pytania {#faq}
 
 **Ile kosztuje pozycjonowanie istniejącej strony www w Dywitach?**
-Dla małej firmy usługowej: **1 000-2 000 PLN miesięcznie**. Dla firm z multi-location strategią (Dywity + Olsztyn + okoliczne gminy): 2 000-3 000 PLN. Plus opcjonalny jednorazowy audyt zaawansowany: 1 500-2 500 PLN (wliczany w pierwszy miesiąc przy umowie 6+ mies.). → [Marketing internetowy Dywity →](/blog/marketing-internetowy-dywity)
+Dla małej firmy usługowej: **1 000-2 000 PLN miesięcznie**. Dla firm z multi-location strategią (Dywity + Olsztyn + okoliczne gminy): 2 000-3 000 PLN. Plus opcjonalny jednorazowy audyt zaawansowany: 1 500-2 500 PLN (wliczany w pierwszy miesiąc przy umowie 6+ mies.). → [Marketing internetowy Dywity →](/blog/marketing-internetowy-dywity-strategia-dla-firm-satelitarnych-olsztyna-2026)
 
 **Czy moja stara strona z 2018 roku nadaje się do pozycjonowania?**
-W większości przypadków: **tak**. Strona z 2018-2023 zwykle ma działający fundament — wymaga aktualizacji Schema, optymalizacji Core Web Vitals, dodania GEO. **Tylko strony 7+ letnie lub niezgodne z mobile** wymagają przebudowy. Bezpłatny audyt BoostNow daje jasną odpowiedź. → [Projektowanie stron www Stawiguda →](/blog/projektowanie-stron-www-stawiguda)
+W większości przypadków: **tak**. Strona z 2018-2023 zwykle ma działający fundament — wymaga aktualizacji Schema, optymalizacji Core Web Vitals, dodania GEO. **Tylko strony 7+ letnie lub niezgodne z mobile** wymagają przebudowy. Bezpłatny audyt BoostNow daje jasną odpowiedź. → [Projektowanie stron www Stawiguda →](/blog/projektowanie-stron-www-stawiguda-strony-dla-firm-lokalnych-2026)
 
 **Jak długo trwa pozycjonowanie istniejącej strony z Dywit?**
 Pierwsze efekty w Google Search Console: **2-4 tygodnie**. Pierwsze TOP 1 dla fraz lokalnych: 4-8 tygodni. Pełna widoczność dla 20-50 fraz: 3-6 miesięcy. Cytowania w ChatGPT i Perplexity: 30-60 dni. Pełny ROI (kiedy strona generuje więcej klientów niż kosztuje pozycjonowanie): typowo 4-6 miesięcy. → [Pozycjonowanie wizytówki Google →](/blog/pozycjonowanie-wizytowki-google)
@@ -139,7 +139,7 @@ Jedno spotkanie. Konkretna lista problemów + prognoza efektów. Zero zobowiąza
 ---
 
 *Powiązane artykuły:*
-*[Marketing internetowy Dywity →](/blog/marketing-internetowy-dywity)*
+*[Marketing internetowy Dywity →](/blog/marketing-internetowy-dywity-strategia-dla-firm-satelitarnych-olsztyna-2026)*
 *[Kto robi dobre strony w Dywitach →](/blog/kto-robi-dobre-strony-internetowe-w-dywitach)*
 *[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*
 *[Pozycjonowanie wizytówki Google →](/blog/pozycjonowanie-wizytowki-google)*

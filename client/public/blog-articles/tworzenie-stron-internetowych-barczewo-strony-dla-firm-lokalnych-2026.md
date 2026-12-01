@@ -137,7 +137,7 @@ Jedno spotkanie. Brief projektu + wycena. Zero zobowiązań.
 
 *Powiązane artykuły:*
 *[Agencja SEO Barczewo →](/blog/agencja-seo-barczewo-pozycjonowanie)*
-*[SEO dla firm Barczewo →](/blog/seo-dla-firm-barczewo)*
-*[Projektowanie stron www Stawiguda →](/blog/projektowanie-stron-www-stawiguda)*
+*[SEO dla firm Barczewo →](/blog/seo-dla-firm-barczewo-strategia-pozycjonowania-malych-firm-2026)*
+*[Projektowanie stron www Stawiguda →](/blog/projektowanie-stron-www-stawiguda-strony-dla-firm-lokalnych-2026)*
 *[Ile kosztuje strona internetowa →](/blog/ile-kosztuje-strona-internetowa)*
 *[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*

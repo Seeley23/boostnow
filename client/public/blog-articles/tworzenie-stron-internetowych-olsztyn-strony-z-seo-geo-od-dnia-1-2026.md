@@ -121,7 +121,7 @@ Pięć pytań, których odpowiedzi oddzielają poważną agencję od „kserowar
 Dla firmy usługowej: **6 500-12 000 PLN** za pełną stronę z SEO + GEO od dnia 1. Dla firmy B2B średniej: 12 000-25 000 PLN. Dla hotelu/restauracji z systemem rezerwacji: 15 000-30 000 PLN. Dla sklepu e-Commerce lokalnego: 18 000-40 000 PLN. → [Ile kosztuje strona internetowa →](/blog/ile-kosztuje-strona-internetowa)
 
 **Jak długo trwa budowa strony dla firmy z Olsztyna?**
-Typowa strona firmowa: **10-12 tygodni**. Strona hotelu/restauracji z rezerwacją: 12-16 tygodni. Sklep e-Commerce lokalny: 14-20 tygodni. **Plus 2-4 tygodnie launch SEO + GEO** — etap, którego większość olsztyńskich agencji nie planuje. → [Projektowanie stron www Stawiguda →](/blog/projektowanie-stron-www-stawiguda)
+Typowa strona firmowa: **10-12 tygodni**. Strona hotelu/restauracji z rezerwacją: 12-16 tygodni. Sklep e-Commerce lokalny: 14-20 tygodni. **Plus 2-4 tygodnie launch SEO + GEO** — etap, którego większość olsztyńskich agencji nie planuje. → [Projektowanie stron www Stawiguda →](/blog/projektowanie-stron-www-stawiguda-strony-dla-firm-lokalnych-2026)
 
 **Czy mogę zbudować stronę samodzielnie (Wix, WordPress.com, Squarespace)?**
 Technicznie tak. Praktycznie: strona DIY nie spełnia podstaw SEO (Schema, Core Web Vitals, struktura URL, indeksacja) i GEO (Person Schema, llms.txt). **Różnica widoczna w analityce po 6 miesiącach** jako brak ruchu organicznego. Dla firmy z Olsztyna: oszczędność 5-10 tys. PLN na projekcie kosztuje często 30-60 tys. PLN utraconych klientów w pierwszym roku. → [Co to jest SEO →](/blog/co-to-jest-seo)
@@ -130,7 +130,7 @@ Technicznie tak. Praktycznie: strona DIY nie spełnia podstaw SEO (Schema, Core 
 Dla większości firm usługowych i B2B: **WordPress** (najlepszy dla SEO, duża elastyczność, akceptowalny koszt utrzymania 600-1 200 PLN/rok). Dla firm z premium brandingiem lub potrzebą unikalnej animacji: **Webflow** (droga utrzymania, ale doskonałe projektowanie). Dla większych sklepów e-Commerce: **WordPress + WooCommerce** lub PrestaShop. Custom rozwiązania tylko dla platform o wysokim skomplikowaniu funkcjonalnym. → [Jak założyć sklep internetowy →](/blog/jak-zalozyc-sklep-internetowy)
 
 **Czy BoostNow obsługuje również firmy z gmin satelitarnych Olsztyna?**
-Tak. Projektujemy strony dla firm z Olsztyna oraz sąsiednich gmin: Dywity, Stawiguda, Jonkowo, Purda, Barczewo, Olsztynek, Dobre Miasto. Strategie multi-location dopasowane do obszaru działalności firmy. → [Projektowanie stron www Stawiguda →](/blog/projektowanie-stron-www-stawiguda)
+Tak. Projektujemy strony dla firm z Olsztyna oraz sąsiednich gmin: Dywity, Stawiguda, Jonkowo, Purda, Barczewo, Olsztynek, Dobre Miasto. Strategie multi-location dopasowane do obszaru działalności firmy. → [Projektowanie stron www Stawiguda →](/blog/projektowanie-stron-www-stawiguda-strony-dla-firm-lokalnych-2026)
 
 ---
 
@@ -161,8 +161,8 @@ Jedno spotkanie. Brief projektu + wycena. Zero zobowiązań.
 ---
 
 *Powiązane artykuły:*
-*[Agencja marketingowa Olsztyn →](/blog/agencja-marketingowa-olsztyn)*
+*[Agencja marketingowa Olsztyn →](/blog/agencja-marketingowa-olsztyn-pelen-stack-seo-geo-ads-dla-firm-z-miasta-2026)*
 *[Ile kosztuje strona internetowa →](/blog/ile-kosztuje-strona-internetowa)*
-*[Projektowanie stron www Stawiguda →](/blog/projektowanie-stron-www-stawiguda)*
-*[Tworzenie stron internetowych Barczewo →](/blog/tworzenie-stron-internetowych-barczewo)*
+*[Projektowanie stron www Stawiguda →](/blog/projektowanie-stron-www-stawiguda-strony-dla-firm-lokalnych-2026)*
+*[Tworzenie stron internetowych Barczewo →](/blog/tworzenie-stron-internetowych-barczewo-strony-dla-firm-lokalnych-2026)*
 *[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*

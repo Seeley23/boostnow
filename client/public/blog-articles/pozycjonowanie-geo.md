@@ -99,7 +99,7 @@ BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 z�
 Nie zastępuje, uzupełnia. Klasyczne pozycjonowanie obsługuje 60% wyszukiwań (pozycje Google). GEO obsługuje 40% (AI Overview, ChatGPT, Perplexity, Gemini). Firma w 2026 potrzebuje obu — BoostNow integruje SEO + GEO + AEO w jednej strategii. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
 
 **Jak szybko widać efekty pozycjonowania GEO?**
-Perplexity reaguje w czasie rzeczywistym (pierwsze cytowania 7-30 dni). ChatGPT odświeża indeks co 30 dni. Google AI Overview wymaga 4-12 tygodni. Caruma osiągnęła pierwsze cytowania w 90 dni od pełnego wdrożenia. **GEO daje efekty 4-6 miesięcy szybciej niż klasyczne SEO** dla firm w fazie startu lub launch nowego produktu. → [Generative Engine Optimization →](/blog/generative-engine-optimization)
+Perplexity reaguje w czasie rzeczywistym (pierwsze cytowania 7-30 dni). ChatGPT odświeża indeks co 30 dni. Google AI Overview wymaga 4-12 tygodni. Caruma osiągnęła pierwsze cytowania w 90 dni od pełnego wdrożenia. **GEO daje efekty 4-6 miesięcy szybciej niż klasyczne SEO** dla firm w fazie startu lub launch nowego produktu. → [Generative Engine Optimization →](/blog/geo-co-to-jest)
 
 **Czy mała polska firma B2B może konkurować w GEO z międzynarodowymi gigantami?**
 Tak — i Caruma jest tego dowodem. Cytowania w Google AI Overview obok KPMG osiągnięte przez polską firmę startującą od zera, w 90 dni. Modele AI nie nagradzają „kto jest większy”, nagradzają „kto ma lepsze sygnały autorytetu”. To wyrównuje pole gry między małymi firmami B2B a gigantami. → [Bezpłatna konsultacja →](/kontakt)
@@ -131,7 +131,7 @@ Jedno spotkanie. Konkretny plan. Zero zobowiązań.
 ---
 
 *Powiązane artykuły:*
-*[Generative Engine Optimization →](/blog/generative-engine-optimization)*
+*[Generative Engine Optimization →](/blog/geo-co-to-jest)*
 *[Co to jest GEO →](/blog/geo-co-to-jest)*
 *[Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)*
 *[Agencja SEO AI →](/blog/agencja-seo-ai)*

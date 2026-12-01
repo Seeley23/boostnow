@@ -147,5 +147,5 @@ Jedno spotkanie. Audyt obecnej widoczności lokalnej + plan działania. Zero zob
 *[Pozycjonowanie Kraków →](/seo-krakow)*
 *[Pozycjonowanie Wrocław →](/seo-wroclaw)*
 *[Pozycjonowanie Katowice →](/seo-katowice)*
-*[Pozycjonowanie stron Poznań →](/blog/pozycjonowanie-stron-poznan)*
+*[Pozycjonowanie stron Poznań →](/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026)*
 *[Pozycjonowanie wizytówki Google →](/blog/pozycjonowanie-wizytowki-google)*

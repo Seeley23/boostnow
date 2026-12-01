@@ -132,7 +132,7 @@ Jedno spotkanie. Wybór strategii + plan działania. Zero zobowiązań.
 
 *Powiązane artykuły:*
 *[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*
-*[Marketing dla małych firm Olsztynek →](/blog/marketing-dla-malych-firm-olsztynek)*
-*[SEO dla firm Barczewo →](/blog/seo-dla-firm-barczewo)*
-*[Pozycjonowanie stron Stawiguda →](/blog/pozycjonowanie-stron-stawiguda)*
-*[Marketing internetowy Dywity →](/blog/marketing-internetowy-dywity)*
+*[Marketing dla małych firm Olsztynek →](/blog/marketing-dla-malych-firm-olsztynek-strategia-2026-dla-historycznej-gminy)*
+*[SEO dla firm Barczewo →](/blog/seo-dla-firm-barczewo-strategia-pozycjonowania-malych-firm-2026)*
+*[Pozycjonowanie stron Stawiguda →](/blog/pozycjonowanie-stron-stawiguda-strategia-seo-dla-firm-z-gminy-2026)*
+*[Marketing internetowy Dywity →](/blog/marketing-internetowy-dywity-strategia-dla-firm-satelitarnych-olsztyna-2026)*

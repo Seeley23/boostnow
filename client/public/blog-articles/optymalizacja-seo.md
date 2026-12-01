@@ -147,5 +147,5 @@ Jedno spotkanie. Audyt 4 warstw + plan działania. Zero zobowiązań.
 *[SEO — pełna mapa dyscypliny →](/blog/seo)*
 *[Audyt SEO →](/blog/audyt-seo)*
 *[Co to jest SEO →](/blog/co-to-jest-seo)*
-*[Generative Engine Optimization →](/blog/generative-engine-optimization)*
+*[Generative Engine Optimization →](/blog/geo-co-to-jest)*
 *[Pozycjonowanie GEO →](/blog/pozycjonowanie-geo)*

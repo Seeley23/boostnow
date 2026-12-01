@@ -131,7 +131,7 @@ Trzy konkretne rezultaty: (1) klienci znajdują Cię przez Google bez znajomośc
 Uczciwe stawki: hiperlokalne 800-1 500 PLN, średnie usługowe 1 500-3 500 PLN, B2B 3 000-6 000 PLN, e-Commerce 4 500-8 000 PLN, marki ogólnopolskie 8 000+ PLN. **Oferty poniżej 800 PLN w 95% oszukują.** → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
 
 **Ile trwa SEO zanim zobaczę efekty?**
-Pierwsze widoczne efekty w Google Search Console: 4-8 tygodni. Pierwsze TOP 3 dla fraz średniej konkurencji: 2-4 miesiące. Pełna widoczność kategorii: 6-12 miesięcy. Case Caruma osiągnął dominację kategorii w 90 dni — to ścieżka szybka, ale wymaga pełnego stacku od dnia 1. → [Pozycjonowanie stron Olsztyn →](/blog/pozycjonowanie-stron-olsztyn)
+Pierwsze widoczne efekty w Google Search Console: 4-8 tygodni. Pierwsze TOP 3 dla fraz średniej konkurencji: 2-4 miesiące. Pełna widoczność kategorii: 6-12 miesięcy. Case Caruma osiągnął dominację kategorii w 90 dni — to ścieżka szybka, ale wymaga pełnego stacku od dnia 1. → [Pozycjonowanie stron Olsztyn →](/olsztyn)
 
 **SEO co to jest lepsze — klasyczne czy z GEO?**
 W 2026 potrzebujesz obu. Klasyczne SEO (warstwy 1-3) obsługuje 60% zapytań informacyjnych. GEO + AEO (warstwa 4) obsługuje pozostałe 40% trafiające do AI search. Firma bez warstwy 4 pracuje w 60% możliwego rynku. → [Co to jest GEO →](/blog/geo-co-to-jest)

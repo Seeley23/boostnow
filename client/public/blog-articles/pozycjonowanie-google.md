@@ -117,7 +117,7 @@ Pierwsze pozycje pojawiają się zazwyczaj 3-6 miesięcy od startu. Pełna widoc
 Technicznie tak — wszystkie narzędzia (Google Search Console, Analytics 4, Schema markup) są dostępne bezpłatnie. Praktycznie wymaga: 10-20 godzin tygodniowo na content, audyt techniczny co kwartał, monitoring konkurencji, link building, adaptację do zmian algorytmu. Dla większości firm to większy koszt niż profesjonalna agencja. → [Audyt SEO →](/blog/audyt-seo)
 
 **Czy pozycjonowanie Google to to samo co SEO?**
-W polskim kontekście — praktycznie tak. Google ma 96% rynku wyszukiwań w Polsce, więc SEO de facto oznacza pozycjonowanie Google. Wyjątek: **pozycjonowanie pod ChatGPT wymaga osobnej strategii pod Bing** (Bing jest indeksem ChatGPT, nie Google). BoostNow integruje obie warstwy w pakiecie SEO + GEO. → [Generative Engine Optimization →](/blog/generative-engine-optimization)
+W polskim kontekście — praktycznie tak. Google ma 96% rynku wyszukiwań w Polsce, więc SEO de facto oznacza pozycjonowanie Google. Wyjątek: **pozycjonowanie pod ChatGPT wymaga osobnej strategii pod Bing** (Bing jest indeksem ChatGPT, nie Google). BoostNow integruje obie warstwy w pakiecie SEO + GEO. → [Generative Engine Optimization →](/blog/geo-co-to-jest)
 
 ---
 
@@ -150,4 +150,4 @@ Jedno spotkanie. Audyt pozycji w Google + plan na pięć kanałów widoczności.
 *[Audyt SEO →](/blog/audyt-seo)*
 *[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*
 *[SEO pod AI Overviews →](/blog/seo-pod-ai-overviews)*
-*[Generative Engine Optimization →](/blog/generative-engine-optimization)*
+*[Generative Engine Optimization →](/blog/geo-co-to-jest)*

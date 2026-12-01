@@ -209,88 +209,6 @@
   },
   {
     "id": 3,
-    "title": "Agencja SEO Blisko Centrum Olsztyna — Strategia dla Firm z Serca Miasta [2026]",
-    "seoTitle": "Agencja SEO Blisko Centrum Olsztyna 2026",
-    "meta_description": "Agencja SEO blisko centrum Olsztyna 2026 — pozycjonowanie firm z serca miasta. Restauracje, hotele, kancelarie, gastronomia. Pakiety od 1 800 PLN. BoostNow.",
-    "semantic_anchors": "agencja seo blisko centrum olsztyna",
-    "target_industry": "General",
-    "word_count": 1689,
-    "slug": "agencja-seo-blisko-centrum-olsztyna-strategia-dla-firm-z-serca-miasta-2026",
-    "date": "2026-12-01",
-    "schemaJson": {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Service",
-          "name": "Agencja SEO blisko centrum Olsztyna",
-          "description": "Pozycjonowanie firm z centrum Olsztyna: restauracje, hotele, kancelarie, gabinety. Strategia trzech grup klientow. Pakiety od 1 800 PLN.",
-          "provider": {
-            "@type": "Organization",
-            "name": "BoostNow",
-            "url": "https://boostnow.pl"
-          },
-          "areaServed": [
-            {
-              "@type": "Place",
-              "name": "Centrum Olsztyna"
-            },
-            {
-              "@type": "City",
-              "name": "Olsztyn"
-            }
-          ],
-          "serviceType": "Local SEO"
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Ile kosztuje pozycjonowanie firmy z centrum Olsztyna?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Zaleznie od branzy 1 800-4 500 PLN miesiecznie. Restauracje 1 800-3 000 PLN. Hotele 3 000-4 500 PLN. Kancelarie prawne 2 500-4 000 PLN. Gabinety lekarskie 2 000-3 500 PLN."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Jak dlugo trwa pozycjonowanie firmy z centrum Olsztyna?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pierwsze efekty w Local Pack 4-8 tygodni. Pierwsze widoczne wzrosty ruchu 8-12 tygodni. Pelna dominacja kategorii 6-12 miesiecy."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy potrzebuje tresci w jezyku niemieckim dla firmy z centrum?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Dla gastronomii premium, hoteli, sklepow z pamiatkami tak, dodaje 15-30% ruchu. Dla firm B2B, kancelarii, klinik lokalnych nie."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy strategia trzech grup pasuje do kazdej firmy w centrum?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Nie. Dla gastronomii, hoteli, atrakcji turystycznych tak. Dla kancelarii prawnej strategia dwoch grup. BoostNow projektuje strategie pod konkretna firme, nie szablon."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy BoostNow obsluguje rowniez firmy z innych czesci Olsztyna?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Tak. Obslugujemy firmy z centrum, Jarot, Kortowa, Nagorkow, Osiedla Mazurskiego, Pieczewa, Podlesia oraz gmin satelitarnych Olsztyna."
-              }
-            }
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "id": 4,
     "title": "Jak pojawić się w Google AI Mode (Trybie AI)? 5 kroków dla firmy",
     "seoTitle": "Jak pojawić się w Google AI Mode? 5 kroków dla firm",
     "meta_description": "Jak pojawić się w Google AI Mode (Trybie AI)? Google nie wymaga zgłoszenia. Zobacz 5 kroków, prosty test i sposób pomiaru ruchu w Search Console.",
@@ -395,89 +313,7 @@
     }
   },
   {
-    "id": 5,
-    "title": "Agencja SEO Olsztyn — Czysty SEO + GEO + AEO dla Firm z Warmii [2026]",
-    "seoTitle": "Agencja SEO Olsztyn — Czysty SEO + GEO + AEO 2026",
-    "meta_description": "Agencja SEO Olsztyn 2026 — czysty SEO + GEO + AEO dla firm z Warmii. Case Caruma: 90 dni, cytowania w AI Overview obok KPMG. BoostNow.",
-    "semantic_anchors": "agencja seo olsztyn",
-    "target_industry": "General",
-    "word_count": 1726,
-    "slug": "agencja-seo-olsztyn-czysty-seo-geo-aeo-dla-firm-z-warmii-2026",
-    "date": "2026-12-01",
-    "schemaJson": {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Service",
-          "name": "Agencja SEO Olsztyn",
-          "description": "Czysta agencja SEO + GEO + AEO dla firm z Olsztyna. Bez Ads/social/branding. Pakiety od 2 000 PLN miesiecznie.",
-          "provider": {
-            "@type": "Organization",
-            "name": "BoostNow",
-            "url": "https://boostnow.pl"
-          },
-          "areaServed": [
-            {
-              "@type": "City",
-              "name": "Olsztyn"
-            },
-            {
-              "@type": "AdministrativeArea",
-              "name": "Warmia-Mazury"
-            }
-          ],
-          "serviceType": "Pure SEO Agency"
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Ile kosztuje agencja SEO w Olsztynie?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Dla czystej agencji SEO 2 000-6 000 PLN miesiecznie. Dla agencji marketingowej full-service 4 500-8 000 PLN. Stawki 30-50 procent nizsze niz warszawskie."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Kiedy wybrac czysta agencje SEO a kiedy agencje marketingowa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Czysta agencja SEO gdy prowadzisz Ads sam, masz wewnetrzny zespol, chcesz glebszej ekspertyzy. Agencja full-service gdy chcesz jednego partnera do wszystkich uslug."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Ile trwa pozycjonowanie strony firmy z Olsztyna?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pierwsze efekty 4-8 tygodni. Pierwsze TOP 3 8-12 tygodni. Cytowania w Perplexity 30-60 dni. Pelna widocznosc 6-12 miesiecy."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy BoostNow wspolpracuje z inna agencja Ads?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Tak, to jest optymalna konfiguracja. Wspolpracujemy z klientami korzystajacymi z zewnetrznej agencji Ads. Bez konfliktow, dzielimy sie danymi."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy BoostNow gwarantuje pozycje w Google?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Nie, zadna powazna agencja tego nie gwarantuje. BoostNow gwarantuje metodyke i mozliwosc wypowiedzenia bez kar po 3 miesiacach."
-              }
-            }
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "id": 6,
+    "id": 4,
     "title": "Self storage w ChatGPT: jak sprawić, żeby AI polecało Twój magazyn",
     "seoTitle": "Self storage w ChatGPT: jak trafić do poleceń AI | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój self storage? Co podać na stronie, jak sprawdzić polecenia AI i gdzie operatorzy tracą klientów.",
@@ -571,7 +407,7 @@
     }
   },
   {
-    "id": 7,
+    "id": 5,
     "title": "Pozycjonowanie Wrocław — Niedoinwestowany Rynek SEO",
     "seoTitle": "Pozycjonowanie Wrocław — Agencja SEO + GEO 2026",
     "meta_description": "Pozycjonowanie Wrocław — SEO + GEO + AEO dla firm z Wrocławia. Case Caruma: 151k wyświetleń w 90 dni. Bezpłatna analiza BoostNow.",
@@ -631,7 +467,7 @@
     }
   },
   {
-    "id": 8,
+    "id": 6,
     "title": "SEO dla Kliniki — Pacjenci Szukają Specjalistów w Google",
     "seoTitle": "SEO dla Kliniki — E-E-A-T + Local SEO + GEO 2026",
     "meta_description": "SEO dla kliniki medycznej — pacjenci szukają specjalistów w Google. Strategia E-E-A-T + Local SEO + GEO. Bezpłatna analiza BoostNow.",
@@ -703,7 +539,7 @@
     }
   },
   {
-    "id": 9,
+    "id": 7,
     "title": "Pozycjonowanie Stron Poznań — Jak Firma z Poznania Trafia do TOP Google [2026]",
     "seoTitle": "Pozycjonowanie Stron Poznań — Agencja SEO + GEO 2026",
     "meta_description": "Pozycjonowanie stron Poznań — SEO + GEO dla firm poznańskich i Wielkopolski. Case Caruma: 151k wyświetleń w 90 dni. Analiza BoostNow.",
@@ -785,7 +621,7 @@
     }
   },
   {
-    "id": 10,
+    "id": 8,
     "title": "Optymalizacja SEO — Co Naprawdę Optymalizować w 2026",
     "seoTitle": "Optymalizacja SEO 2026 — Cztery Warstwy Razem",
     "meta_description": "Optymalizacja SEO 2026 — cztery warstwy, które muszą zagrać razem. Case Caruma: +12 421% wyświetleń w 90 dni. BoostNow.",
@@ -887,7 +723,7 @@
     }
   },
   {
-    "id": 11,
+    "id": 9,
     "title": "Agencja SEO Barczewo — Pięć Kryteriów Wyboru Wykonawcy Pozycjonowania [2026]",
     "seoTitle": "Agencja SEO Barczewo — 5 Kryteriów Wyboru 2026",
     "meta_description": "Agencja SEO Barczewo — pięć kryteriów wyboru wykonawcy 2026. Case studies BoostNow z konkretnymi liczbami. AI Search ready.",
@@ -987,109 +823,7 @@
     }
   },
   {
-    "id": 12,
-    "title": "Generative Engine Optimization (GEO) — Definicja, Badania i Wdrożenie [2026]",
-    "seoTitle": "Generative Engine Optimization — GEO Przewodnik 2026",
-    "meta_description": "Generative Engine Optimization (GEO) — nowa dyscyplina po SEO. Princeton 2024. Case Caruma: cytowania w AI Overview obok KPMG w 90 dni.",
-    "semantic_anchors": "generative engine optimization",
-    "target_industry": "General",
-    "word_count": 1699,
-    "slug": "generative-engine-optimization",
-    "date": "2026-12-01",
-    "schemaJson": {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Article",
-          "headline": "Generative Engine Optimization (GEO) — Definicja, Badania i Wdrożenie",
-          "description": "Generative Engine Optimization (GEO) — nowa dyscyplina po SEO. Princeton 2024. Case Caruma: cytowania w AI Overview obok KPMG.",
-          "datePublished": "2026-06-12",
-          "dateModified": "2026-06-12",
-          "inLanguage": "pl-PL",
-          "author": {
-            "@type": "Person",
-            "name": "Mateusz Nowotka",
-            "jobTitle": "CEO",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "BoostNow",
-              "url": "https://boostnow.pl"
-            },
-            "url": "https://www.linkedin.com/in/mateusz-nowotka/",
-            "sameAs": [
-              "https://www.linkedin.com/in/mateusz-nowotka/",
-              "https://boostnow.pl"
-            ],
-            "knowsAbout": [
-              "Generative Engine Optimization",
-              "GEO",
-              "AI SEO",
-              "ChatGPT optimization",
-              "Perplexity optimization",
-              "Google AI Mode",
-              "Princeton GEO research"
-            ]
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "BoostNow",
-            "url": "https://boostnow.pl"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://boostnow.pl/blog/generative-engine-optimization"
-          }
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Co to jest Generative Engine Optimization?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Generative Engine Optimization (GEO) to dyscyplina optymalizacji tresci pod cytowania w generatywnych silnikach AI (ChatGPT, Perplexity, Gemini, Claude, Google AI Mode). Termin wprowadzony w pracy naukowej Princeton University w listopadzie 2024."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy GEO zastepuje SEO?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Nie zastepuje, uzupelnia. SEO obsluguje 60% wyszukiwan (klasyczne pozycje Google). GEO obsluguje 40% (AI Overview, ChatGPT, Perplexity, Gemini). Firma w 2026 potrzebuje obu."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Skad sie wzial termin GEO?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Termin wprowadzili Kanu et al. w pracy GEO: Generative Engine Optimization (Princeton University, listopad 2024). Praca zidentyfikowala 9 wymiarow optymalizacji tresci pod LLM citations."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Jak szybko GEO daje efekty?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Perplexity reaguje w czasie rzeczywistym (7-30 dni). ChatGPT 30 dni. Google AI Overview 4-12 tygodni. Caruma osiagnela cytowania w 90 dni. GEO daje efekty 4-6 miesiecy szybciej niz klasyczne SEO."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy moge sam wdrozyc GEO bez agencji?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Technicznie tak. Praktycznie wymaga koordynacji technikaliow, contentu, autorytetu autora i Knowledge Graph w spojnej architekturze. Blednie wdrozone GEO moze aktywnie szkodzic."
-              }
-            }
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "id": 13,
+    "id": 10,
     "title": "Ile Kosztuje Strona Internetowa w 2026? Pełny Cennik + Ukryty Koszt",
     "seoTitle": "Ile Kosztuje Strona Internetowa 2026? Pełny Cennik",
     "meta_description": "Ile kosztuje strona internetowa 2026 — pełny cennik landing, WordPress, e-commerce. Ukryty koszt strony bez pozycjonowania. BoostNow.",
@@ -1190,7 +924,7 @@
     }
   },
   {
-    "id": 14,
+    "id": 11,
     "title": "Ile kosztuje pozycjonowanie w 2026? Cennik i ceny agencji",
     "seoTitle": "Ile kosztuje pozycjonowanie? Cennik 2026 i ceny agencji",
     "meta_description": "Pozycjonowanie kosztuje 800–15 000 zł netto miesięcznie. Zobacz ceny z cenników agencji, abonament czy jednorazowo i koszt SEO w AI.",
@@ -1296,7 +1030,7 @@
     }
   },
   {
-    "id": 15,
+    "id": 12,
     "title": "GEO dla firm B2B: jak zacząć pozycjonowanie w AI [2026]",
     "seoTitle": "GEO dla firm B2B: jak zacząć w 2026 | BoostNow",
     "meta_description": "Pozycjonowanie GEO w Polsce — strategia dla firm B2B z case studies. Caruma: 90 dni, cytowania w AI Overview obok KPMG. BoostNow.",
@@ -1397,7 +1131,7 @@
     }
   },
   {
-    "id": 16,
+    "id": 13,
     "title": "Sklep specjalistyczny w ChatGPT: jak nisza wygrywa z dużymi sklepami",
     "seoTitle": "Sklep niszowy w ChatGPT: jak trafić do poleceń AI | BoostNow",
     "meta_description": "Jak sklep specjalistyczny trafia do poleceń ChatGPT? Własne opisy, poradniki i Product Schema. Case SU-2 Kiteboards: TOP 1 w 120 dni.",
@@ -1491,7 +1225,7 @@
     }
   },
   {
-    "id": 17,
+    "id": 14,
     "title": "Agencja SEO AI — Czym Się Różni od Tradycyjnej Agencji SEO [2026]",
     "seoTitle": "Agencja SEO AI — SEO + GEO + AEO dla Polskich Firm",
     "meta_description": "Agencja SEO AI — SEO + GEO + AEO w jednym pakiecie. Case Caruma: cytowania AI obok KPMG w 90 dni. Bezpłatna analiza BoostNow.",
@@ -1593,7 +1327,7 @@
     }
   },
   {
-    "id": 18,
+    "id": 15,
     "title": "Pozycjonowanie Stron WWW Dywity — SEO dla Istniejących Stron Firm Satelitarnych [2026]",
     "seoTitle": "Pozycjonowanie Stron WWW Dywity — SEO 2026",
     "meta_description": "Pozycjonowanie stron www Dywity 2026 — SEO dla istniejących stron firm satelitarnych. Pakiety od 1 000 PLN. BoostNow.",
@@ -1675,7 +1409,7 @@
     }
   },
   {
-    "id": 19,
+    "id": 16,
     "title": "SEO dla Hoteli — Zbieraj Rezerwacje Bezpośrednie, Płać Mniej OTA",
     "seoTitle": "SEO dla Hotelu — Mniej Booking, Więcej Rezerwacji 2026",
     "meta_description": "SEO dla hotelu — zbieraj rezerwacje bezpośrednie, płać mniej Booking. Case SU-2: TOP 1 globalnie w 120 dni. Analiza BoostNow.",
@@ -1747,7 +1481,7 @@
     }
   },
   {
-    "id": 20,
+    "id": 17,
     "title": "Agencja Marketingowa Olsztyn — Pełen Stack SEO + GEO + Ads dla Firm z Miasta [2026]",
     "seoTitle": "Agencja Marketingowa Olsztyn — SEO + GEO + Ads 2026",
     "meta_description": "Agencja marketingowa Olsztyn 2026 — SEO, GEO, Meta Ads, Google Ads dla firm z całego miasta. Klienci z efektami globalnymi. BoostNow.",
@@ -1829,7 +1563,7 @@
     }
   },
   {
-    "id": 21,
+    "id": 18,
     "title": "Prowadzenie Social Media Olsztyn — Strategia dla Firm z Miasta i Regionu [2026]",
     "seoTitle": "Prowadzenie Social Media Olsztyn 2026",
     "meta_description": "Prowadzenie social media Olsztyn 2026 — content, community, algorytmy dla Facebook, Instagram, LinkedIn, TikTok. Pakiety od 1 500 PLN. BoostNow.",
@@ -1911,7 +1645,7 @@
     }
   },
   {
-    "id": 22,
+    "id": 19,
     "title": "SEO dla sklepu internetowego: jak SU-2 doszło do TOP 1 w 120 dni",
     "seoTitle": "SEO dla sklepu internetowego: TOP 1 w 120 dni (case)",
     "meta_description": "SEO sklepu: kategorie, karty produktów, filtry i Product Schema. Case SU-2 Kiteboards: TOP 1 w Google w 120 dni. Sprawdź, co poprawić.",
@@ -2017,7 +1751,7 @@
     }
   },
   {
-    "id": 23,
+    "id": 20,
     "title": "Pozycjonowanie Wizytówki Google — Jak Twoja Firma Trafia do Local Pack [2026]",
     "seoTitle": "Pozycjonowanie Wizytówki Google — Local Pack 2026",
     "meta_description": "Pozycjonowanie wizytówki Google — jak firma trafia do Local Pack. 46% kliknięć lokalnych zbiera top 3. Strategia BoostNow z case studies.",
@@ -2118,7 +1852,7 @@
     }
   },
   {
-    "id": 24,
+    "id": 21,
     "title": "Pozycjonowanie Warszawa — Jak Firma z Warszawy Trafia do TOP Google",
     "seoTitle": "Pozycjonowanie Warszawa — Agencja SEO i GEO 2026",
     "meta_description": "Pozycjonowanie Warszawa — SEO + GEO + AEO dla firm warszawskich. Case Caruma: 151k wyświetleń w 90 dni. Bezpłatna analiza BoostNow.",
@@ -2178,7 +1912,7 @@
     }
   },
   {
-    "id": 25,
+    "id": 22,
     "title": "Tworzenie Stron Internetowych Barczewo — Strony dla Firm Lokalnych [2026]",
     "seoTitle": "Tworzenie Stron Internetowych Barczewo — Pakiety 2026",
     "meta_description": "Tworzenie stron internetowych Barczewo 2026 — budowa strony dla firmy z gminy z SEO + GEO od dnia 1. Pakiety od 4 500 PLN. BoostNow.",
@@ -2260,7 +1994,7 @@
     }
   },
   {
-    "id": 26,
+    "id": 23,
     "title": "Co to AI SEO i Dlaczego 42% Zapytań Omija Twój Wynik?",
     "seoTitle": "Co to AI SEO i Dlaczego 42% Zapytań Omija Twój Wynik?",
     "meta_description": "AI SEO — czy zastępuje klasyczne SEO? 42% zapytań omija Twoją stronę. Case Caruma: cytowania AI obok KPMG w 90 dni.",
@@ -2362,7 +2096,7 @@
     }
   },
   {
-    "id": 27,
+    "id": 24,
     "title": "Marketing Internetowy dla Firm w Dobrym Mieście — Strategia 2026",
     "seoTitle": "Marketing Internetowy Dobre Miasto — Strategia 2026",
     "meta_description": "Marketing internetowy Dobre Miasto 2026 — strategia dla firm z zabytkowej gminy warmińskiej. Pakiety od 900 PLN. BoostNow.",
@@ -2444,7 +2178,7 @@
     }
   },
   {
-    "id": 28,
+    "id": 25,
     "title": "Co To Jest SEO — Przewodnik dla Właścicieli Firm 2026",
     "seoTitle": "Co To Jest SEO — Przewodnik dla Właścicieli Firm 2026",
     "meta_description": "Co to jest SEO i ile klientów tracisz bez niego? Case Caruma — 151k wyświetleń w Google w 90 dni. Bezpłatna analiza SEO BoostNow.",
@@ -2546,7 +2280,7 @@
     }
   },
   {
-    "id": 29,
+    "id": 26,
     "title": "SEO 2026 — Pełna Mapa Dyscypliny: Od Podstaw do GEO i AEO",
     "seoTitle": "SEO 2026 — Pełna Mapa Dyscypliny: Od Podstaw do GEO",
     "meta_description": "SEO 2026 — pełna mapa dyscypliny: techniczna, content, autorytet, GEO i AEO. Case Caruma: 90 dni, cytowania w AI Overview obok KPMG.",
@@ -2649,7 +2383,7 @@
     }
   },
   {
-    "id": 30,
+    "id": 27,
     "title": "Case study Caruma: 151 795 wyświetleń w Google i cytowania w AI w 90 dni",
     "seoTitle": "Case study GEO: Caruma, 151 795 wyświetleń w 90 dni | BoostNow",
     "meta_description": "Case study pozycjonowania w Google i ChatGPT: Caruma (B2B) w 90 dni z 1 209 do 151 795 wyświetleń. Dane z Search Console, frazy i wyniki w AI.",
@@ -2732,7 +2466,7 @@
     }
   },
   {
-    "id": 31,
+    "id": 28,
     "title": "SEO dla Prawnika — Widoczność z Poszanowaniem KEA i KRRP",
     "seoTitle": "SEO dla Prawnika — Kancelaria z Widocznością w Google 2026",
     "meta_description": "SEO dla prawnika i kancelarii — widoczność dla klientów szukających pomocy prawnej. Z poszanowaniem KEA i KRRP. Analiza BoostNow.",
@@ -2804,7 +2538,7 @@
     }
   },
   {
-    "id": 32,
+    "id": 29,
     "title": "ChatGPT nie widzi mojej strony? 5 przyczyn i test w 10 minut",
     "seoTitle": "ChatGPT nie widzi mojej strony? 5 przyczyn i test",
     "meta_description": "ChatGPT nie widzi strony, gdy robot OAI-SearchBot nie ma dostępu lub nie widzi treści. Sprawdź 5 przyczyn, w tym blokadę serwera, i zrób test.",
@@ -2909,7 +2643,7 @@
     }
   },
   {
-    "id": 33,
+    "id": 30,
     "title": "Firma fotowoltaiczna w ChatGPT: jak sprawić, żeby AI ją polecało",
     "seoTitle": "Fotowoltaika w ChatGPT: jak AI poleca firmę OZE | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twoją firmę fotowoltaiczną lub od pomp ciepła? Co podać na stronie i jak sprawdzić polecenia AI.",
@@ -3003,7 +2737,7 @@
     }
   },
   {
-    "id": 34,
+    "id": 31,
     "title": "Co to jest GEO? Generative Engine Optimization po polsku",
     "seoTitle": "GEO — co to jest? Skrót, definicja i przykład (2026)",
     "meta_description": "GEO to skrót od Generative Engine Optimization: optymalizacja pod odpowiedzi ChatGPT, Gemini i Trybu AI. Definicja, różnice z SEO i case Caruma.",
@@ -3117,7 +2851,7 @@
     }
   },
   {
-    "id": 35,
+    "id": 32,
     "title": "Tanie pozycjonowanie stron: kiedy się opłaca, a kiedy szkodzi [2026]",
     "seoTitle": "Tanie pozycjonowanie stron: kiedy się opłaca? | BoostNow",
     "meta_description": "Tanie SEO za 200–500 zł często szkodzi stronie. Sprawdź, co powinno być w uczciwej ofercie i co dostajesz od 800 zł netto w BoostNow.",
@@ -3199,7 +2933,7 @@
     }
   },
   {
-    "id": 36,
+    "id": 33,
     "title": "Kto Robi Dobre Strony Internetowe w Dywitach? Przewodnik Wyboru Wykonawcy [2026]",
     "seoTitle": "Kto Robi Dobre Strony Internetowe w Dywitach? 2026",
     "meta_description": "Kto robi dobre strony internetowe w Dywitach? Przewodnik wyboru wykonawcy 2026. Pięć kryteriów + case studies BoostNow.",
@@ -3299,7 +3033,7 @@
     }
   },
   {
-    "id": 37,
+    "id": 34,
     "title": "ChatGPT nie widzi mojego sklepu? 6 przyczyn i test w 10 minut",
     "seoTitle": "ChatGPT nie widzi mojego sklepu? 6 przyczyn i test 10 min",
     "meta_description": "ChatGPT nie widzi sklepu, gdy robot OAI-SearchBot jest zablokowany lub nie czyta produktów. Sprawdź 6 przyczyn i zrób test w 10 minut.",
@@ -3404,7 +3138,7 @@
     }
   },
   {
-    "id": 38,
+    "id": 35,
     "title": "Pozycjonowanie Stron Stawiguda — Strategia SEO dla Firm z Gminy [2026]",
     "seoTitle": "Pozycjonowanie Stron Stawiguda — SEO Lokalne 2026",
     "meta_description": "Pozycjonowanie stron Stawiguda 2026 — SEO dla firm z rosnącej gminy pod Olsztynem. Zerowa konkurencja, TOP 1 w 2-4 tygodnie. BoostNow.",
@@ -3486,7 +3220,7 @@
     }
   },
   {
-    "id": 39,
+    "id": 36,
     "title": "Firma transportowa w ChatGPT: jak przewoźnik trafia do poleceń AI",
     "seoTitle": "Transport w ChatGPT: jak AI poleca przewoźnika | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twoją firmę transportową? Ładunki, flota, trasy i certyfikaty na stronie. Test poleceń AI w 10 minut.",
@@ -3580,7 +3314,7 @@
     }
   },
   {
-    "id": 40,
+    "id": 37,
     "title": "Pozycjonowanie Lokalne — Strategia dla Firm B2B i Lokalnych w Polsce [2026]",
     "seoTitle": "Pozycjonowanie Lokalne — GBP + Local Pack + AI Search 2026",
     "meta_description": "Pozycjonowanie lokalne 2026 — GBP + Local Pack + AI search dla firm B2B i usługowych. Case Caruma: 151k wyświetleń w 90 dni. BoostNow.",
@@ -3681,7 +3415,7 @@
     }
   },
   {
-    "id": 41,
+    "id": 38,
     "title": "Audyt SEO — Co Musi Zawierać, Żeby Faktycznie Pomóc Twojej Firmie",
     "seoTitle": "Audyt SEO — Co Musi Zawierać Żeby Faktycznie Pomóc",
     "meta_description": "Audyt SEO — czego wymagać od agencji? Case Caruma: audyt → 151k wyświetleń w 90 dni, cytowania w AI Overview obok KPMG.",
@@ -3782,7 +3516,7 @@
     }
   },
   {
-    "id": 42,
+    "id": 39,
     "title": "Jak Założyć Sklep Internetowy w 2026 — Pełny Przewodnik dla Początkujących",
     "seoTitle": "Jak Założyć Sklep Internetowy w 2026 — Przewodnik",
     "meta_description": "Jak założyć sklep internetowy 2026 — 5 decyzji, platformy, koszty. Case SU-2 Kiteboards: TOP 1 globalnie w 120 dni. BoostNow.",
@@ -3884,89 +3618,7 @@
     }
   },
   {
-    "id": 43,
-    "title": "Pozycjonowanie Stron Olsztyn — SEO dla Istniejących Stron Firm [2026]",
-    "seoTitle": "Pozycjonowanie Stron Olsztyn — SEO Istniejących Stron 2026",
-    "meta_description": "Pozycjonowanie stron Olsztyn 2026 — SEO istniejących stron firm z miasta. Pakiety od 2 000 PLN. Case Caruma: 90 dni, cytowania w AI Overview.",
-    "semantic_anchors": "pozycjonowanie stron olsztyn",
-    "target_industry": "General",
-    "word_count": 1721,
-    "slug": "pozycjonowanie-stron-olsztyn-seo-dla-istniejacych-stron-firm-2026",
-    "date": "2026-12-01",
-    "schemaJson": {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Service",
-          "name": "Pozycjonowanie stron Olsztyn",
-          "description": "SEO istniejacych stron firm z Olsztyna. Naprawa 4 systematycznych problemow. Pakiety od 2 000 PLN miesiecznie.",
-          "provider": {
-            "@type": "Organization",
-            "name": "BoostNow",
-            "url": "https://boostnow.pl"
-          },
-          "areaServed": [
-            {
-              "@type": "City",
-              "name": "Olsztyn"
-            },
-            {
-              "@type": "AdministrativeArea",
-              "name": "Warmia-Mazury"
-            }
-          ],
-          "serviceType": "Local SEO"
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Ile kosztuje pozycjonowanie strony firmy z Olsztyna?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Dla malej firmy uslugowej 2 000-3 000 PLN miesiecznie. Dla sredniej firmy B2B 3 000-4 500 PLN. Dla hotelu/restauracji 4 000-6 000 PLN. Dla sklepu e-Commerce 4 500-7 500 PLN."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Ile trwa pozycjonowanie strony firmy z Olsztyna?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pierwsze efekty 2-4 tygodnie. Pierwsze TOP 3 4-8 tygodni. Cytowania w Perplexity 30-60 dni. Pelna widocznosc dla 50-150 fraz 6-12 miesiecy."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy moja stara strona z 2018 nadaje sie do pozycjonowania?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "W wiekszosci przypadkow tak. Strona z 2018-2023 wymaga aktualizacji Schema, Core Web Vitals i GEO. Tylko strony 7+ letnie lub niezgodne z mobile wymagaja przebudowy."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy moge pozycjonowac strone sam?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Technicznie tak. Praktycznie wymaga koordynacji 4 warstw, znajomosci E-E-A-T, Person Schema, llms.txt. Blednie wdrozone SEO moze aktywnie szkodzic."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy BoostNow gwarantuje pozycje w Google?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Nie i zadna powazna agencja tego nie gwarantuje. Google nie sprzedaje pozycji. BoostNow gwarantuje metodyke i mozliwosc wypowiedzenia bez kar po 3 miesiacach."
-              }
-            }
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "id": 44,
+    "id": 40,
     "title": "Pozycjonowanie Kraków — Niedoinwestowany Rynek SEO w Polsce",
     "seoTitle": "Pozycjonowanie Kraków — Agencja SEO + GEO 2026",
     "meta_description": "Pozycjonowanie Kraków — SEO + GEO + AEO dla firm krakowskich. Case Caruma: 151k wyświetleń w 90 dni. Bezpłatna analiza BoostNow.",
@@ -4026,7 +3678,7 @@
     }
   },
   {
-    "id": 45,
+    "id": 41,
     "title": "SEO dla Firm Barczewo — Strategia Pozycjonowania Małych Firm [2026]",
     "seoTitle": "SEO dla Firm Barczewo — Pozycjonowanie 2026",
     "meta_description": "SEO dla firm Barczewo 2026 — strategia dla małych firm z gminy warmińsko-mazurskiej. Zerowa konkurencja, TOP 1 w 2-4 tygodnie. BoostNow.",
@@ -4108,7 +3760,7 @@
     }
   },
   {
-    "id": 46,
+    "id": 42,
     "title": "SEO Co To Jest — Szybka Odpowiedź + Praktyczna Mapa Dyscypliny [2026]",
     "seoTitle": "SEO Co To Jest — Szybka Odpowiedź + Mapa 2026",
     "meta_description": "SEO co to jest 2026 — szybka odpowiedź + praktyczna mapa. Case Caruma: cytowania w AI Overview obok KPMG w 90 dni. BoostNow.",
@@ -4209,7 +3861,7 @@
     }
   },
   {
-    "id": 47,
+    "id": 43,
     "title": "SEO Agency for International Markets — Poland-Based, Global Clients [2026]",
     "seoTitle": "SEO Agency — International SEO for Polish B2B 2026",
     "meta_description": "SEO agency for international markets 2026 — Poland-based, global clients (Caruma, SU-2 Kiteboards). Documented AI Overview citations. BoostNow.",
@@ -4295,7 +3947,7 @@
     }
   },
   {
-    "id": 48,
+    "id": 44,
     "title": "Marketing Internetowy Dywity — Strategia dla Firm Satelitarnych Olsztyna [2026]",
     "seoTitle": "Marketing Internetowy Dywity — Strategia 2026",
     "meta_description": "Marketing internetowy Dywity 2026 — strategia dla firm satelitarnych Olsztyna. Zerowa konkurencja lokalna, szybki TOP 1. BoostNow.",
@@ -4381,7 +4033,7 @@
     }
   },
   {
-    "id": 49,
+    "id": 45,
     "title": "Pozycjonowanie Lokalne dla Sklepów w Stawigudzie — Stacjonarne i e-Commerce [2026]",
     "seoTitle": "Pozycjonowanie Lokalne Sklepów Stawiguda 2026",
     "meta_description": "Pozycjonowanie lokalne sklepów Stawiguda 2026 — sklepy stacjonarne i e-Commerce z gminy. Pakiety od 1 200 PLN. BoostNow.",
@@ -4463,7 +4115,7 @@
     }
   },
   {
-    "id": 50,
+    "id": 46,
     "title": "Kancelaria i biuro rachunkowe w ChatGPT: jak trafić do poleceń AI",
     "seoTitle": "Kancelaria i biuro rachunkowe w ChatGPT | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twoją kancelarię albo biuro rachunkowe? Specjalizacje, ludzie z uprawnieniami, ceny i YMYL.",
@@ -4557,7 +4209,7 @@
     }
   },
   {
-    "id": 51,
+    "id": 47,
     "title": "Pozycjonowanie Google — Jak Działa Algorytm i Co Decyduje o Pozycji [2026]",
     "seoTitle": "Pozycjonowanie Google — Sygnały Rankingowe 2026",
     "meta_description": "Pozycjonowanie Google — jak działa algorytm i co decyduje o pozycji w 2026. 200+ sygnałów rankingowych. Case Caruma: TOP 1-2 w 90 dni. BoostNow.",
@@ -4659,7 +4311,7 @@
     }
   },
   {
-    "id": 52,
+    "id": 48,
     "title": "Agencja Reklamowa Stawiguda — Meta Ads, Google Ads, Social Media, Branding [2026]",
     "seoTitle": "Agencja Reklamowa Stawiguda — Meta + Google Ads 2026",
     "meta_description": "Agencja reklamowa Stawiguda 2026 — Meta Ads, Google Ads, social media, branding dla firm z gminy. Pakiety od 1 500 PLN. BoostNow.",
@@ -4741,7 +4393,7 @@
     }
   },
   {
-    "id": 53,
+    "id": 49,
     "title": "Projektowanie Stron WWW Stawiguda — Strony dla Firm Lokalnych [2026]",
     "seoTitle": "Projektowanie Stron WWW Stawiguda — Pakiety 2026",
     "meta_description": "Projektowanie stron www Stawiguda 2026 — strona dla firmy z gminy z SEO od dnia 1. Pakiety od 4 500 PLN. BoostNow.",
@@ -4823,7 +4475,7 @@
     }
   },
   {
-    "id": 54,
+    "id": 50,
     "title": "Tworzenie Stron Internetowych Olsztyn — Strony z SEO + GEO od Dnia 1 [2026]",
     "seoTitle": "Tworzenie Stron Internetowych Olsztyn 2026",
     "meta_description": "Tworzenie stron internetowych Olsztyn 2026 — strony z SEO + GEO od dnia 1 dla firm miejskich. Pakiety od 6 500 PLN. BoostNow.",
@@ -4905,7 +4557,7 @@
     }
   },
   {
-    "id": 55,
+    "id": 51,
     "title": "Pozycjonowanie w AI: Co Musi Wiedzieć Twoja Firma w 2026",
     "seoTitle": "Pozycjonowanie w AI — Czy ChatGPT Zna Twoją Firmę?",
     "meta_description": "Pozycjonowanie w AI — case Caruma: 151k wyświetleń w 90 dni, cytowania w Google AI Overview obok KPMG. Sprawdź widoczność Twojej firmy z BoostNow.",
@@ -5009,7 +4661,7 @@
     }
   },
   {
-    "id": 56,
+    "id": 52,
     "title": "Pozycjonowanie Katowice — 2 Miliony Klientów, Niska Konkurencja",
     "seoTitle": "Pozycjonowanie Katowice — SEO + GEO Aglomeracja Śląska",
     "meta_description": "Pozycjonowanie Katowice — SEO + GEO dla aglomeracji śląskiej. Case Caruma: 151k wyświetleń w 90 dni. Bezpłatna analiza BoostNow.",
@@ -5091,7 +4743,7 @@
     }
   },
   {
-    "id": 57,
+    "id": 53,
     "title": "Marketing dla Małych Firm Olsztynek — Strategia 2026 dla Historycznej Gminy",
     "seoTitle": "Marketing dla Małych Firm Olsztynek — Strategia 2026",
     "meta_description": "Marketing dla małych firm Olsztynek 2026 — strategia dla gminy historycznej i bramy autostrady A7. Pakiety od 900 PLN. BoostNow.",
@@ -5173,7 +4825,7 @@
     }
   },
   {
-    "id": 58,
+    "id": 54,
     "title": "Agencja Marketingowa Blisko Jaroty Olsztyn — Hiperlokalna Strategia [2026]",
     "seoTitle": "Agencja Marketingowa Blisko Jaroty Olsztyn 2026",
     "meta_description": "Agencja marketingowa blisko Jaroty Olsztyn 2026 — hiperlokalna strategia dla firm z największej dzielnicy Olsztyna. Pakiety od 1 200 PLN. BoostNow.",
@@ -5255,7 +4907,7 @@
     }
   },
   {
-    "id": 59,
+    "id": 55,
     "title": "SEO pod AI Overviews — Jak Być Cytowanym przez Google AI [2026]",
     "seoTitle": "SEO pod Google AI Overviews — Przewodnik [2026]",
     "meta_description": "SEO pod AI Overviews — jak być cytowanym przez Google AI. Case Caruma: panel AI Overview obok KPMG w 90 dni. BoostNow.",
@@ -5356,7 +5008,7 @@
     }
   },
   {
-    "id": 60,
+    "id": 56,
     "title": "AEO Co To Jest — Answer Engine Optimization Wyjaśnione",
     "seoTitle": "AEO Co To Jest — Answer Engine Optimization 2026",
     "meta_description": "AEO co to jest? Optymalizacja pod Google AI Overview i Featured Snippet. Case Caruma — cytowania obok KPMG i Komisji Europejskiej w 90 dni.",
@@ -5458,7 +5110,7 @@
     }
   },
   {
-    "id": 61,
+    "id": 57,
     "title": "Gabinet w ChatGPT: jak dentysta, fizjoterapeuta i psycholog trafiają do poleceń AI",
     "seoTitle": "Gabinet w ChatGPT: jak AI poleca dentystę i fizjo | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój gabinet? Co podać na stronie, jak pisać o zdrowiu (YMYL) i jak sprawdzić polecenia AI.",

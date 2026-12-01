@@ -136,8 +136,8 @@ Jedno spotkanie. Brief projektu + wycena. Zero zobowiązań.
 ---
 
 *Powiązane artykuły:*
-*[Pozycjonowanie stron Stawiguda →](/blog/pozycjonowanie-stron-stawiguda)*
+*[Pozycjonowanie stron Stawiguda →](/blog/pozycjonowanie-stron-stawiguda-strategia-seo-dla-firm-z-gminy-2026)*
 *[Ile kosztuje strona internetowa →](/blog/ile-kosztuje-strona-internetowa)*
-*[SEO dla firm Barczewo →](/blog/seo-dla-firm-barczewo)*
-*[Marketing internetowy Dywity →](/blog/marketing-internetowy-dywity)*
+*[SEO dla firm Barczewo →](/blog/seo-dla-firm-barczewo-strategia-pozycjonowania-malych-firm-2026)*
+*[Marketing internetowy Dywity →](/blog/marketing-internetowy-dywity-strategia-dla-firm-satelitarnych-olsztyna-2026)*
 *[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*

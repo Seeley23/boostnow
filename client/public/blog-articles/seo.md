@@ -87,15 +87,15 @@ BoostNow buduje SEO w klastrach tematycznych. Każdy klaster to integracja czter
 **Dla firm usługowych i B2B z fizycznym biurem (klinika, kancelaria, hotel, gastronomia, doradztwo):**
 - [Pozycjonowanie lokalne](/blog/pozycjonowanie-lokalne) — hub klastra Local SEO
 - [Pozycjonowanie wizytówki Google](/blog/pozycjonowanie-wizytowki-google) — GBP + Local Pack
-- [Pozycjonowanie Warszawa](/seo-warszawa), [Kraków](/seo-krakow), [Wrocław](/seo-wroclaw), [Katowice](/seo-katowice), [Poznań](/blog/pozycjonowanie-stron-poznan) — strategie miejskie
+- [Pozycjonowanie Warszawa](/seo-warszawa), [Kraków](/seo-krakow), [Wrocław](/seo-wroclaw), [Katowice](/seo-katowice), [Poznań](/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026) — strategie miejskie
 
 **Dla sklepów internetowych:**
-- [Pozycjonowanie sklepu internetowego](/blog/pozycjonowanie-sklepu-internetowego) — strategia e-commerce
+- [Pozycjonowanie sklepu internetowego](/blog/seo-dla-sklepu-internetowego) — strategia e-commerce
 - [Jak założyć sklep internetowy](/blog/jak-zalozyc-sklep-internetowy) — dla nowych biznesów
 - [Ile kosztuje strona internetowa](/blog/ile-kosztuje-strona-internetowa) — planowanie budżetu
 
 **Dla firm wchodzących w AI search:**
-- [Generative Engine Optimization](/blog/generative-engine-optimization) — podstawy GEO
+- [Generative Engine Optimization](/blog/geo-co-to-jest) — podstawy GEO
 - [Pozycjonowanie GEO](/blog/pozycjonowanie-geo) — strategia dla polskiego rynku
 - [Pozycjonowanie w AI](/blog/pozycjonowanie-w-ai) — widoczność w ChatGPT, Perplexity, Gemini
 - [Agencja SEO AI](/blog/agencja-seo-ai) — jak wybrać partnera GEO
@@ -106,9 +106,9 @@ BoostNow buduje SEO w klastrach tematycznych. Każdy klaster to integracja czter
 - [Ile kosztuje pozycjonowanie](/blog/ile-kosztuje-pozycjonowanie) — transparentny przegląd cen
 
 **Dla branż regulowanych B2B:**
-- [SEO dla kliniki](/blog/seo-dla-kliniki) — YMYL + RODO
-- [SEO dla prawnika](/blog/seo-dla-prawnika) — KEA + tajemnica zawodowa
-- [SEO dla hoteli](/blog/seo-dla-hoteli) — hospitality
+- [SEO dla kliniki](/blog/seo-dla-kliniki-pacjenci-szukaja-specjalistow-w-google) — YMYL + RODO
+- [SEO dla prawnika](/blog/seo-dla-prawnika-widocznosc-z-poszanowaniem-kea-i-krrp) — KEA + tajemnica zawodowa
+- [SEO dla hoteli](/blog/seo-dla-hoteli-zbieraj-rezerwacje-bezposrednie-plac-mniej-ota) — hospitality
 
 → [Bezpłatna konsultacja SEO dla Twojej firmy](/kontakt)
 
@@ -161,5 +161,5 @@ Jedno spotkanie. Audyt 4 warstw SEO + plan działania. Zero zobowiązań.
 *[Co to jest SEO →](/blog/co-to-jest-seo)*
 *[Audyt SEO →](/blog/audyt-seo)*
 *[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*
-*[Generative Engine Optimization →](/blog/generative-engine-optimization)*
+*[Generative Engine Optimization →](/blog/geo-co-to-jest)*
 *[Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)*

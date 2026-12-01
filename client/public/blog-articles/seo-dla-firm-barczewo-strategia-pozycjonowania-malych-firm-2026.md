@@ -126,6 +126,6 @@ Jedno spotkanie. Audyt obecnej widoczności + plan dla Twojej firmy. Zero zobowi
 *Powiązane artykuły:*
 *[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*
 *[Pozycjonowanie wizytówki Google →](/blog/pozycjonowanie-wizytowki-google)*
-*[Marketing internetowy Dywity →](/blog/marketing-internetowy-dywity)*
+*[Marketing internetowy Dywity →](/blog/marketing-internetowy-dywity-strategia-dla-firm-satelitarnych-olsztyna-2026)*
 *[Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)*
 *[Co to jest GEO →](/blog/geo-co-to-jest)*

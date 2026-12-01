@@ -105,13 +105,13 @@ BoostNow świadczy usługi international SEO + GEO + AEO dla polskich firm B2B e
 ## Najczęściej zadawane pytania {#faq}
 
 **Ile kosztuje international SEO agency dla polskiej firmy B2B?**
-Zależnie od poziomu strategii: **4 500-6 500 PLN** (poziom 1: EN content na .pl domenie), **6 500-10 000 PLN** (poziom 2: osobna domena .com/.eu), **10 000-18 000 PLN** (poziom 3: multi-regional DE/FR/NL), **18 000+ PLN** (poziom 4: global enterprise). **Warszawskie premium agencje zwykle 2× więcej** za porównywalny zakres. → [Agencja SEO Olsztyn →](/blog/agencja-seo-olsztyn)
+Zależnie od poziomu strategii: **4 500-6 500 PLN** (poziom 1: EN content na .pl domenie), **6 500-10 000 PLN** (poziom 2: osobna domena .com/.eu), **10 000-18 000 PLN** (poziom 3: multi-regional DE/FR/NL), **18 000+ PLN** (poziom 4: global enterprise). **Warszawskie premium agencje zwykle 2× więcej** za porównywalny zakres. → [Agencja SEO Olsztyn →](/olsztyn)
 
 **Ile trwa dojazd do wyników międzynarodowego SEO?**
 Dla poziomu 1 (EN content na .pl): **4-8 tygodni** do pierwszych efektów. Dla poziomu 2 (osobna domena EN): 3-6 miesięcy. Dla poziomu 3 (multi-regional): 6-12 miesięcy. **Klient Caruma osiągnął dominację kategorii DPP w 90 dni** — dzięki intensywnej implementacji poziomu 2 od dnia 1. → [Case studies Caruma →](/kontakt)
 
 **Czy potrzebuję osobnej domeny .com dla eksportu?**
-Dla firm B2B z poważnymi ambicjami eksportowymi: **tak, rekomendujemy**. Osobna domena .com (poziom 2) daje: (a) czyste sygnały dla Google że jesteś marka EN, (b) możliwość osobnej strategii link buildingu, (c) brak „jestem polską firmą" w URL co dla niektórych klientów US/UK jest sygnałem. Dla firm testujących rynek: może wystarczyć poziom 1 (EN content na .pl). → [Tworzenie stron internetowych Olsztyn →](/blog/tworzenie-stron-internetowych-olsztyn)
+Dla firm B2B z poważnymi ambicjami eksportowymi: **tak, rekomendujemy**. Osobna domena .com (poziom 2) daje: (a) czyste sygnały dla Google że jesteś marka EN, (b) możliwość osobnej strategii link buildingu, (c) brak „jestem polską firmą" w URL co dla niektórych klientów US/UK jest sygnałem. Dla firm testujących rynek: może wystarczyć poziom 1 (EN content na .pl). → [Tworzenie stron internetowych Olsztyn →](/blog/tworzenie-stron-internetowych-olsztyn-strony-z-seo-geo-od-dnia-1-2026)
 
 **Czy BoostNow dostarcza raporty w języku angielskim dla inwestorów?**
 Tak. Standardowo wszystkie miesięczne raporty dla pakietów INTERNATIONAL STANDARD, MULTI-REGIONAL, GLOBAL ENTERPRISE są dostarczane **w języku polskim + angielskim** — dla klienta i inwestora zagranicznego. Bez dodatkowych opłat. → [Bezpłatna konsultacja →](/kontakt)
@@ -146,8 +146,8 @@ One meeting. Strategic audit + package recommendation. Zero commitments.
 ---
 
 *Powiązane artykuły:*
-*[Agencja SEO Olsztyn →](/blog/agencja-seo-olsztyn)*
-*[Agencja marketingowa Olsztyn →](/blog/agencja-marketingowa-olsztyn)*
-*[Generative Engine Optimization →](/blog/generative-engine-optimization)*
+*[Agencja SEO Olsztyn →](/olsztyn)*
+*[Agencja marketingowa Olsztyn →](/blog/agencja-marketingowa-olsztyn-pelen-stack-seo-geo-ads-dla-firm-z-miasta-2026)*
+*[Generative Engine Optimization →](/blog/geo-co-to-jest)*
 *[Agencja SEO AI →](/blog/agencja-seo-ai)*
 *[Co to jest GEO →](/blog/geo-co-to-jest)*

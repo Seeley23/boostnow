@@ -112,10 +112,10 @@ Pięć błędów, które BoostNow obserwuje systematycznie u nowych klientów pr
 Minimum realne: **15 000-25 000 PLN** za sklep WooCommerce/Shopify z 50 produktami, fotografią, copywritingiem i podstawą SEO. **Plus 24 000-60 000 PLN rocznie na pozycjonowanie SEO + GEO** — bez tego sklep nie generuje ruchu. Razem: ~40-85 tys. PLN na pierwszy rok dla małego sklepu. → [Ile kosztuje strona internetowa →](/blog/ile-kosztuje-strona-internetowa)
 
 **Która platforma jest najlepsza dla początkującego?**
-Dla początkującego: **Shopify** (najszybsze wdrożenie, brak technikaliów) lub **WooCommerce** (najlepsze SEO, wymaga technikalia WordPress). PrestaShop dla budżetu, IdoSell dla polskich integracji księgowości. **Decyzja zależy od planowanej skali i strategii contentowej.** → [Pozycjonowanie sklepu internetowego →](/blog/pozycjonowanie-sklepu-internetowego)
+Dla początkującego: **Shopify** (najszybsze wdrożenie, brak technikaliów) lub **WooCommerce** (najlepsze SEO, wymaga technikalia WordPress). PrestaShop dla budżetu, IdoSell dla polskich integracji księgowości. **Decyzja zależy od planowanej skali i strategii contentowej.** → [Pozycjonowanie sklepu internetowego →](/blog/seo-dla-sklepu-internetowego)
 
 **Jak długo trwa założenie sklepu internetowego?**
-Shopify lub IdoSell: 2-4 tygodnie do launchu. WooCommerce lub PrestaShop: 4-12 tygodni. Plus **2-4 tygodnie launch SEO + GEO** — etap, którego nie pomiń. SU-2 Kiteboards: launch + 120 dni do TOP 1 globalnie. → [Generative Engine Optimization →](/blog/generative-engine-optimization)
+Shopify lub IdoSell: 2-4 tygodnie do launchu. WooCommerce lub PrestaShop: 4-12 tygodni. Plus **2-4 tygodnie launch SEO + GEO** — etap, którego nie pomiń. SU-2 Kiteboards: launch + 120 dni do TOP 1 globalnie. → [Generative Engine Optimization →](/blog/geo-co-to-jest)
 
 **Czy mogę sam zrobić sklep internetowy?**
 Shopify i IdoSell pozwalają uruchomić sklep bez technikalia. **Praktycznie: konfiguracja techniczna sklepu to 20% sukcesu. 80% to fotografia, copywriting, SEO i strategia ruchu.** Te elementy wymagają albo czasu właściciela (20-30 godzin tygodniowo przez 6 miesięcy), albo budżetu agencyjnego. Trzecia opcja — zamykanie sklepu po roku — to wybor 90% właścicieli, którzy spróbowali bez planu. → [Bezpłatna konsultacja →](/kontakt)
@@ -150,7 +150,7 @@ Jedno spotkanie. Plan sklep + SEO + GEO od dnia 1. Zero zobowiązań.
 ---
 
 *Powiązane artykuły:*
-*[Pozycjonowanie sklepu internetowego →](/blog/pozycjonowanie-sklepu-internetowego)*
+*[Pozycjonowanie sklepu internetowego →](/blog/seo-dla-sklepu-internetowego)*
 *[Ile kosztuje strona internetowa →](/blog/ile-kosztuje-strona-internetowa)*
 *[Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)*
 *[Pozycjonowanie GEO →](/blog/pozycjonowanie-geo)*
