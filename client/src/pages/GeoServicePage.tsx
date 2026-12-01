@@ -17,6 +17,7 @@ import {
   GEO_FORM_ID,
   GEO_HERO,
   GEO_INCLUDED,
+  GEO_NAMES,
   GEO_PRICE,
   GEO_PROOF,
   GEO_SEO,
@@ -230,6 +231,22 @@ export default function GeoServicePage() {
           </div>
         </section>
 
+        <section className={`${ui.section} border-t border-[#dcd8cf]`} aria-labelledby="geo-names">
+          <div className={ui.container}>
+            <h2 id="geo-names" className={ui.h2}>{GEO_NAMES.h2}</h2>
+            <p className={`mt-5 ${ui.body}`}>{GEO_NAMES.intro}</p>
+            <dl className="mt-6 space-y-4">
+              {GEO_NAMES.items.map((n) => (
+                <div key={n.term}>
+                  <dt className="font-semibold">{n.term}</dt>
+                  <dd className="text-[#3a3e48]">{n.body}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className={`mt-6 ${ui.body}`}>{GEO_NAMES.outro}</p>
+          </div>
+        </section>
+
         <section className={`${ui.section} bg-white`} aria-labelledby="geo-proof">
           <div className={ui.wide}>
             <h2 id="geo-proof" className={ui.h2}>{GEO_PROOF.h2}</h2>
@@ -244,6 +261,11 @@ export default function GeoServicePage() {
                 </div>
               ))}
             </div>
+            <p className="mt-6">
+              <Link href={GEO_PROOF.caseLink.href} className={`font-semibold underline underline-offset-2 ${ui.focus}`}>
+                {GEO_PROOF.caseLink.label}
+              </Link>
+            </p>
           </div>
         </section>
 
