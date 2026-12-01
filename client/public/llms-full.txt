@@ -84,6 +84,7 @@ Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 - [Test: czy ChatGPT poleca Twoją firmę (10 minut)](#test)
 - [6 kroków, żeby pojawić się w ChatGPT](#kroki)
 - [Ile to trwa i jak mierzyć efekt?](#pomiar)
+- [Jak pojawić się w ChatGPT w Twojej branży?](#branze)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
@@ -91,7 +92,7 @@ Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 
 > **Krótka odpowiedź**
 > Żeby pojawić się w ChatGPT, firma potrzebuje trzech rzeczy. Po pierwsze: strony, którą robot OpenAI może przeczytać. Po drugie: jasnego opisu oferty w treści strony. Po trzecie: wzmianek o firmie w innych serwisach. ChatGPT szuka w sieci przez zewnętrzne wyszukiwarki, więc widoczność w Google i Bing też się liczy.
-> *Aktualizacja: listopad 2026*
+> *Aktualizacja: grudzień 2026*
 
 ---
 
@@ -164,9 +165,7 @@ Dodaj stronę do Google Search Console i do Bing Webmaster Tools. W obu wyślij 
 
 ### 4. Przejmij profil firmy w ChatGPT
 
-OpenAI uruchomiło Centrum dla firm. Przejmiesz w nim profil firmy w ChatGPT i uzupełnisz informacje o firmie i produktach. Zobaczysz też, jak użytkownicy z niej korzystają.
-
-Zaloguj
+OpenAI uruchomiło Centrum dla firm. Przejmiesz w nim profil firmy w ChatGPT i uzupełnisz informacje o firmie i produktach. Zo
 
 ---
 

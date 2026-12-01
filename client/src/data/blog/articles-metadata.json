@@ -109,7 +109,7 @@
     "meta_description": "Jak pojawić się w ChatGPT? Wpuść robota OAI-SearchBot, opisz ofertę i zdobądź wzmianki. Zrób test w 10 minut i poznaj 6 kroków dla firmy.",
     "semantic_anchors": "jak pojawić się w chatgpt",
     "target_industry": "General",
-    "word_count": 1131,
+    "word_count": 1253,
     "slug": "jak-pojawic-sie-w-chatgpt",
     "date": "2026-12-01",
     "schemaJson": {
@@ -121,7 +121,7 @@
           "description": "Jak pojawić się w ChatGPT? Wpuść robota OAI-SearchBot, opisz ofertę i zdobądź wzmianki. Zrób test w 10 minut i poznaj 6 kroków dla firmy.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-06-02",
-          "dateModified": "2026-11-27",
+          "dateModified": "2026-12-01",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt"
@@ -192,6 +192,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Nie ma stałego terminu. Zależy to od dostępu robotów, treści strony i wzmianek o firmie. Mierz efekt co miesiąc tym samym testem z pytaniami klientów."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Jak być cytowanym przez ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ChatGPT cytuje strony, które jasno odpowiadają na pytanie i podają źródła. Pisz krótkie odpowiedzi na pytania klientów, dodawaj liczby ze źródłem i podpisuj teksty imieniem autora. Robot OAI-SearchBot musi mieć dostęp do strony."
               }
             },
             {
@@ -2723,7 +2731,7 @@
     "meta_description": "GEO to skrót od Generative Engine Optimization: optymalizacja pod odpowiedzi ChatGPT, Gemini i Trybu AI. Definicja, różnice z SEO i case Caruma.",
     "semantic_anchors": "geo co to jest",
     "target_industry": "General",
-    "word_count": 942,
+    "word_count": 972,
     "slug": "geo-co-to-jest",
     "date": "2026-12-01",
     "schemaJson": {
@@ -2735,7 +2743,7 @@
           "description": "GEO to skrót od Generative Engine Optimization: optymalizacja pod odpowiedzi ChatGPT, Gemini i Trybu AI. Definicja, różnice z SEO i case Caruma.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-06-02",
-          "dateModified": "2026-11-27",
+          "dateModified": "2026-12-01",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://boostnow.pl/blog/geo-co-to-jest"

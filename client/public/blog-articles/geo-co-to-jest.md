@@ -2,9 +2,9 @@ Firma z 8. miejsca w Google może być pierwsza w odpowiedzi ChatGPT.
 
 **Spis treści:**
 - [Co to jest GEO?](#czym-jest)
-- [Czym GEO różni się od SEO?](#seo-vs-geo)
+- [GEO vs SEO: czym się różnią?](#seo-vs-geo)
 - [Jak GEO działa w praktyce? Przykład Carumy](#caruma)
-- [Jak wdrożyć GEO w firmie?](#wdrozenie)
+- [Strategia GEO: jak wdrożyć GEO w firmie?](#wdrozenie)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
@@ -12,7 +12,7 @@ Firma z 8. miejsca w Google może być pierwsza w odpowiedzi ChatGPT.
 
 > **Krótka odpowiedź**
 > GEO to skrót od Generative Engine Optimization, czyli optymalizacja pod generatywne wyszukiwarki AI. Celem GEO jest to, żeby ChatGPT, Gemini, Perplexity i Tryb AI Google cytowały Twoją stronę w odpowiedziach. Pojęcie opisali badacze z Princeton University w 2023 roku. GEO nie zastępuje SEO, tylko je uzupełnia.
-> *Aktualizacja: listopad 2026*
+> *Aktualizacja: grudzień 2026*
 
 ---
 
@@ -36,7 +36,7 @@ Pojęcie opisali badacze z Princeton University i współpracujących uczelni (A
 
 ---
 
-## Czym GEO różni się od SEO? {#seo-vs-geo}
+## GEO vs SEO: czym się różnią? {#seo-vs-geo}
 
 SEO walczy o miejsce na liście wyników Google. GEO walczy o miejsce w odpowiedzi, którą pisze AI.
 
@@ -60,19 +60,20 @@ AEO (Answer Engine Optimization) to bliski krewny GEO. Dotyczy gotowych odpowied
 Caruma, nasz klient z branży cyfrowych paszportów produktów (DPP), w 90 dni od wdrożenia GEO i SEO osiągnęła:
 - cytowania w Przeglądzie od AI Google obok KPMG i Komisji Europejskiej;
 - 41 sesji z Gemini i 9 z Perplexity (Google Analytics 4);
-- 151 000 wyświetleń w Google (+12 421%) i 376 kliknięć (+974%);
-- 910 zdarzeń konwersji (+2 066%);
-- TOP 1–2 w Google na ponad 5 angielskich frazach.
+- 151 795 wyświetleń w Google, wobec 1 209 w poprzednich 90 dniach;
+- 379 kliknięć z Google, wobec 35 wcześniej.
+
+Okres: 20 lutego – 20 maja 2026, dane z Google Search Console. [Pełne case study Carumy →](/blog/case-study-caruma)
 
 Co zadziałało? Krótkie, samodzielne fragmenty tekstu po 120–180 słów. Każdy odpowiadał na jedno pytanie i dało się go zacytować bez reszty strony.
 
-Autor tekstów miał opis w danych strukturalnych strony (Person Schema). Marka miała wzmianki na LinkedIn, w Wikidata i w mediach branżowych.
+Autor tekstów miał opis w danych strukturalnych strony (Person Schema), a przy liczbach stały źródła.
 
 Sklep SU-2 Kiteboards w 120 dni pojawił się 4 razy w jednej odpowiedzi Przeglądu od AI Google.
 
 ---
 
-## Jak wdrożyć GEO w firmie? {#wdrozenie}
+## Strategia GEO: jak wdrożyć GEO w firmie? {#wdrozenie}
 
 Wdrożenie GEO ma cztery etapy:
 1. **Audyt widoczności w AI.** Zadajemy ChatGPT, Gemini i Perplexity pytania Twoich klientów.
@@ -81,6 +82,8 @@ Wdrożenie GEO ma cztery etapy:
 4. **Pomiar co miesiąc.** Powtarzamy te same pytania i liczymy cytowania oraz ruch z AI w GA4.
 
 Chcesz najpierw sprawdzić sam? Test w 10 minut opisaliśmy w poradniku [jak pojawić się w ChatGPT](/blog/jak-pojawic-sie-w-chatgpt).
+
+Wolisz, żeby zrobiła to agencja? Tak wygląda nasza usługa: [pozycjonowanie GEO od 800 zł netto miesięcznie →](/pozycjonowanie-geo)
 
 ---
 
@@ -120,11 +123,12 @@ W BoostNow pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. Zaczynasz 
 
 Zadamy asystentom AI pytania Twoich klientów. Pokażemy, kogo polecają zamiast Ciebie, i wskażemy 3 rzeczy do poprawy.
 
-**[Zamów bezpłatny audyt →](/kontakt)** · Prowadzisz sklep? **[Bezpłatny audyt sklepu pod ChatGPT i AI →](/audyt-ai-dla-sklepu)**
+**[Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)** · Prowadzisz sklep? **[Bezpłatny audyt sklepu pod ChatGPT i AI →](/audyt-ai-dla-sklepu)**
 
 ---
 
 *Powiązane:*
 *[Jak pojawić się w ChatGPT →](/blog/jak-pojawic-sie-w-chatgpt)*
-*[AEO — co to jest →](/blog/aeo-co-to-jest)*
+*[AEO: co to jest →](/blog/aeo-co-to-jest)*
+*[Agencja SEO AI: jak wybrać →](/blog/agencja-seo-ai)*
 *[Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)*
