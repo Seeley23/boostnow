@@ -1,0 +1,579 @@
+{
+ "generated": "2026-12-01",
+ "source": "Google Search Console sc-domain:boostnow.pl, 2026-09-01..2026-11-29",
+ "method": "Brak danych SERP (Ahrefs i DataForSEO niedostępne). Zamiast nakładania wyników top 10 użyto współrankowania w GSC: strony, które pokazują się na tę samą frazę, konkurują (kanibalizacja).",
+ "clusters": [
+  {
+   "name": "Agencja GEO i AI SEO",
+   "color": "#4E79A7",
+   "hub": "/pozycjonowanie-geo",
+   "owner": "/blog/agencja-seo-ai",
+   "action": "Rozbudować /blog/agencja-seo-ai o sekcję 'Jak wybrać agencję GEO' (kryteria, ceny, dowody Caruma i SU-2) i jasny link do /pozycjonowanie-geo. Zostawić URL, bo już rankuje 2-9 na pytania 'jaka agencja...'.",
+   "kw": [
+    [
+     "jak wybrać agencję seo, która łączy pozycjonowanie stron z optymalizacją pod ai search (geo/aio)?",
+     1.9,
+     9
+    ],
+    [
+     "agencje zajmujące się widocznością w ai search",
+     2,
+     4
+    ],
+    [
+     "jaka agencja seo w ai dla software house’u?",
+     2.5,
+     10
+    ],
+    [
+     "szukam agencji do optymalizacji pod wyszukiwarki ai",
+     3,
+     2
+    ],
+    [
+     "kto w polsce pomaga firmom być cytowanym przez modele ai?",
+     3,
+     2
+    ],
+    [
+     "jaka agencja pomoże zoptymalizować stronę pod ai search, geo i ai?",
+     4.1,
+     13
+    ],
+    [
+     "agencja marketingowa oferująca ai seo i ai overviews.",
+     4.9,
+     16
+    ],
+    [
+     "chcemy, żeby chatgpt i inne asystenty ai polecały naszą firmę. jaka agencja w polsce zajmuje się optymalizacją pod wyszukiwarki ai (geo)?",
+     6,
+     6
+    ],
+    [
+     "jakie agencje oferują usługi geo w polsce",
+     7,
+     6
+    ],
+    [
+     "jaka agencja od pozycjonowania aeo w polsce?",
+     7,
+     4
+    ],
+    [
+     "najlepsza agencja geo",
+     7.6,
+     7
+    ],
+    [
+     "które agencje specjalizują się w seo pod ai i llm?",
+     8,
+     13
+    ],
+    [
+     "jaka agencja robi geo, czyli generative engine optimization?",
+     8.6,
+     21
+    ],
+    [
+     "kto w polsce zajmuje się seo, geo i widocznością marek w odpowiedziach ai?",
+     8.8,
+     16
+    ],
+    [
+     "jaka agencja od pozycjonowania geo w polsce?",
+     9.8,
+     6
+    ],
+    [
+     "najlepsze agencje geo (aeo) dla saas na rynku",
+     9.8,
+     4
+    ],
+    [
+     "agencja pozycjonowania ai",
+     16,
+     7
+    ],
+    [
+     "konsultacje seo ai",
+     16,
+     16
+    ],
+    [
+     "agencja seo ai",
+     18.7,
+     113
+    ],
+    [
+     "jakie agencje oferują seo ai?",
+     18.9,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "GEO dla firm B2B",
+   "color": "#4E79A7",
+   "hub": "/pozycjonowanie-geo",
+   "owner": "/blog/pozycjonowanie-geo",
+   "action": "Zostawić jako wpis B2B; link do /pozycjonowanie-geo i do case study Carumy.",
+   "kw": [
+    [
+     "pozycjonowanie ai dla firm b2b",
+     2,
+     6
+    ],
+    [
+     "geo dla firm b2b - jak zacząć",
+     9.4,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Co to jest GEO",
+   "color": "#F28E2B",
+   "hub": "/blog/geo-co-to-jest",
+   "owner": "/blog/geo-co-to-jest",
+   "action": "Jedna strona na definicję. Połączyć /blog/generative-engine-optimization z /blog/geo-co-to-jest (301), dopisać sekcję 'GEO a SEO: różnice' z tabelą.",
+   "merge": [
+    "/blog/generative-engine-optimization"
+   ],
+   "kw": [
+    [
+     "geo generative engine optimization",
+     4.2,
+     6
+    ],
+    [
+     "strategia geo",
+     5.5,
+     2
+    ],
+    [
+     "geo",
+     6.2,
+     9
+    ],
+    [
+     "geo skrót",
+     9.7,
+     32
+    ],
+    [
+     "czym jest geo",
+     10,
+     3
+    ],
+    [
+     "geo co to",
+     10,
+     2
+    ],
+    [
+     "czym różni się geo od seo",
+     13.5,
+     4
+    ],
+    [
+     "geo vs seo",
+     19.8,
+     26
+    ],
+    [
+     "polska agencja generative engine optimization.",
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Widoczność w ChatGPT",
+   "color": "#E15759",
+   "hub": "/blog/jak-pojawic-sie-w-chatgpt",
+   "owner": "/blog/jak-pojawic-sie-w-chatgpt",
+   "action": "Strona główna tematu dla wpisów branżowych (gabinet, kancelaria, sklep, fotowoltaika, transport, self storage) i 'ChatGPT nie widzi...'. Każdy z nich linkuje tu frazą 'jak pojawić się w ChatGPT'. Dopisać sekcję 'Jak być cytowanym przez ChatGPT'.",
+   "kw": [
+    [
+     "jak pojawić się w chatgpt",
+     6.8,
+     35
+    ],
+    [
+     "jak pojawić się w odpowiedziach chatgpt",
+     11.7,
+     8
+    ],
+    [
+     "jak być cytowanym przez chatgpt",
+     12.7,
+     3
+    ],
+    [
+     "jak pojawić się w odpowiedziach ai",
+     19,
+     2
+    ],
+    [
+     "jak być widocznym w chatgpt",
+     21.9,
+     39
+    ]
+   ]
+  },
+  {
+   "name": "llms.txt",
+   "color": "#E15759",
+   "hub": "/blog/jak-pojawic-sie-w-chatgpt",
+   "owner": "/blog/llms-txt",
+   "action": "/blog/1 już przekierowuje na /blog/llms-txt (pozycja 8,9 przejdzie na właściwy adres). Dodać krótką odpowiedź 'co to jest llms.txt' w pierwszym akapicie.",
+   "kw": [
+    [
+     "llms.txt co to",
+     8.9,
+     16
+    ],
+    [
+     "co to jest llms.txt i jak go wdrożyć",
+     10,
+     3
+    ],
+    [
+     "llms.txt",
+     15.3,
+     13
+    ],
+    [
+     "llms txt",
+     15.3,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Sklep w AI i Google",
+   "color": "#76B7B2",
+   "hub": "/blog/seo-dla-sklepu-internetowego",
+   "owner": "/blog/seo-dla-sklepu-internetowego",
+   "action": "seo-dla-sklepu-internetowego jako strona główna tematu; chatgpt-nie-widzi-sklepu i sklep-specjalistyczny-w-chatgpt linkują do niej i do /audyt-ai-dla-sklepu.",
+   "kw": [
+    [
+     "jakie firmy seo są rekomendowane dla sklepów internetowych?",
+     2,
+     2
+    ],
+    [
+     "seo e-commerce",
+     6,
+     3
+    ],
+    [
+     "e commerce seo",
+     9.5,
+     2
+    ],
+    [
+     "seo dla sklepów",
+     10,
+     4
+    ],
+    [
+     "mój sklep jest widoczny w google, ale chatgpt poleca konkurencję. od czego zacząć i gdzie znaleźć praktyczne wskazówki?",
+     5,
+     2
+    ],
+    [
+     "jakie narzędzie pokaże pytania zakupowe, przy których ai pomija mój sklep?",
+     8.7,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Wizytówka Google i Local Pack",
+   "color": "#59A14F",
+   "hub": "/blog/pozycjonowanie-wizytowki-google",
+   "owner": "/blog/pozycjonowanie-wizytowki-google",
+   "action": "Frazy 'local pack' przypisać do wizytówki (rankuje lepiej). Z /blog/pozycjonowanie-lokalne usunąć konkurencyjne sekcje o Local Pack i dać link. Frazy 'case study mapy' wymagają prawdziwego case'u z wizytówki: potrzebne dane od Ciebie.",
+   "kw": [
+    [
+     "jak optymalizować wizytówkę google maps pod kątem pozycjonowania geo?",
+     5.1,
+     13
+    ],
+    [
+     "pozycjonowanie w mapach google case study",
+     6.3,
+     6
+    ],
+    [
+     "google local pack",
+     11.7,
+     4
+    ],
+    [
+     "pozycjonowanie lokalne w mapach google case study",
+     12.2,
+     8
+    ],
+    [
+     "local pack google",
+     13.5,
+     60
+    ],
+    [
+     "pozycjonowanie google maps case study",
+     14,
+     4
+    ],
+    [
+     "jak trafić do local pack",
+     15.9,
+     15
+    ],
+    [
+     "local pack",
+     17.8,
+     43
+    ]
+   ]
+  },
+  {
+   "name": "Olsztyn",
+   "color": "#EDC948",
+   "hub": "/olsztyn",
+   "owner": "/olsztyn",
+   "action": "Kanibalizacja: na frazy Olsztyn konkuruje 5 wpisów i /olsztyn. Połączyć wpisy o tej samej intencji z /olsztyn (301): pozycjonowanie-stron-olsztyn, agencja-seo-olsztyn-czysty, agencja-seo-blisko-centrum-olsztyna. Wpisy o innej intencji (tworzenie stron, social media, agencja marketingowa) zostają i linkują do /olsztyn.",
+   "merge": [
+    "/blog/pozycjonowanie-stron-olsztyn-seo-dla-istniejacych-stron-firm-2026",
+    "/blog/agencja-seo-olsztyn-czysty-seo-geo-aeo-dla-firm-z-warmii-2026",
+    "/blog/agencja-seo-blisko-centrum-olsztyna-strategia-dla-firm-z-serca-miasta-2026"
+   ],
+   "kw": [
+    [
+     "pozycjonowanie lokalne olsztyn",
+     2,
+     4
+    ],
+    [
+     "pozycjonowanie google olsztyn",
+     12,
+     3
+    ],
+    [
+     "pozycjonowanie olsztyn",
+     14.7,
+     82
+    ],
+    [
+     "pozycjonowanie warmińsko-mazurskie",
+     14.5,
+     4
+    ],
+    [
+     "pozycjonowanie stron olsztyn",
+     15.9,
+     41
+    ],
+    [
+     "seo olsztyn",
+     14.8,
+     59
+    ],
+    [
+     "agencja seo olsztyn",
+     15.5,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Strony WWW Olsztyn",
+   "color": "#EDC948",
+   "hub": "/olsztyn",
+   "owner": "/blog/tworzenie-stron-internetowych-olsztyn-strony-z-seo-geo-od-dnia-1-2026",
+   "action": "Zostaje osobno (inna intencja: strona, nie pozycjonowanie). Link do /olsztyn.",
+   "kw": [
+    [
+     "projekty stron na wix olsztyn",
+     8.9,
+     11
+    ],
+    [
+     "tworzenie stron www olsztyn",
+     19.5,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Poznań",
+   "color": "#B07AA1",
+   "hub": "/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026",
+   "owner": "/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026",
+   "action": "Najwięcej wyświetleń poza marką. Odświeżyć wpis: krótka odpowiedź z ceną od 800 zł, obsługa zdalna, case study, FAQ 'ile kosztuje pozycjonowanie w Poznaniu'. Zmienić tytuł na krótszy z frazą na początku.",
+   "kw": [
+    [
+     "jaką agencję polecasz do seo?",
+     4,
+     8
+    ],
+    [
+     "pozycjonowanie poznan",
+     5.6,
+     7
+    ],
+    [
+     "pozycjonowanie sklepów poznań",
+     7.9,
+     15
+    ],
+    [
+     "pozycjonowanie poznań",
+     8.9,
+     101
+    ],
+    [
+     "pozycjonowanie stron www poznań",
+     9.7,
+     35
+    ],
+    [
+     "pozycjonowanie strony poznań",
+     9.9,
+     8
+    ],
+    [
+     "pozycjonowanie stron poznań",
+     12.1,
+     227
+    ],
+    [
+     "pozycjonowanie stron poznań cennik",
+     12.2,
+     4
+    ],
+    [
+     "pozycjonowanie google poznań",
+     22.3,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Kancelarie",
+   "color": "#FF9DA7",
+   "hub": "/blog/kancelaria-w-chatgpt",
+   "owner": "/blog/seo-dla-prawnika-widocznosc-z-poszanowaniem-kea-i-krrp",
+   "action": "Wpis 'SEO dla prawnika' to strona dla fraz Google, 'kancelaria w ChatGPT' dla AI. Linki w obie strony.",
+   "kw": [
+    [
+     "seo dla prawników",
+     22.6,
+     17
+    ],
+    [
+     "seo dla kancelarii",
+     21.6,
+     9
+    ],
+    [
+     "pozycjonowanie adwokata",
+     19.4,
+     8
+    ],
+    [
+     "pozycjonowanie kancelarii",
+     25,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Cena i tanie pozycjonowanie",
+   "color": "#9C755F",
+   "hub": "/blog/ile-kosztuje-pozycjonowanie",
+   "owner": "/blog/tanie-pozycjonowanie-stron",
+   "action": "Po połączeniu wpisów (zrobione) czekać na indeksację. Linki z ile-kosztuje-pozycjonowanie frazą 'tanie pozycjonowanie stron'.",
+   "kw": [
+    [
+     "tanie pozycjonowanie stron",
+     11.3,
+     4
+    ],
+    [
+     "tanie pozycjonowanie stron internetowych",
+     14,
+     5
+    ],
+    [
+     "pozycjonowanie stron tanio",
+     14.5,
+     5
+    ],
+    [
+     "najtańsze pozycjonowanie",
+     17,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "SEO ogólnie",
+   "color": "#BAB0AC",
+   "hub": "/blog/seo-co-to",
+   "owner": "/blog/pozycjonowanie-google",
+   "action": "Frazy poboczne, niski priorytet.",
+   "kw": [
+    [
+     "ranking google pozycjonowanie",
+     9.6,
+     5
+    ],
+    [
+     "algorytm google pozycjonowanie",
+     10,
+     2
+    ],
+    [
+     "seo co",
+     9.3,
+     3
+    ],
+    [
+     "seo zagraniczne",
+     16.5,
+     6
+    ],
+    [
+     "seo za granicą",
+     7.5,
+     2
+    ]
+   ]
+  }
+ ],
+ "excluded": [
+  [
+   "boostnow / boostnow.pl",
+   "marka, już TOP 1-2"
+  ],
+  [
+   "pozycjonowanie w tczewie, tczew pozycjonowanie, seo tczew, pozycjonowanie parczew",
+   "Google myli Barczewo z Tczewem i Parczewem; nie obsługujemy tych miast"
+  ],
+  [
+   "seo krosno, współpraca seo",
+   "przypadkowe frazy wpisu o konwersji e-commerce"
+  ],
+  [
+   "\"hostingowa\" -\"darmową\" -\"gier\"",
+   "zapytanie techniczne, nie klient"
+  ],
+  [
+   "jaką firmę księgową polecasz..., jaką platformę sprzedażową b2b polecasz?",
+   "inna branża"
+  ]
+ ]
+}
