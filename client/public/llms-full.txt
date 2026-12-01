@@ -1380,52 +1380,91 @@ Zadaj agencji cztery pytania:
 
 ---
 
-### Pozycjonowanie Wizytówki Google — Jak Twoja Firma Trafia do Local Pack [2026]
+### Local Pack i wizytówka Google: jak trafić do mapy 3 firm [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wizytowki-google
 Date: 2026-12-01
 
-Google Local Pack zbiera 46% kliknięć lokalnych. Twojej firmy tam nie ma — klienci idą do konkurencji.
+Klient wpisuje „hydraulik Olsztyn” i widzi mapę z trzema firmami. Tam trafia większość telefonów.
 
-**W tym artykule:**
-- [Czym jest wizytówka Google i jak działa Local Pack?](#czym-jest)
-- [Co decyduje o pozycji wizytówki Google w 2026?](#czynniki)
-- [Jak BoostNow buduje widoczność lokalną dla klientów B2B?](#case-studies)
-- [Najczęstsze błędy w pozycjonowaniu wizytówki — i co BoostNow robi inaczej](#bledy)
+**Spis treści:**
+- [Co to jest Local Pack w Google?](#local-pack)
+- [Jak Google wybiera firmy do Local Pack?](#czynniki)
+- [Jak trafić do Local Pack? 7 kroków](#kroki)
+- [Jak zoptymalizować wizytówkę Google pod GEO i ChatGPT?](#geo)
+- [Jakie błędy blokują wizytówkę?](#bledy)
+- [Ile trwa i ile kosztuje pozycjonowanie wizytówki?](#koszt)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie wizytówki Google to optymalizacja profilu firmy w Google Business Profile (dawniej Google Moja Firma) pod widoczność w Google Maps i Local Pack — bloku trzech firm wyświetlanym nad organicznymi wynikami dla zapytań lokalnych. **46% kliknięć dla zapytań z intencją lokalną trafia do Local Pack** (BrightLocal, 2025) — zanim użytkownik dotrze do pierwszej pozycji organicznej. Wizytówka Google to nie sam wpis w Google Maps. To podstawowa infrastruktura lokalnej widoczności firmy w 2026 — sprzężona z lokalnymi linkami, opiniami klientów, sygnałami GEO i Knowledge Graph. BoostNow buduje strategie Local SEO + GEO dla klientów w Warszawie, Krakowie, Wrocławiu, Katowicach i innych miastach. Klient BoostNow Caruma (B2B Digital Product Passport) osiągnął cytowania w Google AI Overview obok KPMG i Komisji Europejskiej w 90 dni — w modelu lokalnym ten sam silnik strategiczny działa proporcjonalnie szybciej z uwagi na niższą konkurencję.
-> *Zaktualizowano: czerwiec 2026*
+> **Krótka odpowiedź**
+> Local Pack to blok z mapą i trzema firmami, który Google pokazuje nad wynikami przy wyszukiwaniach lokalnych. Google wybiera firmy według trzech kryteriów: trafności, odległości i rozpoznawalności. Żeby tam trafić, potrzebujesz kompletnej wizytówki Google, właściwej kategorii, opinii i tych samych danych firmy w całej sieci. W BoostNow pozycjonowanie wizytówki jest częścią usługi od 800 zł netto miesięcznie.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
-W Polsce 76% klientów lokalnych wpisuje w Google nazwę usługi i miasta zanim podejmie decyzję (Statista, 2025). Pierwsze trzy firmy w Local Pack zbierają większość kliknięć z tego ruchu. Reszta — niezależnie od jakości strony internetowej, oferty czy ceny — nie istnieje dla pierwszego ekranu klienta. Pozycjonowanie wizytówki Google to nie opcja. To warunek widoczności lokalnej w 2026.
+Klient z telefonu rzadko przewija niżej. Dzwoni do jednej z trzech firm z mapy.
+
+Twoja wizytówka może istnieć od lat i nadal nie pojawiać się w tej trójce.
+
+Co decyduje o miejscu? Google opisuje to sam. Poniżej kroki, które z tego wynikają.
 
 ---
 
-## Czym jest wizytówka Google i jak działa Local Pack? {#czym-jest}
+## Co to jest Local Pack w Google? {#local-pack}
 
-Google Business Profile (GBP), dawniej Google Moja Firma (GMF), to bezpłatny profil firmowy w ekosystemie Google obejmujący: kartę firmy w Google Maps, blok Local Pack w wynikach wyszukiwania, panel boczny Knowledge Graph oraz integrację z Google AI Overview dla zapytań lokalnych. Wizytówka jest **odrębną warstwą widoczności** od strony internetowej firmy — Google indeksuje ją osobno i wyświetla niezależnie.
+Local Pack to blok wyników z mapą i zwykle trzema firmami, który Google pokazuje przy wyszukiwaniach z intencją lokalną. Pojawia się nad zwykłymi wynikami, np. dla „mechanik Olsztyn” albo „dentysta blisko mnie”.
 
-Local Pack to blok trzech firm prezentowany **nad** klasycznymi wynikami organicznymi, gdy Google wykryje w zapytaniu intencję lokalną. Zapytania typu „dentysta Warszawa", „kancelaria Kraków", „hotel Wrocław centrum" praktycznie zawsze aktywują Local Pack. **Dla zapytań z lokalną intencją 46% kliknięć trafia do trzech firm w Local Pack** (BrightLocal, 2025) — zanim użytkownik scrolluje do pozycji organicznych poniżej. Klient na pozycji 4 w Google Maps lub pierwszej organicznej dostaje pozostałe ~15% kliknięć podzielone między kilkanaście wyników.
+Każda firma w Local Pack to wizytówka Google, czyli Profil Firmy w Google (dawniej Google Moja Firma). Klient widzi nazwę, ocenę, adres i przycisk „Zadzwoń”.
 
-Dla firmy lokalnej oznacza to konkretną rzecz: **wpis w Google Maps bez optymalizacji nie wystarczy.** Algorytm Local Pack wybiera trzy firmy z dziesiątek dostępnych — i robi to według precyzyjnych sygnałów.
+**Bez wizytówki nie ma Cię w Local Pack.** Sama strona internetowa tu nie wystarczy.
 
 ---
 
-## Co decyduje o pozycji wizytówki Google w 2026? {#czynniki}
+## Jak Google wybiera firmy do Local Pack? {#czynniki}
 
-Google nie publikuje pełnej dokumentacji algorytmu Local Pack, ale na podstawie publicznych badań branżowych (Whitespark 2025, BrightLocal 2025, Moz Local Ranking Factors) wiadomo, że decydują trzy grupy sygnałów: **Relevance** (dopasowanie), **Distance** (odległość) i **Prominence** (autorytet). Tabela pokazuje wagi.
+Google wybiera firmy do wyników lokalnych według trzech kryteriów, które sam opisuje w pomocy Profilu Firmy.
 
-| Grupa sygnałów | Co znaczy w praktyce | Waga w 2026 |
+| Kryterium | Co oznacza | Na co masz wpływ |
 |---|---|---|
-| **Prominence** | Liczba i jakość opinii, lokalne wzmianki w prasie/portalach, autorytet domeny firmy, NAP consistency w katalogach | 🟢🟢🟢 Najwyższa |
-| **Relevance** | Dopasowanie kategorii GBP, opisu, atrybutów i postów do intencji zapytania | 🟢🟢 Wysoka |
-| **Distance** | Fizyczna odległość firmy od użytkownika lub centrum poszukiwań | 🟢🟢 Wysoka |
-| **GBP Completeness** | Kompletność pr
+| Trafność | czy wizytówka pasuje do wyszukiwania | kategoria, usługi, opis |
+| Odległość | jak daleko jest firma od szukającego | adres i obszar działania |
+| Rozpoznawalność | jak znana jest firma w sieci | opinie, wzmianki, strona, linki |
+
+Google podaje też, że liczba opinii i średnia ocena wpływają na pozycję. Pozycja strony w zwykłych wynikach również się liczy.
+
+**Odległości nie zmienisz.** Trafność i rozpoznawalność zależą od Ciebie.
+
+---
+
+## Jak trafić do Local Pack? 7 kroków {#kroki}
+
+Do Local Pack trafisz przez kompletną wizytówkę, opinie i spójne dane firmy. Kolejność ma znaczenie.
+
+1. **Zweryfikuj wizytówkę.** Bez weryfikacji Google może jej nie pokazywać.
+2. **Wybierz dokładną kategorię główną.** „Kancelaria prawa spadkowego” zamiast samego „Prawnik”, jeśli taka kategoria istnieje.
+3. **Uzupełnij wszystkie pola.** Godziny, usługi, obszar działania, zdjęcia, opis firmy.
+4. **Zbieraj opinie i odpowiadaj na każdą.** Poproś klienta o opinię zaraz po usłudze.
+5. **Ujednolij dane firmy.** Ta sama nazwa, adres i telefon na stronie, w wizytówce i w katalogach.
+6. **Dodaj na stronie podstronę usługi z miastem.** Wizytówka powinna prowadzić do strony, która opisuje usługę w Twoim mieście.
+7. **Publikuj aktualności w wizytówce.** Oferty i nowości pokazują, że firma działa.
+
+**Nie wiesz, który krok blokuje Twoją wizytówkę?** Sprawdzimy to w bezpłatnym audycie. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
+
+---
+
+## Jak zoptymalizować wizytówkę Google pod GEO i ChatGPT? {#geo}
+
+Wizytówkę pod GEO optymalizujesz tak, żeby asystenci AI mogli z niej wziąć jasne fakty o firmie. Gemini i Tryb AI Google korzystają z danych Google, a ChatGPT szuka w sieci.
+
+Co dodać:
+- **opis z konkretami:** co robisz, dla kogo, gdzie i od jakiej ceny;
+- **usługi z nazwami, które wpisują klienci,** a nie nazwy wewnętrzne;
+- **pytania i odpowiedzi** z najczęstszymi pytaniami klientów;
+- **te same dane na stronie** w danych strukturalnych (LocalBusiness Schema).
+
+Więcej o tym, jak AI wybiera firmy: [Jak pojawić się w 
 
 ---
 

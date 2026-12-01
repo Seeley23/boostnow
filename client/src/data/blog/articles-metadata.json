@@ -1740,12 +1740,12 @@
   },
   {
     "id": 20,
-    "title": "Pozycjonowanie Wizytówki Google — Jak Twoja Firma Trafia do Local Pack [2026]",
-    "seoTitle": "Pozycjonowanie Wizytówki Google — Local Pack 2026",
-    "meta_description": "Pozycjonowanie wizytówki Google — jak firma trafia do Local Pack. 46% kliknięć lokalnych zbiera top 3. Strategia BoostNow z case studies.",
-    "semantic_anchors": "pozycjonowanie wizytówki google",
+    "title": "Local Pack i wizytówka Google: jak trafić do mapy 3 firm [2026]",
+    "seoTitle": "Local Pack: jak trafić do mapy Google? 7 kroków | BoostNow",
+    "meta_description": "Co to jest Local Pack i jak trafić do mapy z trzema firmami w Google? 7 kroków według zasad Google, błędy wizytówki i optymalizacja pod ChatGPT.",
+    "semantic_anchors": "local pack",
     "target_industry": "General",
-    "word_count": 1705,
+    "word_count": 985,
     "slug": "pozycjonowanie-wizytowki-google",
     "date": "2026-12-01",
     "schemaJson": {
@@ -1753,33 +1753,14 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Pozycjonowanie Wizytówki Google — Jak Twoja Firma Trafia do Local Pack",
-          "description": "Pozycjonowanie wizytówki Google — strategia Local Pack z case studies BoostNow. 46% kliknięć lokalnych zbiera top 3.",
+          "headline": "Local Pack i wizytówka Google: jak trafić do mapy 3 firm [2026]",
+          "description": "Co to jest Local Pack i jak trafić do mapy z trzema firmami w Google? 7 kroków według zasad Google, błędy wizytówki i optymalizacja pod ChatGPT.",
           "datePublished": "2026-06-12",
-          "dateModified": "2026-06-12",
+          "dateModified": "2026-12-01",
           "inLanguage": "pl-PL",
           "author": {
             "@type": "Person",
-            "name": "Mateusz Nowotka",
-            "jobTitle": "CEO",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "BoostNow",
-              "url": "https://boostnow.pl"
-            },
-            "url": "https://www.linkedin.com/in/mateusz-nowotka/",
-            "sameAs": [
-              "https://www.linkedin.com/in/mateusz-nowotka/",
-              "https://boostnow.pl"
-            ],
-            "knowsAbout": [
-              "pozycjonowanie wizytówki Google",
-              "Google Business Profile",
-              "Local Pack",
-              "Local SEO",
-              "Google Moja Firma",
-              "GBP optimization"
-            ]
+            "name": "Mateusz Nowotka"
           },
           "publisher": {
             "@type": "Organization",
@@ -1796,42 +1777,42 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Czy pozycjonowanie wizytówki Google jest darmowe?",
+              "name": "Co to jest Local Pack?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Założenie wizytówki Google jest bezpłatne. Pozycjonowanie wymaga czasu wlasciciela (3-5 godzin tygodniowo) lub budzetu agencyjnego. BoostNow oferuje pakiety Local SEO od 1 500 PLN miesiecznie."
+                "text": "Local Pack to blok z mapą i zwykle trzema firmami, który Google pokazuje nad wynikami przy wyszukiwaniach lokalnych. Każda firma w nim to wizytówka Google."
               }
             },
             {
               "@type": "Question",
-              "name": "Ile czasu zajmuje pojawienie sie w Local Pack?",
+              "name": "Jak trafić do Local Pack?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pierwsze efekty 4-8 tygodni od pelnej optymalizacji GBP. W mniej konkurencyjnych miastach efekty mogą byc widoczne szybciej. Caruma osiagnela globalna widocznosc AI w 90 dni."
+                "text": "Zweryfikuj wizytówkę, wybierz dokładną kategorię, uzupełnij wszystkie pola i zbieraj opinie. Dbaj o te same dane firmy na stronie i w katalogach."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy moge sam pozycjonowac wizytowke Google?",
+              "name": "Od czego zależy pozycja w Mapach Google?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Podstawowa konfiguracja jest samodzielna. Pelna strategia wymaga audytu NAP, analizy kategorii konkurentow, integracji z SEO i GEO. Niewlasciwa konfiguracja moze szkodzic widocznosci."
+                "text": "Google podaje trzy kryteria: trafność, odległość i rozpoznawalność. Na pozycję wpływają też liczba opinii i średnia ocena."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak czesto aktualizowac Google Business Profile?",
+              "name": "Czy można dopisać słowa kluczowe do nazwy firmy w wizytówce?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Minimum 1 post tygodniowo, odpowiedz na opinie w 48 godzin, aktualizacja zdjec raz w miesiacu. Profil porzucony na 90+ dni traci ranking."
+                "text": "Nie. Wytyczne Google zabraniają dopisywania fraz do nazwy firmy. Wizytówka może zostać zawieszona."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy wizytowka Google wplywa na pozycjonowanie strony internetowej?",
+              "name": "Ile kosztuje pozycjonowanie wizytówki Google?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak, posrednio ale znaczaco. Sygnaly zaangazowania z GBP, opinie i NAP consistency wplywaja na autorytet domeny i Knowledge Graph firmy."
+                "text": "Założenie wizytówki jest bezpłatne. W BoostNow pozycjonowanie wizytówki jest częścią usługi od 800 zł netto miesięcznie, po bezpłatnym audycie."
               }
             }
           ]
