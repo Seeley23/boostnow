@@ -3,46 +3,12 @@ import { Check, X } from "lucide-react";
 
 export default function ComparisonSection() {
   const comparison = [
-    {
-      feature: "Podejście oparte na psychologii",
-      boostnow: true,
-      competitors: false
-    },
-    {
-      feature: "Decision Science + Neuromarketing",
-      boostnow: true,
-      competitors: false
-    },
-    {
-      feature: "Eliminacja błędów poznawczych",
-      boostnow: true,
-      competitors: false
-    },
-    {
-      feature: "Segmentacja po branżach (8 branż)",
-      boostnow: true,
-      competitors: false
-    },
-
-    {
-      feature: "Transparentny proces (3 fazy)",
-      boostnow: true,
-      competitors: false
-    },
-    {
-      feature: "Video Animation Services",
-      boostnow: true,
-      competitors: false
-    },
-    {
-      feature: "GEO Positioning (AI Search)",
-      boostnow: true,
-      competitors: false
-    },
-
-
-
-
+    { feature: "Pozycje w zwykłych wynikach Google", boostnow: true, competitors: true },
+    { feature: "Sprawdzamy, czy ChatGPT, Gemini i Perplexity polecają Twój sklep", boostnow: true, competitors: false },
+    { feature: "Praca nad obecnością w podsumowaniach AI nad wynikami Google (AI Overviews)", boostnow: true, competitors: false },
+    { feature: "Treści pisane jako odpowiedzi na pytania klientów", boostnow: true, competitors: false },
+    { feature: "Spójne dane firmy i produktów w Google i w internecie", boostnow: true, competitors: false },
+    { feature: "Efekty mierzone w Google Search Console i Google Analytics", boostnow: true, competitors: true },
   ];
 
   return (
@@ -57,13 +23,13 @@ export default function ComparisonSection() {
           className="max-w-3xl mx-auto text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">
-            Agencja SEO AI czy <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">tradycyjna agencja?</span>
+            Samo SEO czy <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">SEO + GEO?</span>
           </h2>
           <p className="text-xl text-gray-300">
-            BoostNow vs. Tradycyjne agencje marketingowe
+            Klient coraz częściej pyta AI, zanim wejdzie na stronę sklepu.
           </p>
           <p className="text-lg text-lime-400 font-semibold mt-4">
-            Łączymy SEO, GEO i optymalizację konwersji w jednej strategii.
+            Łączymy pozycjonowanie w Google z widocznością w ChatGPT i Google AI.
           </p>
         </motion.div>
 
@@ -78,9 +44,9 @@ export default function ComparisonSection() {
           <table className="w-full">
             <thead>
               <tr className="border-b border-white/10">
-                <th className="text-left py-4 px-4 text-white font-bold">Funkcjonalność</th>
-                <th className="text-center py-4 px-4 text-lime-400 font-bold">BoostNow</th>
-                <th className="text-center py-4 px-4 text-gray-400 font-bold">Konkurencja</th>
+                <th className="text-left py-4 px-4 text-white font-bold">Co obejmuje</th>
+                <th className="text-center py-4 px-4 text-lime-400 font-bold">SEO + GEO (BoostNow)</th>
+                <th className="text-center py-4 px-4 text-gray-400 font-bold">Samo SEO</th>
               </tr>
             </thead>
             <tbody>
@@ -120,28 +86,28 @@ export default function ComparisonSection() {
         >
           <div className="bg-white/5 border border-lime-400/20 rounded-lg p-6">
             <h3 className="text-xl font-bold text-lime-400 mb-3">
-              🧠 Psychologia
+              🔎 Google + AI
             </h3>
             <p className="text-gray-300 text-sm">
-              Robimy marketing oparty na psychologii decyzji, a nie na intuicji.
+              Jedna usługa: zwykłe wyniki Google, podsumowania AI Google, ChatGPT, Gemini i Perplexity.
             </p>
           </div>
 
           <div className="bg-white/5 border border-lime-400/20 rounded-lg p-6">
             <h3 className="text-xl font-bold text-lime-400 mb-3">
-              📊 Transparencja
+              📊 Dowody
             </h3>
             <p className="text-gray-300 text-sm">
-              Transparentny proces z 3 fazami. Wiesz dokładnie co się dzieje.
+              Caruma: 151 795 wyświetleń w Google w 90 dni. SU-2 Kiteboards: 4 pojawienia w jednej odpowiedzi AI Google.
             </p>
           </div>
 
           <div className="bg-white/5 border border-lime-400/20 rounded-lg p-6">
             <h3 className="text-xl font-bold text-lime-400 mb-3">
-              🎯 Rezultaty
+              🤝 Bez długich umów
             </h3>
             <p className="text-gray-300 text-sm">
-              Efekty mierzymy w Google Search Console i Google Analytics. Pokazujemy liczby, nie obietnice.
+              Bezpłatny audyt, potem od 800 zł netto miesięcznie. Nie obiecujemy miejsc, pokazujemy liczby.
             </p>
           </div>
         </motion.div>

@@ -18,13 +18,13 @@ export default function IndustriesSection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white text-center">
-            SEO i GEO dopasowane do <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">Twojej branży</span>
+            Pozycjonowanie w Google i w AI dla <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">Twojej branży</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Psychologia decyzji + mierzalne wyniki
+            SEO, ChatGPT, Google AI Overviews i pozycjonowanie GEO
           </p>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto mt-4">
-            Każda branża ma unikalne wyzwania. Dlatego personalizujemy naszą strategię do Twoich konkretnych potrzeb, celów i rynku.
+            Klienci w każdej branży pytają AI o coś innego. Dlatego najpierw sprawdzamy pytania Twoich klientów, a potem poprawiamy stronę.
           </p>
         </motion.div>
 
@@ -70,7 +70,7 @@ export default function IndustriesSection() {
               {/* Solutions */}
               <div>
                 <h4 className="text-lg font-semibold mb-4 text-foreground">
-                  Nasze Rozwiązanie
+                  Co robimy
                 </h4>
                 <div className="space-y-4">
                   {selectedIndustry.solutions.map((solution, idx) => (
@@ -89,83 +89,45 @@ export default function IndustriesSection() {
                 </div>
               </div>
 
-              {/* Result */}
-              <div className="mt-8 p-4 bg-lime-400/10 rounded-lg border border-lime-400/20">
-                <p className="text-sm text-muted-foreground mb-2">Wynik</p>
-                <p className="text-lg font-bold text-lime-400">
-                  {selectedIndustry.result}
-                </p>
-              </div>
             </div>
           </div>
 
-          {/* Right: Case Study */}
+          {/* Right: questions + proof */}
           <div>
             <div className="bg-card rounded-xl p-8 border border-border h-full">
               <h4 className="text-2xl font-bold mb-2 text-foreground">
-                Case Study
+                Pytania, które sprawdzamy w AI
               </h4>
               <p className="text-muted-foreground mb-6">
-                {selectedIndustry.caseStudy.title}
+                Wpisujemy je w Google, ChatGPT, Gemini i Perplexity. Patrzymy, czy odpowiedź poleca Ciebie, czy konkurencję.
               </p>
-
-              {/* Challenge */}
-              <div className="mb-6">
-                <h5 className="font-semibold text-foreground mb-2">Wyzwanie</h5>
-                <p className="text-sm text-muted-foreground">
-                  {selectedIndustry.caseStudy.challenge}
-                </p>
-              </div>
-
-              {/* Strategy */}
-              <div className="mb-6">
-                <h5 className="font-semibold text-foreground mb-2">Strategia</h5>
-                <p className="text-sm text-muted-foreground">
-                  {selectedIndustry.caseStudy.strategy}
-                </p>
-              </div>
-
-              {/* Results */}
-              <div className="mb-6">
-                <h5 className="font-semibold text-foreground mb-4">Wyniki</h5>
-                <div className="space-y-3">
-                  {selectedIndustry.caseStudy.results.map((result, idx) => (
-                    <div key={idx} className="flex justify-between items-start">
-                      <div>
-                        <p className="text-sm text-muted-foreground">
-                          {result.metric}
-                        </p>
-                        <p className="text-xs text-muted-foreground">
-                          {result.detail}
-                        </p>
-                      </div>
-                      <p className="text-xl font-bold text-lime-400">
-                        {result.value}
-                      </p>
-                    </div>
-                  ))}
+              <ul className="space-y-3 mb-8">
+                {selectedIndustry.questions.map((q, idx) => (
+                  <li key={idx} className="p-3 rounded-lg bg-background border border-border text-sm text-foreground">
+                    „{q}”
+                  </li>
+                ))}
+              </ul>
+              {selectedIndustry.proof && (
+                <div className="p-4 bg-lime-400/10 rounded-lg border border-lime-400/20">
+                  <p className="text-sm text-muted-foreground mb-1">Przykład: {selectedIndustry.proof.client}</p>
+                  <p className="text-base font-semibold text-lime-400">
+                    {selectedIndustry.proof.text}
+                  </p>
                 </div>
-              </div>
-
-              {/* Timeline */}
-              <div className="p-4 bg-lime-400/10 rounded-lg border border-lime-400/20">
-                <p className="text-sm text-muted-foreground mb-1">Czas realizacji</p>
-                <p className="text-lg font-bold text-lime-400">
-                  {selectedIndustry.caseStudy.timeline}
-                </p>
-              </div>
+              )}
             </div>
           </div>
         </div>
 
         {/* CTA */}
         <div className="text-center">
-          <button className="inline-flex items-center gap-2 px-8 py-4 bg-lime-400 text-black font-semibold rounded-lg hover:bg-lime-500 transition-colors">
-            Omów swoją sytuację
+          <a href="/audyt-ai-dla-sklepu" className="inline-flex items-center gap-2 px-8 py-4 bg-lime-400 text-black font-semibold rounded-lg hover:bg-lime-500 transition-colors">
+            Bezpłatny audyt widoczności w AI
             <ChevronRight className="w-5 h-5" />
-          </button>
+          </a>
           <p className="text-sm text-muted-foreground mt-4">
-            Nie znalazłeś swojej branży? Skontaktuj się z nami - mamy rozwiązanie dla każdego biznesu.
+            Nie widzisz swojej branży? Napisz na kontakt@boostnow.pl. Sprawdzimy, czy AI poleca Twoją firmę.
           </p>
         </div>
       </div>
