@@ -1,14 +1,21 @@
-# BoostNow — Pricing Overview
+# BoostNow — cennik
 
-## Usługi GEO / SEO
+Stan na: 2 grudnia 2026
 
-| Usługa | Opis | Orientacyjna cena |
-|--------|------|-------------------|
-| Audyt cytowalności AI | Raport luk + rekomendacje pod ChatGPT/Perplexity/AI Overviews | od 2 500 PLN |
-| Strategia GEO + SEO (3 mies.) | Plan + wdrożenie Lead-First, schema, llms.txt | od 8 000 PLN |
-| Retainer miesięczny | Content, monitoring cytowań, optymalizacje | od 3 500 PLN |
-| Konsultacja strategiczna | 60 min online | bezpłatna |
+## Jak pracujemy
 
-Ceny są orientacyjne. Każdy projekt wyceniamy indywidualnie po krótkiej rozmowie.
+| Krok | Co dostajesz | Cena |
+|------|--------------|------|
+| Bezpłatny audyt | Sprawdzamy, czy Google, ChatGPT, Gemini i Perplexity polecają Twój sklep lub firmę, i wskazujemy 3 najważniejsze poprawki | 0 zł |
+| Pozycjonowanie w Google i w AI (SEO + GEO) | Stała praca nad widocznością sklepu lub firmy w Google i w odpowiedziach AI | od 800 zł netto miesięcznie |
+
+- Zakres i cenę powyżej 800 zł netto ustalamy po audycie, zależnie od wielkości sklepu i konkurencji.
+- Bez długich umów.
+- Nie gwarantujemy konkretnego miejsca w Google ani polecenia w ChatGPT. Nikt nie może tego uczciwie zagwarantować.
+
+## Dla kogo
+
+- Sklepy internetowe: https://boostnow.pl/audyt-ai-dla-sklepu
+- Firmy i marki bez sklepu: https://boostnow.pl/pozycjonowanie-geo
 
 Kontakt: kontakt@boostnow.pl
