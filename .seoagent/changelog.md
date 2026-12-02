@@ -19,3 +19,10 @@
 - /pozycjonowanie-geo: H1 „Agencja GEO”, 5 pytań o agencję jako H3, tabela „jak sprawdzić agencję”, 12 pytań w FAQPage.
 - Przepisane: agencja-seo-ai, pozycjonowanie-stron-poznan, geo-co-to-jest, jak-pojawic-sie-w-chatgpt, pozycjonowanie-wizytowki-google (Local Pack), pozycjonowanie-lokalne, seo-dla-prawnika, Warszawa, Kraków, Wrocław, Katowice.
 - Usunięte niesprawdzalne liczby (46% kliknięć, 76% Statista i podobne) i sprzeczne ceny.
+
+## 2026-12-02 — NAP i treści bez zmyślonych liczb (PR #57, #58)
+- Telefon usunięty ze schema i stopki; wszędzie adres + e-mail (prerender, Footer.tsx, /kontakt, /o-nas).
+- Airtable Page_Sections: strona główna z potwierdzonymi dowodami (Caruma, SU-2, RudStudio), /kontakt i /o-nas z prawdziwą treścią zamiast szablonu.
+- Usunięte: „+156% konwersji”, „30-150%”, „80% szybciej”, ROAS 150%, „klient X 300%”, „50% ruchu z AI”.
+- 301: /aio-ecommerce → /audyt-ai-dla-sklepu, /oblicz-straty → /calculator, /slownik → /glossary; sitemap, stopka, llms.txt poprawione.
+- Do decyzji właściciela: sekcje wideo i pozycjonowanie CRO/neuromarketing na stronie głównej.
