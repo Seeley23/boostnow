@@ -1,133 +1,167 @@
-Google AI Overview odpowiada na 42% zapytań informacyjnych bez kliknięcia. Twoja firma jest w tej odpowiedzi — albo na zewnątrz.
+Klient czyta odpowiedź AI w Google, zanim zobaczy Twój sklep.
 
-**W tym artykule:**
-- [Czym jest Google AI Overview i kiedy się pojawia?](#czym-jest)
-- [Co decyduje, które strony są cytowane w AI Overview?](#co-decyduje)
-- [Case Caruma: cytowania w Google AI Overview obok KPMG i Komisji Europejskiej](#caruma)
-- [SEO pod AI Overviews vs Featured Snippet — różnice strategiczne](#porownanie)
+**Spis treści:**
+- [Czym jest Google AI Overviews?](#czym-jest)
+- [Czy trzeba coś zgłosić albo zapłacić?](#zgloszenie)
+- [6 kroków, żeby AI Overviews polecało Twój sklep](#kroki)
+- [Przykład: sklep z Olsztyna w odpowiedziach AI](#przyklad)
+- [Jak sprawdzić w 5 minut, czy AI Cię poleca?](#test)
+- [Czego nie robić?](#bledy)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> SEO pod AI Overviews to optymalizacja strony pod cytowania w Google AI Overview — bloku odpowiedzi AI pojawiającym się na samej górze wyników Google przed klasycznymi linkami. AI Overview obsługuje 42% wyszukiwań informacyjnych w 2026 (Search Engine Land, Q1 2026), z czego większość kończy się zero-click — użytkownik czyta odpowiedź i nie klika dalej. Firma cytowana w AI Overview otrzymuje brand awareness i autorytet bez clicks; firma pominięta nie istnieje w tych zapytaniach. BoostNow doprowadził Caruma do cytowań w Google AI Overview obok KPMG i Komisji Europejskiej w 90 dni od zera.
-> *Zaktualizowano: czerwiec 2026*
+> **Krótka odpowiedź**
+> Google AI Overviews to podsumowanie AI nad wynikami Google, z linkami do kilku stron. Żeby AI poleciło Twój sklep, Google musi znać Twoją stronę i móc pokazać jej opis w wynikach. Google nie wymaga nic więcej: zgłoszenia, opłaty ani specjalnych plików. Wygrywają strony, które jasno odpowiadają na pytanie klienta i mają aktualne dane w Google Merchant Center i wizytówce firmy.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
-Google AI Overview to nie kosmetyczna zmiana wyników wyszukiwania. To fundamentalna przebudowa lejka pozyskiwania klientów. Firma optymalizowana wyłącznie pod klasyczne pozycje 1-10 trafia teraz do drugorzędnej części SERP — pod AI Overview. Pierwszy ekran użytkownika obsługuje konkurencja.
+Klient pyta: „jaka deska do kitesurfingu dla początkującego?”.
+
+Nad wynikami Google pojawia się odpowiedź AI z kilkoma linkami. Klient może wybrać spośród nich i nie przewijać dalej.
+
+Jeśli Twojego sklepu nie ma w tej odpowiedzi, klient może go nie zauważyć. Nawet gdy jesteś wysoko w zwykłych wynikach.
 
 ---
 
-## Czym jest Google AI Overview i kiedy się pojawia? {#czym-jest}
+## Czym jest Google AI Overviews? {#czym-jest}
 
-Google AI Overview to blok generowanej AI odpowiedzi pojawiający się na szczycie wyników wyszukiwania Google dla określonych typów zapytań. Wdrożony przez Google w 2024-2025 jako rozszerzenie AI Mode, w 2026 obsługuje **42% zapytań informacyjnych** i rosnącą część zapytań nawigacyjnych (Search Engine Land, Q1 2026).
+Google AI Overviews to krótka odpowiedź napisana przez AI, widoczna nad zwykłymi wynikami Google. Pod nią albo obok niej są linki do stron, z których AI skorzystało. Po polsku Google nazywa to „Przegląd od AI”.
 
-AI Overview pojawia się najczęściej dla zapytań: pytających „jak", „co", „dlaczego", „który", „kiedy", „czy". Praktycznie każde pytanie research-stage potencjalnego klienta dotyczy AI Overview — a to właśnie te zapytania budują lejek B2B.
+Podsumowanie AI nie pojawia się przy każdym pytaniu. Google pokazuje je tylko wtedy, gdy uzna, że doda coś do zwykłych wyników. Często się więc nie pokazuje.
 
-Firma cytowana w AI Overview pojawia się jako jedno z 3-5 źródeł odpowiedzi z linkami i nazwami marek. **To ekspozycja porównywalna z pozycją 1 organicznie — ale z dodatkową walidacją jako „autorytatywne źródło wybrane przez Google AI".**
-
----
-
-## Co decyduje, które strony są cytowane w AI Overview? {#co-decyduje}
-
-Google nie publikuje precyzyjnego algorytmu doboru źródeł do AI Overview, ale na podstawie obserwacji wyników klientów BoostNow i badań publicznych (Princeton 2024, SearchEngineLand 2025-2026) wiadomo, że decyduje pięć grup sygnałów.
-
-| Sygnał | Co znaczy w praktyce |
-|---|---|
-| **E-E-A-T** | Experience, Expertise, Authoritativeness, Trustworthiness. Person Schema autora obowiązkowa. |
-| **Autorytet domeny** | Domain Rating / Domain Authority + świeżość publikacji |
-| **Direct Answer Box** | Bezpośrednia odpowiedź w pierwszych 30% treści, cytowalna samodzielnie |
-| **FAQ Schema** | Strukturalne pytania-odpowiedzi z JSON-LD |
-| **Spójność encji** | Marka rozpoznawana przez Google Knowledge Graph (LinkedIn, Wikidata) |
-
-Wymagana jest **kombinacja wszystkich pięciu** — nie wystarczy mieć trzech. To dlatego większość firm B2B z dobrym klasycznym SEO nie pojawia się w AI Overview: mają autorytet domeny i E-E-A-T, ale brak Direct Answer Box, brak FAQ Schema, brak Person Schema autora.
-
-**Wdrożenie wszystkich pięciu elementów wymaga koordynacji technicznej, contentowej i autorskiej — nie da się tego zrobić jako „jedna kampania".**
-
----
-
-## Case Caruma: cytowania w Google AI Overview obok KPMG i Komisji Europejskiej {#caruma}
-
-Caruma — klient BoostNow z sektora Digital Product Passport — to udokumentowany przykład, że mała firma B2B może zająć miejsce w Google AI Overview obok globalnych autorytetów w czasie krótszym niż kwartał. Start: nowa domena, zerowy ruch, brak rozpoznawalności marki w Google Knowledge Graph.
-
-**Wynik w 90 dni po wdrożeniu SEO pod AI Overviews przez BoostNow:**
-- **Aktywne cytowania w Google AI Overview obok KPMG i Komisji Europejskiej** dla fraz z kategorii DPP, ESPR, CSRD
-- 151 000 wyświetleń organicznych (+12 421%)
-- 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%)
-- TOP 1-2 organicznie na 5+ frazach globalnych EN
-- Dodatkowo: 41 sesji w Gemini, 9 w Perplexity
-
-W jaki sposób nowa marka konkuruje z KPMG (Domain Rating 92, dziesięciolecia autorytetu)? **Nie konkuruje na autorytecie domeny — konkuruje na precyzji merytorycznej treści, kompletności Person Schema autora, jakości Direct Answer Box i autonomii chunków cytowalnych.** Google AI Overview wybiera źródła według użyteczności dla użytkownika, nie według „kto jest większy".
-
-SU-2 Kiteboards (4x cytowania w jednym Google AI Overview w 120 dni) i RudStudio (panel boczny AI Overview obok Carbonfact i Renoon) potwierdzają tę zasadę w innych branżach.
-
----
-
-## SEO pod AI Overviews vs Featured Snippet — różnice strategiczne {#porownanie}
-
-Featured Snippet i AI Overview często myli się — oba pojawiają się na samej górze wyników, oba prezentują odpowiedź przed klasycznymi linkami. Różnica jest jednak strategiczna — i wpływa na techniki optymalizacji.
-
-| Wymiar | Featured Snippet | Google AI Overview |
+| | Podsumowanie AI (AI Overviews) | Czat AI w Google (Google AI Mode) |
 |---|---|---|
-| **Pochodzenie treści** | Bezpośredni cytat z jednej strony | Synteza AI z kilku stron |
-| **Liczba źródeł** | 1 źródło | 3-7 źródeł z linkami |
-| **Format odpowiedzi** | Akapit / lista / tabela | Tekst generowany + linki |
-| **CTR po pojawieniu** | 8-12% (zazwyczaj clicks) | 1-3% (zazwyczaj zero-click) |
-| **Główny benefit** | Ruch + autorytet | Brand awareness + autorytet |
-| **Sygnał #1** | Dokładne dopasowanie semantyczne | Autorytet encji + autonomia chunka |
+| Gdzie | nad zwykłymi wynikami | w osobnej karcie w Google |
+| Kiedy | tylko przy części pytań | gdy klient sam go otworzy |
+| Co to znaczy dla sklepu | Twój link stoi przy odpowiedzi, a zwykłe wyniki są niżej | liczy się tylko to, czy jesteś w odpowiedzi |
 
-**Strategia SEO pod AI Overviews wymaga innego myślenia niż pod Featured Snippet.** Featured Snippet to optymalizacja pod jedną doskonałą odpowiedź. AI Overview to optymalizacja pod **bycie wybranym jako jedno z kilku zaufanych źródeł** — wymaga to autorytetu marki, nie tylko jakosć treści.
+O czacie AI piszemy w artykule [Jak pojawić się w Google AI Mode](/blog/jak-pojawic-sie-w-google-ai-mode).
 
-→ [Sprawdź, czy Twoja firma może pojawić się w AI Overview — bezpłatna analiza](/kontakt)
+---
+
+## Czy trzeba coś zgłosić albo zapłacić? {#zgloszenie}
+
+Nie. Google pisze wprost, że do podsumowań AI nie ma dodatkowych wymagań. Strona musi spełnić dwa warunki:
+- Google musi ją znać, czyli pokazywać ją w zwykłych wynikach;
+- pod linkiem w wynikach musi móc pojawić się krótki opis strony.
+
+Google dodaje też, że nie potrzebujesz specjalnych plików ani znaczników dla AI. Działa to samo, co w zwykłej wyszukiwarce.
+
+---
+
+## 6 kroków, żeby AI Overviews polecało Twój sklep {#kroki}
+
+### 1. Sprawdź, czy Google zna Twoje produkty i kategorie
+
+AI poleca tylko strony, które Google już zna. W darmowym Google Search Console wklej adres strony produktu w pole „Sprawdź adres URL”.
+
+Sprawdź 5 najważniejszych produktów i 3 kategorie. Jeśli któraś strona nie jest w Google, kliknij „Poproś o zindeksowanie”.
+
+### 2. Upewnij się, że hosting nie blokuje Google
+
+Google zaleca sprawdzić, czy hosting i zapora serwera wpuszczają roboty wyszukiwarki. Ustawienia strony mogą być poprawne, a hosting i tak blokuje ruch.
+
+**Sprawdziliśmy to na sobie.** 2 grudnia 2026 zapora hostingu boostnow.pl odrzucała część robotów AI, choć ustawienia strony je wpuszczały. Poproś osobę od strony o taki test.
+
+### 3. Odpowiedz na pytanie klienta na stronie produktu
+
+AI wybiera strony, które od razu odpowiadają na pytanie. Na stronie produktu i kategorii napisz w pierwszych zdaniach:
+- co to jest i dla kogo;
+- czym różni się od podobnych produktów;
+- ile kosztuje i kiedy dotrze.
+
+Google może rozbić pytanie klienta na kilka mniejszych, np. o rozmiar, opinie i cenę. Strona, która odpowiada na wszystkie, ma większą szansę.
+
+### 4. Uzupełnij Google Merchant Center i wizytówkę firmy
+
+Google wprost zaleca aktualne dane w Merchant Center i w wizytówce firmy. Merchant Center to darmowe konto, przez które Google dostaje listę Twoich produktów z cenami.
+
+Sprawdź, czy ceny i dostępność są tam takie same jak w sklepie.
+
+### 5. Opisz produkty w kodzie strony tak samo jak na stronie
+
+To opis produktu w kodzie strony, którego klient nie widzi, a Google czyta (fachowo: dane strukturalne). Google podkreśla, że musi zgadzać się z tym, co widać na stronie.
+
+Poproś osobę od sklepu o sprawdzenie ceny, dostępności i opinii w tym opisie.
+
+### 6. Dodaj dobre zdjęcia i filmy produktu
+
+Google zaleca wspierać tekst wysokiej jakości zdjęciami i filmami. Pokaż produkt w użyciu, z bliska i w skali.
+
+---
+
+## Przykład: sklep z Olsztyna w odpowiedziach AI {#przyklad}
+
+SU-2 Kiteboards to sklep internetowy z Olsztyna. Pracowaliśmy nad nim 120 dni. Efekty:
+
+| Co | Wynik |
+|---|---|
+| Zwykłe wyniki Google | TOP 1 i TOP 2 |
+| Podsumowanie AI w Google | sklep pojawił się 4 razy w jednej odpowiedzi |
+| Lista linków obok odpowiedzi AI | TOP 1 na 4 frazach zakupowych |
+| Inne AI | obecność w ChatGPT i Perplexity |
+
+Podsumowania AI zwykle pojawiają się po 60–90 dniach od zmian na stronie. Tyle trwało to u naszych klientów.
+
+---
+
+## Jak sprawdzić w 5 minut, czy AI Cię poleca? {#test}
+
+1. Otwórz Google w trybie incognito.
+2. Wpisz pytanie klienta bez nazwy sklepu, np. „jaki [produkt] dla [kogo] do [kwota] zł?”.
+3. Jeśli nad wynikami jest podsumowanie AI, sprawdź linki przy nim. Szukaj swojego sklepu.
+4. Powtórz z 5 pytaniami, które zadają Twoi klienci. Zapisz, który sklep pojawia się najczęściej.
+5. Liczbę kliknięć z podsumowań AI sprawdzisz w Search Console. Opisujemy to w artykule [Czy Google AI przysyła Ci klientów?](/blog/search-console-raport-ai).
+
+---
+
+## Czego nie robić? {#bledy}
+
+- **Nie pisz osobnych tekstów „dla AI”.** Google mówi, że liczy się treść pisana dla ludzi.
+- **Nie płać za „pliki dla AI” ani specjalne znaczniki.** Google pisze, że nie są potrzebne do podsumowań AI.
+- **Nie kupuj gwarancji miejsca w AI.** Nikt nie może jej dać, bo Google sam wybiera linki do każdej odpowiedzi.
 
 ---
 
 ## Najczęściej zadawane pytania {#faq}
 
-**Czym jest SEO pod AI Overviews?**
-SEO pod AI Overviews to optymalizacja strony pod cytowania w Google AI Overview — bloku odpowiedzi AI na górze wyników Google. Wymaga kombinacji E-E-A-T (z Person Schema), Direct Answer Box, FAQ Schema, autorytetu encji marki i autonomicznych chunków 120-180 słów. → [AEO co to jest →](/blog/aeo-co-to-jest)
+**Jak pojawić się w Google AI Overviews?**
+Google musi znać Twoją stronę i móc pokazać jej opis w wynikach. Na stronach produktów odpowiedz od razu: co to jest, dla kogo, za ile. Uzupełnij też Google Merchant Center i wizytówkę firmy.
 
-**Czy AI Overview zastępuje klasyczne wyniki?**
-Nie całkowicie, ale dla 42% zapytań informacyjnych obsługuje pierwszy ekran użytkownika. Klasyczne wyniki pojawiają się poniżej — często bez clicks, bo użytkownik dostaje odpowiedź wyżej. → [Co to AI SEO →](/blog/ai-seo)
+**Czy za pojawienie się w AI Overviews trzeba płacić?**
+Nie. Google nie wymaga zgłoszenia ani opłaty, żeby strona trafiła do podsumowania AI. Liczy się to, czy strona jasno odpowiada na pytanie klienta.
 
-**Jak szybko mogę pojawić się w AI Overview?**
-4-12 tygodni dla większości branż przy kompletnym wdrożeniu wszystkich pięciu sygnałów. Caruma osiągnęła pierwsze cytowania w 90 dni od startu nowej domeny. Bez kompletnego wdrożenia — nigdy. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
+**Dlaczego przy moim pytaniu nie ma podsumowania AI?**
+Google pokazuje podsumowanie AI tylko wtedy, gdy uzna, że doda coś do zwykłych wyników. Przy wielu pytaniach w ogóle się nie pojawia.
 
-**Czy mogę sam zoptymalizować stronę pod AI Overview?**
-Technicznie tak — wszystkie elementy są dostępne. Praktycznie wymaga to koordynacji technikaliow (Schema markup), contentu (Direct Answer Box w pierwszych 30% każdej podstrony) i autorytetu marki (Person Schema autora + Knowledge Graph). BoostNow integruje wszystkie warstwy w jedną strategię. → [Bezpłatny audyt →](/kontakt)
+**Ile trwa, zanim sklep pojawi się w podsumowaniu AI?**
+U naszych klientów zwykle 60–90 dni od zmian na stronie. Sklep SU-2 Kiteboards pojawił się 4 razy w jednej odpowiedzi AI w ciągu 120 dni pracy.
 
-**Co jeśli moja konkurencja jest już w AI Overview?**
-Google AI Overview wybiera 3-7 źródeł dla każdego zapytania — zawsze jest miejsce na nowe. Wymaga to udowodnienia, że Twoja strona ma wyższą jakość lub głębszą ekspertyzę niż jeden z obecnych cytowanych. Audyt pokazuje konkretne luki. → [Bezpłatna konsultacja →](/kontakt)
+**Czy AI Overviews to to samo co Google AI Mode?**
+Nie. AI Overviews to podsumowanie nad zwykłymi wynikami. Google AI Mode to osobny czat, w którym klient rozmawia z AI. Oba korzystają ze stron, które Google zna.
 
 ---
 
 ## Źródła {#zrodla}
 
-1. Kanu, A. et al. (2024). *GEO: Generative Engine Optimization.* Princeton University. https://arxiv.org/abs/2311.09735
-2. Search Engine Land (2026). *AI Overview Impact Report Q1 2026.* https://searchengineland.com
-3. Google Search Central (2025). *AI Mode and AI Overview Documentation.* https://developers.google.com/search/docs
-4. Search Engine Journal (2025). *AI Overview CTR Study.* https://searchenginejournal.com
-5. Schema.org (2025). *FAQPage and Person Schema.* https://schema.org
+1. Google Search Central. *AI features and your website.* https://developers.google.com/search/docs/appearance/ai-features
+2. Google Search Central. *Optimizing your website for generative AI features on Google Search.* https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+3. Google Search Central Blog. *Deeper insights into your Search generative AI and property group performance in Search Console*, 1 grudnia 2026. https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
 
 ---
 
-## AI Overview to nowy pierwszy ekran Google — sprawdź czy Twoja firma tam jest
+## Sprawdzimy, czy AI Google poleca Twój sklep
 
-**Każdy miesiąc bez SEO pod AI Overviews to 42% zapytań informacyjnych obsłużonych przez konkurenta. Tym konkurentem może być mała firma, która po prostu wdrożyła to wcześniej.**
+Sprawdzimy Twój sklep w Google AI, ChatGPT, Gemini i Perplexity. Pokażemy, przy jakich pytaniach klientów AI poleca konkurencję i co poprawić najpierw. Audyt jest bezpłatny, potem pracujemy od 800 zł netto miesięcznie.
 
-Klienci BoostNow w Google AI Overview:
-- ✓ **Caruma** — cytowania obok KPMG i Komisji Europejskiej w 90 dni od nowej domeny
-- ✓ **SU-2 Kiteboards** — 4x cytowania w jednym AI Overview, TOP 1 panel boczny z obrazkiem
-- ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact i Renoon
-
-**[ZAREZERWUJ BEZPŁATNĄ KONSULTACJĘ →](/kontakt)**
-Jedno spotkanie. Konkretny plan. Zero zobowiązań.
+**[Bezpłatny audyt sklepu pod ChatGPT i AI →](/audyt-ai-dla-sklepu)** · Masz firmę bez sklepu? **[Bezpłatny audyt firmy →](/pozycjonowanie-geo#formularz)**
 
 ---
 
-*Powiązane artykuły:*
-*[AEO co to jest →](/blog/aeo-co-to-jest)*
-*[Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)*
-*[Co to AI SEO →](/blog/ai-seo)*
+*Powiązane:*
+*[Czy Google AI przysyła Ci klientów? →](/blog/search-console-raport-ai)*
+*[Jak pojawić się w Google AI Mode →](/blog/jak-pojawic-sie-w-google-ai-mode)*
+*[ChatGPT nie widzi mojego sklepu? →](/blog/chatgpt-nie-widzi-sklepu)*

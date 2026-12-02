@@ -5003,12 +5003,12 @@
   },
   {
     "id": 56,
-    "title": "SEO pod AI Overviews — Jak Być Cytowanym przez Google AI [2026]",
-    "seoTitle": "SEO pod Google AI Overviews — Przewodnik [2026]",
-    "meta_description": "SEO pod AI Overviews — jak być cytowanym przez Google AI. Case Caruma: panel AI Overview obok KPMG w 90 dni. BoostNow.",
-    "semantic_anchors": "seo pod ai overviews",
+    "title": "Jak pojawić się w Google AI Overviews? 6 kroków, żeby AI polecało Twój sklep",
+    "seoTitle": "Jak pojawić się w Google AI Overviews? 6 kroków | BoostNow",
+    "meta_description": "Chcesz, żeby Google AI polecało Twój sklep nad wynikami? 6 kroków, test w 5 minut i przykład sklepu, który to osiągnął.",
+    "semantic_anchors": "jak pojawić się w google ai overviews",
     "target_industry": "General",
-    "word_count": 1321,
+    "word_count": 1266,
     "slug": "seo-pod-ai-overviews",
     "date": "2026-12-02",
     "schemaJson": {
@@ -5016,42 +5016,28 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "SEO pod AI Overviews — Jak Być Cytowanym przez Google AI",
-          "description": "SEO pod AI Overviews — case Caruma: cytowania w Google AI Overview obok KPMG w 90 dni.",
-          "datePublished": "2026-05-26",
-          "dateModified": "2026-06-02",
+          "headline": "Jak pojawić się w Google AI Overviews? 6 kroków, żeby AI polecało Twój sklep",
+          "description": "Chcesz, żeby Google AI polecało Twój sklep nad wynikami? 6 kroków, test w 5 minut i przykład sklepu, który to osiągnął.",
           "inLanguage": "pl-PL",
+          "datePublished": "2026-05-26",
+          "dateModified": "2026-12-02",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/seo-pod-ai-overviews"
+          },
           "author": {
             "@type": "Person",
             "name": "Mateusz Nowotka",
-            "jobTitle": "CEO",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "BoostNow",
-              "url": "https://boostnow.pl"
-            },
-            "url": "https://www.linkedin.com/in/mateusz-nowotka/",
-            "sameAs": [
-              "https://www.linkedin.com/in/mateusz-nowotka/",
-              "https://boostnow.pl"
-            ],
-            "knowsAbout": [
-              "Google AI Overview",
-              "AEO",
-              "SEO",
-              "GEO",
-              "Featured Snippet",
-              "AI Mode"
-            ]
+            "url": "https://boostnow.pl/mateusz-nowotka"
           },
           "publisher": {
             "@type": "Organization",
             "name": "BoostNow",
-            "url": "https://boostnow.pl"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://boostnow.pl/blog/seo-pod-ai-overviews"
+            "url": "https://boostnow.pl",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://boostnow.pl/images/logo.svg"
+            }
           }
         },
         {
@@ -5059,42 +5045,42 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Czym jest SEO pod AI Overviews?",
+              "name": "Jak pojawić się w Google AI Overviews?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "SEO pod AI Overviews to optymalizacja pod cytowania w Google AI Overview. Wymaga E-E-A-T, Direct Answer Box, FAQ Schema, autorytetu encji marki i chunkow 120-180 slow."
+                "text": "Google musi znać Twoją stronę i móc pokazać jej opis w wynikach. Na stronach produktów odpowiedz od razu: co to jest, dla kogo, za ile. Uzupełnij też Google Merchant Center i wizytówkę firmy."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy AI Overview zastepuje klasyczne wyniki?",
+              "name": "Czy za pojawienie się w AI Overviews trzeba płacić?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nie calkowicie, ale dla 42% zapytan informacyjnych obsluguje pierwszy ekran uzytkownika. Klasyczne wyniki ponizej."
+                "text": "Nie. Google nie wymaga zgłoszenia ani opłaty, żeby strona trafiła do podsumowania AI. Liczy się to, czy strona jasno odpowiada na pytanie klienta."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak szybko moge pojawic sie w AI Overview?",
+              "name": "Dlaczego przy moim pytaniu nie ma podsumowania AI?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "4-12 tygodni dla wiekszosci branz przy kompletnym wdrozeniu. Caruma osiagnela cytowania w 90 dni od nowej domeny."
+                "text": "Google pokazuje podsumowanie AI tylko wtedy, gdy uzna, że doda coś do zwykłych wyników. Przy wielu pytaniach w ogóle się nie pojawia."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy moge sam zoptymalizowac strone pod AI Overview?",
+              "name": "Ile trwa, zanim sklep pojawi się w podsumowaniu AI?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Technicznie tak. Praktycznie wymaga koordynacji technikaliow, contentu i autorytetu marki. BoostNow integruje wszystkie warstwy."
+                "text": "U naszych klientów zwykle 60–90 dni od zmian na stronie. Sklep SU-2 Kiteboards pojawił się 4 razy w jednej odpowiedzi AI w ciągu 120 dni pracy."
               }
             },
             {
               "@type": "Question",
-              "name": "Co jesli konkurencja jest juz w AI Overview?",
+              "name": "Czy AI Overviews to to samo co Google AI Mode?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Google AI Overview wybiera 3-7 zrodel dla kazdego zapytania. Zawsze jest miejsce na nowe. Wymaga udowodnienia wyzszej jakosci niz obecny cytowany."
+                "text": "Nie. AI Overviews to podsumowanie nad zwykłymi wynikami. Google AI Mode to osobny czat, w którym klient rozmawia z AI. Oba korzystają ze stron, które Google zna."
               }
             }
           ]
