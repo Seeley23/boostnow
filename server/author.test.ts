@@ -34,3 +34,12 @@ describe("author E-E-A-T", () => {
     expect(box).toContain("AUTHOR.photoSmall");
   });
 });
+
+describe("article breadcrumbs", () => {
+  it("every article has BreadcrumbList in server JSON-LD", () => {
+    const json = JSON.stringify(getMetaForPath("/blog/search-console-raport-ai").schema);
+    expect(json).toContain('"BreadcrumbList"');
+    expect(json).toContain("https://boostnow.pl/blog/search-console-raport-ai");
+    expect(json.match(/"BreadcrumbList"/g)?.length).toBe(1);
+  });
+});

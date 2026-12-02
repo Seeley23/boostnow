@@ -95,7 +95,7 @@ Czytelnik to właściciel sklepu, nie programista. W każdym wpisie z bloku 6–
 2. **Treść:** `seo-geo-aeo-master` (struktura SEO + GEO + schema) i `artykul-ux` (styl). Lint: `npm run lint:articles` (draft dopisany do listy w package.json).
 3. **Title, H1, meta, tagi:** zawsze `seo-powerful-title`, `meta-description`, `seo-title-tag-generation-with-constraints` (zasada właściciela, `context.md`).
 4. **Przegląd:** `editorial-seo-review`, z notatką w `.seoagent/reviews/<slug>.md`. Liczby tylko z `context.md`, GSC, GA4 albo źródła otwartego w sesji.
-5. **Publikacja:** rekord w Airtable (Title, SEO Title, Meta, Key Phrase, Content, Schema: `Article` z autorem `Person` i wydawcą, `FAQPage` z tymi samymi pytaniami co w treści, `BreadcrumbList` Strona główna › Blog › wpis); dopisanie wpisu do sekcji „Sklepy w ChatGPT i agentach zakupowych AI” w `client/public/llms.txt` → commit → PR → scalenie → wdrożenie.
+5. **Publikacja:** rekord w Airtable (Title, SEO Title, Meta, Key Phrase, Content, Schema: `Article` z autorem `Person` i wydawcą, `FAQPage` z tymi samymi pytaniami co w treści; `BreadcrumbList` dodaje automatycznie `server/page-meta.ts`); dopisanie wpisu do sekcji „Sklepy w ChatGPT i agentach zakupowych AI” w `client/public/llms.txt` → commit → PR → scalenie → wdrożenie.
 6. **Kontrola na żywo:** title, H1, canonical, treść = draft, widok 390 px.
 7. **Linki:** 2–3 linki z istniejących wpisów do nowego (aktualizacja w Airtable).
 8. **Raport dzienny:** adres do „Poproś o zindeksowanie” w GSC.

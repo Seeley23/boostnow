@@ -299,6 +299,22 @@ function buildMetaMap(): Record<string, PageMeta> {
           : [a.schemaJson];
     }
     if (schema) schema = schema.map(withAuthor);
+    // BreadcrumbList in the server HTML (the React one exists only after JS runs).
+    // Skip if the Airtable schema already carries one.
+    if (!JSON.stringify(schema || []).includes('"BreadcrumbList"')) {
+      schema = [
+        ...(schema || []),
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "BoostNow", item: BASE + "/" },
+            { "@type": "ListItem", position: 2, name: "Blog", item: BASE + "/blog" },
+            { "@type": "ListItem", position: 3, name: a.title || a.slug, item: BASE + routePath },
+          ],
+        },
+      ];
+    }
     articlesMeta[routePath] = {
       title: (a.seoTitle && a.seoTitle !== a.title ? a.seoTitle : a.title) || "BoostNow Blog",
       description: a.meta_description || "",
