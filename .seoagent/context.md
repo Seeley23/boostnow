@@ -23,6 +23,19 @@ Zanim powstanie temat, title albo akapit, odpowiedz:
 4. Czy przykłady dotyczą sklepów, produktów i marek, a nie „naszej strony” czy „fraz”?
 Jeśli choć jedna odpowiedź to „nie”, temat lub tekst nie wychodzi.
 
+## Słownik: słowa, których właściciel nie zna (zamień zawsze)
+| Nie pisz | Pisz |
+|---|---|
+| Tryb AI, AI Mode | czat AI w Google (Google AI Mode); „Tryb AI” tylko jako nazwa przycisku w Google |
+| Przegląd od AI, AI Overviews | podsumowanie AI nad wynikami Google |
+| indeks, indeksacja | Google zna stronę / strona jest w Google |
+| CTR | odsetek kliknięć |
+| fragment, snippet, nosnippet | opis strony w wynikach Google |
+| dane strukturalne, schema | opis produktu w kodzie strony (nazwa fachowa najwyżej raz, w nawiasie) |
+| feed produktowy | plik z listą produktów (feed) |
+| query fan-out, crawler, bot, SERP, GEO, AEO, LLM | pomiń albo powiedz, co to robi dla sprzedaży |
+Nazwa fachowa może pojawić się raz w nawiasie, jeśli klient wpisuje ją w Google (np. „Google AI Mode”).
+
 ## Zakazy
 - Nie podawać kwot ani warunków umów klientów (np. ile płaciła Caruma).
 - Nie wymyślać liczb, badań ani źródeł. Liczba bez źródła = do usunięcia.
