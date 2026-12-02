@@ -33,23 +33,27 @@ export default function VideoAnimationSection() {
   const services = [
     {
       number: "1",
-      title: "Strategia & Audyt",
-      desc: "Uszczelniamy lejek sprzedaży. Naukowa optymalizacja (CRO), która zatrzymuje uciekający budżet.",
+      title: "Bezpłatny audyt widoczności w AI",
+      desc: "Wpisujemy pytania Twoich klientów w Google, ChatGPT, Gemini i Perplexity. Pokazujemy, kiedy AI poleca konkurencję i co poprawić najpierw.",
+      href: "/audyt-ai-dla-sklepu",
     },
     {
       number: "2",
-      title: "Płatne Kampanie (Ads)",
-      desc: "Kupujemy zysk, nie puste kliknięcia. Precyzyjne dotarcie na Facebooku, Google, TikToku i Instagram.",
+      title: "Pozycjonowanie w Google (SEO)",
+      desc: "Strony produktów, kategorii i usług, które Google zna i pokazuje wysoko na pytania zakupowe. Efekty widać w Google Search Console.",
+      href: "/blog/seo-dla-sklepu-internetowego",
     },
     {
       number: "3",
-      title: "AI Agents & Automatyzacja",
-      desc: "Autonomiczne systemy przejmują obsługę i sprzedaż 24/7. Skaluj biznes bez powiększania zespołu.",
+      title: "Widoczność w ChatGPT (pozycjonowanie GEO)",
+      desc: "Treści, które ChatGPT, Gemini i Perplexity cytują i polecają. Sprawdzamy, co AI mówi o Twojej firmie, i poprawiamy to.",
+      href: "/pozycjonowanie-geo",
     },
     {
       number: "4",
-      title: "Video AI",
-      desc: "Szybciej i skuteczniej. Generujemy wideo (Influencers, UGC, Motion), które sprzedaje za Ciebie.",
+      title: "Google AI Overviews",
+      desc: "Podsumowanie AI nad wynikami Google pokazuje kilka linków. Pracujemy nad tym, żeby był wśród nich Twój sklep.",
+      href: "/blog/seo-pod-ai-overviews",
     },
   ];
 
@@ -68,7 +72,7 @@ export default function VideoAnimationSection() {
             variants={itemVariants}
             className="text-4xl md:text-5xl font-bold mb-12 leading-tight max-w-4xl text-white text-center"
           >
-            Co <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">robimy?</span>
+            Pozycjonowanie w Google, ChatGPT i <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">Google AI</span>
           </motion.h2>
 
           {/* Services Grid */}
@@ -77,11 +81,12 @@ export default function VideoAnimationSection() {
             className="grid md:grid-cols-2 gap-8"
           >
             {services.map((service, idx) => (
-              <motion.div
+              <motion.a
                 key={idx}
+                href={service.href}
                 variants={cardVariants}
                 whileHover={{ y: -4, transition: { duration: 0.2 } }}
-                className="bg-gray-900/50 border border-gray-800 rounded-lg p-8 group cursor-pointer transition-all hover:border-lime-400/50"
+                className="bg-gray-900/50 border border-gray-800 rounded-lg p-8 group cursor-pointer block text-left transition-all hover:border-lime-400/50"
               >
                 <div className="flex items-start gap-4 mb-4">
                   <div className="w-10 h-10 rounded-lg bg-lime-400/20 flex items-center justify-center flex-shrink-0">
@@ -94,7 +99,7 @@ export default function VideoAnimationSection() {
                 <p className="text-sm text-gray-400 group-hover:text-gray-300 transition-colors leading-relaxed">
                   {service.desc}
                 </p>
-              </motion.div>
+              </motion.a>
             ))}
           </motion.div>
         </motion.div>

@@ -5,31 +5,31 @@ import { Link } from "wouter";
 export default function RecentArticlesSection() {
   const recentArticles = [
     {
-      id: 1,
-      title: "Jak zwiększyć konwersje e-commerce o 300%? Metodologia Architektów Decyzji",
-      description: "Psychologia Konwersji na Żywo ujawnia 5 błędów, które niszczą konwersje. Dowiedz się, jak je eliminować.",
-      category: "E-commerce",
-      date: "30 grudnia 2025",
-      readTime: "9 min",
-      semanticAnchors: ["Architekci Decyzji", "Psychologia Konwersji na Żywo"]
+      id: "seo-pod-ai-overviews",
+      title: "Jak pojawić się w Google AI Overviews? 6 kroków",
+      description: "Co zrobić, żeby podsumowanie AI nad wynikami Google polecało Twój sklep. Bez zgłoszeń i opłat.",
+      category: "Google AI",
+      date: "grudzień 2026",
+      readTime: "6 min",
+      semanticAnchors: ["Google AI Overviews", "SEO"]
     },
     {
-      id: 2,
-      title: "Jak stać się Architektem Decyzji klienta? 5 błędów w e-commerce, które niszczą konwersje.",
-      description: "Architekci Decyzji znają sekret: prospect kupuje nie z powodu ceny, ale z powodu tarcia poznawczego.",
-      category: "E-commerce",
-      date: "29 grudnia 2025",
-      readTime: "8 min",
-      semanticAnchors: ["Architekci Decyzji", "System Przymusu Uwagi"]
+      id: "jak-pojawic-sie-w-google-ai-mode",
+      title: "Jak pojawić się w Google AI Mode? 5 kroków",
+      description: "Czat AI w Google odpowiada klientom bez listy wyników. Sprawdź, jak trafić do jego odpowiedzi.",
+      category: "Google AI",
+      date: "grudzień 2026",
+      readTime: "6 min",
+      semanticAnchors: ["Google AI Mode", "pozycjonowanie GEO"]
     },
     {
-      id: 3,
-      title: "Dlaczego 68% klientów porzuca koszyk? Odkryj, jak stać się Architektem Decyzji.",
-      description: "Architekci Decyzji – Zredukuj porzucenia koszyka o 62% w 21 dni. Kompleksowy przewodnik dla e-commerce.",
-      category: "E-commerce",
-      date: "28 grudnia 2025",
-      readTime: "10 min",
-      semanticAnchors: ["Eliminacja Błędów Poznawczych", "Psychologia Konwersji na Żywo"]
+      id: "search-console-raport-ai",
+      title: "Czy Google AI przysyła Ci klientów? Sprawdź w 5 minut",
+      description: "Nowy raport w Google Search Console pokazuje kliknięcia z odpowiedzi AI. Jak go czytać.",
+      category: "Pomiar",
+      date: "grudzień 2026",
+      readTime: "5 min",
+      semanticAnchors: ["Google Search Console", "ruch z AI"]
     }
   ];
 
@@ -68,7 +68,7 @@ export default function RecentArticlesSection() {
               >
                 {/* Article Number */}
                 <div className="absolute top-4 right-4 text-lime-400 font-bold text-2xl opacity-20">
-                  #{article.id}
+                  {article.category}
                 </div>
 
                 {/* Content */}
@@ -138,7 +138,7 @@ export default function RecentArticlesSection() {
             </button>
           </Link>
           <p className="text-gray-400 text-sm">
-            20+ artykułów o Decision Science, psychologii decyzji i neuromarketing'u
+            Poradniki o pozycjonowaniu w Google, ChatGPT i Google AI dla właścicieli sklepów i firm
           </p>
         </motion.div>
       </div>

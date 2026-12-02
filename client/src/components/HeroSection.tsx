@@ -7,8 +7,8 @@ interface HeroProps {
 }
 
 export default function HeroSection({ title, subtitle }: HeroProps) {
-  const displayTitle = title || "Zdominuj Wyniki Wyszukiwania AI";
-  const displaySubtitle = subtitle || "Zwiększamy ROAS e-commerce o 150% w 90 dni dla marek z całej Polski. Architektura konwersji oparta na psychologii.";
+  const displayTitle = title || "Pozycjonowanie w Google i w ChatGPT dla sklepów";
+  const displaySubtitle = subtitle || "Sprawdzamy, czy Google, ChatGPT, Gemini i Perplexity polecają Twój sklep, i poprawiamy to. Bezpłatny audyt, potem od 800 zł netto miesięcznie.";
 
   return (
     <section className="relative flex items-center py-14 sm:py-16 lg:py-20 lg:min-h-[calc(100svh-6rem)] overflow-hidden bg-background">

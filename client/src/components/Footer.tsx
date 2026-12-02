@@ -65,8 +65,8 @@ export default function Footer() {
               />
             </a>
             <p className="text-sm text-muted-foreground mb-6 max-w-xs">
-              Agencja Aktywacji Klientów. Przyspieszamy wzrost Twojej marki poprzez
-              psychologię decyzji i mierzalne strategie.
+              Pozycjonowanie w Google, ChatGPT i Google AI. Sprawiamy, że AI poleca
+              Twój sklep i Twoją firmę.
             </p>
 
             <div className="flex items-center gap-3">
