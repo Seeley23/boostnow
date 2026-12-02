@@ -27,6 +27,7 @@
 | Strona na żywo | `curl` / Playwright | audyt techniczny, prerender, nagłówki, schema |
 | Ahrefs | plan niewystarczający | nie używać |
 | skillsmp.com, backend.composio.dev | zablokowane w sandboxie | nie obchodzić |
+| developers.google.com | dostępne (od 2.12.2026) | weryfikacja źródeł Google |
 
 ## Punkt startowy pomiaru
 
