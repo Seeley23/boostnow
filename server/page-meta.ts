@@ -15,7 +15,7 @@ export interface PageMeta {
   schema?: any[];
 }
 
-// ── Runtime file loaders ────────────────────────────────────────────────────────────
+// ── Runtime file loaders ──────────────────────────────────────────────────────────────────────
 
 function readJson(candidates: string[]): any {
   for (const p of candidates) {
@@ -58,6 +58,40 @@ function withAuthor(node: any): any {
 }
 
 const FOUNDER = authorPersonSchema();
+
+// Homepage LocalBusiness with official NAP + broad areaServed
+const HOME_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": BASE + "/#organization",
+  name: "BoostNow",
+  alternateName: "BoostNow Agencja Marketingowa",
+  url: BASE,
+  description: "Agencja SEO, GEO i optymalizacji konwersji. Specjalizacja w widoczności w Google, ChatGPT, Perplexity i Google AI Overviews.",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "ul. Marii Konopnickiej 11",
+    postalCode: "11-040",
+    addressLocality: "Dobre Miasto",
+    addressRegion: "warmińsko-mazurskie",
+    addressCountry: "PL",
+  },
+  areaServed: [
+    { "@type": "City", name: "Olsztyn" },
+    { "@type": "City", name: "Dobre Miasto" },
+    { "@type": "AdministrativeArea", name: "Warmińsko-Mazurskie" },
+    { "@type": "Country", name: "Polska" },
+  ],
+  founder: { "@id": BASE + "/mateusz-nowotka#person" },
+  sameAs: [
+    "https://www.linkedin.com/company/boostnowmarketing",
+    "https://www.facebook.com/profile.php?id=61585415810749",
+    "https://www.instagram.com/boostnow_marketing/",
+  ],
+  telephone: "+48 667 530 936",
+  email: "kontakt@boostnow.pl",
+  taxID: "7393776527",
+};
 
 // /audyt-ai-dla-sklepu: one @graph built from the page copy, so the FAQ and
 // texts in JSON-LD always match what the page shows.
@@ -272,7 +306,7 @@ function withServiceSchema(
   m.schema = [serviceSchema(name, m.description || name, routePath)];
 }
 
-// ── Meta map builder ────────────────────────────────────────────────────────────
+// ── Meta map builder ──────────────────────────────────────────────────────────────────
 
 function buildMetaMap(): Record<string, PageMeta> {
   // 1. CMS pages (source of truth: Airtable → website-cms.json)
@@ -334,6 +368,12 @@ function buildMetaMap(): Record<string, PageMeta> {
 
   // 3. Hardcoded static pages (not in Airtable)
   const staticMeta: Record<string, PageMeta> = {
+    "/": {
+      title: "Agencja SEO AI: pozycjonowanie w Google i ChatGPT | BoostNow",
+      description: "Agencja SEO AI BoostNow: pozycjonowanie w Google, ChatGPT i Google AI Overviews. Case studies: Caruma 151 tys. wyświetleń w 90 dni. Bezpłatna analiza.",
+      canonical: BASE + "/",
+      schema: [HOME_SCHEMA],
+    },
     "/aio": {
       title: "AIO – AI Optimization dla E-commerce | BoostNow",
       description:
@@ -410,7 +450,7 @@ function buildMetaMap(): Record<string, PageMeta> {
   return merged;
 }
 
-// ── Public API ────────────────────────────────────────────────────────────────
+// ── Public API ──────────────────────────────────────────────────────────────────
 
 let currentMap: Record<string, PageMeta> = buildMetaMap();
 
