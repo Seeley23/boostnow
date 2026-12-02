@@ -84,7 +84,7 @@ Każdy punkt zapisz w `.seoagent/audit/latest.md` jako `- [ ]` z poziomem `criti
 
 ## FAZA 4: PLAN I WDROŻENIE
 - `.seoagent/roadmap.md`: maksymalnie 10 zadań w kolejności ICE (wpływ × pewność × łatwość, każde 1–5), z adresem, frazami i miarą sukcesu.
-- Jeśli `TRYB` zawiera wdrożenie: zrób do `MAKS_ZMIAN` zadań z góry roadmapy. Każde: draft → lint → Airtable → PR → wdrożenie → sprawdzenie, czy treść na stronie jest identyczna z draftem. Testy przed scaleniem (znane stare błędy: reCAPTCHA, smarthost-airtable, print-deliverables).
+- Jeśli `TRYB` zawiera wdrożenie: zrób do `MAKS_ZMIAN` zadań z góry roadmapy. Każde: draft → lint → przegląd skillem `editorial-seo-review` (notatka w `.seoagent/reviews/<slug>.md`, blokery naprawione) → Airtable → PR → wdrożenie → sprawdzenie, czy treść na stronie jest identyczna z draftem. Testy przed scaleniem (znane stare błędy: reCAPTCHA, smarthost-airtable, print-deliverables).
 - `.seoagent/changelog.md`: data, co zmieniono, dlaczego (z danymi), adresy do zgłoszenia w GSC.
 
 ## FAZA 5: RAPORT DLA WŁAŚCICIELA (po polsku, krótko)
