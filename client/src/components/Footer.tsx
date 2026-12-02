@@ -159,7 +159,7 @@ export default function Footer() {
             <div className="text-xs text-muted-foreground">
               <p className="font-semibold text-foreground mb-1">BoostNow Agencja marketingowa</p>
               <p>ul. Marii Konopnickiej 11</p>
-              <p>11-040 Dobre Miasto</p>
+              <p>11-040 Dobre Miasto (20 km od Olsztyna)</p>
             </div>
             <div className="text-xs text-muted-foreground">
               <p className="font-semibold text-foreground mb-1">Dane Rejestrowe</p>
