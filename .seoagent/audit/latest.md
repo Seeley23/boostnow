@@ -25,7 +25,7 @@
 - [ ] **medium** — Host `mail.boostnow.pl` ma wyświetlenia w GSC (zapytanie „seo dla prawników”, URL mail.boostnow.pl/blog/seo-dla-prawnika-…). Z sandboxa host nie odpowiada (000), więc nie da się potwierdzić, co serwuje. Dodano 301 mail → boostnow.pl w `.htaccess`; sprawdzić w przeglądarce, że webmail nie jest pod tym hostem.
 - [ ] **medium** — Artykuł /blog/jak-pojawic-sie-w-google-ai-mode pisze, że Search Console nie ma osobnego raportu AI. Od czerwca 2026 jest raport funkcji generatywnej AI, od 1.12 z kliknięciami i CTR. → poprawione w tym cyklu razem z nowym wpisem.
 - [ ] **medium** — /calculator i /blog/pozycjonowanie-katowice-… mają w GSC stan „403” z sierpnia 2026 (ostatni skan 11.08 / 1.08). Dziś zwracają 200 dla Googlebota → „Poproś o zindeksowanie”.
-- [ ] **medium** — Opisy meta poza 140–160 znaków: 41/59 stron (głównie 115–139). Strony z wyświetleniami najpierw: /blog/ile-kosztuje-pozycjonowanie (132), /blog/tanie-pozycjonowanie-stron (133), /blog/jak-pojawic-sie-w-chatgpt (137).
+- [ ] **medium** — Opisy meta: nowy próg to maks. 135 znaków (skill meta-description). Do przeglądu: opisy dłuższe niż 135 i te, które są językiem narzędzi zamiast pytania czytelnika. Długości z crawla 2.12 są w `pages.json` (scratchpad); powtórzyć pomiar 30.12.
 
 ## Low
 - [ ] **low** — Brak tagów Twitter Card na 59/59 stronach (OG jest wszędzie).

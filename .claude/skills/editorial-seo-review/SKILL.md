@@ -18,7 +18,8 @@ description: "Ostatni przegląd artykułu BoostNow przed publikacją: fakty i li
   - linki wewnętrzne prowadzą do istniejących wpisów (`npx vitest run server/blog-links.test.ts`), a nie do adresów z `shared/blog-redirects.json`;
   - źródła zewnętrzne otwarte i zgodne z twierdzeniem; jeśli host jest zablokowany, zapisz „nie sprawdzono”, nie zgaduj;
   - pytania z FAQ w treści = pytania w FAQPage w polu Schema; `mainEntityOfPage` = `https://boostnow.pl/blog/<slug>`;
-  - CTA do `/pozycjonowanie-geo#formularz` (sklepy: `/audyt-ai-dla-sklepu`).
+  - CTA do `/pozycjonowanie-geo#formularz` (sklepy: `/audyt-ai-dla-sklepu`);
+  - title, H1, meta description i tagi powstały przez skille `seo-powerful-title`, `meta-description`, `seo-title-tag-generation-with-constraints`; meta maks. 135 znaków.
 - **Na żywo (po wdrożeniu):** kod 200, `<title>` i `<h1>` w HTML bez JS, canonical na siebie, brak `noindex`, treść z `articles.json` identyczna z draftem, widok 390 px (Playwright) bez poziomego przewijania tabel.
 - Ignoruj ścieżki `agent-files/…`, „publishing spec” i „Ready to publish” z sekcji niżej: u nas ich odpowiednikami są `drafts/`, `.seoagent/context.md` i zgoda właściciela w rozmowie.
 

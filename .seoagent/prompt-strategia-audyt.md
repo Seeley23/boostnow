@@ -49,7 +49,7 @@ Każdy punkt zapisz w `.seoagent/audit/latest.md` jako `- [ ]` z poziomem `criti
 - `robots.txt` wpuszcza OAI-SearchBot, ChatGPT-User, PerplexityBot, Googlebot; serwer nie odrzuca ich kodem 403 (sprawdź z nagłówkiem User-Agent danego robota).
 
 **Treść w HTML bez JavaScriptu (prerender)**
-- `<title>` 50–60 znaków, fraza na początku, unikalny; meta description 140–160 znaków;
+- `<title>` 50–60 znaków, fraza na początku, unikalny; meta description maks. 135 znaków; nowe wersje tylko skillami `seo-powerful-title`, `meta-description`, `seo-title-tag-generation-with-constraints` (patrz `context.md`);
 - dokładnie jeden `<h1>`, logiczne `h2`/`h3`; „Krótka odpowiedź” widoczna w HTML;
 - treść artykułu jest w HTML z serwera, nie tylko po załadowaniu skryptów.
 
