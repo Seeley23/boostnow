@@ -6,6 +6,8 @@
 - Nie ma pakietów z nazwami i widełkami (HIPERLOKALNY, PREMIUM itp.). Wyższa cena wynika z zakresu ustalonego po audycie.
 - Siedziba: Dobre Miasto (pod Olsztynem). Klienci z całej Polski obsługiwani zdalnie.
 - Cel biznesowy: 20+ klientów. KPI pośredni: 50 fraz na TOP 1. KPI właściwy: zapytania o audyt (formularz, GA4).
+- **Cel nadrzędny od 2.12.2026:** klienci to właściciele sklepów e-commerce. Usługa: optymalizacja sklepu pod agentów zakupowych AI, ChatGPT, Gemini i Perplexity (pojawianie się sklepu i polecanie jego produktów). Strona sprzedażowa: /audyt-ai-dla-sklepu. KPI: zapytania o audyt sklepu.
+- Treści piszemy dla właściciela sklepu (skutki dla sprzedaży, ile pracy, kto to robi), nie dla programisty. Technika na końcu tekstu albo wcale.
 
 ## Dowody, których wolno używać (zweryfikowane)
 - **Caruma (B2B, DPP):** 20.02–20.05.2026: 151 795 wyświetleń i 379 kliknięć w Google; poprzednie 90 dni: 1 209 i 35. Przegląd od AI obok KPMG i Komisji Europejskiej. GA4: 41 sesji z Gemini, 9 z Perplexity, 910 zdarzeń konwersji.
