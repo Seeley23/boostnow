@@ -1492,8 +1492,8 @@
   },
   {
     "id": 17,
-    "title": "Search Console: raport AI, kliknięcia i grupy zapytań AI (grudzień 2026)",
-    "seoTitle": "Search Console raport AI: kliknięcia i grupy zapytań AI",
+    "title": "Jak sprawdzić ruch z AI Overviews w Search Console (grudzień 2026)",
+    "seoTitle": "AI Overviews w Search Console: jak sprawdzić kliknięcia",
     "meta_description": "Search Console pokazuje kliknięcia i CTR z AI Overviews i Trybu AI. Zobacz, czym są grupy zapytań AI, udział w wyświetleniach i jak użyć nowych raportów.",
     "semantic_anchors": "search console raport ai",
     "target_industry": "General",
@@ -1505,7 +1505,7 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Search Console: raport AI, kliknięcia i grupy zapytań AI (grudzień 2026)",
+          "headline": "Jak sprawdzić ruch z AI Overviews w Search Console (grudzień 2026)",
           "description": "Search Console pokazuje kliknięcia i CTR z AI Overviews i Trybu AI. Zobacz, czym są grupy zapytań AI, udział w wyświetleniach i jak użyć nowych raportów.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-02",

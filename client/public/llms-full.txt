@@ -1203,7 +1203,7 @@ Caruma osiągnęła 151 000 wyświetleń w 90 dni — dla hotelu z aktywnym popy
 
 ---
 
-### Search Console: raport AI, kliknięcia i grupy zapytań AI (grudzień 2026)
+### Jak sprawdzić ruch z AI Overviews w Search Console (grudzień 2026)
 URL: https://boostnow.pl/blog/search-console-raport-ai
 Date: 2026-12-02
 
