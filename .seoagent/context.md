@@ -6,7 +6,7 @@
 - Nie ma pakietów z nazwami i widełkami (HIPERLOKALNY, PREMIUM itp.). Wyższa cena wynika z zakresu ustalonego po audycie.
 - Siedziba: Dobre Miasto (pod Olsztynem). Klienci z całej Polski obsługiwani zdalnie.
 - Cel biznesowy: 20+ klientów. KPI pośredni: 50 fraz na TOP 1. KPI właściwy: zapytania o audyt (formularz, GA4).
-- **Cel nadrzędny od 2.12.2026:** klienci to właściciele sklepów e-commerce. Usługa: optymalizacja sklepu pod agentów zakupowych AI, ChatGPT, Gemini i Perplexity (pojawianie się sklepu i polecanie jego produktów). Strona sprzedażowa: /audyt-ai-dla-sklepu. KPI: zapytania o audyt sklepu.
+- **Cel nadrzędny od 2.12.2026:** klienci to właściciele sklepów e-commerce, właściciele stron firmowych i marki (decydenci, którzy płacą). NIE specjaliści SEO, marketerzy z agencji ani programiści. Usługa: optymalizacja sklepu pod agentów zakupowych AI, ChatGPT, Gemini i Perplexity (pojawianie się sklepu i polecanie jego produktów). Strona sprzedażowa: /audyt-ai-dla-sklepu. KPI: zapytania o audyt sklepu.
 - Treści piszemy dla właściciela sklepu (skutki dla sprzedaży, ile pracy, kto to robi), nie dla programisty. Technika na końcu tekstu albo wcale.
 
 ## Dowody, których wolno używać (zweryfikowane)
@@ -14,6 +14,14 @@
 - **SU-2 Kiteboards (sklep z Olsztyna):** TOP 1 i TOP 2 w Google w 120 dni, 4 razy w jednej odpowiedzi Przeglądu od AI, TOP 1 w panelu bocznym na 4 frazach zakupowych, obecność w ChatGPT i Perplexity.
 - **RudStudio (moda):** panel boczny Przeglądu od AI obok Carbonfact i Renoon.
 - Czas efektów z wdrożeń: cytowania w Perplexity ok. 30 dni, Przegląd od AI zwykle 60–90 dni.
+
+## Bramka czytelnika (blokuje każdy temat i każdy tekst)
+Zanim powstanie temat, title albo akapit, odpowiedz:
+1. Czy **właściciel sklepu, firmy albo marki** wpisałby tę frazę w Google lub zadał to pytanie ChatGPT? Jeśli wpisze ją tylko SEO-wiec, temat odpada (np. „raport AI w Search Console”, „llms.txt”, „dane strukturalne”, „AEO co to”).
+2. Czy tekst mówi o **sprzedaży, klientach i pieniądzach**, a nie o narzędziach? Narzędzie pojawia się tylko jako sposób na sprawdzenie wyniku.
+3. Czy właściciel wie po lekturze, **co zrobić sam i kiedy zlecić to nam** (CTA /audyt-ai-dla-sklepu, dla firm bez sklepu /pozycjonowanie-geo#formularz)?
+4. Czy przykłady dotyczą sklepów, produktów i marek, a nie „naszej strony” czy „fraz”?
+Jeśli choć jedna odpowiedź to „nie”, temat lub tekst nie wychodzi.
 
 ## Zakazy
 - Nie podawać kwot ani warunków umów klientów (np. ile płaciła Caruma).

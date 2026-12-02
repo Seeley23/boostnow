@@ -12,6 +12,7 @@ description: "Ostatni przegląd artykułu BoostNow przed publikacją: fakty i li
 - **Wejście:** `drafts/<slug>.md`, `.seoagent/context.md` (cena, dowody, zakazy), `.seoagent/project.md`, plan fraz `seo-cluster/cluster-plan.json`.
 - **Wyjście:** notatka `.seoagent/reviews/<slug>.md` (data, wersja, co sprawdzono, co poprawiono, co czeka) i krótkie podsumowanie dla właściciela po polsku.
 - **Twarde zasady (blokują publikację):**
+  - BRAMKA CZYTELNIKA z `.seoagent/context.md`: tekst dla właściciela sklepu, firmy albo marki, nie dla SEO-wca; jeśli czytelnikiem jest specjalista, wpis nie wychodzi;
   - każda liczba ma źródło i datę; liczba bez źródła = usunąć (GSC, GA4, dane klienta z `context.md` albo strona źródła otwarta w tej sesji);
   - cena zawsze: bezpłatny audyt, potem od 800 zł netto miesięcznie; brak sprzecznych kwot w tekście;
   - zero kwot i warunków umów klientów (np. Caruma); zero nazw konkurentów w porównaniach; zero gwarancji pozycji;
