@@ -14,3 +14,4 @@ Kolejność ICE (wpływ × pewność × łatwość, każde 1–5). Stan na 2.12.
 | 8 | Opisy meta 140–160 znaków na 10 stronach z największą liczbą wyświetleń | lista w audycie | 2×4×5=40 | 0 opisów < 140 na tych stronach | agent |
 | 9 | Sprawdzenie indeksacji wpisów o miastach; jeśli „niezindeksowane”, połączyć z /blog/pozycjonowanie-lokalne | wpisy miejskie | 3×3×3=27 | stan w inspekcji GSC ok. 15.01.2027 | agent |
 | 10 | Case study wizytówki Google (frazy „pozycjonowanie w mapach google case study”, poz. 6–19) | nowy wpis | 4×3×2=24 | publikacja z danymi z Profilu Firmy | właściciel daje dane |
+| 11 | /audyt-ai-dla-sklepu: title, H1 i treść pod frazy zakupowe „pozycjonowanie sklepu w chatgpt”, „audyt widoczności sklepu w ai”, „widoczność sklepu w chatgpt” (w top 10 same oferty agencji: widoczni, dais, mayko, semfury). Tytuł i opis 3 skillami. | /audyt-ai-dla-sklepu | 5×3×4=60 | oferta w top 10 na 1 z 3 fraz do 31.01 | agent |
