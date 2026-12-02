@@ -1,0 +1,31 @@
+# Kontekst biznesowy BoostNow
+
+## Oferta i cena (stała, ustalona przez właściciela)
+- Bezpłatny audyt na start, potem pozycjonowanie (SEO + GEO) **od 800 zł netto miesięcznie**.
+- Bez długich umów. Bez gwarancji miejsca w Google ani polecenia w ChatGPT.
+- Nie ma pakietów z nazwami i widełkami (HIPERLOKALNY, PREMIUM itp.). Wyższa cena wynika z zakresu ustalonego po audycie.
+- Siedziba: Dobre Miasto (pod Olsztynem). Klienci z całej Polski obsługiwani zdalnie.
+- Cel biznesowy: 20+ klientów. KPI pośredni: 50 fraz na TOP 1. KPI właściwy: zapytania o audyt (formularz, GA4).
+
+## Dowody, których wolno używać (zweryfikowane)
+- **Caruma (B2B, DPP):** 20.02–20.05.2026: 151 795 wyświetleń i 379 kliknięć w Google; poprzednie 90 dni: 1 209 i 35. Przegląd od AI obok KPMG i Komisji Europejskiej. GA4: 41 sesji z Gemini, 9 z Perplexity, 910 zdarzeń konwersji.
+- **SU-2 Kiteboards (sklep z Olsztyna):** TOP 1 i TOP 2 w Google w 120 dni, 4 razy w jednej odpowiedzi Przeglądu od AI, TOP 1 w panelu bocznym na 4 frazach zakupowych, obecność w ChatGPT i Perplexity.
+- **RudStudio (moda):** panel boczny Przeglądu od AI obok Carbonfact i Renoon.
+- Czas efektów z wdrożeń: cytowania w Perplexity ok. 30 dni, Przegląd od AI zwykle 60–90 dni.
+
+## Zakazy
+- Nie podawać kwot ani warunków umów klientów (np. ile płaciła Caruma).
+- Nie wymyślać liczb, badań ani źródeł. Liczba bez źródła = do usunięcia.
+- Nie wymieniać konkurentów z nazwy w treściach porównawczych.
+- Nie tworzyć pustych stron „pod miasto/gminę” bez popytu w danych.
+- Nie obiecywać gwarancji pozycji.
+
+## Ton i styl
+- Polski, prosty, konkretny. Krótka odpowiedź na początku, nagłówki jako pytania, tabele, FAQ.
+- Standard tekstów: skill `artykul-ux` + `scripts/article-lint.mjs` (hak ≤ 15 słów, zdania ≤ 20 słów, instrukcje ≤ 20 słów).
+- Każdy artykuł kończy się CTA do `/pozycjonowanie-geo#formularz` (lub `/audyt-ai-dla-sklepu` dla sklepów).
+
+## Uprawnienia
+- Airtable: pełna zgoda właściciela na zmiany, bez pytania.
+- Commit, push, PR i scalenie do `main`: dozwolone.
+- Usuwanie rekordów archiwalnych w Airtable: dozwolone.
