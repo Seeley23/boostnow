@@ -1,9 +1,26 @@
 ---
 name: "editorial-seo-review"
-description: "Check facts, editorial quality, positioning, SEO, links, attribution, visuals and conversion before the owner's publish-readiness decision."
+description: "Ostatni przegląd artykułu BoostNow przed publikacją: fakty i liczby w źródłach, linki, metadane, schema, widok na telefonie, CTA. Użyj po artykul-ux i lint, przed wysłaniem do Airtable. Check facts, editorial quality, positioning, SEO, links, attribution, visuals and conversion before the owner's publish-readiness decision."
 ---
 
 # Editorial and SEO review
+
+> Źródło: Agenta-AI/agenta, `api/oss/.../seo-content-agent/1.0.0/skills/editorial-seo-review` (commit 29b9e6f, licencja MIT). Sekcja „BoostNow” poniżej ma pierwszeństwo przed resztą tekstu.
+
+## BoostNow: jak używać w tym repozytorium
+- **Kiedy:** po `artykul-ux` i `npm run lint:articles` bez błędów, przed zapisem do Airtable. Drugi raz po wdrożeniu, na stronie na żywo.
+- **Wejście:** `drafts/<slug>.md`, `.seoagent/context.md` (cena, dowody, zakazy), `.seoagent/project.md`, plan fraz `seo-cluster/cluster-plan.json`.
+- **Wyjście:** notatka `.seoagent/reviews/<slug>.md` (data, wersja, co sprawdzono, co poprawiono, co czeka) i krótkie podsumowanie dla właściciela po polsku.
+- **Twarde zasady (blokują publikację):**
+  - każda liczba ma źródło i datę; liczba bez źródła = usunąć (GSC, GA4, dane klienta z `context.md` albo strona źródła otwarta w tej sesji);
+  - cena zawsze: bezpłatny audyt, potem od 800 zł netto miesięcznie; brak sprzecznych kwot w tekście;
+  - zero kwot i warunków umów klientów (np. Caruma); zero nazw konkurentów w porównaniach; zero gwarancji pozycji;
+  - linki wewnętrzne prowadzą do istniejących wpisów (`npx vitest run server/blog-links.test.ts`), a nie do adresów z `shared/blog-redirects.json`;
+  - źródła zewnętrzne otwarte i zgodne z twierdzeniem; jeśli host jest zablokowany, zapisz „nie sprawdzono”, nie zgaduj;
+  - pytania z FAQ w treści = pytania w FAQPage w polu Schema; `mainEntityOfPage` = `https://boostnow.pl/blog/<slug>`;
+  - CTA do `/pozycjonowanie-geo#formularz` (sklepy: `/audyt-ai-dla-sklepu`).
+- **Na żywo (po wdrożeniu):** kod 200, `<title>` i `<h1>` w HTML bez JS, canonical na siebie, brak `noindex`, treść z `articles.json` identyczna z draftem, widok 390 px (Playwright) bez poziomego przewijania tabel.
+- Ignoruj ścieżki `agent-files/…`, „publishing spec” i „Ready to publish” z sekcji niżej: u nas ich odpowiednikami są `drafts/`, `.seoagent/context.md` i zgoda właściciela w rozmowie.
 
 ## Goal
 Help the owner publish something accurate, useful and well presented. Review from the reader's perspective as well as the site's goals, finding meaningful problems rather than performing checklist theatre.
