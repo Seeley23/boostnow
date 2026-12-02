@@ -1,4 +1,4 @@
-import { Mail, Phone, Linkedin, Instagram, Facebook } from "lucide-react";
+import { Mail, Linkedin, Instagram, Facebook } from "lucide-react";
 import { Link } from "wouter";
 
 const socialLinks = [
@@ -134,13 +134,6 @@ export default function Footer() {
             <h2 className="font-heading text-base font-semibold text-foreground mb-4">Kontakt</h2>
             <div className="space-y-4">
               <a
-                href="tel:+48667530936"
-                className="flex items-center gap-3 text-sm text-muted-foreground hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-2 py-1"
-              >
-                <Phone className="w-4 h-4" />
-                +48 667 530 936
-              </a>
-              <a
                 href="mailto:kontakt@boostnow.pl"
                 className="flex items-center gap-3 text-sm text-muted-foreground hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-2 py-1"
               >
@@ -167,7 +160,6 @@ export default function Footer() {
               <p className="font-semibold text-foreground mb-1">BoostNow Agencja marketingowa</p>
               <p>ul. Marii Konopnickiej 11</p>
               <p>11-040 Dobre Miasto (20 km od Olsztyna)</p>
-              <p className="mt-1"><a href="tel:+48667530936" className="hover:text-primary">+48 667 530 936</a></p>
             </div>
             <div className="text-xs text-muted-foreground">
               <p className="font-semibold text-foreground mb-1">Dane Rejestrowe</p>
