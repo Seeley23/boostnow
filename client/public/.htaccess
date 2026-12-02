@@ -34,6 +34,10 @@ RewriteRule ^blog/agencja-seo-blisko-centrum-olsztyna/?$ /olsztyn [R=301,L]
 RewriteRule ^blog/pozycjonowanie-stron-olsztyn/?$ /olsztyn [R=301,L]
 # Pozostałe numeryczne adresy /blog/N wskazywały kolejne wpisy, które zmieniły kolejność.
 RewriteRule ^blog/[0-9]+/?$ /blog [R=301,L]
+# Strony-duplikaty z dawnego CMS (pusty szablon) -> prawdziwe odpowiedniki
+RewriteRule ^aio-ecommerce/?$ /audyt-ai-dla-sklepu [R=301,L]
+RewriteRule ^oblicz-straty/?$ /calculator [R=301,L]
+RewriteRule ^slownik/?$ /glossary [R=301,L]
 
 # Nie przepisuj istniejących plików.
 RewriteCond %{REQUEST_FILENAME} -f

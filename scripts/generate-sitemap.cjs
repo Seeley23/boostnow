@@ -16,7 +16,6 @@ const TODAY = new Date().toISOString().split('T')[0];
 const STATIC_PAGES = [
   { loc: 'https://boostnow.pl/', priority: '1.0', changefreq: 'weekly' },
   { loc: 'https://boostnow.pl/aio', priority: '0.9', changefreq: 'weekly' },
-  { loc: 'https://boostnow.pl/aio-ecommerce', priority: '0.8', changefreq: 'weekly' },
   { loc: 'https://boostnow.pl/audyt-ai-dla-sklepu', priority: '0.8', changefreq: 'monthly' },
   { loc: 'https://boostnow.pl/pozycjonowanie-geo', priority: '0.9', changefreq: 'monthly' },
   { loc: 'https://boostnow.pl/blog', priority: '0.9', changefreq: 'daily' },

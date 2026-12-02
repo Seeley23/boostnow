@@ -65,7 +65,7 @@ const NAV = [
   ["/kontakt", "Kontakt"],
 ];
 const FOOTER = [
-  ["/aio-ecommerce", "AIO dla sklepów"],
+  ["/audyt-ai-dla-sklepu", "Audyt sklepu pod AI"],
   ["/mateusz-nowotka", "Mateusz Nowotka"],
   ["/regulamin", "Regulamin"],
   ["/polityka-prywatnosci", "Polityka prywatności"],
