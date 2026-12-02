@@ -14,384 +14,353 @@ interface GlossaryItem {
   id: string;
   term: string;
   definition: string;
-  category: "neuromarketing" | "seo" | "conversion" | "ecommerce" | "psychology";
+  category: "ai" | "seo" | "ecommerce";
   relatedTerms?: string[];
   relatedArticles?: Article[];
 }
 
 const glossaryItems: GlossaryItem[] = [
   {
-    id: "decision-science",
-    term: "Decision Science",
-    category: "neuromarketing",
-    definition: "Nauka o tym, jak ludzie podejmują decyzje. Łączy psychologię, ekonomię behawioralną i neuroscience. W marketingu Decision Science pomaga zrozumieć, co motywuje klienta do zakupu i jak etycznie wpłynąć na jego decyzję.",
-    relatedTerms: ["behavioral-economics", "neuromarketing", "cognitive-biases"],
-    relatedArticles: [
+    "id": "geo",
+    "term": "Pozycjonowanie GEO",
+    "definition": "Praca nad tym, żeby ChatGPT, Gemini, Perplexity i Google AI polecały Twoją firmę w swoich odpowiedziach. Skrót od Generative Engine Optimization. Obejmuje treści z bezpośrednimi odpowiedziami, dostęp robotów AI do strony i spójne dane firmy w internecie.",
+    "category": "ai",
+    "relatedTerms": [
+      "seo",
+      "aeo",
+      "ai-overviews"
+    ],
+    "relatedArticles": [
       {
-        id: "psychologia-sprzedazy",
-        title: "Psychologia Sprzedaży w E-commerce",
-        description: "Dlaczego klienci nie kupują i jak to naprawić",
-        url: "/blog/psychologia-sprzedazy-ecommerce"
+        "id": "geo-co-to-jest",
+        "title": "GEO: co to jest",
+        "description": "Pozycjonowanie w odpowiedziach AI",
+        "url": "/blog/geo-co-to-jest"
       },
       {
-        id: "audyt-neuromarketingowy",
-        title: "Audyt Neuromarketingowy",
-        description: "Identyfikacja błędów poznawczych w sprzedaży",
-        url: "/blog/audyt-neuromarketingowy"
+        "id": "pozycjonowanie-geo",
+        "title": "Pozycjonowanie GEO",
+        "description": "Jak to działa w praktyce",
+        "url": "/blog/pozycjonowanie-geo"
       }
     ]
   },
   {
-    id: "neuromarketing",
-    term: "Neuromarketing",
-    category: "neuromarketing",
-    definition: "Dziedzina marketingu, która wykorzystuje badania z neuroscience do zrozumienia, jak mózg reaguje na bodźce marketingowe (kolory, słowa, obrazy). Neuromarketing pokazuje, że większość decyzji zakupowych jest podejmowana podświadomie.",
-    relatedTerms: ["decision-science", "cognitive-biases", "emotional-triggers"],
-    relatedArticles: [
+    "id": "aeo",
+    "term": "AEO (Answer Engine Optimization)",
+    "definition": "Przygotowanie strony tak, żeby wyszukiwarki i asystenci AI mogli wziąć z niej gotową odpowiedź na pytanie klienta. W praktyce: krótka odpowiedź na początku, pytania jako nagłówki, sekcja FAQ.",
+    "category": "ai",
+    "relatedTerms": [
+      "geo",
+      "faq-schema"
+    ],
+    "relatedArticles": [
       {
-        id: "psychologia-sprzedazy",
-        title: "Psychologia Sprzedaży w E-commerce",
-        description: "Dlaczego klienci nie kupują i jak to naprawić",
-        url: "/blog/psychologia-sprzedazy-ecommerce"
-      },
-      {
-        id: "audyt-neuromarketingowy",
-        title: "Audyt Neuromarketingowy",
-        description: "Identyfikacja błędów poznawczych w sprzedaży",
-        url: "/blog/audyt-neuromarketingowy"
+        "id": "aeo-co-to-jest",
+        "title": "AEO: co to jest",
+        "description": "Optymalizacja pod odpowiedzi",
+        "url": "/blog/aeo-co-to-jest"
       }
     ]
   },
   {
-    id: "conversion-rate-optimization",
-    term: "Optymalizacja Konwersji (CRO)",
-    category: "conversion",
-    definition: "Proces systematycznego poprawiania odsetka osób, które wykonują pożądaną akcję (zakup, rejestracja, pobranie). CRO obejmuje A/B testy, analizę UX, optymalizację copywritingu i testowanie hipotez.",
-    relatedTerms: ["conversion-funnel", "ab-testing", "user-experience"],
-    relatedArticles: [
+    "id": "ai-overviews",
+    "term": "Google AI Overviews (podsumowanie AI)",
+    "definition": "Krótka odpowiedź napisana przez AI nad zwykłymi wynikami Google, z linkami do kilku stron. Po polsku Google nazywa ją „Przegląd od AI”. Nie pojawia się przy każdym pytaniu.",
+    "category": "ai",
+    "relatedTerms": [
+      "ai-mode",
+      "seo"
+    ],
+    "relatedArticles": [
       {
-        id: "jak-zwiekszac-konwersje",
-        title: "Jak zwiększyć konwersję w e-commerce",
-        description: "Strategie CRO, psychologia klienta, optymalizacja UX",
-        url: "/blog/jak-zwiekszac-konwersje-ecommerce"
-      },
-      {
-        id: "cro-marki-premium",
-        title: "CRO dla Marek Premium",
-        description: "Optymalizacja konwersji dla e-commerce premium",
-        url: "/blog/cro-marki-premium"
-      },
-      {
-        id: "visual-ai-wideo",
-        title: "Visual AI w Marketingu Wideo",
-        description: "Zwiększenie sprzedaży przez animacje",
-        url: "/blog/visual-ai-marketing-wideo"
+        "id": "seo-pod-ai-overviews",
+        "title": "Jak pojawić się w Google AI Overviews",
+        "description": "6 kroków dla sklepu",
+        "url": "/blog/seo-pod-ai-overviews"
       }
     ]
   },
   {
-    id: "cognitive-biases",
-    term: "Błędy Poznawcze",
-    category: "psychology",
-    definition: "Systematyczne błędy w myśleniu, które wpływają na decyzje. Przykłady: anchoring (zakotwiczenie na pierwszej liczbie), scarcity (poczucie braku), social proof (wpływ grupy). Marketerzy etycznie wykorzystują błędy poznawcze do zwiększenia konwersji.",
-    relatedTerms: ["anchoring", "scarcity", "social-proof"],
-    relatedArticles: [
+    "id": "ai-mode",
+    "term": "Google AI Mode (czat AI w Google)",
+    "definition": "Osobna karta w Google, w której klient rozmawia z AI zamiast przeglądać listę wyników. Liczy się tylko to, czy Twoja strona trafi do odpowiedzi.",
+    "category": "ai",
+    "relatedTerms": [
+      "ai-overviews",
+      "geo"
+    ],
+    "relatedArticles": [
       {
-        id: "jak-zwiekszac-konwersje",
-        title: "Jak zwiększyć konwersję w e-commerce",
-        description: "Błędy poznawcze w praktyce",
-        url: "/blog/jak-zwiekszac-konwersje-ecommerce"
-      },
-      {
-        id: "psychologia-sprzedazy",
-        title: "Psychologia Sprzedaży w E-commerce",
-        description: "Dlaczego klienci nie kupują",
-        url: "/blog/psychologia-sprzedazy-ecommerce"
-      },
-      {
-        id: "audyt-neuromarketingowy",
-        title: "Audyt Neuromarketingowy",
-        description: "Identyfikacja błędów poznawczych",
-        url: "/blog/audyt-neuromarketingowy"
+        "id": "jak-pojawic-sie-w-google-ai-mode",
+        "title": "Jak pojawić się w Google AI Mode",
+        "description": "5 kroków",
+        "url": "/blog/jak-pojawic-sie-w-google-ai-mode"
       }
     ]
   },
   {
-    id: "anchoring",
-    term: "Anchoring (Zakotwiczenie)",
-    category: "psychology",
-    definition: "Błąd poznawczy, w którym pierwsza liczba, którą widzimy, wpływa na naszą percepcję ceny. Przykład: jeśli widzisz 'Była cena: 1000 zł, teraz 500 zł', zakotwiczasz się na 1000 zł i 500 zł wydaje się taniej.",
-    relatedTerms: ["cognitive-biases", "pricing-psychology"],
-    relatedArticles: [
+    "id": "chatgpt-search",
+    "term": "Wyszukiwanie w ChatGPT",
+    "definition": "ChatGPT szuka w internecie i podaje w odpowiedzi linki do stron. Żeby polecił Twój sklep, jego roboty muszą mieć dostęp do strony, a strona musi jasno odpowiadać na pytanie klienta.",
+    "category": "ai",
+    "relatedTerms": [
+      "geo",
+      "roboty-ai"
+    ],
+    "relatedArticles": [
       {
-        id: "psychologia-sprzedazy",
-        title: "Psychologia Sprzedaży w E-commerce",
-        description: "Zakotwiczenie i inne błędy poznawcze w praktyce",
-        url: "/blog/psychologia-sprzedazy-ecommerce"
-      }
-    ]
-  },
-  {
-    id: "scarcity",
-    term: "Scarcity (Poczucie Braku)",
-    category: "psychology",
-    definition: "Błąd poznawczy, w którym ograniczona dostępność (liczba sztuk, czas) zwiększa poczucie pilności i chęć zakupu. Przykład: 'Tylko 3 sztuki w magazynie' lub 'Oferta ważna do jutra'.",
-    relatedTerms: ["cognitive-biases", "urgency", "fomo"],
-    relatedArticles: [
-      {
-        id: "psychologia-sprzedazy",
-        title: "Psychologia Sprzedaży w E-commerce",
-        description: "Poczucie braku i pilność w sprzedaży",
-        url: "/blog/psychologia-sprzedazy-ecommerce"
-      }
-    ]
-  },
-  {
-    id: "social-proof",
-    term: "Social Proof (Dowód Społeczny)",
-    category: "psychology",
-    definition: "Tendencja do podejmowania decyzji na podstawie tego, co robią inni. Przykłady: recenzje, liczba sprzedanych produktów, liczba obserwujących. Social proof buduje zaufanie i zwiększa konwersję.",
-    relatedTerms: ["cognitive-biases", "trust", "testimonials"],
-    relatedArticles: [
-      {
-        id: "jak-zwiekszac-konwersje",
-        title: "Jak zwiększyć konwersję w e-commerce",
-        description: "Dowód społeczny jako narzędzie konwersji",
-        url: "/blog/jak-zwiekszac-konwersje-ecommerce"
+        "id": "jak-pojawic-sie-w-chatgpt",
+        "title": "Jak pojawić się w ChatGPT",
+        "description": "Poradnik dla firm",
+        "url": "/blog/jak-pojawic-sie-w-chatgpt"
       },
       {
-        id: "visual-ai-wideo",
-        title: "Visual AI w Marketingu Wideo",
-        description: "Dowód społeczny w animacjach",
-        url: "/blog/visual-ai-marketing-wideo"
+        "id": "chatgpt-nie-widzi-sklepu",
+        "title": "ChatGPT nie widzi mojego sklepu?",
+        "description": "Najczęstsze przyczyny",
+        "url": "/blog/chatgpt-nie-widzi-sklepu"
       }
     ]
   },
   {
-    id: "conversion-funnel",
-    term: "Lejek Konwersji",
-    category: "conversion",
-    definition: "Ŝieżka, którą przechodzi klient od pierwszego kontaktu do konwersji. Etapy: Awareness (świadomość) → Consideration (rozważenie) → Decision (decyzja) → Action (akcja). Optymalizacja każdego etapu zwiększa konwersję.",
-    relatedTerms: ["customer-journey", "conversion-rate-optimization"],
-    relatedArticles: [
+    "id": "agent-zakupowy",
+    "term": "Agent zakupowy AI",
+    "definition": "Asystent AI, który w imieniu klienta szuka produktu, porównuje oferty, a czasem sam składa zamówienie. Wybiera sklepy, których dane o produktach, cenach i dostępności są jasne i aktualne.",
+    "category": "ai",
+    "relatedTerms": [
+      "chatgpt-search",
+      "merchant-center"
+    ],
+    "relatedArticles": [
       {
-        id: "jak-zwiekszac-konwersje",
-        title: "Jak zwiększyć konwersję w e-commerce",
-        description: "Optymalizacja lejka konwersji",
-        url: "/blog/jak-zwiekszac-konwersje-ecommerce"
-      },
-      {
-        id: "cro-marki-premium",
-        title: "CRO dla Marek Premium",
-        description: "Lejek konwersji dla premium",
-        url: "/blog/cro-marki-premium"
-      },
-      {
-        id: "audyt-neuromarketingowy",
-        title: "Audyt Neuromarketingowy",
-        description: "Analiza lejka konwersji",
-        url: "/blog/audyt-neuromarketingowy"
+        "id": "chatgpt-nie-widzi-sklepu",
+        "title": "ChatGPT nie widzi mojego sklepu?",
+        "description": "Co sprawdzić najpierw",
+        "url": "/blog/chatgpt-nie-widzi-sklepu"
       }
     ]
   },
   {
-    id: "customer-journey",
-    term: "Customer Journey (Ścażka Klienta)",
-    category: "ecommerce",
-    definition: "Mapa wszystkich touchpoint'ów, w których klient wchodzi w interakcję z marką. Od pierwszego kliknięcia w reklamę, przez przeglądanie produktów, aż do zakupu i obsługi posprzedażowej.",
-    relatedTerms: ["conversion-funnel", "user-experience"],
-    relatedArticles: [
+    "id": "roboty-ai",
+    "term": "Roboty AI (GPTBot, PerplexityBot, Google-Extended)",
+    "definition": "Programy, które odwiedzają strony i zbierają treść dla asystentów AI. Jeśli plik robots.txt albo zapora hostingu je blokuje, AI nie przeczyta Twojej strony i jej nie poleci.",
+    "category": "ai",
+    "relatedTerms": [
+      "llms-txt",
+      "chatgpt-search"
+    ],
+    "relatedArticles": [
       {
-        id: "cro-marki-premium",
-        title: "CRO dla Marek Premium",
-        description: "Mapowanie customer journey",
-        url: "/blog/cro-marki-premium"
-      },
-      {
-        id: "audyt-neuromarketingowy",
-        title: "Audyt Neuromarketingowy",
-        description: "Analiza customer journey",
-        url: "/blog/audyt-neuromarketingowy"
+        "id": "chatgpt-nie-widzi-mojej-strony",
+        "title": "ChatGPT nie widzi mojej strony?",
+        "description": "Jak to sprawdzić",
+        "url": "/blog/chatgpt-nie-widzi-mojej-strony"
       }
     ]
   },
   {
-    id: "ab-testing",
-    term: "A/B Testing",
-    category: "conversion",
-    definition: "Metoda testowania, w której porównujesz dwie wersje strony/elementu (A i B) aby zobaczyć, która konwertuje lepiej. Przykład: testowanie niebieskiego vs czerwonego przycisku.",
-    relatedTerms: ["conversion-rate-optimization", "multivariate-testing"],
-    relatedArticles: [
+    "id": "llms-txt",
+    "term": "llms.txt",
+    "definition": "Plik tekstowy w głównym katalogu strony, który w prostych słowach opisuje firmę i wskazuje najważniejsze podstrony dla modeli AI. Google pisze, że nie jest potrzebny do podsumowań AI w wyszukiwarce. Część innych narzędzi AI może z niego korzystać.",
+    "category": "ai",
+    "relatedTerms": [
+      "roboty-ai"
+    ],
+    "relatedArticles": [
       {
-        id: "jak-zwiekszac-konwersje",
-        title: "Jak zwiększyć konwersję w e-commerce",
-        description: "A/B testing dla konwersji",
-        url: "/blog/jak-zwiekszac-konwersje-ecommerce"
-      },
-      {
-        id: "cro-marki-premium",
-        title: "CRO dla Marek Premium",
-        description: "Testowanie dla premium",
-        url: "/blog/cro-marki-premium"
+        "id": "llms-txt",
+        "title": "llms.txt: co to jest",
+        "description": "Czy warto go dodać",
+        "url": "/blog/llms-txt"
       }
     ]
   },
   {
-    id: "user-experience",
-    term: "User Experience (UX)",
-    category: "ecommerce",
-    definition: "Doświadczenie użytkownika podczas korzystania ze strony. Obejmuje: szybkość ładowania, łatwość nawigacji, czytelność tekstu, responsywność. Dobry UX zwiększa konwersję i zmniejsza bounce rate.",
-    relatedTerms: ["user-interface", "conversion-rate-optimization"],
-    relatedArticles: [
+    "id": "seo",
+    "term": "SEO (pozycjonowanie w Google)",
+    "definition": "Praca nad tym, żeby strona pojawiała się wysoko w zwykłych wynikach Google na pytania klientów. Podstawa także dla AI, bo odpowiedzi AI często korzystają ze stron, które są wysoko w Google.",
+    "category": "seo",
+    "relatedTerms": [
+      "geo",
+      "frazy"
+    ],
+    "relatedArticles": [
       {
-        id: "jak-zwiekszac-konwersje",
-        title: "Jak zwiększyć konwersję w e-commerce",
-        description: "UX i konwersja",
-        url: "/blog/jak-zwiekszac-konwersje-ecommerce"
+        "id": "co-to-jest-seo",
+        "title": "Co to jest SEO",
+        "description": "Wyjaśnienie dla właścicieli firm",
+        "url": "/blog/co-to-jest-seo"
       },
       {
-        id: "cro-marki-premium",
-        title: "CRO dla Marek Premium",
-        description: "UX dla premium",
-        url: "/blog/cro-marki-premium"
-      },
-      {
-        id: "visual-ai-wideo",
-        title: "Visual AI w Marketingu Wideo",
-        description: "UX w animacjach",
-        url: "/blog/visual-ai-marketing-wideo"
+        "id": "seo-dla-sklepu-internetowego",
+        "title": "SEO dla sklepu internetowego",
+        "description": "Od czego zacząć",
+        "url": "/blog/seo-dla-sklepu-internetowego"
       }
     ]
   },
   {
-    id: "bounce-rate",
-    term: "Bounce Rate (Wskaźnik Odrzućeń)",
-    category: "seo",
-    definition: "Procent osób, które opuszczają stronę bez wykonania żadnej akcji. Wysoki bounce rate (>70%) oznacza, że strona nie spełnia oczekiwań użytkownika. Niska konwersja = wysoki bounce rate.",
-    relatedTerms: ["user-experience", "conversion-rate"],
-    relatedArticles: [
+    "id": "frazy",
+    "term": "Frazy (słowa kluczowe)",
+    "definition": "Słowa i pytania, które klienci wpisują w Google albo zadają AI, np. „jaki rower dla dziecka do 1000 zł”. Frazy z zamiarem zakupu przynoszą klientów, nie tylko ruch.",
+    "category": "seo",
+    "relatedTerms": [
+      "seo"
+    ],
+    "relatedArticles": [
       {
-        id: "cro-marki-premium",
-        title: "CRO dla Marek Premium",
-        description: "Zmniejszanie bounce rate",
-        url: "/blog/cro-marki-premium"
-      },
-      {
-        id: "audyt-neuromarketingowy",
-        title: "Audyt Neuromarketingowy",
-        description: "Analiza bounce rate",
-        url: "/blog/audyt-neuromarketingowy"
+        "id": "pozycjonowanie-google",
+        "title": "Pozycjonowanie w Google",
+        "description": "Jak dobrać frazy",
+        "url": "/blog/pozycjonowanie-google"
       }
     ]
   },
   {
-    id: "seo",
-    term: "SEO (Search Engine Optimization)",
-    category: "seo",
-    definition: "Proces optymalizacji strony, aby rankować wyżej w wynikach wyszukiwania Google. Obejmuje: keywords, meta tags, backlinki, szybkość strony, mobile-friendly design.",
-    relatedTerms: ["keywords", "backlinks", "meta-tags"]
-  },
-  {
-    id: "keywords",
-    term: "Keywords (Słowa Kluczowe)",
-    category: "seo",
-    definition: "Słowa i frazy, które ludzie wpisują w Google. Przykład: 'agencja neuromarketingowa', 'optymalizacja konwersji', 'e-commerce'. Badanie keywords pomaga zrozumieć, czego szukają klienci.",
-    relatedTerms: ["seo", "long-tail-keywords"]
-  },
-  {
-    id: "long-tail-keywords",
-    term: "Long-Tail Keywords",
-    category: "seo",
-    definition: "Dłuższe, bardziej specyficzne frazy (3+ słowa). Przykład: 'jak zwiększyć konwersję w sklepie internetowym' zamiast 'konwersja'. Long-tail keywords mają mniej konkurencji i wyższą konwersję.",
-    relatedTerms: ["keywords", "seo"]
-  },
-  {
-    id: "meta-tags",
-    term: "Meta Tags",
-    category: "seo",
-    definition: "Informacje o stronie, które widzą wyszukiwarki. Główne: title (tytuł), description (opis), keywords (słowa kluczowe). Meta tags wpływają na ranking i CTR w wynikach wyszukiwania.",
-    relatedTerms: ["seo", "schema-markup"]
-  },
-  {
-    id: "schema-markup",
-    term: "Schema Markup",
-    category: "seo",
-    definition: "Kod, który mówi wyszukiwarkom, co zawiera strona. Przykład: Schema dla FAQ, Product, Article. Schema Markup pomaga Google lepiej zrozumieć treść i wyświetlić rich results.",
-    relatedTerms: ["seo", "structured-data"]
-  },
-  {
-    id: "copywriting",
-    term: "Copywriting",
-    category: "conversion",
-    definition: "Sztuka pisania tekstu, który sprzedaje. Dobry copywriting: rozumie problemy klienta, pokazuje benefity (nie features), buduje zaufanie, ma jasny CTA. Copywriting oparty na psychologii zwiększa konwersję.",
-    relatedTerms: ["conversion-rate-optimization", "emotional-triggers"],
-    relatedArticles: [
+    "id": "search-console",
+    "term": "Google Search Console",
+    "definition": "Darmowe narzędzie Google, w którym widzisz, na jakie pytania pokazuje się Twoja strona, ile ma kliknięć i czy Google zna wszystkie podstrony. Od grudnia 2026 pokazuje też wyniki z funkcji AI w Google.",
+    "category": "seo",
+    "relatedTerms": [
+      "seo",
+      "ai-overviews"
+    ],
+    "relatedArticles": [
       {
-        id: "psychologia-sprzedazy",
-        title: "Psychologia Sprzedaży w E-commerce",
-        description: "Copywriting oparty na psychologii",
-        url: "/blog/psychologia-sprzedazy-ecommerce"
-      },
-      {
-        id: "visual-ai-wideo",
-        title: "Visual AI w Marketingu Wideo",
-        description: "Copywriting w animacjach",
-        url: "/blog/visual-ai-marketing-wideo"
+        "id": "search-console-raport-ai",
+        "title": "Czy Google AI przysyła Ci klientów?",
+        "description": "Nowy raport w Search Console",
+        "url": "/blog/search-console-raport-ai"
       }
     ]
   },
   {
-    id: "emotional-triggers",
-    term: "Emotional Triggers (Wyzwalacze Emocji)",
-    category: "psychology",
-    definition: "Słowa, obrazy lub sytuacje, które wyzwalają emocje (strach, radość, zaufanie). Marketerzy wykorzystują emotional triggers w copywritingu, designie i reklamach. Przykład: 'Nie stracisz tej okazji' wyzwala strach przed stratą.",
-    relatedTerms: ["copywriting", "neuromarketing"],
-    relatedArticles: [
+    "id": "opis-w-kodzie",
+    "term": "Opis produktu w kodzie strony (dane strukturalne)",
+    "definition": "Informacje o produkcie, cenie, dostępności i opiniach zapisane w kodzie strony w formacie, który czyta Google. Klient ich nie widzi. Muszą zgadzać się z tym, co jest na stronie.",
+    "category": "seo",
+    "relatedTerms": [
+      "faq-schema",
+      "merchant-center"
+    ],
+    "relatedArticles": [
       {
-        id: "psychologia-sprzedazy",
-        title: "Psychologia Sprzedaży w E-commerce",
-        description: "Wyzwalacze emocji w sprzedaży",
-        url: "/blog/psychologia-sprzedazy-ecommerce"
-      },
-      {
-        id: "visual-ai-wideo",
-        title: "Visual AI w Marketingu Wideo",
-        description: "Emocje w animacjach",
-        url: "/blog/visual-ai-marketing-wideo"
+        "id": "seo-pod-ai-overviews",
+        "title": "Jak pojawić się w Google AI Overviews",
+        "description": "Krok 5: opis produktu w kodzie",
+        "url": "/blog/seo-pod-ai-overviews"
       }
     ]
   },
   {
-    id: "ctr",
-    term: "CTR (Click-Through Rate)",
-    category: "seo",
-    definition: "Procent osób, które klikają na Twoją stronę w wynikach wyszukiwania. Dobry CTR (>5%) oznacza, że title i description są atrakcyjne. Zwiększenie CTR zwiększa traffic bez dodatkowych kosztów.",
-    relatedTerms: ["seo", "meta-tags"]
+    "id": "faq-schema",
+    "term": "Sekcja FAQ",
+    "definition": "Pytania i krótkie odpowiedzi na stronie. Pomagają klientom, Google i AI szybko znaleźć odpowiedź, np. o dostawie, zwrotach albo rozmiarach.",
+    "category": "seo",
+    "relatedTerms": [
+      "aeo",
+      "opis-w-kodzie"
+    ],
+    "relatedArticles": []
   },
   {
-    id: "roas",
-    term: "ROAS (Return on Ad Spend)",
-    category: "ecommerce",
-    definition: "Stosunek przychodu do wydatków na reklamy. Przykład: jeśli wydałeś 1000 zł na reklamy i zarabiasz 5000 zł, ROAS = 5. ROAS 3+ to dobry wynik.",
-    relatedTerms: ["conversion-rate", "roi"],
-    relatedArticles: [
+    "id": "wizytowka",
+    "term": "Wizytówka Google (profil firmy)",
+    "definition": "Profil firmy w Mapach i wyszukiwarce Google z adresem, godzinami i opiniami. Google i AI korzystają z niej, gdy klient pyta o firmy w okolicy. Dane muszą być takie same jak na stronie.",
+    "category": "seo",
+    "relatedTerms": [
+      "nap"
+    ],
+    "relatedArticles": [
       {
-        id: "cro-marki-premium",
-        title: "CRO dla Marek Premium",
-        description: "Poprawa ROAS",
-        url: "/blog/cro-marki-premium"
+        "id": "pozycjonowanie-wizytowki-google",
+        "title": "Pozycjonowanie wizytówki Google",
+        "description": "Jak uzupełnić profil",
+        "url": "/blog/pozycjonowanie-wizytowki-google"
       }
     ]
+  },
+  {
+    "id": "nap",
+    "term": "Spójne dane firmy (NAP)",
+    "definition": "Nazwa, adres i dane kontaktowe firmy zapisane tak samo na stronie, w wizytówce Google i w katalogach firm. Różnice utrudniają Google i AI rozpoznanie, że chodzi o tę samą firmę.",
+    "category": "seo",
+    "relatedTerms": [
+      "wizytowka"
+    ],
+    "relatedArticles": [
+      {
+        "id": "pozycjonowanie-lokalne",
+        "title": "Pozycjonowanie lokalne",
+        "description": "Dane firmy i opinie",
+        "url": "/blog/pozycjonowanie-lokalne"
+      }
+    ]
+  },
+  {
+    "id": "merchant-center",
+    "term": "Google Merchant Center",
+    "definition": "Darmowe konto, przez które Google dostaje listę produktów sklepu z cenami i dostępnością. Google zaleca aktualne dane w Merchant Center, żeby produkty mogły pojawiać się w wynikach i w odpowiedziach AI.",
+    "category": "ecommerce",
+    "relatedTerms": [
+      "agent-zakupowy",
+      "opis-w-kodzie"
+    ],
+    "relatedArticles": [
+      {
+        "id": "seo-dla-sklepu-internetowego",
+        "title": "SEO dla sklepu internetowego",
+        "description": "Produkty w Google",
+        "url": "/blog/seo-dla-sklepu-internetowego"
+      }
+    ]
+  },
+  {
+    "id": "strona-kategorii",
+    "term": "Strona kategorii",
+    "definition": "Podstrona sklepu z listą produktów jednego rodzaju, np. „buty do biegania”. Dobrze opisana kategoria często przyciąga z Google więcej klientów niż pojedyncze produkty.",
+    "category": "ecommerce",
+    "relatedTerms": [
+      "seo",
+      "frazy"
+    ],
+    "relatedArticles": [
+      {
+        "id": "seo-dla-sklepu-internetowego",
+        "title": "SEO dla sklepu internetowego",
+        "description": "Kategorie i produkty",
+        "url": "/blog/seo-dla-sklepu-internetowego"
+      }
+    ]
+  },
+  {
+    "id": "opinie",
+    "term": "Opinie klientów",
+    "definition": "Oceny i recenzje produktów oraz sklepu. AI bierze je pod uwagę, gdy porównuje sklepy, a klienci czytają je przed zakupem.",
+    "category": "ecommerce",
+    "relatedTerms": [
+      "agent-zakupowy"
+    ],
+    "relatedArticles": []
+  },
+  {
+    "id": "konwersja",
+    "term": "Konwersja",
+    "definition": "Moment, w którym odwiedzający robi to, czego chcesz: kupuje, zapisuje się albo wysyła zapytanie. Widać ją w Google Analytics.",
+    "category": "ecommerce",
+    "relatedTerms": [
+      "search-console"
+    ],
+    "relatedArticles": []
   }
 ];
 
 const categories = [
   { id: "all", label: "Wszystkie" },
-  { id: "neuromarketing", label: "Neuromarketing" },
-  { id: "seo", label: "SEO" },
-  { id: "conversion", label: "Konwersja" },
-  { id: "ecommerce", label: "E-commerce" },
-  { id: "psychology", label: "Psychologia" }
+  { id: "ai", label: "AI w wyszukiwaniu" },
+  { id: "seo", label: "SEO i Google" },
+  { id: "ecommerce", label: "Sklep internetowy" }
 ];
 
 export default function Glossary() {
@@ -414,7 +383,7 @@ export default function Glossary() {
     "@context": "https://schema.org",
     "@type": "DefinedTermSet",
     "name": "BoostNow Słownik Pojęć",
-    "description": "Słownik pojęć z zakresu neuromarketingu, SEO, optymalizacji konwersji i psychologii e-commerce",
+    "description": "Słownik pojęć: pozycjonowanie w Google, ChatGPT, Google AI Overviews i GEO",
     "hasDefinedTerm": glossaryItems.map(item => ({
       "@type": "DefinedTerm",
       "name": item.term,
@@ -449,10 +418,10 @@ export default function Glossary() {
               {/* Header */}
               <div className="text-center mb-12">
                 <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
-                  Słownik Pojęć
+                  Słownik: SEO, GEO i AI w wyszukiwaniu
                 </h1>
                 <p className="text-gray-400 text-lg">
-                  Kompletny słownik neuromarketingu, SEO, CRO i psychologii e-commerce
+                  Pojęcia z pozycjonowania w Google, ChatGPT i Google AI, wyjaśnione prosto dla właścicieli sklepów i firm
                 </p>
               </div>
 

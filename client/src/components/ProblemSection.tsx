@@ -26,8 +26,8 @@ interface ProblemSectionProps {
 }
 
 export default function ProblemSection({ title, content }: ProblemSectionProps) {
-  const displayTitle = title || "Twój marketing jest zbyt skomplikowany, by sprzedawać.";
-  const displayContent = content || "Większość firm płaci za treści, których nikt nie doczytuje do końca. Każde zbędne zdanie i każda sekunda nudy w wideo to moment, w którym klient rezygnuje.";
+  const displayTitle = title || "Klient pyta AI, a AI poleca konkurencję.";
+  const displayContent = content || "Coraz więcej klientów pyta ChatGPT albo Google AI, co kupić. Jeśli Twojego sklepu nie ma w odpowiedzi, klient może go w ogóle nie zobaczyć.";
 
   return (
     <section className="relative py-24 overflow-hidden bg-black">
@@ -59,12 +59,12 @@ export default function ProblemSection({ title, content }: ProblemSectionProps) 
             variants={itemVariants}
             className="mb-12"
           >
-            <h3 className="text-xl font-semibold text-lime-400 mb-8">Twoje straty wynikają z trzech błędów:</h3>
+            <h3 className="text-xl font-semibold text-lime-400 mb-8">Najczęstsze powody, dla których AI pomija sklep:</h3>
             <div className="grid md:grid-cols-3 gap-8">
               {[
-                { title: "Przeładowanie", desc: "Zbyt dużo informacji sprawia, że odbiorca przestaje uważać." },
-                { title: "Brak priorytetów", desc: "Klient nie wie, na co ma patrzeć, więc patrzy na konkurencję." },
-                { title: "Wysiłek", desc: "Zrozumienie Twojej oferty zajmuje zbyt dużo czasu." },
+                { title: "AI nie ma dostępu do strony", desc: "Ustawienia strony albo zapora hostingu blokują roboty ChatGPT, Perplexity czy Google." },
+                { title: "Strona nie odpowiada na pytania", desc: "Opisy produktów nie mówią wprost, dla kogo jest produkt, czym się różni i ile kosztuje." },
+                { title: "Niespójne dane o sklepie", desc: "Inne ceny w Google, inne na stronie, brak opinii i wzmianek w innych serwisach." },
               ].map((error, idx) => (
                 <motion.div
                   key={idx}
@@ -84,7 +84,7 @@ export default function ProblemSection({ title, content }: ProblemSectionProps) 
             variants={itemVariants}
             className="text-xl font-bold text-lime-400 mt-12"
           >
-            Efekt? <span className="text-white">Finansujesz ignorancję rynku.</span>
+            Dobra wiadomość? <span className="text-white">Każdy z tych powodów da się sprawdzić i poprawić.</span>
           </motion.p>
         </motion.div>
       </div>

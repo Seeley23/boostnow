@@ -226,7 +226,7 @@ const DynamicPage: React.FC = () => {
 
               <FadeIn delay={0.2}>
                 <LeadFirst className="text-center max-w-2xl mx-auto">
-                  {page?.sections?.find((s: any) => s.type === 'Hero')?.content || seoDesc || 'BoostNow pomaga firmom dominować w Google i silnikach AI dzięki GEO, SEO i psychologii decyzji.'}
+                  {page?.sections?.find((s: any) => s.type === 'Hero')?.content || seoDesc || 'BoostNow pozycjonuje sklepy i firmy w Google, ChatGPT, Gemini i Perplexity.'}
                 </LeadFirst>
               </FadeIn>
             </div>
