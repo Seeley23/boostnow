@@ -1,5 +1,7 @@
 # Plan 30 artykułów: 3.12.2026 – 1.01.2027 (2 dziennie do 14.12, potem 1 dziennie)
 
+**BRAMKA CZYTELNIKA:** każdy temat i tekst przechodzi przez „Bramkę czytelnika” z `.seoagent/context.md`. Piszemy dla właścicieli sklepów, firm i marek, nigdy dla SEO-wców.
+
 **CEL NADRZĘDNY (właściciel, 2.12):** pozyskać klientów, czyli właścicieli sklepów e-commerce, na płatną optymalizację sklepu pod agentów zakupowych AI, ChatGPT, Gemini i Perplexity (pojawianie się i polecanie produktów). Każdy wpis ma prowadzić do /audyt-ai-dla-sklepu. Czytelnik to właściciel sklepu, nie programista.
 
 **Zmiana 2.12 (decyzja właściciela):** blok wpisów o poleceniach sklepów przez agentów zakupowych AI i ChatGPT (6–11.12). Polskie wyniki Google na te frazy są pełne wpisów z jesieni 2026, więc to rynek młody, ale już nie pusty. Liczy się szybkość. Wypadły wpisy branżowe bez podpowiedzi Google (do rezerwy).
