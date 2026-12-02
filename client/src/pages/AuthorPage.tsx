@@ -99,7 +99,7 @@ export default function AuthorPage() {
             <div>
               <h2 className="text-xl font-heading font-semibold text-foreground mb-3">Firma</h2>
               <p className="text-muted-foreground leading-relaxed">
-                BoostNow Agencja Marketingowa, NIP: 7393776527, ul. Marii Konopnickiej 11, 11-040 Dobre Miasto.
+                BoostNow Agencja Marketingowa, NIP: 7393776527, ul. Marii Konopnickiej 11, 11-040 Dobre Miasto (20 km od Olsztyna).
                 Obsługujemy firmy z Olsztyna, Warmii i Mazur oraz klientów z całej Polski.
               </p>
             </div>
