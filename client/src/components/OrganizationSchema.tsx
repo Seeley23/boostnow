@@ -18,7 +18,6 @@ const organizationSchema = {
   },
   description: 'Polska agencja GEO, SEO i optymalizacji konwersji. Specjalizacja w widoczności w Google, ChatGPT, Perplexity i Google AI Overviews. Obsługa lokalna: Olsztyn i okolice.',
   email: 'kontakt@boostnow.pl',
-  telephone: '+48 667 530 936',
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'ul. Marii Konopnickiej 11',
