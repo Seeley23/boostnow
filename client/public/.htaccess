@@ -5,7 +5,7 @@ DirectorySlash Off
 RewriteEngine On
 
 # Jedna domena: www -> bez www.
-RewriteCond %{HTTP_HOST} ^www\.boostnow\.pl$ [NC]
+RewriteCond %{HTTP_HOST} ^(www|mail)\.boostnow\.pl$ [NC]
 RewriteRule ^(.*)$ https://boostnow.pl/$1 [R=301,L]
 
 # Stare adresy wpisów (301 przed regułą plików, bo stare pliki mogą zostać na FTP).

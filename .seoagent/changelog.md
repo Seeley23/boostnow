@@ -1,5 +1,14 @@
 # Changelog SEO / GEO
 
+## 2026-12-02 (cykl 1, audyt + plan)
+- Audyt: `.seoagent/audit/latest.md`. Najważniejsze: 403 dla GPTBot/ClaudeBot/PerplexityBot/CCBot z zapory hostingu; 60/72 adresów z mapy w indeksie.
+- Punkt startowy GSC (1.09–29.11): 323 zapytania, 15 na TOP 1, 49 z kanibalizacją, 63 długie (8+ słów).
+- Nowy wpis /blog/search-console-raport-ai (nowe raporty AI w Search Console z 1.12.2026, źródła sprawdzone na developers.google.com).
+- /blog/jak-pojawic-sie-w-google-ai-mode: usunięte nieaktualne zdanie, że GSC nie ma raportu AI; link do nowego wpisu.
+- `.htaccess`: mail.boostnow.pl → 301 na boostnow.pl (host miał wyświetlenia w GSC).
+- Różnica z poprzednim planem: Serply nie powtórzony (pomiar z 1.12). Search Analytics API (aktualizacja z 16.11.2026) nie udostępnia danych funkcji AI, więc raport AI czytamy w interfejsie GSC.
+- Do zgłoszenia w GSC: /blog/search-console-raport-ai, /blog/jak-pojawic-sie-w-google-ai-mode.
+
 ## 2026-12-01 – 2026-12-02
 - Przekierowania 301 dla 14 starych adresów bloga, www → boostnow.pl, 404 dla nieistniejących wpisów.
 - Połączenia (301): tanie-pozycjonowanie → tanie-pozycjonowanie-stron; 3 wpisy o Olsztynie → /olsztyn; generative-engine-optimization → geo-co-to-jest.
