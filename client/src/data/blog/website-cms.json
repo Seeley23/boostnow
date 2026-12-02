@@ -124,8 +124,8 @@
       "slug": "kontakt",
       "name": "Kontakt",
       "seo": {
-        "title": "Kontakt | BoostNow",
-        "description": "Skontaktuj się z nami.",
+        "title": "Kontakt: BoostNow, Dobre Miasto | e-mail i adres",
+        "description": "Kontakt z BoostNow: kontakt@boostnow.pl, ul. Marii Konopnickiej 11, Dobre Miasto. Zamów bezpłatny audyt sklepu lub firmy.",
         "schemaType": "Article",
         "author": {},
         "lastUpdated": "2026-12-02"
@@ -133,8 +133,8 @@
       "jsonLd": {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "Kontakt | BoostNow",
-        "description": "Skontaktuj się z nami.",
+        "headline": "Kontakt: BoostNow, Dobre Miasto | e-mail i adres",
+        "description": "Kontakt z BoostNow: kontakt@boostnow.pl, ul. Marii Konopnickiej 11, Dobre Miasto. Zamów bezpłatny audyt sklepu lub firmy.",
         "dateModified": "2026-12-02",
         "author": {
           "@type": "Person",
@@ -153,30 +153,30 @@
       "sections": [
         {
           "type": "Hero",
-          "title": "Witamy na stronie Kontakt",
-          "content": "To jest profesjonalna podstrona Kontakt zoptymalizowana pod kątem konwersji i AI.",
+          "title": "Kontakt z BoostNow",
+          "content": "Napisz na kontakt@boostnow.pl albo zamów bezpłatny audyt sklepu lub firmy. Pracujemy zdalnie z klientami z całej Polski.",
           "extraData": null,
           "htmlTag": "H1",
           "geoCitability": false,
-          "imageAlt": "Witamy na stronie Kontakt"
+          "imageAlt": "Kontakt z BoostNow"
         },
         {
           "type": "Solution",
-          "title": "Odkryj Kontakt",
-          "content": "Tutaj znajdziesz szczegółowe informacje na temat Kontakt. Nasze podejście łączy psychologię decyzji z najnowszą technologią AI.",
+          "title": "Dane firmy",
+          "content": "BoostNow\nul. Marii Konopnickiej 11\n11-040 Dobre Miasto (20 km od Olsztyna)\nE-mail: kontakt@boostnow.pl\nNIP: 7393776527",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": false,
-          "imageAlt": "Odkryj Kontakt"
+          "imageAlt": "Dane firmy"
         },
         {
           "type": "Contact",
-          "title": "Zacznijmy współpracę",
-          "content": "Skontaktuj się z nami, aby dowiedzieć się, jak możemy pomóc Twojej marce urosnąć.",
+          "title": "Bezpłatny audyt",
+          "content": "Prowadzisz sklep internetowy? Zamów audyt sklepu: https://boostnow.pl/audyt-ai-dla-sklepu\nMasz firmę bez sklepu? Zamów audyt firmy: https://boostnow.pl/pozycjonowanie-geo#formularz",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": false,
-          "imageAlt": "Zacznijmy współpracę"
+          "imageAlt": "Bezpłatny audyt"
         }
       ]
     },
@@ -341,7 +341,7 @@
         {
           "type": "Hero",
           "title": "Agencja SEO AI: Twoja firma polecana przez ChatGPT",
-          "content": "Pozycjonujemy firmy w Google i w odpowiedziach AI: ChatGPT, Perplexity, Gemini i Google AI Overviews. SEO i GEO w jednej strategii.",
+          "content": "Pozycjonujemy sklepy internetowe, firmy i marki w Google i w odpowiedziach AI: ChatGPT, Gemini, Perplexity i podsumowaniach AI w Google. Bezpłatny audyt na start, potem od 800 zł netto miesięcznie.",
           "extraData": null,
           "htmlTag": "H1",
           "geoCitability": true,
@@ -350,28 +350,28 @@
         },
         {
           "type": "Hero",
-          "title": "Agencja Neuromarketingowa - CRO & Decision Science",
-          "content": "Zwiększamy ROAS e-commerce o 150% w 90 dni dla marek z całej Polski. Architektura konwersji oparta na psychologii.",
+          "title": "Dla sklepów internetowych, firm i marek z całej Polski",
+          "content": "Pomagamy, żeby Google, ChatGPT, Gemini i Perplexity polecały Twój sklep i Twoje produkty. Zaczynamy od bezpłatnego audytu, potem pracujemy od 800 zł netto miesięcznie, bez długich umów.",
           "extraData": null,
-          "htmlTag": "H1",
+          "htmlTag": "H2",
           "geoCitability": true,
-          "imageAlt": "Agencja Neuromarketingowa - CRO & Decision Science",
+          "imageAlt": "Dla sklepów internetowych, firm i marek z całej Polski",
           "stats": "151 tys. wyświetleń w Google w 90 dni (Caruma), 4 cytowania w jednym AI Overview (SU-2), 3 lata doświadczenia"
         },
         {
           "type": "Solution",
-          "title": "Masz 0.4 sekundy.",
-          "content": "Większość firm traci klienta w mgnieniu oka przez tarcie poznawcze. Twoja strona i reklamy są ignorowane. My to zmieniamy. Usuwamy opór, hakujemy uwagę, dowożimy ROI.",
+          "title": "Co robimy",
+          "content": "Sprawdzamy, przy jakich pytaniach klientów AI pomija Twój sklep. Poprawiamy strony produktów, kategorii i oferty, żeby jasno odpowiadały na te pytania. Dbamy, żeby Google i AI miały aktualne dane o firmie: adres, ceny i opinie.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": true,
-          "imageAlt": "Masz 0.4 sekundy.",
+          "imageAlt": "Co robimy",
           "stats": "0.4 sekundy na decyzję klienta"
         },
         {
           "type": "Problem",
-          "title": "3 błędy, przez które klienci wybierają konkurencję",
-          "content": "W 2026 roku 50% ruchu pochodzi z odpowiedzi AI. Jeśli Cię tam nie ma, nie istniejesz.",
+          "title": "Klient pyta AI, a AI poleca konkurencję",
+          "content": "Klienci pytają ChatGPT i Google, który sklep albo firmę wybrać. AI wymienia kilka nazw i podaje linki. Jeśli Twojej firmy nie ma w tej odpowiedzi, klient trafia do konkurencji, zanim zobaczy Twoją stronę.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": true,
@@ -380,8 +380,8 @@
         },
         {
           "type": "Solution",
-          "title": "Nasze Rozwiązanie: Elite GEO",
-          "content": "Optymalizujemy treść pod kątem cytowalności (Citability) i autorytetu (E-E-A-T).",
+          "title": "Jak pracujemy",
+          "content": "Najpierw bezpłatny audyt: pokazujemy, gdzie AI poleca konkurencję i co poprawić najpierw. Potem co miesiąc wdrażamy zmiany i sprawdzamy efekty w Google Search Console i Google Analytics.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": true,
@@ -390,12 +390,12 @@
         },
         {
           "type": "Industries",
-          "title": "Branże, które dominujemy",
-          "content": "E-commerce, SaaS, FinTech, Healthcare. Specjalizujemy się w sektorach o wysokiej konkurencji.",
+          "title": "Dla kogo pracujemy",
+          "content": "Sklepy internetowe, marki produktowe i firmy B2B, które chcą, żeby AI polecało ich ofertę klientom.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": true,
-          "imageAlt": "Branże, które dominujemy"
+          "imageAlt": "Dla kogo pracujemy"
         },
         {
           "type": "Video",
@@ -408,12 +408,12 @@
         },
         {
           "type": "Industries",
-          "title": "Branże, które dominujemy",
-          "content": "E-commerce, SaaS, FinTech, Healthcare. Specjalizujemy się w sektorach o wysokiej konkurencji, gdzie psychologia decyzji i szybkość ładowania strony decydują o zysku.",
+          "title": "Dla kogo pracujemy",
+          "content": "Sklepy internetowe, marki produktowe i firmy B2B, które chcą, żeby AI polecało ich ofertę klientom.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": true,
-          "imageAlt": "Branże, które dominujemy"
+          "imageAlt": "Dla kogo pracujemy"
         },
         {
           "type": "Video",
@@ -426,46 +426,46 @@
         },
         {
           "type": "Comparison",
-          "title": "Porównanie: Tradycyjne SEO vs Elite GEO",
-          "content": "Tradycyjne SEO skupia się na linkach. Elite GEO skupia się na tym, jak AI rozumie Twoją markę.",
+          "title": "Zwykłe pozycjonowanie a widoczność w AI",
+          "content": "Zwykłe pozycjonowanie walczy o miejsce na liście wyników Google. Widoczność w AI walczy o to, czy ChatGPT i Gemini wymienią Twoją firmę w odpowiedzi.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": true,
-          "imageAlt": "Porównanie: Tradycyjne SEO vs Elite GEO"
+          "imageAlt": "Zwykłe pozycjonowanie a widoczność w AI"
         },
         {
           "type": "Comparison",
-          "title": "Tradycyjne SEO vs Elite GEO",
-          "content": "Tradycyjne SEO skupia się na linkach i słowach kluczowych. Elite GEO skupia się na tym, jak modele AI (LLM) kategoryzują i polecają Twoją markę jako lidera opinii.",
+          "title": "Zwykłe pozycjonowanie a widoczność w AI",
+          "content": "Zwykłe pozycjonowanie walczy o miejsce na liście wyników Google. Widoczność w AI walczy o to, czy ChatGPT, Gemini i podsumowanie AI w Google wymienią Twoją firmę w odpowiedzi. Robimy jedno i drugie w jednej strategii.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": true,
-          "imageAlt": "Tradycyjne SEO vs Elite GEO"
+          "imageAlt": "Zwykłe pozycjonowanie a widoczność w AI"
         },
         {
           "type": "Results",
-          "title": "Nasze Wyniki (Case Studies)",
-          "content": "Zwiększyliśmy widoczność klienta X o 300% w wynikach Perplexity w 30 dni.",
+          "title": "Nasze wyniki",
+          "content": "Caruma (B2B): 151 795 wyświetleń w Google w 90 dni, wcześniej 1 209. Firma pojawia się w podsumowaniu AI Google obok KPMG i Komisji Europejskiej. SU-2 Kiteboards (sklep z Olsztyna): TOP 1 i TOP 2 w Google w 120 dni oraz obecność w ChatGPT i Perplexity.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": true,
-          "imageAlt": "Nasze Wyniki (Case Studies)",
+          "imageAlt": "Nasze wyniki",
           "stats": "300% wzrostu w Perplexity"
         },
         {
           "type": "Results",
-          "title": "Nasze Wyniki",
-          "content": "Zwiększyliśmy ROAS e-commerce o 150% w 90 dni. Nasze strategie Decision Science przekładają się na realne wzrosty przychodów.",
+          "title": "Sklepy i marki w odpowiedziach AI",
+          "content": "Sklep SU-2 Kiteboards pojawił się 4 razy w jednej odpowiedzi AI Google i jest pierwszy na liście linków obok odpowiedzi przy 4 frazach zakupowych. Marka modowa RudStudio jest na liście linków obok odpowiedzi AI Google.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": true,
-          "imageAlt": "Nasze Wyniki",
+          "imageAlt": "Sklepy i marki w odpowiedziach AI",
           "stats": "150% wzrostu ROAS"
         },
         {
           "type": "FAQ",
           "title": "Często Zadawane Pytania",
-          "content": "Co to jest GEO? Jak długo czeka się na wyniki? Czy to bezpieczne?",
+          "content": "Czym jest widoczność w AI? Jak długo czeka się na efekty? Ile to kosztuje?",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": false,
@@ -482,21 +482,21 @@
         },
         {
           "type": "Contact",
-          "title": "Zboostuj wyniki TERAZ",
-          "content": "Skontaktuj się z nami, aby otrzymać darmowy audyt GEO swojej strony.",
+          "title": "Sprawdź, czy AI poleca Twój sklep",
+          "content": "Zamów bezpłatny audyt. Pokażemy, przy jakich pytaniach klientów AI poleca konkurencję i co poprawić najpierw.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": false,
-          "imageAlt": "Zboostuj wyniki TERAZ"
+          "imageAlt": "Sprawdź, czy AI poleca Twój sklep"
         },
         {
           "type": "Contact",
-          "title": "Zboostuj wyniki TERAZ",
-          "content": "Skontaktuj się z nami, aby otrzymać darmowy audyt GEO swojej strony i plan dominacji w wynikach AI.",
+          "title": "Sprawdź, czy AI poleca Twój sklep",
+          "content": "Zamów bezpłatny audyt. Pokażemy, przy jakich pytaniach klientów AI poleca konkurencję i co poprawić najpierw.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": false,
-          "imageAlt": "Zboostuj wyniki TERAZ"
+          "imageAlt": "Sprawdź, czy AI poleca Twój sklep"
         }
       ]
     },
@@ -504,8 +504,8 @@
       "slug": "o-nas",
       "name": "O nas",
       "seo": {
-        "title": "O nas | BoostNow",
-        "description": "Poznaj zespół BoostNow i naszą misję.",
+        "title": "O nas: BoostNow, sklepy polecane przez Google i AI",
+        "description": "Pomagamy sklepom i firmom być polecanymi przez Google, ChatGPT i Gemini. Poznaj założyciela, wyniki klientów i zasady współpracy.",
         "schemaType": "Article",
         "author": {},
         "lastUpdated": "2026-12-02"
@@ -513,8 +513,8 @@
       "jsonLd": {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "O nas | BoostNow",
-        "description": "Poznaj zespół BoostNow i naszą misję.",
+        "headline": "O nas: BoostNow, sklepy polecane przez Google i AI",
+        "description": "Pomagamy sklepom i firmom być polecanymi przez Google, ChatGPT i Gemini. Poznaj założyciela, wyniki klientów i zasady współpracy.",
         "dateModified": "2026-12-02",
         "author": {
           "@type": "Person",
@@ -533,30 +533,30 @@
       "sections": [
         {
           "type": "Hero",
-          "title": "Witamy na stronie O nas",
-          "content": "To jest profesjonalna podstrona O nas zoptymalizowana pod kątem konwersji i AI.",
+          "title": "O BoostNow",
+          "content": "BoostNow pomaga sklepom internetowym, firmom i markom, żeby Google, ChatGPT, Gemini i Perplexity polecały ich ofertę. Siedziba: Dobre Miasto pod Olsztynem. Klienci z całej Polski.",
           "extraData": null,
           "htmlTag": "H1",
           "geoCitability": false,
-          "imageAlt": "Witamy na stronie O nas"
+          "imageAlt": "O BoostNow"
         },
         {
           "type": "Solution",
-          "title": "Odkryj O nas",
-          "content": "Tutaj znajdziesz szczegółowe informacje na temat O nas. Nasze podejście łączy psychologię decyzji z najnowszą technologią AI.",
+          "title": "Kto za tym stoi",
+          "content": "Firmę prowadzi Mateusz Nowotka, założyciel i CEO. Ponad 4 lata w marketingu, od 3 lat pozycjonuje firmy w Google i w odpowiedziach ChatGPT, Gemini i Perplexity. Prowadził wdrożenia dla Carumy (B2B) i sklepu SU-2 Kiteboards.\n\nCaruma: 151 795 wyświetleń w Google w 90 dni (wcześniej 1 209) i obecność w podsumowaniu AI Google obok KPMG i Komisji Europejskiej. SU-2 Kiteboards: TOP 1 i TOP 2 w Google w 120 dni.\n\nCertyfikaty: Fundamentals of Digital Marketing (Google Digital Academy, Skillshop), Media społecznościowe w biznesie (PARP), AI in business development.",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": false,
-          "imageAlt": "Odkryj O nas"
+          "imageAlt": "Kto za tym stoi"
         },
         {
           "type": "Contact",
-          "title": "Zacznijmy współpracę",
-          "content": "Skontaktuj się z nami, aby dowiedzieć się, jak możemy pomóc Twojej marce urosnąć.",
+          "title": "Jak zaczynamy",
+          "content": "Od bezpłatnego audytu. Potem pracujemy od 800 zł netto miesięcznie, bez długich umów. Nie gwarantujemy miejsca w Google ani polecenia w ChatGPT, bo nikt nie może tego uczciwie obiecać. Napisz: kontakt@boostnow.pl",
           "extraData": null,
           "htmlTag": "H2",
           "geoCitability": false,
-          "imageAlt": "Zacznijmy współpracę"
+          "imageAlt": "Jak zaczynamy"
         }
       ]
     }
