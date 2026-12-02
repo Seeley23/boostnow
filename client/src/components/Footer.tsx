@@ -17,12 +17,12 @@ const footerLinks = [
 
 const serviceLinks = [
   { label: "AIO dla e-commerce", href: "/aio", highlight: true },
-  { label: "AIO dla e-commerce (szczegóły)", href: "/aio-ecommerce" },
+  { label: "Audyt sklepu pod AI", href: "/audyt-ai-dla-sklepu" },
   { label: "Blog", href: "/blog" },
   { label: "Kalkulator strat", href: "/calculator" },
-  { label: "Oblicz straty", href: "/oblicz-straty" },
+  { label: "Oblicz straty", href: "/calculator" },
   { label: "Słownik marketingowy", href: "/glossary" },
-  { label: "Słownik", href: "/slownik" },
+  { label: "Słownik", href: "/glossary" },
   { label: "Agencja Olsztyn", href: "/olsztyn" },
   { label: "Mateusz Nowotka – autor", href: "/mateusz-nowotka" },
   { label: "GEO co to jest", href: "/blog/geo-co-to-jest" },

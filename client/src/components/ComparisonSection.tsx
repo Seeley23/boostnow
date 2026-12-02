@@ -141,7 +141,7 @@ export default function ComparisonSection() {
               🎯 Rezultaty
             </h3>
             <p className="text-gray-300 text-sm">
-              Średnio +156% konwersji w 90 dni. Mierzalne wyniki.
+              Efekty mierzymy w Google Search Console i Google Analytics. Pokazujemy liczby, nie obietnice.
             </p>
           </div>
         </motion.div>

@@ -77,7 +77,7 @@ const faqItems: FAQItem[] = [
     id: "general-cro-1",
     category: "general",
     question: "Jak zwiększyć konwersję w sklepie internetowym?",
-    answer: "Konwersja wzrasta, gdy rozumiesz psychologię swojego klienta. Mapujemy jego lęki, motywacje i błędy poznawcze. Następnie optymalizujemy całą ścieżkę: od landing page'a, przez product page, aż po checkout. Nasze klienty widzą wzrost konwersji o 30-150% w ciągu 90 dni.",
+    answer: "Konwersja wzrasta, gdy rozumiesz psychologię swojego klienta. Mapujemy jego lęki, motywacje i błędy poznawcze. Następnie optymalizujemy całą ścieżkę: od landing page'a, przez product page, aż po checkout.",
   },
   {
     id: "general-cro-2",
@@ -95,7 +95,7 @@ const faqItems: FAQItem[] = [
     id: "general-video-1",
     category: "general",
     question: "Dlaczego animacje wideo sprzedają lepiej niż zdjęcia?",
-    answer: "Wideo przyciąga uwagę 80% szybciej niż tekst. Animacje produktowe pokazują funkcjonalność w akcji, co zdjęcia nie potrafią. Nasze Video Animation to nie tylko piękne - to konwertujące. Każda klatka jest zaprojektowana, aby wyzwolić emocję i skłonić do decyzji.",
+    answer: "Animacje produktowe pokazują funkcjonalność w akcji, co zdjęcia nie potrafią. Nasze Video Animation to nie tylko piękne - to konwertujące. Każda klatka jest zaprojektowana, aby wyzwolić emocję i skłonić do decyzji.",
   },
   {
     id: "general-1",
