@@ -2,12 +2,10 @@ import React from 'react';
 import HeroSection from './HeroSection';
 import ProblemSection from './ProblemSection';
 import SolutionSection from './SolutionSection';
-import ServicesSection from './ServicesSection';
+import ServicesSection from './VideoAnimationSection';
 import ResultsSection from './ResultsSection';
-import ProcessSection from './ProcessSection';
 import FAQSection from './FAQSection';
 import ContactSection from './ContactSection';
-import TargetAudienceSection from './TargetAudienceSection';
 
 interface Section {
   type: string;
@@ -42,17 +40,13 @@ const SectionRenderer: React.FC<SectionProps> = ({ section }) => {
       case 'Solution':
         return <SolutionSection title={title} content={content} />;
       case 'Services':
-        return <ServicesSection title={title} description={content} />;
+        return <ServicesSection />;
       case 'Results':
         return <ResultsSection title={title} description={content} />;
-      case 'Process':
-        return <ProcessSection title={title} description={content} />;
       case 'FAQ':
         return <FAQSection title={title} description={content} />;
       case 'Contact':
         return <ContactSection title={title} description={content} />;
-      case 'Target':
-        return <TargetAudienceSection title={title} description={content} />;
       default:
         return (
           <div className="py-10 text-center border-2 border-dashed border-gray-300 rounded-lg">

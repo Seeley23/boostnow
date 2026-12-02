@@ -8,12 +8,12 @@ export default function BlogArticleKonwersja() {
       <Helmet>
         <title>Jak zwiększyć konwersję w sklepie internetowym - Przewodnik 2025</title>
         <meta name="robots" content="index, follow" />
-        <meta name="description" content="Kompletny przewodnik jak zwiększyć konwersję w e-commerce. Strategie CRO, psychologia klienta, optymalizacja UX. +30-150% wzrost konwersji w 90 dni." />
+        <meta name="description" content="Kompletny przewodnik jak zwiększyć konwersję w e-commerce. Strategie CRO, psychologia klienta, optymalizacja UX." />
         <meta name="keywords" content="konwersja e-commerce, jak zwiększyć konwersję, CRO, optymalizacja sklepu, wzrost sprzedaży, conversion rate optimization" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://boostnow.pl/blog/jak-zwiekszac-konwersje-ecommerce" />
         <meta property="og:title" content="Jak zwiększyć konwersję w sklepie internetowym - Przewodnik 2025" />
-        <meta property="og:description" content="Strategie CRO i psychologia klienta dla e-commerce. Zwiększ konwersję o 30-150% w 90 dni." />
+        <meta property="og:description" content="Strategie CRO i psychologia klienta dla e-commerce." />
         <meta property="og:image" content="https://boostnow.pl/og-article-konwersja.jpg" />
         <meta name="author" content="BoostNow" />
         <meta name="publish_date" content="2025-01-16" />
@@ -33,7 +33,7 @@ export default function BlogArticleKonwersja() {
             </h1>
 
             <p className="text-xl text-gray-400 mb-8 leading-relaxed">
-              Przewodnik 2025: Strategie CRO, psychologia klienta i optymalizacja UX. Zwiększ konwersję o 30-150% w 90 dni.
+              Przewodnik 2025: Strategie CRO, psychologia klienta i optymalizacja UX.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 text-sm text-gray-500 mb-12">
@@ -56,7 +56,7 @@ export default function BlogArticleKonwersja() {
               </p>
 
               <p className="text-lg leading-relaxed">
-                W tym przewodniku pokażemy Ci dokładnie jak to robić. Wykorzystamy <Link href="/glossary?term=conversion-rate-optimization" className="text-lime-400 hover:text-lime-300 underline">Optymalizację Konwersji (CRO)</Link>, psychologię decyzji i dane z tysięcy e-commerce'ów, aby stworzyć mapę drogową do wzrostu konwersji.
+                W tym przewodniku pokażemy Ci dokładnie jak to robić. Wykorzystamy <Link href="/glossary?term=konwersja" className="text-lime-400 hover:text-lime-300 underline">Optymalizację Konwersji (CRO)</Link>, psychologię decyzji i dane z tysięcy e-commerce'ów, aby stworzyć mapę drogową do wzrostu konwersji.
               </p>
             </section>
 
@@ -65,7 +65,7 @@ export default function BlogArticleKonwersja() {
               <h2 className="text-3xl font-bold text-white mb-6">1. Czym jest Optymalizacja Konwersji (CRO)?</h2>
 
               <p className="text-lg leading-relaxed mb-6">
-                <Link href="/glossary?term=conversion-rate-optimization" className="text-lime-400 hover:text-lime-300 underline">Optymalizacja Konwersji (CRO)</Link> to proces systematycznego poprawiania odsetka osób, które wykonują pożądaną akcję (zakup, rejestracja, pobranie). Jeśli Twój sklep ma 1% konwersji, CRO to nauka jak zrobić, aby było 2%, 3%, a nawet 5%.
+                <Link href="/glossary?term=konwersja" className="text-lime-400 hover:text-lime-300 underline">Optymalizacja Konwersji (CRO)</Link> to proces systematycznego poprawiania odsetka osób, które wykonują pożądaną akcję (zakup, rejestracja, pobranie). Jeśli Twój sklep ma 1% konwersji, CRO to nauka jak zrobić, aby było 2%, 3%, a nawet 5%.
               </p>
 
               <div className="bg-gray-900 border border-gray-800 rounded-lg p-6 mb-6">
@@ -96,7 +96,7 @@ export default function BlogArticleKonwersja() {
               <h2 className="text-3xl font-bold text-white mb-6">2. Mapa Lejka Konwersji - Gdzie Tracisz Klientów</h2>
 
               <p className="text-lg leading-relaxed mb-6">
-                Każdy klient przechodzi przez <Link href="/glossary?term=conversion-funnel" className="text-lime-400 hover:text-lime-300 underline">lejek konwersji</Link>. Jeśli gdzieś w tym lejku coś nie działa, tracisz potencjalne zamówienia.
+                Każdy klient przechodzi przez <Link href="/glossary?term=konwersja" className="text-lime-400 hover:text-lime-300 underline">lejek konwersji</Link>. Jeśli gdzieś w tym lejku coś nie działa, tracisz potencjalne zamówienia.
               </p>
 
               <div className="bg-gradient-to-b from-gray-900 to-gray-950 border border-gray-800 rounded-lg p-8 mb-6">
@@ -139,11 +139,11 @@ export default function BlogArticleKonwersja() {
               <h2 className="text-3xl font-bold text-white mb-6">3. Błędy Poznawcze - Twoje Tajne Narzędzie Sprzedaży</h2>
 
               <p className="text-lg leading-relaxed mb-6">
-                Klienci nie podejmują decyzji racjonalnie. Podejmują je emocjonalnie, a potem uzasadniają racjonalnie. <Link href="/glossary?term=cognitive-biases" className="text-lime-400 hover:text-lime-300 underline">Błędy poznawcze</Link> to systematyczne błędy w myśleniu, które wpływają na każdą decyzję zakupową.
+                Klienci nie podejmują decyzji racjonalnie. Podejmują je emocjonalnie, a potem uzasadniają racjonalnie. <Link href="/glossary?term=konwersja" className="text-lime-400 hover:text-lime-300 underline">Błędy poznawcze</Link> to systematyczne błędy w myśleniu, które wpływają na każdą decyzję zakupową.
               </p>
 
               <p className="text-lg leading-relaxed mb-6">
-                Marketerzy, którzy rozumieją <Link href="/glossary?term=cognitive-biases" className="text-lime-400 hover:text-lime-300 underline">błędy poznawcze</Link>, mogą etycznie wpłynąć na decyzje klientów i zwiększyć konwersję.
+                Marketerzy, którzy rozumieją <Link href="/glossary?term=konwersja" className="text-lime-400 hover:text-lime-300 underline">błędy poznawcze</Link>, mogą etycznie wpłynąć na decyzje klientów i zwiększyć konwersję.
               </p>
 
               <div className="space-y-6">
@@ -178,7 +178,7 @@ export default function BlogArticleKonwersja() {
               <h2 className="text-3xl font-bold text-white mb-6">4. Budowanie Zaufania - Social Proof w Praktyce</h2>
 
               <p className="text-lg leading-relaxed mb-6">
-                <Link href="/glossary?term=social-proof" className="text-lime-400 hover:text-lime-300 underline">Social Proof</Link> to jeden z najpotężniejszych narzędzi zwiększania konwersji. Ludzie kupują od marek, którym ufają. A ufają markom, które mają recenzje, testimoniale i dowody, że inni ludzie kupili i byli zadowoleni.
+                <Link href="/glossary?term=opinie" className="text-lime-400 hover:text-lime-300 underline">Social Proof</Link> to jeden z najpotężniejszych narzędzi zwiększania konwersji. Ludzie kupują od marek, którym ufają. A ufają markom, które mają recenzje, testimoniale i dowody, że inni ludzie kupili i byli zadowoleni.
               </p>
 
               <div className="bg-gray-900 border border-gray-800 rounded-lg p-6 mb-6">
@@ -217,7 +217,7 @@ export default function BlogArticleKonwersja() {
               <h2 className="text-3xl font-bold text-white mb-6">5. Optymalizacja UX - Jak Zmniejszyć Bounce Rate</h2>
 
               <p className="text-lg leading-relaxed mb-6">
-                <Link href="/glossary?term=user-experience" className="text-lime-400 hover:text-lime-300 underline">User Experience (UX)</Link> to doświadczenie użytkownika podczas korzystania ze strony. Dobry UX zwiększa konwersję, zły UX ją zabija.
+                <Link href="/glossary?term=konwersja" className="text-lime-400 hover:text-lime-300 underline">User Experience (UX)</Link> to doświadczenie użytkownika podczas korzystania ze strony. Dobry UX zwiększa konwersję, zły UX ją zabija.
               </p>
 
               <div className="space-y-6">
@@ -254,7 +254,7 @@ export default function BlogArticleKonwersja() {
               <h2 className="text-3xl font-bold text-white mb-6">6. A/B Testy - Testowanie Hipotez dla Wzrostu</h2>
 
               <p className="text-lg leading-relaxed mb-6">
-                <Link href="/glossary?term=ab-testing" className="text-lime-400 hover:text-lime-300 underline">A/B Testing</Link> to metoda, w której porównujesz dwie wersje strony (A i B) aby zobaczyć, która konwertuje lepiej. Nie zgaduj - testuj!
+                <Link href="/glossary?term=konwersja" className="text-lime-400 hover:text-lime-300 underline">A/B Testing</Link> to metoda, w której porównujesz dwie wersje strony (A i B) aby zobaczyć, która konwertuje lepiej. Nie zgaduj - testuj!
               </p>
 
               <div className="bg-gray-900 border border-gray-800 rounded-lg p-6 mb-6">
@@ -373,38 +373,38 @@ export default function BlogArticleKonwersja() {
               <ul className="space-y-3 text-gray-300 mb-8">
                 <li className="flex items-start gap-3">
                   <CheckCircle size={20} className="text-lime-400 mt-1 flex-shrink-0" />
-                  <span><Link href="/glossary?term=conversion-rate-optimization" className="text-lime-400 hover:text-lime-300 underline">CRO</Link> to nie o więcej ruchu, ale o lepszej optymalizacji</span>
+                  <span><Link href="/glossary?term=konwersja" className="text-lime-400 hover:text-lime-300 underline">CRO</Link> to nie o więcej ruchu, ale o lepszej optymalizacji</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle size={20} className="text-lime-400 mt-1 flex-shrink-0" />
-                  <span><Link href="/glossary?term=cognitive-biases" className="text-lime-400 hover:text-lime-300 underline">Błędy poznawcze</Link> wpływają na każdą decyzję - użyj ich etycznie</span>
+                  <span><Link href="/glossary?term=konwersja" className="text-lime-400 hover:text-lime-300 underline">Błędy poznawcze</Link> wpływają na każdą decyzję - użyj ich etycznie</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle size={20} className="text-lime-400 mt-1 flex-shrink-0" />
-                  <span><Link href="/glossary?term=social-proof" className="text-lime-400 hover:text-lime-300 underline">Social Proof</Link> buduje zaufanie i zwiększa konwersję</span>
+                  <span><Link href="/glossary?term=opinie" className="text-lime-400 hover:text-lime-300 underline">Social Proof</Link> buduje zaufanie i zwiększa konwersję</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle size={20} className="text-lime-400 mt-1 flex-shrink-0" />
-                  <span><Link href="/glossary?term=ab-testing" className="text-lime-400 hover:text-lime-300 underline">A/B Testy</Link> to jedyny sposób, aby wiedzieć, co działa</span>
+                  <span><Link href="/glossary?term=konwersja" className="text-lime-400 hover:text-lime-300 underline">A/B Testy</Link> to jedyny sposób, aby wiedzieć, co działa</span>
                 </li>
               </ul>
 
               <p className="text-lg leading-relaxed">
-                <strong>Następny krok:</strong> Zacznij od analizy swojego <Link href="/glossary?term=conversion-funnel" className="text-lime-400 hover:text-lime-300 underline">lejka konwersji</Link>. Gdzie tracisz klientów? Tam zacznij optymalizować.
+                <strong>Następny krok:</strong> Zacznij od analizy swojego <Link href="/glossary?term=konwersja" className="text-lime-400 hover:text-lime-300 underline">lejka konwersji</Link>. Gdzie tracisz klientów? Tam zacznij optymalizować.
               </p>
             </section>
 
             {/* CTA Section */}
             <section className="mt-16 pt-12 border-t border-gray-800">
               <div className="bg-gradient-to-r from-lime-400/10 to-lime-400/5 border border-lime-400/30 rounded-lg p-8 text-center">
-                <h3 className="text-2xl font-bold text-white mb-4">Potrzebujesz Pomocy w Optymalizacji Konwersji?</h3>
+                <h3 className="text-2xl font-bold text-white mb-4">Chcesz, żeby więcej klientów trafiało do sklepu z Google i AI?</h3>
                 <p className="text-gray-300 mb-6">
-                  Agencja Neuromarketingowa BoostNow specjalizuje się w CRO i psychologii e-commerce. Zwiększyliśmy konwersję dla 100+ sklepów internetowych.
+                  Konwersja zaczyna się od tego, że klient w ogóle znajdzie Twój sklep. Sprawdzimy bezpłatnie, czy Google, ChatGPT, Gemini i Perplexity polecają Twój sklep. Potem pracujemy od 800 zł netto miesięcznie.
                 </p>
-                <button className="inline-flex items-center gap-2 px-8 py-3 bg-lime-400 text-black font-semibold rounded-lg hover:bg-lime-300 transition-colors">
-                  Zarezerwuj Konsultację
+                <a href="/audyt-ai-dla-sklepu" className="inline-flex items-center gap-2 px-8 py-3 bg-lime-400 text-black font-semibold rounded-lg hover:bg-lime-300 transition-colors">
+                  Bezpłatny audyt sklepu
                   <ArrowRight size={20} />
-                </button>
+                </a>
               </div>
             </section>
           </div>
@@ -413,16 +413,16 @@ export default function BlogArticleKonwersja() {
           <section className="mt-16 pt-12 border-t border-gray-800">
             <h3 className="text-2xl font-bold text-white mb-8">Powiązane Artykuły</h3>
             <div className="grid md:grid-cols-2 gap-6">
-              <Link href="/blog/psychologia-sprzedazy-ecommerce" className="group">
+              <Link href="/blog/seo-dla-sklepu-internetowego" className="group">
                 <div className="bg-gray-900 border border-gray-800 rounded-lg p-6 hover:border-lime-400 transition-colors">
-                  <h4 className="text-lg font-semibold text-white group-hover:text-lime-400 mb-2">Psychologia Sprzedaży w E-commerce</h4>
-                  <p className="text-gray-400 text-sm">Dlaczego klienci nie kupują i jak to naprawić</p>
+                  <h4 className="text-lg font-semibold text-white group-hover:text-lime-400 mb-2">SEO dla sklepu internetowego</h4>
+                  <p className="text-gray-400 text-sm">Jak przyciągnąć klientów z Google</p>
                 </div>
               </Link>
-              <Link href="/blog/cro-marki-premium" className="group">
+              <Link href="/blog/chatgpt-nie-widzi-sklepu" className="group">
                 <div className="bg-gray-900 border border-gray-800 rounded-lg p-6 hover:border-lime-400 transition-colors">
-                  <h4 className="text-lg font-semibold text-white group-hover:text-lime-400 mb-2">CRO dla Marek Premium</h4>
-                  <p className="text-gray-400 text-sm">Optymalizacja konwersji dla e-commerce premium</p>
+                  <h4 className="text-lg font-semibold text-white group-hover:text-lime-400 mb-2">ChatGPT nie widzi mojego sklepu?</h4>
+                  <p className="text-gray-400 text-sm">Co sprawdzić, gdy AI poleca konkurencję</p>
                 </div>
               </Link>
             </div>

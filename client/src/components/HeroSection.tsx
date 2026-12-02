@@ -29,7 +29,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary border border-border mb-6">
                 <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
                 <span className="text-xs font-heading font-medium tracking-wider text-foreground uppercase">
-                  Elite GEO & Decision Science
+                  SEO · GEO · ChatGPT · Google AI
                 </span>
               </div>
 

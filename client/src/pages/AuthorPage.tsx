@@ -92,7 +92,7 @@ export default function AuthorPage() {
                 <li>• <strong className="text-foreground">AEO</strong> – Answer Engine Optimization: pozycjonowanie w odpowiedziach AI</li>
                 <li>• <strong className="text-foreground">SEO</strong> – klasyczne pozycjonowanie w Google z naciskiem na dane strukturalne</li>
                 <li>• <strong className="text-foreground">AIO</strong> – AI Optimization dla sklepów e-commerce</li>
-                <li>• <strong className="text-foreground">CRO</strong> – optymalizacja konwersji oparta na psychologii decyzji</li>
+                <li>• <strong className="text-foreground">Google AI Overviews</strong> – obecność sklepów w podsumowaniach AI nad wynikami Google</li>
               </ul>
             </div>
 

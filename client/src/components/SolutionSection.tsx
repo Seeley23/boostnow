@@ -36,23 +36,23 @@ const cardVariants = {
 };
 
 export default function SolutionSection({ title, content }: SolutionProps) {
-  const displayTitle = title || "Masz 0.4 sekundy.";
-  const displayContent = content || "Większość firm traci klienta w mgnieniu oka przez tarcie poznawcze. Twoja strona i reklamy są ignorowane. My to zmieniamy.";
+  const displayTitle = title || "Sprawiamy, że Google i AI polecają Twój sklep.";
+  const displayContent = content || "Pozycjonujemy sklepy i firmy w zwykłych wynikach Google oraz w odpowiedziach ChatGPT, Gemini, Perplexity i Google AI.";
 
   const solutions = [
     {
-      title: "Usuwamy opór",
-      desc: "Projektujemy ścieżki zakupu zgodne z pracą ludzkiego mózgu.",
+      title: "Pozycjonowanie w Google",
+      desc: "Strony produktów, kategorii i usług wysoko w wynikach Google na pytania zakupowe.",
       Icon: Scissors,
     },
     {
-      title: "Hakujemy uwagę",
-      desc: "Tworzymy przekaz, który omija filtry krytyczne i trafia do decyzji.",
+      title: "Widoczność w ChatGPT i Gemini",
+      desc: "Treści, które AI cytuje i poleca, gdy klient pyta, co kupić i gdzie.",
       Icon: Eye,
     },
     {
-      title: "Dowożimy ROI",
-      desc: "Interesuje nas Twój zysk, nie puste zasięgi.",
+      title: "Google AI Overviews",
+      desc: "Twój sklep wśród linków w podsumowaniu AI nad wynikami Google.",
       Icon: TrendingUp,
     },
   ];

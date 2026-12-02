@@ -82,7 +82,7 @@ const BlogPage: React.FC = () => {
   const paginatedArticles = filteredArticles.slice(startIndex, startIndex + ARTICLES_PER_PAGE);
 
   const pageTitle = seo.title || 'Blog o GEO, AEO i SEO | BoostNow';
-  const pageDescription = seo.description || 'Artykuły o GEO (Generative Engine Optimization), AEO, SEO, psychologii decyzji i optymalizacji konwersji. Praktyczna wiedza od BoostNow.';
+  const pageDescription = seo.description || 'Poradniki dla właścicieli sklepów i firm: jak pojawić się w ChatGPT, Google AI Overviews i wysoko w Google. SEO i pozycjonowanie GEO.';
   const pageCanonical = currentPage > 1 
     ? `https://boostnow.pl/blog?page=${currentPage}` 
     : 'https://boostnow.pl/blog';
@@ -129,7 +129,7 @@ const BlogPage: React.FC = () => {
               Blog o GEO, AEO i SEO
             </h1>
             <p className="text-gray-400 text-lg max-w-2xl mx-auto mb-6">
-              Praktyczne artykuły o Generative Engine Optimization, Answer Engine Optimization, pozycjonowaniu i psychologii decyzji.
+              Poradniki dla właścicieli sklepów i firm: jak pojawić się w ChatGPT, w Google AI Overviews i wysoko w wynikach Google.
             </p>
           </motion.div>
         </div>
