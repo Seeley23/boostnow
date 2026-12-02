@@ -8,7 +8,7 @@
     "target_industry": "General",
     "word_count": 1495,
     "slug": "llms-txt",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -111,7 +111,7 @@
     "target_industry": "General",
     "word_count": 1253,
     "slug": "jak-pojawic-sie-w-chatgpt",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -224,7 +224,7 @@
     "target_industry": "General",
     "word_count": 1009,
     "slug": "jak-pojawic-sie-w-google-ai-mode",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -329,7 +329,7 @@
     "target_industry": "General",
     "word_count": 1228,
     "slug": "self-storage-w-chatgpt",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -416,57 +416,79 @@
   },
   {
     "id": 5,
-    "title": "Pozycjonowanie Wrocław — Niedoinwestowany Rynek SEO",
-    "seoTitle": "Pozycjonowanie Wrocław — Agencja SEO + GEO 2026",
-    "meta_description": "Pozycjonowanie Wrocław — SEO + GEO + AEO dla firm z Wrocławia. Case Caruma: 151k wyświetleń w 90 dni. Bezpłatna analiza BoostNow.",
-    "semantic_anchors": "pozycjonowanie Wrocław",
+    "title": "Pozycjonowanie Wrocław: cena od 800 zł, Google i ChatGPT [2026]",
+    "seoTitle": "Pozycjonowanie Wrocław: od 800 zł | BoostNow",
+    "meta_description": "Ile kosztuje pozycjonowanie we Wrocławiu? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
+    "semantic_anchors": "pozycjonowanie wrocław",
     "target_industry": "General",
-    "word_count": 909,
+    "word_count": 855,
     "slug": "pozycjonowanie-wroclaw-niedoinwestowany-rynek-seo",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Service",
-          "name": "Pozycjonowanie Wrocław",
-          "description": "SEO + GEO + AEO dla firm z Wrocławia i Dolnego Śląska.",
-          "provider": {
+          "@type": "Article",
+          "headline": "Pozycjonowanie Wrocław: cena od 800 zł, Google i ChatGPT [2026]",
+          "description": "Ile kosztuje pozycjonowanie we Wrocławiu? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
+          "datePublished": "2026-06-02",
+          "dateModified": "2026-12-01",
+          "inLanguage": "pl-PL",
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka"
+          },
+          "publisher": {
             "@type": "Organization",
             "name": "BoostNow",
             "url": "https://boostnow.pl"
           },
-          "areaServed": {
-            "@type": "City",
-            "name": "Wrocław"
-          },
-          "serviceType": "SEO"
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/pozycjonowanie-wroclaw-niedoinwestowany-rynek-seo"
+          }
         },
         {
           "@type": "FAQPage",
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Ile kosztuje pozycjonowanie we Wroclawiu?",
+              "name": "Ile kosztuje pozycjonowanie we Wrocławiu?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pozycjonowanie Wroclaw kosztuje 800-5 000 PLN miesiecznie. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie."
+                "text": "Zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak szybko efekty SEO we Wroclawiu?",
+              "name": "Czy pozycjonujecie firmy z okolic Wrocławia?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pierwsze efekty 4-6 miesiecy dla wiekszosci branz. Caruma osiagnela globalna widocznosc w 90 dni."
+                "text": "Tak. Ustawiamy obszar działania w wizytówce i na stronie, a podstrony miejscowości dodajemy tam, gdzie klienci ich szukają."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy BoostNow obsluguje Dolny Slask?",
+              "name": "Czy obsługujecie firmy z Wrocławia zdalnie?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak — Walbrzych, Legnica, Jelenia Gora i caly Dolny Slask."
+                "text": "Tak. Pracujemy zdalnie z firmami z całej Polski. Spotkania odbywają się online, a raport dostajesz co miesiąc."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kiedy zobaczę efekty pozycjonowania?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Z naszych wdrożeń: pierwsze cytowania w Perplexity po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Na najtrudniejsze frazy trzeba kilku miesięcy."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy gwarantujecie pierwsze miejsce w Google?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Nikt nie może zagwarantować miejsca w Google ani polecenia w ChatGPT. Co miesiąc pokazujemy pozycje, polecenia w AI i ruch na stronie."
               }
             }
           ]
@@ -483,7 +505,7 @@
     "target_industry": "General",
     "word_count": 1045,
     "slug": "seo-dla-kliniki-pacjenci-szukaja-specjalistow-w-google",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -555,7 +577,7 @@
     "target_industry": "General",
     "word_count": 929,
     "slug": "pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -637,7 +659,7 @@
     "target_industry": "General",
     "word_count": 1730,
     "slug": "optymalizacja-seo",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -739,7 +761,7 @@
     "target_industry": "General",
     "word_count": 1831,
     "slug": "agencja-seo-barczewo-pozycjonowanie",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -839,7 +861,7 @@
     "target_industry": "General",
     "word_count": 1800,
     "slug": "ile-kosztuje-strona-internetowa",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -940,7 +962,7 @@
     "target_industry": "General",
     "word_count": 1217,
     "slug": "ile-kosztuje-pozycjonowanie",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1046,7 +1068,7 @@
     "target_industry": "General",
     "word_count": 1742,
     "slug": "pozycjonowanie-geo",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1147,7 +1169,7 @@
     "target_industry": "General",
     "word_count": 1058,
     "slug": "sklep-specjalistyczny-w-chatgpt",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1241,7 +1263,7 @@
     "target_industry": "General",
     "word_count": 1029,
     "slug": "agencja-seo-ai",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1323,7 +1345,7 @@
     "target_industry": "General",
     "word_count": 1561,
     "slug": "pozycjonowanie-stron-www-dywity-seo-dla-istniejacych-stron-firm-satelitarnych-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1405,7 +1427,7 @@
     "target_industry": "General",
     "word_count": 1080,
     "slug": "seo-dla-hoteli-zbieraj-rezerwacje-bezposrednie-plac-mniej-ota",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1477,7 +1499,7 @@
     "target_industry": "General",
     "word_count": 1983,
     "slug": "agencja-marketingowa-olsztyn-pelen-stack-seo-geo-ads-dla-firm-z-miasta-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1559,7 +1581,7 @@
     "target_industry": "General",
     "word_count": 1792,
     "slug": "prowadzenie-social-media-olsztyn-strategia-dla-firm-z-miasta-i-regionu-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1641,7 +1663,7 @@
     "target_industry": "General",
     "word_count": 984,
     "slug": "seo-dla-sklepu-internetowego",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1747,7 +1769,7 @@
     "target_industry": "General",
     "word_count": 985,
     "slug": "pozycjonowanie-wizytowki-google",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1822,31 +1844,37 @@
   },
   {
     "id": 21,
-    "title": "Pozycjonowanie Warszawa — Jak Firma z Warszawy Trafia do TOP Google",
-    "seoTitle": "Pozycjonowanie Warszawa — Agencja SEO i GEO 2026",
-    "meta_description": "Pozycjonowanie Warszawa — SEO + GEO + AEO dla firm warszawskich. Case Caruma: 151k wyświetleń w 90 dni. Bezpłatna analiza BoostNow.",
-    "semantic_anchors": "pozycjonowanie Warszawa",
+    "title": "Pozycjonowanie Warszawa: cena od 800 zł, Google i ChatGPT [2026]",
+    "seoTitle": "Pozycjonowanie Warszawa: od 800 zł | BoostNow",
+    "meta_description": "Ile kosztuje pozycjonowanie w Warszawie? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
+    "semantic_anchors": "pozycjonowanie warszawa",
     "target_industry": "General",
-    "word_count": 1076,
+    "word_count": 859,
     "slug": "pozycjonowanie-warszawa-jak-firma-z-warszawy-trafia-do-top-google",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Service",
-          "name": "Pozycjonowanie Warszawa",
-          "description": "SEO + GEO + AEO dla firm z Warszawy. Case Caruma: 151k wyświetleń w 90 dni.",
-          "provider": {
+          "@type": "Article",
+          "headline": "Pozycjonowanie Warszawa: cena od 800 zł, Google i ChatGPT [2026]",
+          "description": "Ile kosztuje pozycjonowanie w Warszawie? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
+          "datePublished": "2026-06-02",
+          "dateModified": "2026-12-01",
+          "inLanguage": "pl-PL",
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka"
+          },
+          "publisher": {
             "@type": "Organization",
             "name": "BoostNow",
             "url": "https://boostnow.pl"
           },
-          "areaServed": {
-            "@type": "City",
-            "name": "Warszawa"
-          },
-          "serviceType": "SEO"
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/pozycjonowanie-warszawa-jak-firma-z-warszawy-trafia-do-top-google"
+          }
         },
         {
           "@type": "FAQPage",
@@ -1856,23 +1884,39 @@
               "name": "Ile kosztuje pozycjonowanie w Warszawie?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pozycjonowanie Warszawa kosztuje 1 500-8 000 PLN miesiecznie. BoostNow zaczyna od bezplatnego audytu, a pozycjonowanie GEO kosztuje od 800 zl netto miesiecznie."
+                "text": "Zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak dlugo trwa pozycjonowanie w Warszawie?",
+              "name": "Czy w Warszawie da się wypozycjonować małą firmę?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pierwsze efekty 3-6 miesiecy. Pelne rezultaty dla konkurencyjnych branz 12-18 miesiecy."
+                "text": "Tak, na frazy ze specjalizacją i dzielnicą. Na najszersze frazy, np. „kancelaria Warszawa”, mała firma potrzebuje dużo więcej czasu."
               }
             },
             {
               "@type": "Question",
-              "name": "Co to jest pozycjonowanie lokalne?",
+              "name": "Czy obsługujecie firmy z Warszawy zdalnie?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pozycjonowanie lokalne to SEO dla uzytkownikow w okreslonej lokalizacji. Obejmuje Google Moja Firma, frazy z miastem, linki lokalne."
+                "text": "Tak. Pracujemy zdalnie z firmami z całej Polski. Spotkania odbywają się online, a raport dostajesz co miesiąc."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kiedy zobaczę efekty pozycjonowania?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Z naszych wdrożeń: pierwsze cytowania w Perplexity po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Na najtrudniejsze frazy trzeba kilku miesięcy."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy gwarantujecie pierwsze miejsce w Google?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Nikt nie może zagwarantować miejsca w Google ani polecenia w ChatGPT. Co miesiąc pokazujemy pozycje, polecenia w AI i ruch na stronie."
               }
             }
           ]
@@ -1889,7 +1933,7 @@
     "target_industry": "General",
     "word_count": 1694,
     "slug": "tworzenie-stron-internetowych-barczewo-strony-dla-firm-lokalnych-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1971,7 +2015,7 @@
     "target_industry": "General",
     "word_count": 1379,
     "slug": "ai-seo",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -2073,7 +2117,7 @@
     "target_industry": "General",
     "word_count": 1495,
     "slug": "marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -2155,7 +2199,7 @@
     "target_industry": "General",
     "word_count": 1167,
     "slug": "co-to-jest-seo",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -2257,7 +2301,7 @@
     "target_industry": "General",
     "word_count": 1901,
     "slug": "seo",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -2360,7 +2404,7 @@
     "target_industry": "General",
     "word_count": 1030,
     "slug": "case-study-caruma",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -2443,7 +2487,7 @@
     "target_industry": "General",
     "word_count": 876,
     "slug": "seo-dla-prawnika-widocznosc-z-poszanowaniem-kea-i-krrp",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -2525,7 +2569,7 @@
     "target_industry": "General",
     "word_count": 936,
     "slug": "chatgpt-nie-widzi-mojej-strony",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -2630,7 +2674,7 @@
     "target_industry": "General",
     "word_count": 1127,
     "slug": "fotowoltaika-w-chatgpt",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -2724,7 +2768,7 @@
     "target_industry": "General",
     "word_count": 972,
     "slug": "geo-co-to-jest",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -2838,7 +2882,7 @@
     "target_industry": "General",
     "word_count": 990,
     "slug": "tanie-pozycjonowanie-stron",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -2920,7 +2964,7 @@
     "target_industry": "General",
     "word_count": 1814,
     "slug": "kto-robi-dobre-strony-internetowe-w-dywitach",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -3020,7 +3064,7 @@
     "target_industry": "General",
     "word_count": 1318,
     "slug": "chatgpt-nie-widzi-sklepu",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -3125,7 +3169,7 @@
     "target_industry": "General",
     "word_count": 1425,
     "slug": "pozycjonowanie-stron-stawiguda-strategia-seo-dla-firm-z-gminy-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -3207,7 +3251,7 @@
     "target_industry": "General",
     "word_count": 1091,
     "slug": "firma-transportowa-w-chatgpt",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -3301,7 +3345,7 @@
     "target_industry": "General",
     "word_count": 918,
     "slug": "pozycjonowanie-lokalne",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -3383,7 +3427,7 @@
     "target_industry": "General",
     "word_count": 1034,
     "slug": "audyt-seo",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -3484,7 +3528,7 @@
     "target_industry": "General",
     "word_count": 1814,
     "slug": "jak-zalozyc-sklep-internetowy",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -3579,31 +3623,37 @@
   },
   {
     "id": 40,
-    "title": "Pozycjonowanie Kraków — Niedoinwestowany Rynek SEO w Polsce",
-    "seoTitle": "Pozycjonowanie Kraków — Agencja SEO + GEO 2026",
-    "meta_description": "Pozycjonowanie Kraków — SEO + GEO + AEO dla firm krakowskich. Case Caruma: 151k wyświetleń w 90 dni. Bezpłatna analiza BoostNow.",
-    "semantic_anchors": "pozycjonowanie Kraków",
+    "title": "Pozycjonowanie Kraków: cena od 800 zł, Google i ChatGPT [2026]",
+    "seoTitle": "Pozycjonowanie Kraków: od 800 zł | BoostNow",
+    "meta_description": "Ile kosztuje pozycjonowanie w Krakowie? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
+    "semantic_anchors": "pozycjonowanie kraków",
     "target_industry": "General",
-    "word_count": 1075,
+    "word_count": 844,
     "slug": "pozycjonowanie-krakow-niedoinwestowany-rynek-seo-w-polsce",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Service",
-          "name": "Pozycjonowanie Kraków",
-          "description": "SEO + GEO + AEO dla firm z Krakowa. Case Caruma: 151k wyświetleń w 90 dni.",
-          "provider": {
+          "@type": "Article",
+          "headline": "Pozycjonowanie Kraków: cena od 800 zł, Google i ChatGPT [2026]",
+          "description": "Ile kosztuje pozycjonowanie w Krakowie? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
+          "datePublished": "2026-06-02",
+          "dateModified": "2026-12-01",
+          "inLanguage": "pl-PL",
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka"
+          },
+          "publisher": {
             "@type": "Organization",
             "name": "BoostNow",
             "url": "https://boostnow.pl"
           },
-          "areaServed": {
-            "@type": "City",
-            "name": "Kraków"
-          },
-          "serviceType": "SEO"
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/pozycjonowanie-krakow-niedoinwestowany-rynek-seo-w-polsce"
+          }
         },
         {
           "@type": "FAQPage",
@@ -3613,23 +3663,39 @@
               "name": "Ile kosztuje pozycjonowanie w Krakowie?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pozycjonowanie Krakow kosztuje 800-4 500 PLN miesiecznie. Nizsze koszty niz w Warszawie. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie."
+                "text": "Zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak szybko efekty SEO w Krakowie?",
+              "name": "Czy pozycjonujecie strony po angielsku dla firm z Krakowa?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "3-5 miesiecy dla wiekszosci branz dzieki nizszej lokalnej konkurencji."
+                "text": "Tak. Jeśli obsługujesz klientów anglojęzycznych, przygotujemy angielską podstronę usługi i sprawdzimy frazy, które wpisują."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy BoostNow obsluguje firmy spoza Krakowa?",
+              "name": "Czy obsługujecie firmy z Krakowa zdalnie?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak. Obslugujemy firmy z Tarnowa, Nowego Sacza, Zakopanego i calej Malopolski."
+                "text": "Tak. Pracujemy zdalnie z firmami z całej Polski. Spotkania odbywają się online, a raport dostajesz co miesiąc."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kiedy zobaczę efekty pozycjonowania?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Z naszych wdrożeń: pierwsze cytowania w Perplexity po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Na najtrudniejsze frazy trzeba kilku miesięcy."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy gwarantujecie pierwsze miejsce w Google?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Nikt nie może zagwarantować miejsca w Google ani polecenia w ChatGPT. Co miesiąc pokazujemy pozycje, polecenia w AI i ruch na stronie."
               }
             }
           ]
@@ -3646,7 +3712,7 @@
     "target_industry": "General",
     "word_count": 1504,
     "slug": "seo-dla-firm-barczewo-strategia-pozycjonowania-malych-firm-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -3728,7 +3794,7 @@
     "target_industry": "General",
     "word_count": 1883,
     "slug": "seo-co-to",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -3829,7 +3895,7 @@
     "target_industry": "General",
     "word_count": 1888,
     "slug": "seo-agency-for-international-markets-poland-based-global-clients-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -3915,7 +3981,7 @@
     "target_industry": "General",
     "word_count": 1449,
     "slug": "marketing-internetowy-dywity-strategia-dla-firm-satelitarnych-olsztyna-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -4001,7 +4067,7 @@
     "target_industry": "General",
     "word_count": 1805,
     "slug": "pozycjonowanie-lokalne-dla-sklepow-w-stawigudzie-stacjonarne-i-e-commerce-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -4083,7 +4149,7 @@
     "target_industry": "General",
     "word_count": 1139,
     "slug": "kancelaria-w-chatgpt",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -4177,7 +4243,7 @@
     "target_industry": "General",
     "word_count": 1758,
     "slug": "pozycjonowanie-google",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -4279,7 +4345,7 @@
     "target_industry": "General",
     "word_count": 1694,
     "slug": "agencja-reklamowa-stawiguda-meta-ads-google-ads-social-media-branding-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -4361,7 +4427,7 @@
     "target_industry": "General",
     "word_count": 1615,
     "slug": "projektowanie-stron-www-stawiguda-strony-dla-firm-lokalnych-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -4443,7 +4509,7 @@
     "target_industry": "General",
     "word_count": 2086,
     "slug": "tworzenie-stron-internetowych-olsztyn-strony-z-seo-geo-od-dnia-1-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -4525,7 +4591,7 @@
     "target_industry": "General",
     "word_count": 1392,
     "slug": "pozycjonowanie-w-ai",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -4622,53 +4688,37 @@
   },
   {
     "id": 52,
-    "title": "Pozycjonowanie Katowice — 2 Miliony Klientów, Niska Konkurencja",
-    "seoTitle": "Pozycjonowanie Katowice — SEO + GEO Aglomeracja Śląska",
-    "meta_description": "Pozycjonowanie Katowice — SEO + GEO dla aglomeracji śląskiej. Case Caruma: 151k wyświetleń w 90 dni. Bezpłatna analiza BoostNow.",
-    "semantic_anchors": "pozycjonowanie Katowice",
+    "title": "Pozycjonowanie Katowice: cena od 800 zł, Google i ChatGPT [2026]",
+    "seoTitle": "Pozycjonowanie Katowice: od 800 zł | BoostNow",
+    "meta_description": "Ile kosztuje pozycjonowanie w Katowicach? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
+    "semantic_anchors": "pozycjonowanie katowice",
     "target_industry": "General",
-    "word_count": 887,
+    "word_count": 852,
     "slug": "pozycjonowanie-katowice-2-miliony-klientow-niska-konkurencja",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Service",
-          "name": "Pozycjonowanie Katowice",
-          "description": "SEO + GEO + AEO dla firm z Katowic i aglomeracji śląskiej.",
-          "provider": {
+          "@type": "Article",
+          "headline": "Pozycjonowanie Katowice: cena od 800 zł, Google i ChatGPT [2026]",
+          "description": "Ile kosztuje pozycjonowanie w Katowicach? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
+          "datePublished": "2026-06-02",
+          "dateModified": "2026-12-01",
+          "inLanguage": "pl-PL",
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka"
+          },
+          "publisher": {
             "@type": "Organization",
             "name": "BoostNow",
             "url": "https://boostnow.pl"
           },
-          "areaServed": [
-            {
-              "@type": "City",
-              "name": "Katowice"
-            },
-            {
-              "@type": "City",
-              "name": "Chorzów"
-            },
-            {
-              "@type": "City",
-              "name": "Sosnowiec"
-            },
-            {
-              "@type": "City",
-              "name": "Tychy"
-            },
-            {
-              "@type": "City",
-              "name": "Gliwice"
-            },
-            {
-              "@type": "City",
-              "name": "Zabrze"
-            }
-          ],
-          "serviceType": "SEO"
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/pozycjonowanie-katowice-2-miliony-klientow-niska-konkurencja"
+          }
         },
         {
           "@type": "FAQPage",
@@ -4678,23 +4728,39 @@
               "name": "Ile kosztuje pozycjonowanie w Katowicach?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pozycjonowanie Katowice kosztuje 800-4 000 PLN miesiecznie. BoostNow zaczyna od bezplatnego audytu, a pozycjonowanie GEO kosztuje od 800 zl netto miesiecznie."
+                "text": "Zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy SEO Katowice obejmuje aglomeracje?",
+              "name": "Czy pozycjonujecie firmy z całej aglomeracji śląskiej?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak. BoostNow buduje strategie obejmujace cala aglomeracje gornoslaska: Katowice, Chorzow, Sosnowiec, Tychy, Gliwice, Zabrze."
+                "text": "Tak. Ustawiamy obszar działania w wizytówce i na stronie, a podstrony miast dodajemy tam, gdzie masz klientów albo oddział."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak szybko efekty SEO w Katowicach?",
+              "name": "Czy obsługujecie firmy z Katowic zdalnie?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "3-5 miesiecy dla wiekszosci branz. Najszybsze efekty w Polsce dzieki najnizszej konkurencji lokalnej."
+                "text": "Tak. Pracujemy zdalnie z firmami z całej Polski. Spotkania odbywają się online, a raport dostajesz co miesiąc."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kiedy zobaczę efekty pozycjonowania?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Z naszych wdrożeń: pierwsze cytowania w Perplexity po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Na najtrudniejsze frazy trzeba kilku miesięcy."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy gwarantujecie pierwsze miejsce w Google?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Nikt nie może zagwarantować miejsca w Google ani polecenia w ChatGPT. Co miesiąc pokazujemy pozycje, polecenia w AI i ruch na stronie."
               }
             }
           ]
@@ -4711,7 +4777,7 @@
     "target_industry": "General",
     "word_count": 1495,
     "slug": "marketing-dla-malych-firm-olsztynek-strategia-2026-dla-historycznej-gminy",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -4793,7 +4859,7 @@
     "target_industry": "General",
     "word_count": 1653,
     "slug": "agencja-marketingowa-blisko-jaroty-olsztyn-hiperlokalna-strategia-2026",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -4875,7 +4941,7 @@
     "target_industry": "General",
     "word_count": 1321,
     "slug": "seo-pod-ai-overviews",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -4976,7 +5042,7 @@
     "target_industry": "General",
     "word_count": 1130,
     "slug": "aeo-co-to-jest",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -5078,7 +5144,7 @@
     "target_industry": "General",
     "word_count": 1156,
     "slug": "gabinet-w-chatgpt",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [

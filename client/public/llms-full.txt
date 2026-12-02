@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2026-12-01
+> Generated: 2026-12-02
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -12,7 +12,7 @@
 
 ### llms.txt — Co to Jest i Jak Dodać do Swojej Strony 2026
 URL: https://boostnow.pl/blog/llms-txt
-Date: 2026-12-01
+Date: 2026-12-02
 
 GPTBot indeksuje Twoją stronę co miesiąc. Bez llms.txt nie wie, co jest na niej ważne dla cytowań AI.
 
@@ -75,7 +75,7 @@ BoostNow wdraża llms.txt jako część kompleksowej strategii GEO dla klientów
 
 ### Jak pojawić się w ChatGPT? Test w 10 minut i 6 kroków dla firmy
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt
-Date: 2026-12-01
+Date: 2026-12-02
 
 Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 
@@ -171,7 +171,7 @@ OpenAI uruchomiło Centrum dla firm. Przejmiesz w nim profil firmy w ChatGPT i u
 
 ### Jak pojawić się w Google AI Mode (Trybie AI)? 5 kroków dla firmy
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-google-ai-mode
-Date: 2026-12-01
+Date: 2026-12-02
 
 Tryb AI Google odpowiada na pytanie, zanim klient zobaczy listę stron.
 
@@ -266,7 +266,7 @@ Wystarczy 5 minut i jedno pytanie, które zadaje Twój klient.
 
 ### Self storage w ChatGPT: jak sprawić, żeby AI polecało Twój magazyn
 URL: https://boostnow.pl/blog/self-storage-w-chatgpt
-Date: 2026-12-01
+Date: 2026-12-02
 
 Klient pyta ChatGPT o magazyn do wynajęcia. AI poleca trzy firmy, nie Ciebie.
 
@@ -358,78 +358,103 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wys
 
 ---
 
-### Pozycjonowanie Wrocław — Niedoinwestowany Rynek SEO
+### Pozycjonowanie Wrocław: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wroclaw-niedoinwestowany-rynek-seo
-Date: 2026-12-01
+Date: 2026-12-02
 
-Wrocław to trzecia gospodarka w Polsce. 700 000 mieszkańców. I jeden z najsłabiej obsłużonych rynków SEO.
+Firma z Wrocławia walczy o klientów z miasta i z okolic. Google pokazuje tylko kilka.
 
-**W tym artykule:**
-- [Dlaczego pozycjonowanie Wrocław to okazja, która się kończy?](#dlaczego)
-- [Jak Caruma osiągnęła globalną widoczność w 90 dni?](#caruma)
-- [Co BoostNow optymalizuje dla firm wrocławskich?](#zakres)
-- [Jak wybrać agencję SEO we Wrocławiu?](#agencja)
+**Spis treści:**
+- [Ile kosztuje pozycjonowanie we Wrocławiu?](#cena)
+- [Co obejmuje pozycjonowanie firmy z Wrocławia?](#zakres)
+- [Jak pozycjonować firmę z Wrocławia i okolic?](#specyfika)
+- [Czy agencja musi być z Wrocławia?](#zdalnie)
+- [Jakie wyniki pokazujemy klientom?](#wyniki)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie Wrocław to SEO i GEO dla firm z Wrocławia i Dolnego Śląska — trzeciego największego miasta w Polsce z 700 000 mieszkańców, centrum IT (Nokia, Capgemini, BNY Mellon) i 6 milionów turystów rocznie. Lokalna inwestycja w SEO jest tu znacznie niższa niż w Warszawie czy Krakowie — firma która wdroży kompletną strategię teraz może osiągnąć topowe pozycje w 4-6 miesięcy. BoostNow doprowadził Caruma do TOP 1-2 organicznie globalnie w 90 dni z cytowaniami w Google AI Overview obok KPMG i Komisji Europejskiej.
-> *Zaktualizowano: czerwiec 2026*
+> **Krótka odpowiedź**
+> Pozycjonowanie we Wrocławiu kosztuje zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie. Pracujemy zdalnie: Google, Mapy Google i polecenia w ChatGPT. Sklep SU-2 Kiteboards doszedł z nami do TOP 1 w Google w 120 dni.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
-BoostNow przebadał wrocławski rynek SEO: poziom inwestycji w pozycjonowanie jest tu wyraźnie niższy niż wynikałoby z wielkości miasta. Dla większości branż usługowych pierwsza strona Google jest do wzięcia — pytanie tylko kto ją zajmie pierwszy.
+Klient wpisuje „mechanik Krzyki” albo „księgowa Psie Pole”. Widzi kilka firm.
+
+Jeśli Twojej nie ma na liście, wybiera kogoś innego.
+
+Pozycjonowanie sprawia, że jesteś na tej liście w Google, w Mapach i w odpowiedziach AI.
 
 ---
 
-## Dlaczego pozycjonowanie Wrocław to okazja, która się kończy? {#dlaczego}
+## Ile kosztuje pozycjonowanie we Wrocławiu? {#cena}
 
-Pozycjonowanie Wrocław oferuje wyjątkowe okno okazji z trzech powodów. Pierwszy: trzecia gospodarka w Polsce ze stosunkowo niską lokalną konkurencją SEO. Drugi: ogromny rynek SSC/BPO — Wrocław zatrudnia ponad 70 000 osób w usługach dla biznesu, generując popyt na kancelarie, biura rachunkowe, gastronomię i usługi premium.
+Pozycjonowanie we Wrocławiu kosztuje od 800 do kilku tysięcy złotych netto miesięcznie. Cena zależy od konkurencji w branży, liczby usług i stanu strony.
 
-Trzeci powód: **6 milionów turystów rocznie** generuje frazy hotelowe i gastronomiczne z wysokim CPC. Hotele wrocławskie z pierwszą pozycją Google zarabiają wielokrotnie więcej niż konkurencja na dalszych pozycjach.
+| Rodzaj firmy | Zakres | Koszt miesięczny (netto) |
+|---|---|---|
+| Mała firma usługowa | jedno miasto, kilka usług, wizytówka Google | 800–2 500 zł |
+| Średnia firma lub B2B | kilka regionów, więcej usług | 2 500–6 000 zł |
+| Sklep internetowy | kategorie, produkty, poradniki | od 4 000 zł |
 
-W AI search sytuacja jest podobna jak w Krakowie: ChatGPT i Perplexity prawie nie cytują lokalnych firm z Wrocławia. Pierwsze firmy w tym kanale budują trwałą przewagę.
+Przedziały pochodzą z naszej analizy ofert agencji w Polsce. Więcej miejscowości w obszarze działania oznacza więcej pracy, więc wpływa na cenę.
 
----
-
-## Jak Caruma osiągnęła globalną widoczność w 90 dni? {#caruma}
-
-Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny dowód, że strategia SEO + GEO daje mierzalne efekty bardzo szybko. **W 90 dni od wdrożenia: 151 000 wyświetleń w Google (+12 421% od zera), 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie na 5+ frazach globalnych EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.**
-
-Dla firm wrocławskich ten sam model strategii ma jeszcze lepsze warunki startowe — niższa konkurencja lokalna oznacza szybsze pierwsze pozycje. SU-2 Kiteboards osiągnęły TOP 1 i TOP 2 globalnie w 120 dni. RudStudio — panel boczny Google AI Overview obok Carbonfact.
+W BoostNow zaczynasz od bezpłatnego audytu. Potem pozycjonowanie kosztuje od 800 zł netto miesięcznie, a dokładną cenę podajemy po audycie. [Ile kosztuje pozycjonowanie: pełny cennik →](/blog/ile-kosztuje-pozycjonowanie)
 
 ---
 
-## Co BoostNow optymalizuje dla firm wrocławskich? {#zakres}
+## Co obejmuje pozycjonowanie firmy z Wrocławia? {#zakres}
 
-BoostNow wdraża pięcioobszarową strategię dla każdej firmy z Wrocławia.
+Pozycjonowanie firmy z Wrocławia obejmuje stronę, wizytówkę Google i widoczność w AI. Kolejność prac ustalamy po audycie.
 
-**Obszar 1: Frazy lokalne i specjalistyczne.** „Wrocław", „Dolny Śląsk", dzielnice (Śródmieście, Krzyki, Fabryczna) plus frazy specjalistyczne dla branży klienta.
+- **Frazy z miastem i dzielnicami:** „usługa + Wrocław”, „usługa + Krzyki” albo „usługa + Fabryczna”, tam gdzie klienci tak szukają;
+- **wizytówka Google:** kompletne dane, zdjęcia, opinie i te same dane firmy na stronie;
+- **strona:** szybkość, opisy usług, ceny i odpowiedzi na pytania klientów;
+- **ChatGPT, Gemini i Perplexity:** treści i wzmianki, z których AI bierze polecenia;
+- **raport co miesiąc:** pozycje, ruch i to, czy AI poleca Twoją firmę.
 
-**Obszar 2: Google Moja Firma.** Pełna konfiguracja, regularne posty, opinie, zdjęcia. Klucz do Local Pack dla 700 000 mieszkańców i 6 milionów turystów.
-
-**Obszar 3: SEO techniczne.** Core Web Vitals, indeksacja, struktura on-page, Schema markup.
-
-**Obszar 4: Link building lokalny.** Wzmianki we Wrocław.pl, Gazecie Wrocławskiej, branżowych portalach dolnośląskich.
-
-**Obszar 5: GEO i AEO lokalne.** Cytowania w ChatGPT, Perplexity, Google AI Overview dla zapytań „polecasz [usługę] we Wrocławiu". BoostNow obsługuje również firmy z całego Dolnego Śląska: Wałbrzych, Legnica, Jelenia Góra.
+O samej mapie z firmami piszemy osobno: [Local Pack: jak trafić do mapy 3 firm →](/blog/pozycjonowanie-wizytowki-google)
 
 ---
 
-## Jak wybrać agencję SEO we Wrocławiu? {#agencja}
+## Jak pozycjonować firmę z Wrocławia i okolic? {#specyfika}
 
-Cztery pytania które oddzielają poważne agencje od reszty.
+Wiele firm z Wrocławia obsługuje też gminy wokół miasta. Klient z okolic wpisuje nazwę swojej miejscowości albo „Wrocław”.
 
-1. **„Pokażcie konkretne case studies z liczbami."** BoostNow: Caruma — 151k wyświetleń w 90 dni, SU-2 — TOP 1 globalnie. Bez konkretnych liczb to ryzyko.
-2. **„Czy oferujecie SEO + GEO 
+Dlatego ustawiamy obszar działania w wizytówce Google i opisujemy go na stronie. Osobne podstrony dla okolicznych miejscowości robimy tylko tam, gdzie klienci faktycznie tak szukają.
+
+Część klientów w mieście szuka też po angielsku. Sprawdzamy to w audycie, zanim zaproponujemy angielską podstronę.
+
+---
+
+## Czy agencja musi być z Wrocławia? {#zdalnie}
+
+Nie, agencja nie musi być z Wrocławia. Google i ChatGPT oceniają Twoją stronę i wizytówkę, a nie adres agencji.
+
+BoostNow ma siedzibę pod Olsztynem i pracuje z firmami z całej Polski zdalnie. Spotykamy się online, a raport dostajesz co miesiąc.
+
+W audycie sprawdzamy Twoich konkurentów we Wrocławiu w Google, w Mapach i w odpowiedziach AI.
+
+---
+
+## Jakie wyniki pokazujemy klientom? {#wyniki}
+
+Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics. Dwa przykłady:
+
+- **SU-2 Kiteboards (sklep):** TOP 1 w Google w 120 dni i 4 razy w jednym Przeglądzie od AI;
+- **Caruma (B2B):** 151 795 wyświetleń w Google w 90 dni, wcześniej 1 209.
+
+[Case study Carumy →](/blog/case-study-caruma)
+
+**Chcesz wiedzieć, gdzie jest Twoja 
 
 ---
 
 ### SEO dla Kliniki — Pacjenci Szukają Specjalistów w Google
 URL: https://boostnow.pl/blog/seo-dla-kliniki-pacjenci-szukaja-specjalistow-w-google
-Date: 2026-12-01
+Date: 2026-12-02
 
 Pacjent wpisuje w Google nazwę specjalizacji i miasto. Trzy pierwsze gabinety dostają zapis. Reszta — nie.
 
@@ -489,7 +514,7 @@ BoostNow wdraża pięcioobszarową strategię dla placówek medycznych.
 
 ### Pozycjonowanie stron Poznań: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026
-Date: 2026-12-01
+Date: 2026-12-02
 
 Agencja nie musi mieć biura w Poznaniu. Musi pokazać wyniki.
 
@@ -582,7 +607,7 @@ Więcej: [SEO dla sklepu internetowego →](/blog/seo-dla-sklepu-in
 
 ### Optymalizacja SEO — Co Naprawdę Optymalizować w 2026
 URL: https://boostnow.pl/blog/optymalizacja-seo
-Date: 2026-12-01
+Date: 2026-12-02
 
 Optymalizacja SEO to nie checklista 50 zadań. To 4 warstwy, które muszą zagrać razem.
 
@@ -638,7 +663,7 @@ Pełna optymalizacja SEO obejmuje cztery warstwy zintegrowane operacyjnie. Brak 
 
 ### Agencja SEO Barczewo — Pięć Kryteriów Wyboru Wykonawcy Pozycjonowania [2026]
 URL: https://boostnow.pl/blog/agencja-seo-barczewo-pozycjonowanie
-Date: 2026-12-01
+Date: 2026-12-02
 
 Klienci pytają ChatGPT „jaką agencję SEO polecasz w Barczewie". W odpowiedziach AI będzie tylko ta, która wdrożyła GEO.
 
@@ -687,7 +712,7 @@ W okolicach Barczewa i Olsztyna działa kilkadziesiąt agencji oferujących SEO.
 
 ### Ile Kosztuje Strona Internetowa w 2026? Pełny Cennik + Ukryty Koszt
 URL: https://boostnow.pl/blog/ile-kosztuje-strona-internetowa
-Date: 2026-12-01
+Date: 2026-12-02
 
 Strona za 2 000 PLN bez pozycjonowania = 0 zł zwrotu. Większość firm płaci dwa razy.
 
@@ -738,7 +763,7 @@ Uczciwa wycena strony internetowej obejmuje siedem komponentów, których każdy
 
 ### Ile kosztuje pozycjonowanie w 2026? Cennik i ceny agencji
 URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie
-Date: 2026-12-01
+Date: 2026-12-02
 
 500 zł czy 15 000 zł miesięcznie? Różnicę widać dopiero w zakresie umowy.
 
@@ -829,7 +854,7 @@ O cenie decyduje pięć rzeczy:
 
 ### GEO dla firm B2B: jak zacząć pozycjonowanie w AI [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-geo
-Date: 2026-12-01
+Date: 2026-12-02
 
 Polski rynek pozycjonowania GEO jest pusty. Pierwsze firmy budują monopol cytowań w ChatGPT — zanim konkurencja w ogóle zrozumie temat.
 
@@ -876,7 +901,7 @@ Trzecia: **frazy GEO w Polsce mają
 
 ### Sklep specjalistyczny w ChatGPT: jak nisza wygrywa z dużymi sklepami
 URL: https://boostnow.pl/blog/sklep-specjalistyczny-w-chatgpt
-Date: 2026-12-01
+Date: 2026-12-02
 
 Mały sklep z niszy może wygrać w ChatGPT z dużym marketem. Jest warunek.
 
@@ -973,7 +998,7 @@ Sprawdzisz
 
 ### Agencja SEO AI: kto w Polsce robi GEO i jak wybrać agencję [2026]
 URL: https://boostnow.pl/blog/agencja-seo-ai
-Date: 2026-12-01
+Date: 2026-12-02
 
 Pytasz ChatGPT, kto w Polsce robi GEO. Ten tekst pomoże Ci ocenić odpowiedź.
 
@@ -1061,7 +1086,7 @@ Przykład Carumy, 20 lutego – 20 maja 2026:
 
 ### Pozycjonowanie Stron WWW Dywity — SEO dla Istniejących Stron Firm Satelitarnych [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-www-dywity-seo-dla-istniejacych-stron-firm-satelitarnych-2026
-Date: 2026-12-01
+Date: 2026-12-02
 
 Masz już stronę dla firmy z Dywit, ale nie generuje klientów? Pozycjonowanie zmieni to w 2-4 tygodnie.
 
@@ -1116,7 +1141,7 @@ BoostNow przeprowadził dziesiątki audytów istniejących stron firm z Warmii-M
 
 ### SEO dla Hoteli — Zbieraj Rezerwacje Bezpośrednie, Płać Mniej OTA
 URL: https://boostnow.pl/blog/seo-dla-hoteli-zbieraj-rezerwacje-bezposrednie-plac-mniej-ota
-Date: 2026-12-01
+Date: 2026-12-02
 
 Booking pobiera 15-20% od każdej rezerwacji. Twój hotel z SEO płaci 0%. To różnica liczona w setkach tysięcy złotych rocznie.
 
@@ -1180,7 +1205,7 @@ Caruma osiągnęła 151 000 wyświetleń w 90 dni — dla hotelu z aktywnym popy
 
 ### Agencja Marketingowa Olsztyn — Pełen Stack SEO + GEO + Ads dla Firm z Miasta [2026]
 URL: https://boostnow.pl/blog/agencja-marketingowa-olsztyn-pelen-stack-seo-geo-ads-dla-firm-z-miasta-2026
-Date: 2026-12-01
+Date: 2026-12-02
 
 Agencja marketingowa w Olsztynie to nie „drogą alternatywa dla Warszawy". To bliższa jakość z niższymi stawkami.
 
@@ -1227,7 +1252,7 @@ Pełna oferta agencji marketingowej dla firm z Olsztyna w 2026 obejmuje sześć 
 
 ### Prowadzenie Social Media Olsztyn — Strategia dla Firm z Miasta i Regionu [2026]
 URL: https://boostnow.pl/blog/prowadzenie-social-media-olsztyn-strategia-dla-firm-z-miasta-i-regionu-2026
-Date: 2026-12-01
+Date: 2026-12-02
 
 Twoje social media firmy z Olsztyna dostają 200 wyświetleń na post. Konkurencja — 20 000. Różnica: strategia.
 
@@ -1280,7 +1305,7 @@ Nie każda platforma pasuje do każdej firmy. Tabela pokazuje które platformy s
 
 ### SEO dla sklepu internetowego: jak SU-2 doszło do TOP 1 w 120 dni
 URL: https://boostnow.pl/blog/seo-dla-sklepu-internetowego
-Date: 2026-12-01
+Date: 2026-12-02
 
 Twój sklep płaci za każde kliknięcie z reklam. Kliknięcie z wyników Google jest bezpłatne.
 
@@ -1382,7 +1407,7 @@ Zadaj agencji cztery pytania:
 
 ### Local Pack i wizytówka Google: jak trafić do mapy 3 firm [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wizytowki-google
-Date: 2026-12-01
+Date: 2026-12-02
 
 Klient wpisuje „hydraulik Olsztyn” i widzi mapę z trzema firmami. Tam trafia większość telefonów.
 
@@ -1468,69 +1493,101 @@ Więcej o tym, jak AI wybiera firmy: [Jak pojawić się w
 
 ---
 
-### Pozycjonowanie Warszawa — Jak Firma z Warszawy Trafia do TOP Google
+### Pozycjonowanie Warszawa: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-warszawa-jak-firma-z-warszawy-trafia-do-top-google
-Date: 2026-12-01
+Date: 2026-12-02
 
-Warszawa to najbardziej zatłoczony rynek SEO w Polsce. Twoja firma może go zdominować — albo zniknąć.
+W Warszawie na jedno hasło walczą setki firm. Wygrywa ta, która wybierze właściwe.
 
-**W tym artykule:**
-- [Czym pozycjonowanie Warszawa różni się od ogólnego SEO?](#czym-jest)
-- [Jak BoostNow przeprowadził Caruma do TOP 1-2 globalnie?](#caruma)
-- [Co musi obejmować pozycjonowanie firmy z Warszawy?](#zakres)
-- [Jak rozpoznać dobrą agencję SEO w Warszawie?](#agencja)
+**Spis treści:**
+- [Ile kosztuje pozycjonowanie w Warszawie?](#cena)
+- [Co obejmuje pozycjonowanie firmy z Warszawy?](#zakres)
+- [Dlaczego w Warszawie liczy się specjalizacja i dzielnica?](#specyfika)
+- [Czy agencja musi być z Warszawy?](#zdalnie)
+- [Jakie wyniki pokazujemy klientom?](#wyniki)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie Warszawa to SEO i GEO dla firm działających na rynku warszawskim i mazowieckim — obejmujące optymalizację pod frazy lokalne („usługa Warszawa”), Google Moja Firma, link building z lokalnych portali i widoczność w AI search. Warszawa skupia 35% polskiego PKB, 1,8 miliona mieszkańców i jest najbardziej konkurencyjnym rynkiem SEO w Polsce. BoostNow wprowadził Caruma do TOP 1-2 organicznie globalnie w 90 dni — ten sam model strategii działa dla firm warszawskich, gdzie konkurencja wymaga dodatkowo GEO i AEO.
-> *Zaktualizowano: czerwiec 2026*
+> **Krótka odpowiedź**
+> Pozycjonowanie w Warszawie kosztuje zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie. Pracujemy zdalnie: Google, Mapy Google i polecenia w ChatGPT. Sklep SU-2 Kiteboards doszedł z nami do TOP 1 w Google w 120 dni.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
-W Warszawie co sekundę ktoś wyszukuje usług, które oferuje Twoja firma. Pytanie nie brzmi „czy są klienci” — brzmi „do kogo trafiają”. Pierwsze trzy pozycje Google zbierają większość kliknięć dla zapytań lokalnych. Jeśli Twojej firmy tam nie ma — klienci idą do konkurencji. BoostNow zmienia tę matematykę.
+Klient wpisuje „dentysta Mokotów” albo „biuro rachunkowe Wola”. Widzi kilka firm.
+
+Jeśli Twojej nie ma na liście, wybiera kogoś innego.
+
+Pozycjonowanie sprawia, że jesteś na tej liście w Google, w Mapach i w odpowiedziach AI.
 
 ---
 
-## Czym pozycjonowanie Warszawa różni się od ogólnego SEO? {#czym-jest}
+## Ile kosztuje pozycjonowanie w Warszawie? {#cena}
 
-Pozycjonowanie Warszawa wymaga specyficznego podejścia: optymalizacji pod frazy z geo-modyfikatorem („Warszawa”, „Mokotów”, „Wilanów”), pełnej konfiguracji Google Moja Firma z poprawną kategorią i adresem, oraz budowy link buildingu z lokalnych portali (Warszawa.pl, branżowe media stołeczne).
+Pozycjonowanie w Warszawie kosztuje od 800 do kilku tysięcy złotych netto miesięcznie. Cena zależy od konkurencji w branży, liczby usług i stanu strony.
 
-Google wyświetla **Local Pack** (mapa z trzema firmami) dla zapytań lokalnych zanim pokaże wyniki organiczne. Firma bez zoptymalizowanego profilu Google Moja Firma jest niewidoczna w tym bloku — nawet jeśli rankuje w pozycjach organicznych. **46% kliknięć dla zapytań lokalnych w Warszawie trafia do Local Pack** (BrightLocal, 2025).
+| Rodzaj firmy | Zakres | Koszt miesięczny (netto) |
+|---|---|---|
+| Mała firma usługowa | jedno miasto, kilka usług, wizytówka Google | 800–2 500 zł |
+| Średnia firma lub B2B | kilka regionów, więcej usług | 2 500–6 000 zł |
+| Sklep internetowy | kategorie, produkty, poradniki | od 4 000 zł |
 
-Drugi czynnik specyficzny dla Warszawy: konkurencja SEO jest tu wielokrotnie wyższa niż w mniejszych miastach. To wymaga zaawansowanej strategii, nie tylko podstaw.
+Przedziały pochodzą z naszej analizy ofert agencji w Polsce. W Warszawie konkurencja jest największa, więc ta sama praca daje efekty wolniej niż w mniejszym mieście.
 
----
-
-## Jak BoostNow przeprowadził Caruma do TOP 1-2 globalnie? {#caruma}
-
-Caruma — klient BoostNow z sektora Digital Product Passport — to dowód, że dobra strategia SEO + GEO działa nawet w bardzo konkurencyjnych segmentach. **W 90 dni od wdrożenia: 151 000 wyświetleń w Google (+12 421%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie na 5+ frazach globalnych EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.**
-
-Strategia obejmowała trzy warstwy: SEO klasyczne (optymalizacja techniczna i contentowa), GEO (cytowania w ChatGPT, Perplexity, Gemini), AEO (Google AI Overview, Featured Snippet). **Dla firm warszawskich ten sam model jest jeszcze ważniejszy — bo konkurencja w Warszawie często ma jedną z tych warstw, ale rzadko wszystkie trzy.**
-
-SU-2 Kiteboards osiągnęły TOP 1 i TOP 2 globalnie w 120 dni. RudStudio — panel boczny Google AI Overview. To są wzorce które aplikujemy do firm warszawskich.
+W BoostNow zaczynasz od bezpłatnego audytu. Potem pozycjonowanie kosztuje od 800 zł netto miesięcznie, a dokładną cenę podajemy po audycie. [Ile kosztuje pozycjonowanie: pełny cennik →](/blog/ile-kosztuje-pozycjonowanie)
 
 ---
 
-## Co musi obejmować pozycjonowanie firmy z Warszawy? {#zakres}
+## Co obejmuje pozycjonowanie firmy z Warszawy? {#zakres}
 
-Kompleksowe pozycjonowanie firmy z Warszawy obejmuje pięć obszarów. Każdy ma bezpośredni wpływ na klientów którzy trafiają do Twojej firmy — lub do konkurencji.
+Pozycjonowanie firmy z Warszawy obejmuje stronę, wizytówkę Google i widoczność w AI. Kolejność prac ustalamy po audycie.
 
-**Obszar 1: SEO techniczne strony.** Core Web Vitals poniżej 2.5s, prawidłowa indeksacja, brak duplikatów. Strony powolne tracą pacjentów/klientów już na poziomie pierwszego kliknięcia.
+- **Frazy z miastem i dzielnicami:** „usługa + Warszawa”, „usługa + Mokotów” albo „usługa + Praga-Południe”, tam gdzie klienci tak szukają;
+- **wizytówka Google:** kompletne dane, zdjęcia, opinie i te same dane firmy na stronie;
+- **strona:** szybkość, opisy usług, ceny i odpowiedzi na pytania klientów;
+- **ChatGPT, Gemini i Perplexity:** treści i wzmianki, z których AI bierze polecenia;
+- **raport co miesiąc:** pozycje, ruch i to, czy AI poleca Twoją firmę.
 
-**Obszar 2: Frazy lokalne i specjalistyczne.** „Kancelaria Warszawa” jest bardzo konkurencyjne. „Kancelaria prawo budowlane Mokotów” — znacznie mniej, z wyższą konwersją. BoostNow buduje strategię łączącą oba poziomy.
+O samej mapie z firmami piszemy osobno: [Local Pack: jak trafić do mapy 3 firm →](/blog/pozycjonowanie-wizytowki-google)
 
-**Obszar 3: Google Moja Firma.** Pełna konfiguracja profilu, regularne posty, zarządzanie opiniami, zdjęcia. Klucz do Local Pack.
+---
 
-**Obszar 4: Link building lokalny.** Wzmianki w warszawskich portala
+## Dlaczego w Warszawie liczy się specjalizacja i dzielnica? {#specyfika}
+
+Warszawa to najbardziej konkurencyjny rynek SEO w Polsce. Frazy typu „kancelaria Warszawa” czy „dentysta Warszawa” zajmują firmy z dużymi budżetami i latami historii.
+
+Dlatego zaczynamy od fraz węższych: specjalizacja plus dzielnica. Klient z Mokotowa wpisuje „ortodonta Mokotów”, a nie „dentysta Polska”.
+
+Na wąskich frazach mała firma wygrywa szybciej. Szersze frazy przychodzą później, gdy strona zbuduje zaufanie.
+
+---
+
+## Czy agencja musi być z Warszawy? {#zdalnie}
+
+Nie, agencja nie musi być z Warszawy. Google i ChatGPT oceniają Twoją stronę i wizytówkę, a nie adres agencji.
+
+BoostNow ma siedzibę pod Olsztynem i pracuje z firmami z całej Polski zdalnie. Spotykamy się online, a raport dostajesz co miesiąc.
+
+W audycie sprawdzamy Twoich konkurentów w Warszawie w Google, w Mapach i w odpowiedziach AI.
+
+---
+
+## Jakie wyniki pokazujemy klientom? {#wyniki}
+
+Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics. Dwa przykłady:
+
+- **SU-2 Kiteboards (sklep):** TOP 1 w Google w 120 dni i 4 razy w jednym Przeglądzie od AI;
+- **Caruma (B2B):** 151 795 wyświetleń w Google w 90 dni, wcześniej 1 209.
+
+[Case study Carumy →](/blog/case-study-caruma
 
 ---
 
 ### Tworzenie Stron Internetowych Barczewo — Strony dla Firm Lokalnych [2026]
 URL: https://boostnow.pl/blog/tworzenie-stron-internetowych-barczewo-strony-dla-firm-lokalnych-2026
-Date: 2026-12-01
+Date: 2026-12-02
 
 Strona w Barczewie za 2 000 PLN bez SEO = 2 000 PLN straconych. Strona z SEO + GEO od dnia 1 = inwestycja zwracająca się w 6 miesięcy.
 
@@ -1578,7 +1635,7 @@ Pięć decyzji, które musisz podjąć zanim ktokolwiek zacznie projektować str
 
 ### Co to AI SEO i Dlaczego 42% Zapytań Omija Twój Wynik?
 URL: https://boostnow.pl/blog/ai-seo
-Date: 2026-12-01
+Date: 2026-12-02
 
 Sprawdź swoje statystyki Google: ile zapytań, które kiedyś prowadziły do Twojej strony, zostaje teraz w AI Overview bez kliknięcia? Dla większości firm B2B to 30-50%. To nie jest spadek SEO. To migracja zapytań do AI.
 
@@ -1638,7 +1695,7 @@ AI SEO i klasyczne SEO używają częściowo wspólnych technicznych podstaw (Co
 
 ### Marketing Internetowy dla Firm w Dobrym Mieście — Strategia 2026
 URL: https://boostnow.pl/blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026
-Date: 2026-12-01
+Date: 2026-12-02
 
 Dobre Miasto to 10 000 mieszkańców i 700 lat historii. Marketing większości firm? Wciąż offline.
 
@@ -1691,7 +1748,7 @@ Firmy z Dobrego Miasta mogą wybrać jedną z dwóch strategii — lub połączy
 
 ### Co To Jest SEO — Przewodnik dla Właścicieli Firm 2026
 URL: https://boostnow.pl/blog/co-to-jest-seo
-Date: 2026-12-01
+Date: 2026-12-02
 
 Twoja konkurencja zbiera klientów z Google. Ty? To może się zmienić.
 
@@ -1755,7 +1812,7 @@ Jeśli Twoja firma jest poza pierwszą dziesiątką — tracisz praktycznie wsz
 
 ### SEO 2026 — Pełna Mapa Dyscypliny: Od Podstaw do GEO i AEO
 URL: https://boostnow.pl/blog/seo
-Date: 2026-12-01
+Date: 2026-12-02
 
 SEO nie umarło. Ewoluowało. Firmy, które tego nie wiedzą, tracą 40% rynku do AI search.
 
@@ -1805,7 +1862,7 @@ Pełna strategia SEO w 2026 obejmuje cztery warstwy. Brak jednej powoduje **niem
 
 ### Case study Caruma: 151 795 wyświetleń w Google i cytowania w AI w 90 dni
 URL: https://boostnow.pl/blog/case-study-caruma
-Date: 2026-12-01
+Date: 2026-12-02
 
 Nowa domena B2B. 90 dni później: 151 795 wyświetleń w Google i cytowania obok KPMG.
 
@@ -1910,7 +1967,7 @@ Pracowaliśmy na trzech poziomach jednocześnie:
 
 ### SEO dla prawnika i kancelarii: Google, Mapy i ChatGPT [2026]
 URL: https://boostnow.pl/blog/seo-dla-prawnika-widocznosc-z-poszanowaniem-kea-i-krrp
-Date: 2026-12-01
+Date: 2026-12-02
 
 Klient z problemem prawnym najpierw szuka w Google albo pyta ChatGPT.
 
@@ -1997,7 +2054,7 @@ Więcej o cenach: [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjono
 
 ### ChatGPT nie widzi mojej strony? 5 przyczyn i test w 10 minut
 URL: https://boostnow.pl/blog/chatgpt-nie-widzi-mojej-strony
-Date: 2026-12-01
+Date: 2026-12-02
 
 ChatGPT nie widzi Twojej strony? Zwykle winna jest jedna z pięciu przyczyn.
 
@@ -2099,7 +2156,7 @@ Sześć kroków pokaże, w którym z trzech miejsc leży błąd.
 
 ### Firma fotowoltaiczna w ChatGPT: jak sprawić, żeby AI ją polecało
 URL: https://boostnow.pl/blog/fotowoltaika-w-chatgpt
-Date: 2026-12-01
+Date: 2026-12-02
 
 Klient pyta ChatGPT, kto zamontuje mu pompę ciepła. Twojej firmy nie wymienia.
 

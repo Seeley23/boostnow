@@ -1,116 +1,130 @@
-Wrocław to trzecia gospodarka w Polsce. 700 000 mieszkańców. I jeden z najsłabiej obsłużonych rynków SEO.
+Firma z Wrocławia walczy o klientów z miasta i z okolic. Google pokazuje tylko kilka.
 
-**W tym artykule:**
-- [Dlaczego pozycjonowanie Wrocław to okazja, która się kończy?](#dlaczego)
-- [Jak Caruma osiągnęła globalną widoczność w 90 dni?](#caruma)
-- [Co BoostNow optymalizuje dla firm wrocławskich?](#zakres)
-- [Jak wybrać agencję SEO we Wrocławiu?](#agencja)
+**Spis treści:**
+- [Ile kosztuje pozycjonowanie we Wrocławiu?](#cena)
+- [Co obejmuje pozycjonowanie firmy z Wrocławia?](#zakres)
+- [Jak pozycjonować firmę z Wrocławia i okolic?](#specyfika)
+- [Czy agencja musi być z Wrocławia?](#zdalnie)
+- [Jakie wyniki pokazujemy klientom?](#wyniki)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie Wrocław to SEO i GEO dla firm z Wrocławia i Dolnego Śląska — trzeciego największego miasta w Polsce z 700 000 mieszkańców, centrum IT (Nokia, Capgemini, BNY Mellon) i 6 milionów turystów rocznie. Lokalna inwestycja w SEO jest tu znacznie niższa niż w Warszawie czy Krakowie — firma która wdroży kompletną strategię teraz może osiągnąć topowe pozycje w 4-6 miesięcy. BoostNow doprowadził Caruma do TOP 1-2 organicznie globalnie w 90 dni z cytowaniami w Google AI Overview obok KPMG i Komisji Europejskiej.
-> *Zaktualizowano: czerwiec 2026*
+> **Krótka odpowiedź**
+> Pozycjonowanie we Wrocławiu kosztuje zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie. Pracujemy zdalnie: Google, Mapy Google i polecenia w ChatGPT. Sklep SU-2 Kiteboards doszedł z nami do TOP 1 w Google w 120 dni.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
-BoostNow przebadał wrocławski rynek SEO: poziom inwestycji w pozycjonowanie jest tu wyraźnie niższy niż wynikałoby z wielkości miasta. Dla większości branż usługowych pierwsza strona Google jest do wzięcia — pytanie tylko kto ją zajmie pierwszy.
+Klient wpisuje „mechanik Krzyki” albo „księgowa Psie Pole”. Widzi kilka firm.
+
+Jeśli Twojej nie ma na liście, wybiera kogoś innego.
+
+Pozycjonowanie sprawia, że jesteś na tej liście w Google, w Mapach i w odpowiedziach AI.
 
 ---
 
-## Dlaczego pozycjonowanie Wrocław to okazja, która się kończy? {#dlaczego}
+## Ile kosztuje pozycjonowanie we Wrocławiu? {#cena}
 
-Pozycjonowanie Wrocław oferuje wyjątkowe okno okazji z trzech powodów. Pierwszy: trzecia gospodarka w Polsce ze stosunkowo niską lokalną konkurencją SEO. Drugi: ogromny rynek SSC/BPO — Wrocław zatrudnia ponad 70 000 osób w usługach dla biznesu, generując popyt na kancelarie, biura rachunkowe, gastronomię i usługi premium.
+Pozycjonowanie we Wrocławiu kosztuje od 800 do kilku tysięcy złotych netto miesięcznie. Cena zależy od konkurencji w branży, liczby usług i stanu strony.
 
-Trzeci powód: **6 milionów turystów rocznie** generuje frazy hotelowe i gastronomiczne z wysokim CPC. Hotele wrocławskie z pierwszą pozycją Google zarabiają wielokrotnie więcej niż konkurencja na dalszych pozycjach.
+| Rodzaj firmy | Zakres | Koszt miesięczny (netto) |
+|---|---|---|
+| Mała firma usługowa | jedno miasto, kilka usług, wizytówka Google | 800–2 500 zł |
+| Średnia firma lub B2B | kilka regionów, więcej usług | 2 500–6 000 zł |
+| Sklep internetowy | kategorie, produkty, poradniki | od 4 000 zł |
 
-W AI search sytuacja jest podobna jak w Krakowie: ChatGPT i Perplexity prawie nie cytują lokalnych firm z Wrocławia. Pierwsze firmy w tym kanale budują trwałą przewagę.
+Przedziały pochodzą z naszej analizy ofert agencji w Polsce. Więcej miejscowości w obszarze działania oznacza więcej pracy, więc wpływa na cenę.
 
----
-
-## Jak Caruma osiągnęła globalną widoczność w 90 dni? {#caruma}
-
-Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny dowód, że strategia SEO + GEO daje mierzalne efekty bardzo szybko. **W 90 dni od wdrożenia: 151 000 wyświetleń w Google (+12 421% od zera), 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie na 5+ frazach globalnych EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.**
-
-Dla firm wrocławskich ten sam model strategii ma jeszcze lepsze warunki startowe — niższa konkurencja lokalna oznacza szybsze pierwsze pozycje. SU-2 Kiteboards osiągnęły TOP 1 i TOP 2 globalnie w 120 dni. RudStudio — panel boczny Google AI Overview obok Carbonfact.
+W BoostNow zaczynasz od bezpłatnego audytu. Potem pozycjonowanie kosztuje od 800 zł netto miesięcznie, a dokładną cenę podajemy po audycie. [Ile kosztuje pozycjonowanie: pełny cennik →](/blog/ile-kosztuje-pozycjonowanie)
 
 ---
 
-## Co BoostNow optymalizuje dla firm wrocławskich? {#zakres}
+## Co obejmuje pozycjonowanie firmy z Wrocławia? {#zakres}
 
-BoostNow wdraża pięcioobszarową strategię dla każdej firmy z Wrocławia.
+Pozycjonowanie firmy z Wrocławia obejmuje stronę, wizytówkę Google i widoczność w AI. Kolejność prac ustalamy po audycie.
 
-**Obszar 1: Frazy lokalne i specjalistyczne.** „Wrocław", „Dolny Śląsk", dzielnice (Śródmieście, Krzyki, Fabryczna) plus frazy specjalistyczne dla branży klienta.
+- **Frazy z miastem i dzielnicami:** „usługa + Wrocław”, „usługa + Krzyki” albo „usługa + Fabryczna”, tam gdzie klienci tak szukają;
+- **wizytówka Google:** kompletne dane, zdjęcia, opinie i te same dane firmy na stronie;
+- **strona:** szybkość, opisy usług, ceny i odpowiedzi na pytania klientów;
+- **ChatGPT, Gemini i Perplexity:** treści i wzmianki, z których AI bierze polecenia;
+- **raport co miesiąc:** pozycje, ruch i to, czy AI poleca Twoją firmę.
 
-**Obszar 2: Google Moja Firma.** Pełna konfiguracja, regularne posty, opinie, zdjęcia. Klucz do Local Pack dla 700 000 mieszkańców i 6 milionów turystów.
-
-**Obszar 3: SEO techniczne.** Core Web Vitals, indeksacja, struktura on-page, Schema markup.
-
-**Obszar 4: Link building lokalny.** Wzmianki we Wrocław.pl, Gazecie Wrocławskiej, branżowych portalach dolnośląskich.
-
-**Obszar 5: GEO i AEO lokalne.** Cytowania w ChatGPT, Perplexity, Google AI Overview dla zapytań „polecasz [usługę] we Wrocławiu". BoostNow obsługuje również firmy z całego Dolnego Śląska: Wałbrzych, Legnica, Jelenia Góra.
+O samej mapie z firmami piszemy osobno: [Local Pack: jak trafić do mapy 3 firm →](/blog/pozycjonowanie-wizytowki-google)
 
 ---
 
-## Jak wybrać agencję SEO we Wrocławiu? {#agencja}
+## Jak pozycjonować firmę z Wrocławia i okolic? {#specyfika}
 
-Cztery pytania które oddzielają poważne agencje od reszty.
+Wiele firm z Wrocławia obsługuje też gminy wokół miasta. Klient z okolic wpisuje nazwę swojej miejscowości albo „Wrocław”.
 
-1. **„Pokażcie konkretne case studies z liczbami."** BoostNow: Caruma — 151k wyświetleń w 90 dni, SU-2 — TOP 1 globalnie. Bez konkretnych liczb to ryzyko.
-2. **„Czy oferujecie SEO + GEO + AEO?"** W 2026 oferta bez GEO i AEO jest niekompletna.
-3. **„Jak raportujecie wyniki?"** Pełny dostęp do GSC + GA4 + miesięczny raport.
-4. **„Jakie są warunki rozwiązania umowy?"** BoostNow nie wiąże klientów długimi kontraktami.
+Dlatego ustawiamy obszar działania w wizytówce Google i opisujemy go na stronie. Osobne podstrony dla okolicznych miejscowości robimy tylko tam, gdzie klienci faktycznie tak szukają.
 
-→ [Zarezerwuj bezpłatną konsultację SEO dla Twojej firmy z Wrocławia](/kontakt)
+Część klientów w mieście szuka też po angielsku. Sprawdzamy to w audycie, zanim zaproponujemy angielską podstronę.
+
+---
+
+## Czy agencja musi być z Wrocławia? {#zdalnie}
+
+Nie, agencja nie musi być z Wrocławia. Google i ChatGPT oceniają Twoją stronę i wizytówkę, a nie adres agencji.
+
+BoostNow ma siedzibę pod Olsztynem i pracuje z firmami z całej Polski zdalnie. Spotykamy się online, a raport dostajesz co miesiąc.
+
+W audycie sprawdzamy Twoich konkurentów we Wrocławiu w Google, w Mapach i w odpowiedziach AI.
+
+---
+
+## Jakie wyniki pokazujemy klientom? {#wyniki}
+
+Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics. Dwa przykłady:
+
+- **SU-2 Kiteboards (sklep):** TOP 1 w Google w 120 dni i 4 razy w jednym Przeglądzie od AI;
+- **Caruma (B2B):** 151 795 wyświetleń w Google w 90 dni, wcześniej 1 209.
+
+[Case study Carumy →](/blog/case-study-caruma)
+
+**Chcesz wiedzieć, gdzie jest Twoja firma?** W bezpłatnym audycie sprawdzimy Google, Mapy i ChatGPT. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
 
 ---
 
 ## Najczęściej zadawane pytania {#faq}
 
 **Ile kosztuje pozycjonowanie we Wrocławiu?**
-Pozycjonowanie Wrocław kosztuje 800-5 000 PLN miesięcznie. Niższe stawki niż w Warszawie dzięki niższej lokalnej konkurencji. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
+Zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie.
 
-**Jak szybko zobaczę efekty?**
-Pierwsze efekty po 4-6 miesiącach dla większości branż wrocławskich. Caruma osiągnęła globalną widoczność w 90 dni. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
+**Czy pozycjonujecie firmy z okolic Wrocławia?**
+Tak. Ustawiamy obszar działania w wizytówce i na stronie, a podstrony miejscowości dodajemy tam, gdzie klienci ich szukają.
 
-**Czy BoostNow obsługuje Dolny Śląsk?**
-Tak — Wałbrzych, Legnica, Jelenia Góra i cały Dolny Śląsk. → [Bezpłatna analiza →](/kontakt)
+**Czy obsługujecie firmy z Wrocławia zdalnie?**
+Tak. Pracujemy zdalnie z firmami z całej Polski. Spotkania odbywają się online, a raport dostajesz co miesiąc.
 
-**Czy mała firma z Wrocławia ma sens robić SEO?**
-Tak. Niska lokalna konkurencja oznacza, że mała firma z dobrym SEO + GEO może wyprzedzić dużych konkurentów. → [Co to jest SEO →](/blog/co-to-jest-seo)
+**Kiedy zobaczę efekty pozycjonowania?**
+Z naszych wdrożeń: pierwsze cytowania w Perplexity po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Na najtrudniejsze frazy trzeba kilku miesięcy.
 
-**Czy GEO działa dla firmy lokalnej z Wrocławia?**
-Tak. Lokalna konkurencja w AI search jest niemal zerowa — pierwsze firmy mają monopol cytowań. → [Co to jest GEO →](/blog/geo-co-to-jest)
+**Czy gwarantujecie pierwsze miejsce w Google?**
+Nie. Nikt nie może zagwarantować miejsca w Google ani polecenia w ChatGPT. Co miesiąc pokazujemy pozycje, polecenia w AI i ruch na stronie.
 
 ---
 
 ## Źródła {#zrodla}
 
-1. Google Search Central (2025). *Local SEO Guidelines.* https://developers.google.com/search/docs/local
-2. BrightLocal (2025). *Local Search Behavior Study Poland.* https://brightlocal.com
-3. Statistics Poland (2025). *Lower Silesia Voivodeship Statistics.* https://stat.gov.pl
-4. Search Engine Land (2025). *Local Pack CTR Study.* https://searchengineland.com
-5. Ahrefs (2024). *Local SEO Ranking Factors.* https://ahrefs.com/blog/local-seo
+1. Google Search Central. *Do you need an SEO?* https://developers.google.com/search/docs/fundamentals/do-i-need-seo
+2. Google. *Tips to improve your local ranking on Google.* https://support.google.com/business/answer/7091
+3. Dane własne BoostNow: Google Search Console klientów Caruma i SU-2 Kiteboards (2026).
 
 ---
 
-## Wrocław szuka Twojej firmy — kto zbiera tych klientów?
+## Sprawdź, gdzie jest Twoja firma z Wrocławia
 
-**Niska lokalna konkurencja SEO oznacza, że firmy wchodzące teraz budują pozycję trudną do podważenia.**
+W bezpłatnym audycie sprawdzimy Twoją stronę w Google, w Mapach i w ChatGPT. Potem powiemy, ile pracy wymaga Twoja branża i ile to kosztuje.
 
-Klienci BoostNow z udokumentowanymi wynikami:
-- ✓ **Caruma** — 151k wyświetleń w 90 dni, AI Overview obok KPMG
-- ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni
-- ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact
-
-**[ZAREZERWUJ BEZPŁATNĄ KONSULTACJĘ →](/kontakt)**
-Jedno spotkanie. Konkretny plan. Zero zobowiązań.
+**[Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)**
 
 ---
 
 *Powiązane:*
-*[Pozycjonowanie Warszawa →](/seo-warszawa)*
-*[Pozycjonowanie Kraków →](/seo-krakow)*
-*[Audyt SEO →](/blog/audyt-seo)*
+*[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*
+*[Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)*
+*[Local Pack i wizytówka Google →](/blog/pozycjonowanie-wizytowki-google)*
+*[Agencja SEO AI: jak wybrać →](/blog/agencja-seo-ai)*

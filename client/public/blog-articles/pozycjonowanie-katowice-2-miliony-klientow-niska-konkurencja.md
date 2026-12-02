@@ -1,116 +1,130 @@
-Aglomeracja śląska to 2,2 miliona klientów. Większość firm nie walczy o nich w Google.
+Klient z Chorzowa jedzie do Katowic, jeśli znajdzie tam dobrą firmę. Musi ją tylko zobaczyć.
 
-**W tym artykule:**
-- [Dlaczego pozycjonowanie Katowice to rynek z najmniejszą konkurencją SEO?](#dlaczego)
-- [Jak BoostNow doprowadził Caruma do TOP 1-2 globalnie?](#caruma)
-- [Co BoostNow optymalizuje dla firm z aglomeracji śląskiej?](#zakres)
-- [Jak wybrać agencję SEO w Katowicach?](#agencja)
+**Spis treści:**
+- [Ile kosztuje pozycjonowanie w Katowicach?](#cena)
+- [Co obejmuje pozycjonowanie firmy z Katowic?](#zakres)
+- [Jak pozycjonować firmę w aglomeracji śląskiej?](#specyfika)
+- [Czy agencja musi być z Katowic?](#zdalnie)
+- [Jakie wyniki pokazujemy klientom?](#wyniki)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie Katowice to SEO i GEO dla firm z Katowic i aglomeracji górnośląskiej — obejmującej Chorzów, Sosnowiec, Tychy, Gliwice i Zabrze, razem 2,2 miliona mieszkańców. Aglomeracja śląska jest jednym z najbardziej niedoinwestowanych rynków SEO w Polsce względem swojej wielkości. Firma która wdroży kompletną strategię SEO + GEO teraz może zdominować wyniki dla swojej branży w 3-5 miesięcy. BoostNow doprowadził Caruma do TOP 1-2 globalnie w 90 dni z cytowaniami w Google AI Overview obok KPMG.
-> *Zaktualizowano: czerwiec 2026*
+> **Krótka odpowiedź**
+> Pozycjonowanie w Katowicach kosztuje zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie. Pracujemy zdalnie: Google, Mapy Google i polecenia w ChatGPT. Sklep SU-2 Kiteboards doszedł z nami do TOP 1 w Google w 120 dni.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
-Katowice to centrum Specjalnej Strefy Ekonomicznej i siedziby korporacji jak Asseco, PGNiG i Tauron. Rynek B2B jest aktywny, popyt na usługi ogromny. A większość tego ruchu w Google trafia do firm które po prostu zajęły się SEO wcześniej. Jeszcze jest gdzie wejść.
+Klient wpisuje „stomatolog Ligota” albo „serwis klimatyzacji Chorzów”. Widzi kilka firm.
+
+Jeśli Twojej nie ma na liście, wybiera kogoś innego.
+
+Pozycjonowanie sprawia, że jesteś na tej liście w Google, w Mapach i w odpowiedziach AI.
 
 ---
 
-## Dlaczego pozycjonowanie Katowice to rynek z najmniejszą konkurencją SEO? {#dlaczego}
+## Ile kosztuje pozycjonowanie w Katowicach? {#cena}
 
-Aglomeracja śląska ma unikalną cechę: użytkownicy wyszukują zarówno „firma Katowice", jak i „firma Chorzów", „firma Tychy", „firma Gliwice". Strategia SEO musi obejmować frazy z wieloma miastami aglomeracji — to wymaga skoordynowanego podejścia, którego większość lokalnych agencji nie oferuje.
+Pozycjonowanie w Katowicach kosztuje od 800 do kilku tysięcy złotych netto miesięcznie. Cena zależy od konkurencji w branży, liczby usług i stanu strony.
 
-BoostNow buduje strategię SEO dla Katowic w modelu hub-and-spoke: strona główna na „Katowice" jako hub, z osobnymi sekcjami pod każde miasto aglomeracji. Maksymalizuje to pokrycie fraz przy minimalnej zduplikowanej treści.
+| Rodzaj firmy | Zakres | Koszt miesięczny (netto) |
+|---|---|---|
+| Mała firma usługowa | jedno miasto, kilka usług, wizytówka Google | 800–2 500 zł |
+| Średnia firma lub B2B | kilka regionów, więcej usług | 2 500–6 000 zł |
+| Sklep internetowy | kategorie, produkty, poradniki | od 4 000 zł |
 
-GEO lokalne dla aglomeracji śląskiej jest jeszcze bardziej nierozwinięte niż dla innych miast. Pierwsze firmy które wdrożą optymalizację AI search będą dominować cytowania w ChatGPT i Perplexity bez konkurencji przez wiele miesięcy.
+Przedziały pochodzą z naszej analizy ofert agencji w Polsce. Więcej miast w obszarze działania oznacza więcej pracy, więc wpływa na cenę.
 
----
-
-## Jak BoostNow doprowadził Caruma do TOP 1-2 globalnie? {#caruma}
-
-Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny dowód skuteczności strategii SEO + GEO. **W 90 dni od wdrożenia: 151 000 wyświetleń w Google (+12 421%), 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie na 5+ frazach globalnych EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.**
-
-Dla firm z aglomeracji śląskiej, gdzie lokalna konkurencja SEO jest jeszcze niższa, ten sam model strategii daje efekty proporcjonalnie szybciej. SU-2 Kiteboards — TOP 1 i TOP 2 globalnie w 120 dni. RudStudio — panel boczny AI Overview obok Carbonfact.
+W BoostNow zaczynasz od bezpłatnego audytu. Potem pozycjonowanie kosztuje od 800 zł netto miesięcznie, a dokładną cenę podajemy po audycie. [Ile kosztuje pozycjonowanie: pełny cennik →](/blog/ile-kosztuje-pozycjonowanie)
 
 ---
 
-## Co BoostNow optymalizuje dla firm z aglomeracji śląskiej? {#zakres}
+## Co obejmuje pozycjonowanie firmy z Katowic? {#zakres}
 
-BoostNow wdraża strategię dostosowaną do specyfiki aglomeracji.
+Pozycjonowanie firmy z Katowic obejmuje stronę, wizytówkę Google i widoczność w AI. Kolejność prac ustalamy po audycie.
 
-**Obszar 1: Frazy multi-city.** Optymalizacja pod „Katowice", „Chorzów", „Sosnowiec", „Tychy", „Gliwice", „Zabrze". Strategia hub-and-spoke.
+- **Frazy z miastem i dzielnicami:** „usługa + Katowice”, „usługa + Chorzów” albo „usługa + Sosnowiec”, tam gdzie klienci tak szukają;
+- **wizytówka Google:** kompletne dane, zdjęcia, opinie i te same dane firmy na stronie;
+- **strona:** szybkość, opisy usług, ceny i odpowiedzi na pytania klientów;
+- **ChatGPT, Gemini i Perplexity:** treści i wzmianki, z których AI bierze polecenia;
+- **raport co miesiąc:** pozycje, ruch i to, czy AI poleca Twoją firmę.
 
-**Obszar 2: Google Moja Firma dla wielu lokalizacji.** Dla firm z oddziałami w różnych miastach aglomeracji.
-
-**Obszar 3: SEO techniczne.** Core Web Vitals, indeksacja, struktura on-page.
-
-**Obszar 4: Link building regionalny.** Wzmianki w Śląsk.pl, Dzienniku Zachodnim, portalach branżowych.
-
-**Obszar 5: GEO i AEO lokalne.** Cytowania w AI search dla zapytań z aglomeracji — najmniej zajęte miejsce w Polsce.
+O samej mapie z firmami piszemy osobno: [Local Pack: jak trafić do mapy 3 firm →](/blog/pozycjonowanie-wizytowki-google)
 
 ---
 
-## Jak wybrać agencję SEO w Katowicach? {#agencja}
+## Jak pozycjonować firmę w aglomeracji śląskiej? {#specyfika}
 
-Cztery pytania które oddzielają poważne agencje od reszty.
+Katowice leżą w środku aglomeracji. Klienci z Chorzowa, Sosnowca czy Siemianowic często szukają usług w sąsiednim mieście.
 
-1. **„Pokażcie konkretne case studies z liczbami."** BoostNow: Caruma 151k wyświetleń, SU-2 TOP 1 globalnie. Bez liczb = ryzyko.
-2. **„Czy obsługujecie całą aglomerację, nie tylko Katowice?"** Agencje obsługujące tylko Katowice tracą 80% rynku aglomeracji.
-3. **„Czy oferujecie SEO + GEO + AEO?"** W 2026 brak GEO i AEO = niekompletna oferta.
-4. **„Jak raportujecie wyniki?"** Pełny dostęp do GSC + GA4 + miesięczny raport.
+Dlatego obszar działania w wizytówce Google obejmuje miasta, do których faktycznie dojeżdżasz. Na stronie opisujemy go wprost, z nazwami miast.
 
-→ [Zarezerwuj bezpłatną konsultację SEO dla Twojej firmy ze Śląska](/kontakt)
+Podstrony dla kolejnych miast dodajemy tylko wtedy, gdy masz tam klientów albo oddział. Puste strony „pod miasto” nie pomagają.
+
+---
+
+## Czy agencja musi być z Katowic? {#zdalnie}
+
+Nie, agencja nie musi być z Katowic. Google i ChatGPT oceniają Twoją stronę i wizytówkę, a nie adres agencji.
+
+BoostNow ma siedzibę pod Olsztynem i pracuje z firmami z całej Polski zdalnie. Spotykamy się online, a raport dostajesz co miesiąc.
+
+W audycie sprawdzamy Twoich konkurentów w Katowicach w Google, w Mapach i w odpowiedziach AI.
+
+---
+
+## Jakie wyniki pokazujemy klientom? {#wyniki}
+
+Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics. Dwa przykłady:
+
+- **SU-2 Kiteboards (sklep):** TOP 1 w Google w 120 dni i 4 razy w jednym Przeglądzie od AI;
+- **Caruma (B2B):** 151 795 wyświetleń w Google w 90 dni, wcześniej 1 209.
+
+[Case study Carumy →](/blog/case-study-caruma)
+
+**Chcesz wiedzieć, gdzie jest Twoja firma?** W bezpłatnym audycie sprawdzimy Google, Mapy i ChatGPT. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
 
 ---
 
 ## Najczęściej zadawane pytania {#faq}
 
 **Ile kosztuje pozycjonowanie w Katowicach?**
-Pozycjonowanie Katowice kosztuje 800-4 000 PLN miesięcznie. Najniższe stawki w porównaniu do Warszawy i Krakowa, dzięki niskiej lokalnej konkurencji. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
+Zwykle od 800 do 6 000 zł netto miesięcznie, zależnie od branży i zakresu. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie.
 
-**Czy SEO Katowice obejmuje aglomerację?**
-Tak — BoostNow buduje strategie obejmujące całą aglomerację górnośląską: Katowice, Chorzów, Sosnowiec, Tychy, Gliwice, Zabrze. → [Bezpłatna analiza →](/kontakt)
+**Czy pozycjonujecie firmy z całej aglomeracji śląskiej?**
+Tak. Ustawiamy obszar działania w wizytówce i na stronie, a podstrony miast dodajemy tam, gdzie masz klientów albo oddział.
 
-**Jak szybko zobaczę efekty?**
-3-5 miesięcy dla większości branż. Najszybsze efekty w Polsce dzięki najniższej konkurencji lokalnej. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
+**Czy obsługujecie firmy z Katowic zdalnie?**
+Tak. Pracujemy zdalnie z firmami z całej Polski. Spotkania odbywają się online, a raport dostajesz co miesiąc.
 
-**Czy mała firma ze Śląska ma sens robić SEO?**
-Tak — szczególnie tu. Bardzo niska lokalna konkurencja SEO oznacza, że mała firma z dobrą strategią może zdominować wyniki. → [Co to jest SEO →](/blog/co-to-jest-seo)
+**Kiedy zobaczę efekty pozycjonowania?**
+Z naszych wdrożeń: pierwsze cytowania w Perplexity po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Na najtrudniejsze frazy trzeba kilku miesięcy.
 
-**Czy GEO ma sens dla firm śląskich?**
-Tak. Lokalna konkurencja w AI search jest najniższa w Polsce. Pierwsze firmy mają absolutny monopol cytowań w ChatGPT i Perplexity. → [Co to jest GEO →](/blog/geo-co-to-jest)
+**Czy gwarantujecie pierwsze miejsce w Google?**
+Nie. Nikt nie może zagwarantować miejsca w Google ani polecenia w ChatGPT. Co miesiąc pokazujemy pozycje, polecenia w AI i ruch na stronie.
 
 ---
 
 ## Źródła {#zrodla}
 
-1. Google Search Central (2025). *Local SEO Guidelines.* https://developers.google.com/search/docs/local
-2. BrightLocal (2025). *Local Search Behavior Study Poland.* https://brightlocal.com
-3. Statistics Poland (2025). *Silesian Voivodeship Statistics.* https://stat.gov.pl
-4. Search Engine Land (2025). *Local Pack CTR Study.* https://searchengineland.com
-5. Ahrefs (2024). *Local SEO Ranking Factors.* https://ahrefs.com/blog/local-seo
+1. Google Search Central. *Do you need an SEO?* https://developers.google.com/search/docs/fundamentals/do-i-need-seo
+2. Google. *Tips to improve your local ranking on Google.* https://support.google.com/business/answer/7091
+3. Dane własne BoostNow: Google Search Console klientów Caruma i SU-2 Kiteboards (2026).
 
 ---
 
-## Aglomeracja śląska szuka Twojej firmy — wejdź zanim konkurencja się obudzi
+## Sprawdź, gdzie jest Twoja firma z Katowic
 
-**Najniższa lokalna konkurencja SEO w Polsce względem wielkości rynku. Okno okazji nie będzie otwarte długo.**
+W bezpłatnym audycie sprawdzimy Twoją stronę w Google, w Mapach i w ChatGPT. Potem powiemy, ile pracy wymaga Twoja branża i ile to kosztuje.
 
-Klienci BoostNow z udokumentowanymi wynikami:
-- ✓ **Caruma** — 151k wyświetleń w 90 dni, AI Overview obok KPMG
-- ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni
-- ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact
-
-**[ZAREZERWUJ BEZPŁATNĄ KONSULTACJĘ →](/kontakt)**
-Jedno spotkanie. Konkretny plan. Zero zobowiązań.
+**[Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)**
 
 ---
 
 *Powiązane:*
-*[Pozycjonowanie Warszawa →](/seo-warszawa)*
-*[Pozycjonowanie Kraków →](/seo-krakow)*
-*[Pozycjonowanie Wrocław →](/seo-wroclaw)*
+*[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*
+*[Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)*
+*[Local Pack i wizytówka Google →](/blog/pozycjonowanie-wizytowki-google)*
+*[Agencja SEO AI: jak wybrać →](/blog/agencja-seo-ai)*
