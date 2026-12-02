@@ -44,7 +44,7 @@ export default function Regulamin() {
               <li><strong>Strona</strong> - serwis internetowy dostępny pod adresem boostnow.pl</li>
               <li><strong>Usługodawca</strong> - BoostNow Mateusz Nowotka, NIP: 7393776527, REGON: 527251665</li>
               <li><strong>Użytkownik</strong> - osoba korzystająca ze Strony</li>
-              <li><strong>Usługi</strong> - usługi oferowane przez Usługodawcę, w tym Inżynieria Konwersji, Video Animation, GEO Positioning, SEO Positioning, Social Media Management, Copywriting, Ghostwriting</li>
+              <li><strong>Usługi</strong> - usługi oferowane przez Usługodawcę, w tym audyt widoczności w wyszukiwarkach i asystentach AI, pozycjonowanie w Google (SEO), pozycjonowanie w odpowiedziach AI (GEO) oraz tworzenie treści na strony internetowe</li>
             </ul>
           </section>
 
@@ -65,13 +65,10 @@ export default function Regulamin() {
               Usługodawca oferuje usługi z zakresu marketingu cyfrowego, w tym:
             </p>
             <ul className="list-disc pl-6 space-y-2">
-              <li><strong>Inżynieria Konwersji</strong> - optymalizacja stron internetowych w celu zwiększenia konwersji</li>
-              <li><strong>Video Animation</strong> - tworzenie animacji wideo dla celów marketingowych</li>
-              <li><strong>GEO Positioning</strong> - pozycjonowanie w wyszukiwarkach AI (ChatGPT, Perplexity, Gemini)</li>
-              <li><strong>SEO Positioning</strong> - pozycjonowanie w wyszukiwarkach internetowych</li>
-              <li><strong>Social Media Management</strong> - zarządzanie profilami w mediach społecznościowych, tworzenie strategii content marketingowej</li>
-              <li><strong>Copywriting</strong> - tworzenie tekstów reklamowych, opisów produktów, treści na strony internetowe</li>
-              <li><strong>Ghostwriting</strong> - pisanie artykułów, postów, treści w imieniu klienta</li>
+              <li><strong>Audyt widoczności w AI</strong> - sprawdzenie, czy strona lub sklep Klienta pojawia się w wynikach Google oraz w odpowiedziach ChatGPT, Gemini, Perplexity i funkcji AI w Google, wraz z rekomendacjami zmian</li>
+              <li><strong>Pozycjonowanie w Google (SEO)</strong> - działania zwiększające widoczność strony lub sklepu w wynikach wyszukiwarki Google</li>
+              <li><strong>Pozycjonowanie GEO</strong> - działania zwiększające szansę, że asystenci AI (m.in. ChatGPT, Gemini, Perplexity, Google AI Overviews) wskażą stronę, sklep lub produkty Klienta w odpowiedziach</li>
+              <li><strong>Tworzenie treści</strong> - teksty na strony internetowe, opisy produktów i kategorii, artykuły poradnikowe</li>
             </ul>
             <p>
               Szczegółowe warunki świadczenia Usług określane są w indywidualnych umowach zawieranych z Klientami.
@@ -146,7 +143,7 @@ export default function Regulamin() {
           </section>
 
           <p className="text-sm text-gray-400 mt-8">
-            Ostatnia aktualizacja: {new Date().toLocaleDateString('pl-PL')}
+            Ostatnia aktualizacja: 2 grudnia 2026
           </p>
         </div>
       </div>
