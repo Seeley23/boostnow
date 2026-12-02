@@ -187,8 +187,8 @@ Tryb AI Google odpowiada na pytanie, zanim klient zobaczy listę stron.
 ---
 
 > **Krótka odpowiedź**
-> Żeby pojawić się w Trybie AI Google (AI Mode), strona musi być w indeksie Google i pokazywać fragmenty w wynikach. Google nie wymaga zgłoszenia ani specjalnych znaczników. Liczą się zasady SEO: treść, która jasno odpowiada na pytania klientów, także na pytania dodatkowe. Ruch z Trybu AI widać w Search Console razem z ruchem z wyszukiwarki.
-> *Aktualizacja: listopad 2026*
+> Żeby pojawić się w Trybie AI Google (AI Mode), strona musi być w indeksie Google i pokazywać fragmenty w wynikach. Google nie wymaga zgłoszenia ani specjalnych znaczników. Liczą się zasady SEO: treść, która jasno odpowiada na pytania klientów, także na pytania dodatkowe. Ruch z Trybu AI widać w Search Console w raporcie funkcji generatywnej AI.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
@@ -260,7 +260,7 @@ Wystarczy 5 minut i jedno pytanie, które zadaje Twój klient.
 
 1. Otwórz google.com i wybierz „Tryb AI”.
 2. Zadaj pytanie klienta bez nazwy swojej firmy, np. „Jaka firma od [usługa] w [miasto] jest dobra?”.
-3. Sprawdź źródła pod odpowiedzią. Szukaj swo
+3. Sprawdź źródła pod odpowiedzią. Szuka
 
 ---
 
@@ -1200,6 +1200,93 @@ Caruma osiągnęła 151 000 wyświetleń w 90 dni — dla hotelu z aktywnym popy
 ---
 
 ## Co BoostNow optymalizuje 
+
+---
+
+### Search Console: raport AI, kliknięcia i grupy zapytań AI (grudzień 2026)
+URL: https://boostnow.pl/blog/search-console-raport-ai
+Date: 2026-12-02
+
+Search Console pokazuje już kliknięcia z odpowiedzi AI Google.
+
+**Spis treści:**
+- [Co się zmieniło w Search Console?](#zmiany)
+- [Czym są grupy zapytań AI i udział w wyświetleniach?](#grupy)
+- [Jak czytać kliknięcia i CTR z funkcji AI?](#klikniecia)
+- [Czym są grupy właściwości?](#grupy-wlasciwosci)
+- [Jak wykorzystać nowe raporty w 4 krokach?](#kroki)
+- [Czego te raporty nie pokażą?](#ograniczenia)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla)
+
+---
+
+> **Krótka odpowiedź**
+> 1 grudnia 2026 Google dodało do Search Console cztery nowości dla AI. Raport funkcji generatywnej AI pokazuje teraz kliknięcia i CTR, nie tylko wyświetlenia. Raport Statystyki dostał grupy zapytań AI z udziałem w wyświetleniach. Raporty AI objęły też YouTube, Instagram, TikTok i X. Nowe grupy właściwości łączą stronę i kanały społecznościowe w jednym widoku.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Do tej pory wiedziałeś, że Twoja strona pojawia się w Przeglądzie od AI. Nie wiedziałeś, czy ktoś w nią klika.
+
+To utrudniało decyzje. Bez kliknięć trudno ocenić, czy treść pod AI zarabia, czy tylko zbiera wyświetlenia.
+
+Teraz Search Console pokazuje kliknięcia, CTR i tematy pytań, przy których Google AI linkuje do Twojej strony.
+
+---
+
+## Co się zmieniło w Search Console? {#zmiany}
+
+Google ogłosiło cztery zmiany na blogu Google Search Central 1 grudnia 2026:
+
+| Nowość | Co pokazuje | Dla kogo |
+|---|---|---|
+| Grupy zapytań AI i udział w wyświetleniach | Tematy pytań, przy których Google AI linkuje do Twojej strony | Na start część właściwości, potem wszyscy |
+| Kliknięcia i CTR w raportach AI | Ile osób kliknęło link z odpowiedzi AI w wyszukiwarce i Discover | Właściwości, które pojawiają się w funkcjach AI |
+| Raporty AI dla platform | Wyniki filmów i postów z YouTube, Instagrama, TikToka i X w odpowiedziach AI | Zweryfikowane właściwości platform |
+| Grupy właściwości | Wspólny widok ruchu ze strony i kanałów społecznościowych | Konta z co najmniej 2 powiązanymi właściwościami |
+
+Raport funkcji generatywnej AI istnieje od czerwca 2026. Do tej pory pokazywał tylko wyświetlenia.
+
+---
+
+## Czym są grupy zapytań AI i udział w wyświetleniach? {#grupy}
+
+**Grupa zapytań AI** to kilka podobnych pytań połączonych w jeden temat. Google nie pokazuje pojedynczych pytań z AI, bo prawie każde jest unikalne. Ochrona prywatności nie pozwala ich ujawnić.
+
+Grupy znajdziesz w raporcie Statystyki (Search Console Insights), w sekcji zapytań prowadzących do strony. Sekcja ma teraz dwie karty: wszystkie wyniki i funkcje generatywnej AI.
+
+Karta AI dzieli grupy na trzy listy:
+- najczęstsze;
+- rosnące;
+- spadające.
+
+Dla każdej grupy widzisz dwie liczby:
+- **Wyświetlenia** – ile razy Twoja strona pojawiła się w odpowiedziach AI dla pytań z tej grupy.
+- **Udział w wyświetleniach** – w ilu odpowiedziach AI na te pytania był link do Twojej strony.
+
+Udział jest podany w przedziałach: 0–20%, 20–40%, 40–60%, 60–80% i 80–100%. Zobaczysz go tylko dla grup z ponad 100 wyświetleniami.
+
+**Przykład:** grupa „agencja GEO w Polsce” ma udział 20–40%. Znaczy to, że do 40% odpowiedzi AI na te pytania linkuje do Ciebie. Reszta linkuje do innych stron.
+
+---
+
+## Jak czytać kliknięcia i CTR z funkcji AI? {#klikniecia}
+
+Raport funkcji generatywnej AI ma teraz te same przełączniki co raport Skuteczność:
+- łączna liczba kliknięć;
+- łączna liczba wyświetleń;
+- średni CTR, czyli odsetek wyświetleń zakończonych kliknięciem.
+
+Raport działa dla Przeglądu od AI i Trybu AI w wyszukiwarce oraz dla Discover. Dane dzielisz według tych samych wymiarów co w raporcie Skuteczność.
+
+**Na co patrzeć w pierwszym tygodniu?**
+
+| Sytuacja w raporcie | Co to znaczy | Co zrobić |
+|---|---|---|
+| Dużo wyświetleń, niski CTR | AI cytuje stronę, ale odpowiedź wystarcza klientowi | Dodaj na stronie coś, czego AI nie streści: kalkulator, cennik, przykład |
+| Mało wyświetleń, wysoki CTR | Temat działa, ale AI rzadko wybiera stronę | Rozbuduj odpowiedź na początku strony i dodaj FAQ |
+| Strona stale w raporcie | Google traktuje 
 
 ---
 
@@ -2151,97 +2238,6 @@ Sześć kroków pokaże, w którym z trzech miejsc leży błąd.
 ---
 
 ## Co zrobić po
-
----
-
-### Firma fotowoltaiczna w ChatGPT: jak sprawić, żeby AI ją polecało
-URL: https://boostnow.pl/blog/fotowoltaika-w-chatgpt
-Date: 2026-12-02
-
-Klient pyta ChatGPT, kto zamontuje mu pompę ciepła. Twojej firmy nie wymienia.
-
-**Spis treści:**
-- [O co klienci pytają ChatGPT przed zakupem instalacji?](#pytania)
-- [Skąd ChatGPT wie, którą firmę OZE polecić?](#zrodla)
-- [Co musi być na stronie firmy fotowoltaicznej?](#strona)
-- [Dlaczego realizacje z liczbami działają najlepiej?](#realizacje)
-- [Jak sprawdzić, czy ChatGPT poleca Twoją firmę?](#test)
-- [Czego nie zrobisz w jedno popołudnie?](#praca)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla-lista)
-
----
-
-> **Krótka odpowiedź**
-> Żeby ChatGPT polecał Twoją firmę fotowoltaiczną, strona musi podawać obszar działania, ceny przykładowych instalacji, marki paneli i falowników, gwarancje oraz realizacje z mocą w kW. Robot ChatGPT musi mieć dostęp do strony. Pomagają opinie w Google i opisy dotacji. Efekt sprawdzisz, zadając ChatGPT pytania swoich klientów.
-> *Aktualizacja: grudzień 2026*
-
----
-
-Polska ma już 24,8 GW mocy w fotowoltaice, w samym 2025 roku przybyło 3,6 GW (dane ARE). Firm montujących instalacje jest dużo, a klienci porównują je coraz dokładniej.
-
-Część klientów nie przegląda już dziesięciu stron. Pyta ChatGPT, kogo wybrać w swoim powiecie.
-
-Którą firmę AI poleci? Tę, która podaje konkrety: ceny, moce, marki i realizacje.
-
----
-
-## O co klienci pytają ChatGPT przed zakupem instalacji? {#pytania}
-
-Klienci pytają ChatGPT o koszt, opłacalność i wykonawcę w okolicy. Często łączą kilka pytań w jedno.
-
-Przykłady takich pytań:
-- „ile kosztuje fotowoltaika 6 kW z magazynem energii”;
-- „firma od pomp ciepła w powiecie olsztyńskim, kogo polecasz”;
-- „czy magazyn energii się opłaca przy net-billingu”;
-- „jaka dotacja na fotowoltaikę w 2026”;
-- „montaż paneli na dachu płaskim firmy, kto robi”.
-
-**Firma, która ma na stronie odpowiedzi na te pytania, daje AI materiał do polecenia.** Strona z hasłem „zielona energia dla Twojego domu” nie daje nic.
-
----
-
-## Skąd ChatGPT wie, którą firmę OZE polecić? {#zrodla}
-
-ChatGPT szuka w internecie, zanim poleci lokalnego wykonawcę. OpenAI podaje, że do wyników wyszukiwania ChatGPT trafiają strony dostępne dla robota OAI-SearchBot.
-
-Przegląd od AI Google korzysta z indeksu Google. Google opisuje też, że AI rozbija pytanie klienta na kilka mniejszych wyszukiwań.
-
-Dla fotowoltaiki takie mniejsze pytania to np. cena, dotacja, gwarancja i firmy w okolicy. **Firma, która odpowiada na każde z nich, pojawia się w odpowiedzi częściej.**
-
----
-
-## Co musi być na stronie firmy fotowoltaicznej? {#strona}
-
-Strona firmy OZE musi odpowiadać na pytania o cenę, sprzęt, teren i gwarancję. Najlepiej w tabeli i krótkich sekcjach.
-
-| Co podać | Przykład | Na jakie pytanie odpowiada |
-|---|---|---|
-| Obszar działania | lista powiatów i miast | „firma w mojej okolicy” |
-| Ceny przykładowe | instalacja 6 kW, 10 kW, z magazynem i bez | „ile kosztuje” |
-| Sprzęt | marki paneli, falowników, magazynów | „jakie panele montujecie” |
-| Gwarancje | na montaż, panele, falownik, w latach | „jaka gwarancja” |
-| Dotacje | aktualne programy i pomoc we wniosku | „jaka dotacja w 2026” |
-| Realizacje | moc, miejscowość, rok, zdjęcie | „czy mają doświadczenie” |
-| Serwis | czas reakcji na awarię | „co jeśli coś się zepsuje” |
-
-Ceny dotacji i programów zmieniają się często. Przy każdym opisie dotacji podaj datę aktualizacji.
-
-**Nie wiesz, czego brakuje na stronie Twojej firmy?** W bezpłatnym audycie porównamy ją z tą tabelą i z firmami, które AI poleca. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
-
----
-
-## Dlaczego realizacje z liczbami działają najlepiej? {#realizacje}
-
-Realizacja z liczbami jest dowodem, który AI może zacytować. „Instalacja 8 kW z magazynem 10 kWh, Barczewo, 2026” mówi więcej niż „setki zadowolonych klientów”.
-
-Każda realizacja powinna mieć: moc, miejscowość, rok, użyty sprzęt i krótki opis problemu klienta. Dobrze, jeśli ma też zgodę klienta na zdjęcie.
-
-Jest jeszcze jeden zysk. **Realizacje w różnych miejscowościach pokazują AI realny obszar działania firmy.**
-
----
-
-## Jak sprawdzić, czy Cha
 
 ---
 

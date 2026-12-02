@@ -12,8 +12,8 @@ Tryb AI Google odpowiada na pytanie, zanim klient zobaczy listę stron.
 ---
 
 > **Krótka odpowiedź**
-> Żeby pojawić się w Trybie AI Google (AI Mode), strona musi być w indeksie Google i pokazywać fragmenty w wynikach. Google nie wymaga zgłoszenia ani specjalnych znaczników. Liczą się zasady SEO: treść, która jasno odpowiada na pytania klientów, także na pytania dodatkowe. Ruch z Trybu AI widać w Search Console razem z ruchem z wyszukiwarki.
-> *Aktualizacja: listopad 2026*
+> Żeby pojawić się w Trybie AI Google (AI Mode), strona musi być w indeksie Google i pokazywać fragmenty w wynikach. Google nie wymaga zgłoszenia ani specjalnych znaczników. Liczą się zasady SEO: treść, która jasno odpowiada na pytania klientów, także na pytania dodatkowe. Ruch z Trybu AI widać w Search Console w raporcie funkcji generatywnej AI.
+> *Aktualizacja: grudzień 2026*
 
 ---
 
@@ -93,8 +93,8 @@ Wystarczy 5 minut i jedno pytanie, które zadaje Twój klient.
 
 ## Jak mierzyć ruch z Trybu AI? {#pomiar}
 
-Google wlicza ruch z Trybu AI do ruchu z wyszukiwarki w Search Console. Osobnego filtra „Tryb AI” nie ma. Dlatego mierz trzy rzeczy:
-- **Search Console:** długie pytania w raporcie „Zapytania”. Gdy przybywa pytań w formie zdań, Google częściej używa Twojej strony w odpowiedziach.
+Search Console ma raport funkcji generatywnej AI. Od 1 grudnia 2026 pokazuje on kliknięcia, wyświetlenia i CTR z Przeglądu od AI i Trybu AI. Opisujemy go w artykule [Search Console: raport AI](/blog/search-console-raport-ai). Mierz trzy rzeczy:
+- **Search Console:** raport funkcji generatywnej AI i grupy zapytań AI w raporcie Statystyki.
 - **Test ręczny:** te same pytania co miesiąc, ze zrzutami.
 - **Formularz:** pole „Skąd o nas wiesz?” z opcją „Google / AI”.
 
@@ -112,7 +112,7 @@ Nie. Przegląd od AI (AI Overviews) pojawia się nad zwykłymi wynikami. Tryb AI
 Nie. Google nie wymaga pliku llms.txt ani specjalnych znaczników dla funkcji AI. Liczą się indeksowanie, dostęp do fragmentów i jakość treści.
 
 **Gdzie zobaczę ruch z Trybu AI?**
-W Search Console, razem z ruchem z wyszukiwarki. Google nie pokazuje osobnego raportu dla Trybu AI. Pomaga test ręczny i pytanie w formularzu.
+W Search Console, w raporcie funkcji generatywnej AI. Od grudnia 2026 raport pokazuje kliknięcia, wyświetlenia i CTR z Przeglądu od AI i Trybu AI.
 
 **Czy mogę wykluczyć stronę z Trybu AI?**
 Tak. Znacznik `nosnippet` blokuje pokazywanie fragmentów, także w funkcjach AI. Strona zostaje w indeksie, ale traci szansę na bycie źródłem odpowiedzi.

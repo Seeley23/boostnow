@@ -222,7 +222,7 @@
     "meta_description": "Jak pojawić się w Google AI Mode (Trybie AI)? Google nie wymaga zgłoszenia. Zobacz 5 kroków, prosty test i sposób pomiaru ruchu w Search Console.",
     "semantic_anchors": "jak pojawić się w google ai mode",
     "target_industry": "General",
-    "word_count": 1009,
+    "word_count": 1015,
     "slug": "jak-pojawic-sie-w-google-ai-mode",
     "date": "2026-12-02",
     "schemaJson": {
@@ -234,7 +234,7 @@
           "description": "Jak pojawić się w Google AI Mode (Trybie AI)? Google nie wymaga zgłoszenia. Zobacz 5 kroków, prosty test i sposób pomiaru ruchu w Search Console.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-11-27",
-          "dateModified": "2026-11-27",
+          "dateModified": "2026-12-02",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://boostnow.pl/blog/jak-pojawic-sie-w-google-ai-mode"
@@ -304,7 +304,7 @@
               "name": "Gdzie zobaczę ruch z Trybu AI?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "W Search Console, razem z ruchem z wyszukiwarki. Google nie pokazuje osobnego raportu dla Trybu AI. Pomaga test ręczny i pytanie w formularzu."
+                "text": "W Search Console, w raporcie funkcji generatywnej AI. Od grudnia 2026 raport pokazuje kliknięcia, wyświetlenia i CTR z Przeglądu od AI i Trybu AI."
               }
             },
             {
@@ -1492,6 +1492,111 @@
   },
   {
     "id": 17,
+    "title": "Search Console: raport AI, kliknięcia i grupy zapytań AI (grudzień 2026)",
+    "seoTitle": "Search Console raport AI: kliknięcia i grupy zapytań AI",
+    "meta_description": "Search Console pokazuje kliknięcia i CTR z AI Overviews i Trybu AI. Zobacz, czym są grupy zapytań AI, udział w wyświetleniach i jak użyć nowych raportów.",
+    "semantic_anchors": "search console raport ai",
+    "target_industry": "General",
+    "word_count": 1319,
+    "slug": "search-console-raport-ai",
+    "date": "2026-12-02",
+    "schemaJson": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Search Console: raport AI, kliknięcia i grupy zapytań AI (grudzień 2026)",
+          "description": "Search Console pokazuje kliknięcia i CTR z AI Overviews i Trybu AI. Zobacz, czym są grupy zapytań AI, udział w wyświetleniach i jak użyć nowych raportów.",
+          "inLanguage": "pl-PL",
+          "datePublished": "2026-12-02",
+          "dateModified": "2026-12-02",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/search-console-raport-ai"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka",
+            "jobTitle": "Założyciel i CEO",
+            "affiliation": {
+              "@type": "Organization",
+              "name": "BoostNow",
+              "url": "https://boostnow.pl"
+            },
+            "url": "https://boostnow.pl/mateusz-nowotka",
+            "sameAs": [
+              "https://www.linkedin.com/in/mateusz-nowotka-34aa1018a/"
+            ],
+            "knowsAbout": [
+              "SEO",
+              "Generative Engine Optimization",
+              "widoczność w ChatGPT",
+              "Google AI Overviews"
+            ]
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "BoostNow",
+            "url": "https://boostnow.pl",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://boostnow.pl/images/logo.svg"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/company/boostnowmarketing"
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Gdzie w Search Console są dane z AI Overviews?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "W raporcie funkcji generatywnej AI. Od 1 grudnia 2026 raport pokazuje kliknięcia, wyświetlenia i CTR z Przeglądu od AI, Trybu AI i Discover. Grupy zapytań AI są w raporcie Statystyki."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Co to jest udział w wyświetleniach w Search Console?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "To odsetek odpowiedzi AI dla danej grupy pytań, w których był link do Twojej strony. Google podaje go w pięciu przedziałach, od 0–20% do 80–100%. Widać go dla grup z ponad 100 wyświetleniami."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Dlaczego nie widzę grup zapytań AI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Google udostępnia je stopniowo, najpierw części właściwości na świecie. Karta pojawia się też tylko wtedy, gdy strona występuje w funkcjach generatywnej AI."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy Search Console pokaże pojedyncze pytania z AI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Pytania do AI są długie i prawie zawsze unikalne, więc Google łączy je w grupy. To zasada ochrony prywatności."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy Search Console mierzy ruch z ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Search Console mierzy tylko wyszukiwarkę Google i Discover. Ruch z ChatGPT i Perplexity sprawdzisz w Google Analytics 4 w źródłach wejść."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 18,
     "title": "Agencja Marketingowa Olsztyn — Pełen Stack SEO + GEO + Ads dla Firm z Miasta [2026]",
     "seoTitle": "Agencja Marketingowa Olsztyn — SEO + GEO + Ads 2026",
     "meta_description": "Agencja marketingowa Olsztyn 2026 — SEO, GEO, Meta Ads, Google Ads dla firm z całego miasta. Klienci z efektami globalnymi. BoostNow.",
@@ -1573,7 +1678,7 @@
     }
   },
   {
-    "id": 18,
+    "id": 19,
     "title": "Prowadzenie Social Media Olsztyn — Strategia dla Firm z Miasta i Regionu [2026]",
     "seoTitle": "Prowadzenie Social Media Olsztyn 2026",
     "meta_description": "Prowadzenie social media Olsztyn 2026 — content, community, algorytmy dla Facebook, Instagram, LinkedIn, TikTok. Pakiety od 1 500 PLN. BoostNow.",
@@ -1655,7 +1760,7 @@
     }
   },
   {
-    "id": 19,
+    "id": 20,
     "title": "SEO dla sklepu internetowego: jak SU-2 doszło do TOP 1 w 120 dni",
     "seoTitle": "SEO dla sklepu internetowego: TOP 1 w 120 dni (case)",
     "meta_description": "SEO sklepu: kategorie, karty produktów, filtry i Product Schema. Case SU-2 Kiteboards: TOP 1 w Google w 120 dni. Sprawdź, co poprawić.",
@@ -1761,7 +1866,7 @@
     }
   },
   {
-    "id": 20,
+    "id": 21,
     "title": "Local Pack i wizytówka Google: jak trafić do mapy 3 firm [2026]",
     "seoTitle": "Local Pack: jak trafić do mapy Google? 7 kroków | BoostNow",
     "meta_description": "Co to jest Local Pack i jak trafić do mapy z trzema firmami w Google? 7 kroków według zasad Google, błędy wizytówki i optymalizacja pod ChatGPT.",
@@ -1843,7 +1948,7 @@
     }
   },
   {
-    "id": 21,
+    "id": 22,
     "title": "Pozycjonowanie Warszawa: cena od 800 zł, Google i ChatGPT [2026]",
     "seoTitle": "Pozycjonowanie Warszawa: od 800 zł | BoostNow",
     "meta_description": "Ile kosztuje pozycjonowanie w Warszawie? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
@@ -1925,7 +2030,7 @@
     }
   },
   {
-    "id": 22,
+    "id": 23,
     "title": "Tworzenie Stron Internetowych Barczewo — Strony dla Firm Lokalnych [2026]",
     "seoTitle": "Tworzenie Stron Internetowych Barczewo — Pakiety 2026",
     "meta_description": "Tworzenie stron internetowych Barczewo 2026 — budowa strony dla firmy z gminy z SEO + GEO od dnia 1. Pakiety od 4 500 PLN. BoostNow.",
@@ -2007,7 +2112,7 @@
     }
   },
   {
-    "id": 23,
+    "id": 24,
     "title": "Co to AI SEO i Dlaczego 42% Zapytań Omija Twój Wynik?",
     "seoTitle": "Co to AI SEO i Dlaczego 42% Zapytań Omija Twój Wynik?",
     "meta_description": "AI SEO — czy zastępuje klasyczne SEO? 42% zapytań omija Twoją stronę. Case Caruma: cytowania AI obok KPMG w 90 dni.",
@@ -2109,7 +2214,7 @@
     }
   },
   {
-    "id": 24,
+    "id": 25,
     "title": "Marketing Internetowy dla Firm w Dobrym Mieście — Strategia 2026",
     "seoTitle": "Marketing Internetowy Dobre Miasto — Strategia 2026",
     "meta_description": "Marketing internetowy Dobre Miasto 2026 — strategia dla firm z zabytkowej gminy warmińskiej. Pakiety od 900 PLN. BoostNow.",
@@ -2191,7 +2296,7 @@
     }
   },
   {
-    "id": 25,
+    "id": 26,
     "title": "Co To Jest SEO — Przewodnik dla Właścicieli Firm 2026",
     "seoTitle": "Co To Jest SEO — Przewodnik dla Właścicieli Firm 2026",
     "meta_description": "Co to jest SEO i ile klientów tracisz bez niego? Case Caruma — 151k wyświetleń w Google w 90 dni. Bezpłatna analiza SEO BoostNow.",
@@ -2293,7 +2398,7 @@
     }
   },
   {
-    "id": 26,
+    "id": 27,
     "title": "SEO 2026 — Pełna Mapa Dyscypliny: Od Podstaw do GEO i AEO",
     "seoTitle": "SEO 2026 — Pełna Mapa Dyscypliny: Od Podstaw do GEO",
     "meta_description": "SEO 2026 — pełna mapa dyscypliny: techniczna, content, autorytet, GEO i AEO. Case Caruma: 90 dni, cytowania w AI Overview obok KPMG.",
@@ -2396,7 +2501,7 @@
     }
   },
   {
-    "id": 27,
+    "id": 28,
     "title": "Case study Caruma: 151 795 wyświetleń w Google i cytowania w AI w 90 dni",
     "seoTitle": "Case study GEO: Caruma, 151 795 wyświetleń w 90 dni | BoostNow",
     "meta_description": "Case study pozycjonowania w Google i ChatGPT: Caruma (B2B) w 90 dni z 1 209 do 151 795 wyświetleń. Dane z Search Console, frazy i wyniki w AI.",
@@ -2479,7 +2584,7 @@
     }
   },
   {
-    "id": 28,
+    "id": 29,
     "title": "SEO dla prawnika i kancelarii: Google, Mapy i ChatGPT [2026]",
     "seoTitle": "SEO dla prawnika i kancelarii: od 800 zł | BoostNow",
     "meta_description": "SEO dla kancelarii zgodne z etyką zawodu: specjalizacje, profil prawnika, wizytówka i ChatGPT. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
@@ -2561,7 +2666,7 @@
     }
   },
   {
-    "id": 29,
+    "id": 30,
     "title": "ChatGPT nie widzi mojej strony? 5 przyczyn i test w 10 minut",
     "seoTitle": "ChatGPT nie widzi mojej strony? 5 przyczyn i test",
     "meta_description": "ChatGPT nie widzi strony, gdy robot OAI-SearchBot nie ma dostępu lub nie widzi treści. Sprawdź 5 przyczyn, w tym blokadę serwera, i zrób test.",
@@ -2666,7 +2771,7 @@
     }
   },
   {
-    "id": 30,
+    "id": 31,
     "title": "Firma fotowoltaiczna w ChatGPT: jak sprawić, żeby AI ją polecało",
     "seoTitle": "Fotowoltaika w ChatGPT: jak AI poleca firmę OZE | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twoją firmę fotowoltaiczną lub od pomp ciepła? Co podać na stronie i jak sprawdzić polecenia AI.",
@@ -2760,7 +2865,7 @@
     }
   },
   {
-    "id": 31,
+    "id": 32,
     "title": "Co to jest GEO? Generative Engine Optimization po polsku",
     "seoTitle": "GEO — co to jest? Skrót, definicja i przykład (2026)",
     "meta_description": "GEO to skrót od Generative Engine Optimization: optymalizacja pod odpowiedzi ChatGPT, Gemini i Trybu AI. Definicja, różnice z SEO i case Caruma.",
@@ -2874,7 +2979,7 @@
     }
   },
   {
-    "id": 32,
+    "id": 33,
     "title": "Tanie pozycjonowanie stron: kiedy się opłaca, a kiedy szkodzi [2026]",
     "seoTitle": "Tanie pozycjonowanie stron: kiedy się opłaca? | BoostNow",
     "meta_description": "Tanie SEO za 200–500 zł często szkodzi stronie. Sprawdź, co powinno być w uczciwej ofercie i co dostajesz od 800 zł netto w BoostNow.",
@@ -2956,7 +3061,7 @@
     }
   },
   {
-    "id": 33,
+    "id": 34,
     "title": "Kto Robi Dobre Strony Internetowe w Dywitach? Przewodnik Wyboru Wykonawcy [2026]",
     "seoTitle": "Kto Robi Dobre Strony Internetowe w Dywitach? 2026",
     "meta_description": "Kto robi dobre strony internetowe w Dywitach? Przewodnik wyboru wykonawcy 2026. Pięć kryteriów + case studies BoostNow.",
@@ -3056,7 +3161,7 @@
     }
   },
   {
-    "id": 34,
+    "id": 35,
     "title": "ChatGPT nie widzi mojego sklepu? 6 przyczyn i test w 10 minut",
     "seoTitle": "ChatGPT nie widzi mojego sklepu? 6 przyczyn i test 10 min",
     "meta_description": "ChatGPT nie widzi sklepu, gdy robot OAI-SearchBot jest zablokowany lub nie czyta produktów. Sprawdź 6 przyczyn i zrób test w 10 minut.",
@@ -3161,7 +3266,7 @@
     }
   },
   {
-    "id": 35,
+    "id": 36,
     "title": "Pozycjonowanie Stron Stawiguda — Strategia SEO dla Firm z Gminy [2026]",
     "seoTitle": "Pozycjonowanie Stron Stawiguda — SEO Lokalne 2026",
     "meta_description": "Pozycjonowanie stron Stawiguda 2026 — SEO dla firm z rosnącej gminy pod Olsztynem. Zerowa konkurencja, TOP 1 w 2-4 tygodnie. BoostNow.",
@@ -3243,7 +3348,7 @@
     }
   },
   {
-    "id": 36,
+    "id": 37,
     "title": "Firma transportowa w ChatGPT: jak przewoźnik trafia do poleceń AI",
     "seoTitle": "Transport w ChatGPT: jak AI poleca przewoźnika | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twoją firmę transportową? Ładunki, flota, trasy i certyfikaty na stronie. Test poleceń AI w 10 minut.",
@@ -3337,7 +3442,7 @@
     }
   },
   {
-    "id": 37,
+    "id": 38,
     "title": "Pozycjonowanie lokalne: Google, Mapy i ChatGPT. Cena od 800 zł [2026]",
     "seoTitle": "Pozycjonowanie lokalne: Google, Mapy i ChatGPT | BoostNow",
     "meta_description": "Co to jest pozycjonowanie lokalne, co obejmuje i ile kosztuje? Wizytówka, strona z miastem, opinie i ChatGPT. BoostNow: bezpłatny audyt, potem od 800 zł.",
@@ -3419,7 +3524,7 @@
     }
   },
   {
-    "id": 38,
+    "id": 39,
     "title": "Audyt SEO — Co Musi Zawierać, Żeby Faktycznie Pomóc Twojej Firmie",
     "seoTitle": "Audyt SEO — Co Musi Zawierać Żeby Faktycznie Pomóc",
     "meta_description": "Audyt SEO — czego wymagać od agencji? Case Caruma: audyt → 151k wyświetleń w 90 dni, cytowania w AI Overview obok KPMG.",
@@ -3520,7 +3625,7 @@
     }
   },
   {
-    "id": 39,
+    "id": 40,
     "title": "Jak Założyć Sklep Internetowy w 2026 — Pełny Przewodnik dla Początkujących",
     "seoTitle": "Jak Założyć Sklep Internetowy w 2026 — Przewodnik",
     "meta_description": "Jak założyć sklep internetowy 2026 — 5 decyzji, platformy, koszty. Case SU-2 Kiteboards: TOP 1 globalnie w 120 dni. BoostNow.",
@@ -3622,7 +3727,7 @@
     }
   },
   {
-    "id": 40,
+    "id": 41,
     "title": "Pozycjonowanie Kraków: cena od 800 zł, Google i ChatGPT [2026]",
     "seoTitle": "Pozycjonowanie Kraków: od 800 zł | BoostNow",
     "meta_description": "Ile kosztuje pozycjonowanie w Krakowie? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
@@ -3704,7 +3809,7 @@
     }
   },
   {
-    "id": 41,
+    "id": 42,
     "title": "SEO dla Firm Barczewo — Strategia Pozycjonowania Małych Firm [2026]",
     "seoTitle": "SEO dla Firm Barczewo — Pozycjonowanie 2026",
     "meta_description": "SEO dla firm Barczewo 2026 — strategia dla małych firm z gminy warmińsko-mazurskiej. Zerowa konkurencja, TOP 1 w 2-4 tygodnie. BoostNow.",
@@ -3786,7 +3891,7 @@
     }
   },
   {
-    "id": 42,
+    "id": 43,
     "title": "SEO Co To Jest — Szybka Odpowiedź + Praktyczna Mapa Dyscypliny [2026]",
     "seoTitle": "SEO Co To Jest — Szybka Odpowiedź + Mapa 2026",
     "meta_description": "SEO co to jest 2026 — szybka odpowiedź + praktyczna mapa. Case Caruma: cytowania w AI Overview obok KPMG w 90 dni. BoostNow.",
@@ -3887,7 +3992,7 @@
     }
   },
   {
-    "id": 43,
+    "id": 44,
     "title": "SEO Agency for International Markets — Poland-Based, Global Clients [2026]",
     "seoTitle": "SEO Agency — International SEO for Polish B2B 2026",
     "meta_description": "SEO agency for international markets 2026 — Poland-based, global clients (Caruma, SU-2 Kiteboards). Documented AI Overview citations. BoostNow.",
@@ -3973,7 +4078,7 @@
     }
   },
   {
-    "id": 44,
+    "id": 45,
     "title": "Marketing Internetowy Dywity — Strategia dla Firm Satelitarnych Olsztyna [2026]",
     "seoTitle": "Marketing Internetowy Dywity — Strategia 2026",
     "meta_description": "Marketing internetowy Dywity 2026 — strategia dla firm satelitarnych Olsztyna. Zerowa konkurencja lokalna, szybki TOP 1. BoostNow.",
@@ -4059,7 +4164,7 @@
     }
   },
   {
-    "id": 45,
+    "id": 46,
     "title": "Pozycjonowanie Lokalne dla Sklepów w Stawigudzie — Stacjonarne i e-Commerce [2026]",
     "seoTitle": "Pozycjonowanie Lokalne Sklepów Stawiguda 2026",
     "meta_description": "Pozycjonowanie lokalne sklepów Stawiguda 2026 — sklepy stacjonarne i e-Commerce z gminy. Pakiety od 1 200 PLN. BoostNow.",
@@ -4141,7 +4246,7 @@
     }
   },
   {
-    "id": 46,
+    "id": 47,
     "title": "Kancelaria i biuro rachunkowe w ChatGPT: jak trafić do poleceń AI",
     "seoTitle": "Kancelaria i biuro rachunkowe w ChatGPT | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twoją kancelarię albo biuro rachunkowe? Specjalizacje, ludzie z uprawnieniami, ceny i YMYL.",
@@ -4235,7 +4340,7 @@
     }
   },
   {
-    "id": 47,
+    "id": 48,
     "title": "Pozycjonowanie Google — Jak Działa Algorytm i Co Decyduje o Pozycji [2026]",
     "seoTitle": "Pozycjonowanie Google — Sygnały Rankingowe 2026",
     "meta_description": "Pozycjonowanie Google — jak działa algorytm i co decyduje o pozycji w 2026. 200+ sygnałów rankingowych. Case Caruma: TOP 1-2 w 90 dni. BoostNow.",
@@ -4337,7 +4442,7 @@
     }
   },
   {
-    "id": 48,
+    "id": 49,
     "title": "Agencja Reklamowa Stawiguda — Meta Ads, Google Ads, Social Media, Branding [2026]",
     "seoTitle": "Agencja Reklamowa Stawiguda — Meta + Google Ads 2026",
     "meta_description": "Agencja reklamowa Stawiguda 2026 — Meta Ads, Google Ads, social media, branding dla firm z gminy. Pakiety od 1 500 PLN. BoostNow.",
@@ -4419,7 +4524,7 @@
     }
   },
   {
-    "id": 49,
+    "id": 50,
     "title": "Projektowanie Stron WWW Stawiguda — Strony dla Firm Lokalnych [2026]",
     "seoTitle": "Projektowanie Stron WWW Stawiguda — Pakiety 2026",
     "meta_description": "Projektowanie stron www Stawiguda 2026 — strona dla firmy z gminy z SEO od dnia 1. Pakiety od 4 500 PLN. BoostNow.",
@@ -4501,7 +4606,7 @@
     }
   },
   {
-    "id": 50,
+    "id": 51,
     "title": "Tworzenie Stron Internetowych Olsztyn — Strony z SEO + GEO od Dnia 1 [2026]",
     "seoTitle": "Tworzenie Stron Internetowych Olsztyn 2026",
     "meta_description": "Tworzenie stron internetowych Olsztyn 2026 — strony z SEO + GEO od dnia 1 dla firm miejskich. Pakiety od 6 500 PLN. BoostNow.",
@@ -4583,7 +4688,7 @@
     }
   },
   {
-    "id": 51,
+    "id": 52,
     "title": "Pozycjonowanie w AI: Co Musi Wiedzieć Twoja Firma w 2026",
     "seoTitle": "Pozycjonowanie w AI — Czy ChatGPT Zna Twoją Firmę?",
     "meta_description": "Pozycjonowanie w AI — case Caruma: 151k wyświetleń w 90 dni, cytowania w Google AI Overview obok KPMG. Sprawdź widoczność Twojej firmy z BoostNow.",
@@ -4687,7 +4792,7 @@
     }
   },
   {
-    "id": 52,
+    "id": 53,
     "title": "Pozycjonowanie Katowice: cena od 800 zł, Google i ChatGPT [2026]",
     "seoTitle": "Pozycjonowanie Katowice: od 800 zł | BoostNow",
     "meta_description": "Ile kosztuje pozycjonowanie w Katowicach? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
@@ -4769,7 +4874,7 @@
     }
   },
   {
-    "id": 53,
+    "id": 54,
     "title": "Marketing dla Małych Firm Olsztynek — Strategia 2026 dla Historycznej Gminy",
     "seoTitle": "Marketing dla Małych Firm Olsztynek — Strategia 2026",
     "meta_description": "Marketing dla małych firm Olsztynek 2026 — strategia dla gminy historycznej i bramy autostrady A7. Pakiety od 900 PLN. BoostNow.",
@@ -4851,7 +4956,7 @@
     }
   },
   {
-    "id": 54,
+    "id": 55,
     "title": "Agencja Marketingowa Blisko Jaroty Olsztyn — Hiperlokalna Strategia [2026]",
     "seoTitle": "Agencja Marketingowa Blisko Jaroty Olsztyn 2026",
     "meta_description": "Agencja marketingowa blisko Jaroty Olsztyn 2026 — hiperlokalna strategia dla firm z największej dzielnicy Olsztyna. Pakiety od 1 200 PLN. BoostNow.",
@@ -4933,7 +5038,7 @@
     }
   },
   {
-    "id": 55,
+    "id": 56,
     "title": "SEO pod AI Overviews — Jak Być Cytowanym przez Google AI [2026]",
     "seoTitle": "SEO pod Google AI Overviews — Przewodnik [2026]",
     "meta_description": "SEO pod AI Overviews — jak być cytowanym przez Google AI. Case Caruma: panel AI Overview obok KPMG w 90 dni. BoostNow.",
@@ -5034,7 +5139,7 @@
     }
   },
   {
-    "id": 56,
+    "id": 57,
     "title": "AEO Co To Jest — Answer Engine Optimization Wyjaśnione",
     "seoTitle": "AEO Co To Jest — Answer Engine Optimization 2026",
     "meta_description": "AEO co to jest? Optymalizacja pod Google AI Overview i Featured Snippet. Case Caruma — cytowania obok KPMG i Komisji Europejskiej w 90 dni.",
@@ -5136,7 +5241,7 @@
     }
   },
   {
-    "id": 57,
+    "id": 58,
     "title": "Gabinet w ChatGPT: jak dentysta, fizjoterapeuta i psycholog trafiają do poleceń AI",
     "seoTitle": "Gabinet w ChatGPT: jak AI poleca dentystę i fizjo | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój gabinet? Co podać na stronie, jak pisać o zdrowiu (YMYL) i jak sprawdzić polecenia AI.",
