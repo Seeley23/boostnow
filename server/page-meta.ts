@@ -15,7 +15,7 @@ export interface PageMeta {
   schema?: any[];
 }
 
-// ── Runtime file loaders ──────────────────────────────────────────────────────
+// ── Runtime file loaders ────────────────────────────────────────────────────────────
 
 function readJson(candidates: string[]): any {
   for (const p of candidates) {
@@ -214,7 +214,16 @@ const OLSZTYN_SCHEMA = {
         addressRegion: "warmińsko-mazurskie",
         addressCountry: "PL",
       },
-      areaServed: ["Olsztyn", "Barczewo", "Dywity", "Stawiguda", "Olsztynek", "Dobre Miasto"].map((name) => ({ "@type": "City", name })),
+      areaServed: [
+        { "@type": "City", name: "Olsztyn" },
+        { "@type": "City", name: "Barczewo" },
+        { "@type": "City", name: "Dywity" },
+        { "@type": "City", name: "Stawiguda" },
+        { "@type": "City", name: "Olsztynek" },
+        { "@type": "City", name: "Dobre Miasto" },
+        { "@type": "AdministrativeArea", name: "Warmińsko-Mazurskie" },
+        { "@type": "Country", name: "Polska" },
+      ],
       founder: { "@id": BASE + "/mateusz-nowotka#person" },
       sameAs: ["https://www.linkedin.com/company/boostnowmarketing"],
       makesOffer: [
@@ -263,7 +272,7 @@ function withServiceSchema(
   m.schema = [serviceSchema(name, m.description || name, routePath)];
 }
 
-// ── Meta map builder ──────────────────────────────────────────────────────────
+// ── Meta map builder ────────────────────────────────────────────────────────────
 
 function buildMetaMap(): Record<string, PageMeta> {
   // 1. CMS pages (source of truth: Airtable → website-cms.json)
