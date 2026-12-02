@@ -217,11 +217,11 @@
   },
   {
     "id": 3,
-    "title": "Jak pojawić się w Google AI Mode (Trybie AI)? 5 kroków dla firmy",
-    "content": "Tryb AI Google odpowiada na pytanie, zanim klient zobaczy listę stron.\n\n**Spis treści:**\n- [Czym jest Tryb AI Google (AI Mode)?](#czym-jest)\n- [Czy do Trybu AI trzeba coś zgłosić?](#zgloszenie)\n- [5 kroków, żeby pojawić się w Trybie AI](#kroki)\n- [Jak sprawdzić, czy jesteś w Trybie AI?](#test)\n- [Jak mierzyć ruch z Trybu AI?](#pomiar)\n- [Najczęściej zadawane pytania](#faq)\n- [Źródła](#zrodla)\n\n---\n\n> **Krótka odpowiedź**\n> Żeby pojawić się w Trybie AI Google (AI Mode), strona musi być w indeksie Google i pokazywać fragmenty w wynikach. Google nie wymaga zgłoszenia ani specjalnych znaczników. Liczą się zasady SEO: treść, która jasno odpowiada na pytania klientów, także na pytania dodatkowe. Ruch z Trybu AI widać w Search Console w raporcie funkcji generatywnej AI.\n> *Aktualizacja: grudzień 2026*\n\n---\n\nŁatwo uwierzyć, że Tryb AI wymaga specjalnej optymalizacji: nowego pliku, znaczników albo zgłoszenia.\n\nGoogle mówi co innego. Do Trybu AI nie ma zgłoszenia ani osobnych znaczników.\n\nWygrywa strona, która odpowiada na pytanie klienta. I na pytania, których klient jeszcze nie zadał.\n\n---\n\n## Czym jest Tryb AI Google (AI Mode)? {#czym-jest}\n\nTryb AI to wyszukiwanie w Google, w którym odpowiedź pisze sztuczna inteligencja. Użytkownik zadaje pytanie, a Google układa odpowiedź z linkami do stron. Można dopytywać jak w czacie.\n\nTryb AI to co innego niż Przegląd od AI (AI Overviews). Przegląd od AI pojawia się nad zwykłymi wynikami. Tryb AI to osobny widok, w którym lista wyników schodzi na dalszy plan.\n\n**Dlaczego to ważne?** Klient może wybrać firmę bez oglądania listy 10 linków. Liczy się tylko to, czy Twoja strona jest wśród źródeł odpowiedzi.\n\n---\n\n## Czy do Trybu AI trzeba coś zgłosić? {#zgloszenie}\n\nNie. Google nie ma formularza ani płatnego wpisu do Trybu AI. Strona musi spełnić dwa warunki:\n- być w indeksie Google;\n- pokazywać fragment tekstu w wynikach wyszukiwania.\n\nGoogle w poradniku dla właścicieli stron pisze, że zasady SEO obowiązują też przy funkcjach AI. Nie trzeba dodawać osobnych znaczników ani pliku dla AI.\n\nJest jeden wyjątek. Znacznik `nosnippet` wyłącza fragmenty, więc strona nie trafi do odpowiedzi AI. Sprawdź, czy nie ma go na ważnych podstronach.\n\n---\n\n## 5 kroków, żeby pojawić się w Trybie AI {#kroki}\n\n### 1. Sprawdź, czy strona jest w indeksie\n\nTryb AI korzysta tylko ze stron z indeksu Google. W Search Console wpisz adres podstrony w pole „Sprawdź adres URL”.\n\nStatus musi brzmieć „Strona jest zindeksowana”. Jeśli brzmi inaczej, kliknij „Poproś o zindeksowanie”.\n\n### 2. Odpowiadaj na pytanie w pierwszych zdaniach\n\nTryb AI wybiera fragmenty, które same odpowiadają na pytanie. Każda podstrona usługi zaczyna się więc od odpowiedzi: kto, co, gdzie, za ile.\n\n### 3. Odpowiadaj też na pytania dodatkowe\n\nTryb AI rozbija pytanie klienta na kilka mniejszych. Google nazywa to „query fan-out”. Klient pyta o usługę, a Google szuka też cen, opinii i porównań.\n\nDodaj na stronie krótkie sekcje: cena, czas realizacji, obszar działania, najczęstsze pytania.\n\nWidzimy to w naszej Search Console. Pojawiają się tam dziesiątki długich pytań w stylu „jaka agencja w Polsce zajmuje się GEO?”, każde z 1 wyświetleniem. To najpewniej takie zapytania pomocnicze albo zapytania narzędzi do śledzenia AI.\n\n### 4. Opisz firmę danymi strukturalnymi\n\nDane strukturalne (schema.org) to opis firmy w kodzie strony. Dodaj typ `LocalBusiness` lub `Organization` z nazwą, adresem i telefonem. Dane muszą zgadzać się z tekstem na stronie.\n\n### 5. Zadbaj o wizytówkę Google i opinie\n\nPrzy pytaniach lokalnych Google korzysta z wizytówek firm. Uzupełnij usługi, godziny i zdjęcia.\n\nOdpowiadaj na opinie. Nazwa i adres w wizytówce muszą być takie same jak na stronie.\n\n---\n\n## Jak sprawdzić, czy jesteś w Trybie AI? {#test}\n\nWystarczy 5 minut i jedno pytanie, które zadaje Twój klient.\n\n1. Otwórz google.com i wybierz „Tryb AI”.\n2. Zadaj pytanie klienta bez nazwy swojej firmy, np. „Jaka firma od [usługa] w [miasto] jest dobra?”.\n3. Sprawdź źródła pod odpowiedzią. Szukaj swojej domeny.\n4. Zadaj 2 pytania dodatkowe, np. o cenę i opinie.\n5. Zrób zrzut ekranu z datą. Powtórz test za miesiąc.\n\n---\n\n## Jak mierzyć ruch z Trybu AI? {#pomiar}\n\nSearch Console ma raport funkcji generatywnej AI. Od 1 grudnia 2026 pokazuje on kliknięcia, wyświetlenia i CTR z Przeglądu od AI i Trybu AI. Opisujemy go w artykule [Search Console: raport AI](/blog/search-console-raport-ai). Mierz trzy rzeczy:\n- **Search Console:** raport funkcji generatywnej AI i grupy zapytań AI w raporcie Statystyki.\n- **Test ręczny:** te same pytania co miesiąc, ze zrzutami.\n- **Formularz:** pole „Skąd o nas wiesz?” z opcją „Google / AI”.\n\n---\n\n## Najczęściej zadawane pytania {#faq}\n\n**Jak pojawić się w Google AI Mode?**\nStrona musi być w indeksie Google i móc pokazywać fragmenty w wynikach. Odpowiadaj na pytania klientów w pierwszych zdaniach i dodaj sekcje z cenami, opiniami i obszarem działania. Google nie wymaga specjalnego zgłoszenia.\n\n**Czy Tryb AI to to samo co Przegląd od AI?**\nNie. Przegląd od AI (AI Overviews) pojawia się nad zwykłymi wynikami. Tryb AI to osobny widok z odpowiedzią w formie rozmowy. Obie funkcje korzystają ze stron z indeksu Google.\n\n**Czy potrzebuję pliku llms.txt, żeby być w Trybie AI?**\nNie. Google nie wymaga pliku llms.txt ani specjalnych znaczników dla funkcji AI. Liczą się indeksowanie, dostęp do fragmentów i jakość treści.\n\n**Gdzie zobaczę ruch z Trybu AI?**\nW Search Console, w raporcie funkcji generatywnej AI. Od grudnia 2026 raport pokazuje kliknięcia, wyświetlenia i CTR z Przeglądu od AI i Trybu AI.\n\n**Czy mogę wykluczyć stronę z Trybu AI?**\nTak. Znacznik `nosnippet` blokuje pokazywanie fragmentów, także w funkcjach AI. Strona zostaje w indeksie, ale traci szansę na bycie źródłem odpowiedzi.\n\n---\n\n## Źródła {#zrodla}\n\n1. Google Search Central. *AI features and your website.* https://developers.google.com/search/docs/appearance/ai-features\n2. Google Search Central. *Optimizing your website for generative AI features on Google Search.* https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\n3. Google Search Central. *Control how your content is used for generative AI at Google.* https://developers.google.com/search/docs/fundamentals/gen-ai-controls\n4. Google Search Central. *Latest Google Search documentation updates.* https://developers.google.com/search/updates\n\n---\n\n## Sprawdź, czy Google AI poleca Twoją firmę\n\nTest pokazuje, czy Tryb AI Cię poleca. Sprawdzimy, dlaczego może Cię pomijać, i wskażemy 3 rzeczy do poprawy.\n\n**[Napisz do nas →](/kontakt)** · Prowadzisz sklep? **[Bezpłatny audyt sklepu pod ChatGPT i AI →](/audyt-ai-dla-sklepu)**\n\n---\n\n*Powiązane:*\n*[Jak pojawić się w ChatGPT →](/blog/jak-pojawic-sie-w-chatgpt)*\n*[ChatGPT nie widzi mojej strony? →](/blog/chatgpt-nie-widzi-mojej-strony)*\n*[SEO pod AI Overviews →](/blog/seo-pod-ai-overviews)*\n",
+    "title": "Jak pojawić się w Google AI Mode? 5 kroków, żeby AI Google polecało Twój sklep",
+    "content": "Google ma już czat AI, który odpowiada klientom zamiast listy stron.\n\n**Spis treści:**\n- [Czym jest Google AI Mode?](#czym-jest)\n- [Czy trzeba coś zgłosić do Google?](#zgloszenie)\n- [5 kroków, żeby AI Google polecało Twój sklep](#kroki)\n- [Jak sprawdzić, czy AI Google Cię poleca?](#test)\n- [Jak sprawdzić, ilu klientów przysyła AI Google?](#pomiar)\n- [Najczęściej zadawane pytania](#faq)\n- [Źródła](#zrodla)\n\n---\n\n> **Krótka odpowiedź**\n> Google AI Mode to czat AI w wyszukiwarce Google: klient pyta, a AI odpowiada i poleca kilka stron. Żeby AI poleciło Twój sklep albo firmę, Google musi znać Twoją stronę. Strona musi też jasno odpowiadać na pytania klientów: co to jest, dla kogo, za ile, jakie opinie. Nic nie trzeba zgłaszać ani dopłacać. Ilu klientów przyszło z AI, sprawdzisz w darmowym Google Search Console.\n> *Aktualizacja: grudzień 2026*\n\n---\n\nŁatwo uwierzyć, że do czatu AI Google trzeba się zgłosić albo za niego zapłacić.\n\nGoogle mówi co innego. Nie ma zgłoszenia ani opłaty.\n\nWygrywa strona, która odpowiada na pytanie klienta. I na pytania, których klient jeszcze nie zadał.\n\n---\n\n## Czym jest Google AI Mode? {#czym-jest}\n\nGoogle AI Mode (po polsku Tryb AI) to czat w wyszukiwarce Google. Klient zadaje pytanie, a AI pisze odpowiedź i poleca kilka stron. Można dopytywać jak w rozmowie.\n\nTo co innego niż podsumowanie AI nad zwykłymi wynikami Google (AI Overviews):\n\n| | Podsumowanie AI nad wynikami | Czat AI (Google AI Mode) |\n|---|---|---|\n| Gdzie się pojawia | nad zwykłymi wynikami Google | w osobnej karcie w Google |\n| Jak wygląda | krótkie podsumowanie z linkami | rozmowa, klient dopytuje |\n| Co widzi klient | odpowiedź i pod nią listę stron | głównie odpowiedź, lista stron schodzi na bok |\n| Co to znaczy dla sklepu | możesz dostać kliknięcie z listy pod spodem | liczy się tylko to, czy jesteś w odpowiedzi |\n\n**Dlaczego to ważne?** Klient może wybrać firmę bez oglądania listy 10 linków. Liczy się tylko to, czy Twoja strona jest wśród źródeł odpowiedzi.\n\n---\n\n## Czy trzeba coś zgłosić do Google? {#zgloszenie}\n\nNie. Google nie ma formularza ani płatnego wpisu. Strona musi spełnić dwa warunki:\n- Google musi ją znać, czyli pokazywać ją w zwykłych wynikach;\n- pod linkiem w wynikach musi być widoczny krótki opis strony.\n\nGoogle w poradniku dla właścicieli stron pisze, że AI wybiera strony według tych samych zasad co zwykła wyszukiwarka.\n\nJest jeden wyjątek. Ustawienie, które ukrywa opis strony w wynikach, wyklucza ją też z odpowiedzi AI. Poproś osobę od strony, żeby sprawdziła, czy go nie ma.\n\n---\n\n## 5 kroków, żeby AI Google polecało Twój sklep {#kroki}\n\n### 1. Sprawdź, czy Google zna Twoje strony produktów\n\nAI poleca tylko strony, które Google już zna. W darmowym Google Search Console wklej adres strony produktu w pole „Sprawdź adres URL”.\n\nJeśli status nie mówi, że strona jest w Google, kliknij „Poproś o zindeksowanie”.\n\n### 2. Odpowiadaj na pytanie w pierwszych zdaniach\n\nAI wybiera strony, które od razu odpowiadają na pytanie. Każda strona produktu i usługi zaczyna się więc od odpowiedzi: co to jest, dla kogo, za ile.\n\n### 3. Odpowiadaj też na pytania dodatkowe\n\nAI dzieli pytanie klienta na kilka mniejszych. Klient pyta o produkt, a AI szuka też cen, opinii i porównań.\n\nDodaj na stronie krótkie sekcje: cena, czas realizacji, obszar działania, najczęstsze pytania.\n\n**Przykład ze sklepu.** Klient pyta: „buty do biegania po asfalcie dla cięższej osoby”. AI szuka też amortyzacji, rozmiarów, opinii i ceny.\n\nJeśli Twoja karta produktu tego nie mówi, AI wybierze sklep, który to mówi.\n\n### 4. Opisz sklep i produkty w kodzie strony\n\nTo opis oferty w kodzie strony, którego klient nie widzi, a Google czyta (fachowo: dane strukturalne). Poproś osobę, która prowadzi Twoją stronę, o:\n- dla sklepu: dane produktu z ceną, dostępnością i opiniami;\n- dla firmy usługowej: nazwę, adres, telefon i obszar działania.\n\nDane muszą zgadzać się z tym, co widać na stronie.\n\n### 5. Zadbaj o wizytówkę Google i opinie\n\nPrzy pytaniach lokalnych Google korzysta z wizytówek firm. Uzupełnij usługi, godziny i zdjęcia.\n\nOdpowiadaj na opinie. Nazwa i adres w wizytówce muszą być takie same jak na stronie.\n\n---\n\n## Jak sprawdzić, czy AI Google Cię poleca? {#test}\n\nWystarczy 5 minut i jedno pytanie, które zadaje Twój klient.\n\n1. Otwórz google.com i wybierz kartę z czatem AI (po polsku nazywa się „Tryb AI”).\n2. Zadaj pytanie klienta bez nazwy swojej firmy, np. „Gdzie kupić [produkt] z dostawą na jutro?” albo „Jaka firma od [usługa] w [miasto] jest dobra?”.\n3. Sprawdź źródła pod odpowiedzią. Szukaj swojej domeny.\n4. Zadaj 2 pytania dodatkowe, np. o cenę i opinie.\n5. Zrób zrzut ekranu z datą. Powtórz test za miesiąc.\n\n---\n\n## Jak sprawdzić, ilu klientów przysyła AI Google? {#pomiar}\n\nDarmowe Google Search Console pokazuje od 1 grudnia 2026, ile osób kliknęło Twoją stronę w odpowiedziach AI Google. Jak to odczytać, opisujemy w artykule [Czy Google AI przysyła Ci klientów?](/blog/search-console-raport-ai).\n\nMierz trzy rzeczy:\n- **Search Console:** kliknięcia i wyświetlenia z odpowiedzi AI.\n- **Test ręczny:** te same pytania co miesiąc, ze zrzutami.\n- **Formularz:** pole „Skąd o nas wiesz?” z opcją „Google / AI”.\n\n---\n\n## Najczęściej zadawane pytania {#faq}\n\n**Jak pojawić się w Google AI Mode?**\nGoogle musi znać Twoją stronę i pokazywać ją w zwykłych wynikach. Na stronie produktu odpowiedz od razu: co to jest, dla kogo, za ile, jakie opinie. Nic nie trzeba zgłaszać ani dopłacać.\n\n**Czy Google AI Mode to to samo co podsumowanie AI nad wynikami?**\nNie. Podsumowanie AI (AI Overviews) pojawia się nad zwykłymi wynikami. Google AI Mode to osobny czat, w którym klient rozmawia z AI. Oba korzystają ze stron, które Google zna.\n\n**Czy muszę płacić Google, żeby AI polecało mój sklep?**\nNie. Do odpowiedzi AI nie ma zgłoszenia ani opłaty za wpis. Liczy się to, czy strona jasno odpowiada na pytania klientów.\n\n**Gdzie zobaczę klientów z AI Google?**\nW darmowym Google Search Console. Od grudnia 2026 pokazuje ono, ile osób kliknęło Twoją stronę w odpowiedziach AI Google.\n\n**Czy mogę przez przypadek zablokować sklep w AI Google?**\nTak. Ustawienie, które ukrywa opis strony w wynikach Google, wyklucza ją też z odpowiedzi AI. Poproś osobę od strony o sprawdzenie.\n\n---\n\n## Źródła {#zrodla}\n\n1. Google Search Central. *AI features and your website.* https://developers.google.com/search/docs/appearance/ai-features\n2. Google Search Central. *Optimizing your website for generative AI features on Google Search.* https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\n3. Google Search Central. *Control how your content is used for generative AI at Google.* https://developers.google.com/search/docs/fundamentals/gen-ai-controls\n4. Google Search Central. *Latest Google Search documentation updates.* https://developers.google.com/search/updates\n\n---\n\n## Sprawdź, czy Google AI poleca Twoją firmę\n\nTest pokazuje, czy AI Google Cię poleca. Sprawdzimy, dlaczego może Cię pomijać, i wskażemy 3 rzeczy do poprawy.\n\n**[Bezpłatny audyt sklepu pod ChatGPT i AI →](/audyt-ai-dla-sklepu)** · Masz firmę bez sklepu? **[Bezpłatny audyt firmy →](/pozycjonowanie-geo#formularz)**\n\n---\n\n*Powiązane:*\n*[Jak pojawić się w ChatGPT →](/blog/jak-pojawic-sie-w-chatgpt)*\n*[ChatGPT nie widzi mojej strony? →](/blog/chatgpt-nie-widzi-mojej-strony)*\n*[Jak trafić do podsumowań AI w Google →](/blog/seo-pod-ai-overviews)*\n",
     "slug": "jak-pojawic-sie-w-google-ai-mode",
     "date": "2026-12-02",
-    "excerpt": "Jak pojawić się w Google AI Mode (Trybie AI)? Google nie wymaga zgłoszenia. Zobacz 5 kroków, prosty test i sposób pomiaru ruchu w Search Console.",
+    "excerpt": "Jak pojawić się w Google AI Mode, czyli czacie AI w Google? 5 kroków dla sklepu i firmy oraz test, czy AI Cię poleca.",
     "seoTitle": "Jak pojawić się w Google AI Mode? 5 kroków dla firm",
     "keyPhrase": "jak pojawić się w google ai mode",
     "category": "General",
@@ -230,8 +230,8 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Jak pojawić się w Google AI Mode (Trybie AI)? 5 kroków dla firmy",
-          "description": "Jak pojawić się w Google AI Mode (Trybie AI)? Google nie wymaga zgłoszenia. Zobacz 5 kroków, prosty test i sposób pomiaru ruchu w Search Console.",
+          "headline": "Jak pojawić się w Google AI Mode? 5 kroków, żeby AI Google polecało Twój sklep",
+          "description": "Jak pojawić się w Google AI Mode, czyli czacie AI w Google? 5 kroków dla sklepu i firmy oraz test, czy AI Cię poleca.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-11-27",
           "dateModified": "2026-12-02",
@@ -242,22 +242,7 @@
           "author": {
             "@type": "Person",
             "name": "Mateusz Nowotka",
-            "jobTitle": "Założyciel i CEO",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "BoostNow",
-              "url": "https://boostnow.pl"
-            },
-            "url": "https://boostnow.pl/mateusz-nowotka",
-            "sameAs": [
-              "https://www.linkedin.com/in/mateusz-nowotka-34aa1018a/"
-            ],
-            "knowsAbout": [
-              "SEO",
-              "Generative Engine Optimization",
-              "widoczność w ChatGPT",
-              "Google AI Overviews"
-            ]
+            "url": "https://boostnow.pl/mateusz-nowotka"
           },
           "publisher": {
             "@type": "Organization",
@@ -266,10 +251,7 @@
             "logo": {
               "@type": "ImageObject",
               "url": "https://boostnow.pl/images/logo.svg"
-            },
-            "sameAs": [
-              "https://www.linkedin.com/company/boostnowmarketing"
-            ]
+            }
           }
         },
         {
@@ -280,39 +262,39 @@
               "name": "Jak pojawić się w Google AI Mode?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Strona musi być w indeksie Google i móc pokazywać fragmenty w wynikach. Odpowiadaj na pytania klientów w pierwszych zdaniach i dodaj sekcje z cenami, opiniami i obszarem działania. Google nie wymaga specjalnego zgłoszenia."
+                "text": "Google musi znać Twoją stronę i pokazywać ją w zwykłych wynikach. Na stronie produktu odpowiedz od razu: co to jest, dla kogo, za ile, jakie opinie. Nic nie trzeba zgłaszać ani dopłacać."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy Tryb AI to to samo co Przegląd od AI?",
+              "name": "Czy Google AI Mode to to samo co podsumowanie AI nad wynikami?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nie. Przegląd od AI (AI Overviews) pojawia się nad zwykłymi wynikami. Tryb AI to osobny widok z odpowiedzią w formie rozmowy. Obie funkcje korzystają ze stron z indeksu Google."
+                "text": "Nie. Podsumowanie AI (AI Overviews) pojawia się nad zwykłymi wynikami. Google AI Mode to osobny czat, w którym klient rozmawia z AI. Oba korzystają ze stron, które Google zna."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy potrzebuję pliku llms.txt, żeby być w Trybie AI?",
+              "name": "Czy muszę płacić Google, żeby AI polecało mój sklep?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nie. Google nie wymaga pliku llms.txt ani specjalnych znaczników dla funkcji AI. Liczą się indeksowanie, dostęp do fragmentów i jakość treści."
+                "text": "Nie. Do odpowiedzi AI nie ma zgłoszenia ani opłaty za wpis. Liczy się to, czy strona jasno odpowiada na pytania klientów."
               }
             },
             {
               "@type": "Question",
-              "name": "Gdzie zobaczę ruch z Trybu AI?",
+              "name": "Gdzie zobaczę klientów z AI Google?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "W Search Console, w raporcie funkcji generatywnej AI. Od grudnia 2026 raport pokazuje kliknięcia, wyświetlenia i CTR z Przeglądu od AI i Trybu AI."
+                "text": "W darmowym Google Search Console. Od grudnia 2026 pokazuje ono, ile osób kliknęło Twoją stronę w odpowiedziach AI Google."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy mogę wykluczyć stronę z Trybu AI?",
+              "name": "Czy mogę przez przypadek zablokować sklep w AI Google?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak. Znacznik nosnippet blokuje pokazywanie fragmentów, także w funkcjach AI. Strona zostaje w indeksie, ale traci szansę na bycie źródłem odpowiedzi."
+                "text": "Tak. Ustawienie, które ukrywa opis strony w wynikach Google, wyklucza ją też z odpowiedzi AI. Poproś osobę od strony o sprawdzenie."
               }
             }
           ]
@@ -1492,21 +1474,21 @@
   },
   {
     "id": 17,
-    "title": "Jak sprawdzić ruch z AI Overviews w Search Console (grudzień 2026)",
-    "content": "Search Console pokazuje już kliknięcia z odpowiedzi AI Google.\n\n**Spis treści:**\n- [Co się zmieniło w Search Console?](#zmiany)\n- [Czym są grupy zapytań AI i udział w wyświetleniach?](#grupy)\n- [Jak czytać kliknięcia i CTR z funkcji AI?](#klikniecia)\n- [Czym są grupy właściwości?](#grupy-wlasciwosci)\n- [Jak wykorzystać nowe raporty w 4 krokach?](#kroki)\n- [Czego te raporty nie pokażą?](#ograniczenia)\n- [Najczęściej zadawane pytania](#faq)\n- [Źródła](#zrodla)\n\n---\n\n> **Krótka odpowiedź**\n> 1 grudnia 2026 Google dodało do Search Console cztery nowości dla AI. Raport funkcji generatywnej AI pokazuje teraz kliknięcia i CTR, nie tylko wyświetlenia. Raport Statystyki dostał grupy zapytań AI z udziałem w wyświetleniach. Raporty AI objęły też YouTube, Instagram, TikTok i X. Nowe grupy właściwości łączą stronę i kanały społecznościowe w jednym widoku.\n> *Aktualizacja: grudzień 2026*\n\n---\n\nDo tej pory wiedziałeś, że Twoja strona pojawia się w Przeglądzie od AI. Nie wiedziałeś, czy ktoś w nią klika.\n\nTo utrudniało decyzje. Bez kliknięć trudno ocenić, czy treść pod AI zarabia, czy tylko zbiera wyświetlenia.\n\nTeraz Search Console pokazuje kliknięcia, CTR i tematy pytań, przy których Google AI linkuje do Twojej strony.\n\n---\n\n## Co się zmieniło w Search Console? {#zmiany}\n\nGoogle ogłosiło cztery zmiany na blogu Google Search Central 1 grudnia 2026:\n\n| Nowość | Co pokazuje | Dla kogo |\n|---|---|---|\n| Grupy zapytań AI i udział w wyświetleniach | Tematy pytań, przy których Google AI linkuje do Twojej strony | Na start część właściwości, potem wszyscy |\n| Kliknięcia i CTR w raportach AI | Ile osób kliknęło link z odpowiedzi AI w wyszukiwarce i Discover | Właściwości, które pojawiają się w funkcjach AI |\n| Raporty AI dla platform | Wyniki filmów i postów z YouTube, Instagrama, TikToka i X w odpowiedziach AI | Zweryfikowane właściwości platform |\n| Grupy właściwości | Wspólny widok ruchu ze strony i kanałów społecznościowych | Konta z co najmniej 2 powiązanymi właściwościami |\n\nRaport funkcji generatywnej AI istnieje od czerwca 2026. Do tej pory pokazywał tylko wyświetlenia.\n\n---\n\n## Czym są grupy zapytań AI i udział w wyświetleniach? {#grupy}\n\n**Grupa zapytań AI** to kilka podobnych pytań połączonych w jeden temat. Google nie pokazuje pojedynczych pytań z AI, bo prawie każde jest unikalne. Ochrona prywatności nie pozwala ich ujawnić.\n\nGrupy znajdziesz w raporcie Statystyki (Search Console Insights), w sekcji zapytań prowadzących do strony. Sekcja ma teraz dwie karty: wszystkie wyniki i funkcje generatywnej AI.\n\nKarta AI dzieli grupy na trzy listy:\n- najczęstsze;\n- rosnące;\n- spadające.\n\nDla każdej grupy widzisz dwie liczby:\n- **Wyświetlenia** – ile razy Twoja strona pojawiła się w odpowiedziach AI dla pytań z tej grupy.\n- **Udział w wyświetleniach** – w ilu odpowiedziach AI na te pytania był link do Twojej strony.\n\nUdział jest podany w przedziałach: 0–20%, 20–40%, 40–60%, 60–80% i 80–100%. Zobaczysz go tylko dla grup z ponad 100 wyświetleniami.\n\n**Przykład:** grupa „agencja GEO w Polsce” ma udział 20–40%. Znaczy to, że do 40% odpowiedzi AI na te pytania linkuje do Ciebie. Reszta linkuje do innych stron.\n\n---\n\n## Jak czytać kliknięcia i CTR z funkcji AI? {#klikniecia}\n\nRaport funkcji generatywnej AI ma teraz te same przełączniki co raport Skuteczność:\n- łączna liczba kliknięć;\n- łączna liczba wyświetleń;\n- średni CTR, czyli odsetek wyświetleń zakończonych kliknięciem.\n\nRaport działa dla Przeglądu od AI i Trybu AI w wyszukiwarce oraz dla Discover. Dane dzielisz według tych samych wymiarów co w raporcie Skuteczność.\n\n**Na co patrzeć w pierwszym tygodniu?**\n\n| Sytuacja w raporcie | Co to znaczy | Co zrobić |\n|---|---|---|\n| Dużo wyświetleń, niski CTR | AI cytuje stronę, ale odpowiedź wystarcza klientowi | Dodaj na stronie coś, czego AI nie streści: kalkulator, cennik, przykład |\n| Mało wyświetleń, wysoki CTR | Temat działa, ale AI rzadko wybiera stronę | Rozbuduj odpowiedź na początku strony i dodaj FAQ |\n| Strona stale w raporcie | Google traktuje ją jako pewne źródło | Linkuj z niej do strony oferty |\n\n---\n\n## Czym są grupy właściwości? {#grupy-wlasciwosci}\n\n**Grupa właściwości** to strona i kanały jednej marki w jednym widoku. Search Console tworzy ją sama, gdy masz co najmniej 2 powiązane, zweryfikowane właściwości. Jedna z nich musi być właściwością platformy, np. kanałem YouTube.\n\nWidok ma dwie sekcje:\n- **Łączny ruch z Google** – kliknięcia i wyświetlenia ze wszystkich właściwości: z wyszukiwarki, Discover i Google News.\n- **Funkcje generatywnej AI** – łączne kliknięcia i wyświetlenia marki w odpowiedziach AI, z podziałem na kanały.\n\nGoogle udostępnia grupy stopniowo. Jeśli ich nie widzisz, Twoje konto może jeszcze nie mieć dostępu.\n\n---\n\n## Jak wykorzystać nowe raporty w 4 krokach? {#kroki}\n\n### 1. Zapisz punkt startowy\n\nOtwórz raport funkcji generatywnej AI i ustaw ostatnie 3 miesiące. Zapisz kliknięcia, wyświetlenia i CTR. Za miesiąc porównasz je z nowymi danymi.\n\n### 2. Znajdź strony, które AI cytuje najczęściej\n\nPrzełącz raport na widok stron. Strony z największą liczbą wyświetleń w AI to Twoje najmocniejsze źródła. Dodaj w nich link do oferty w pierwszym ekranie.\n\n### 3. Porównaj grupy zapytań z ofertą\n\nSprawdź w Statystykach, przy jakich tematach AI linkuje do Twojej strony. Jeśli tematy nie pasują do oferty, AI widzi Cię jako bloga, a nie firmę. Dopisz na stronach usług odpowiedzi na pytania zakupowe: cena, czas, obszar działania.\n\n### 4. Pilnuj grup z niskim udziałem\n\nGrupa z udziałem 0–20% to temat, w którym AI zwykle wybiera innych. Przeczytaj odpowiedź AI na takie pytanie i sprawdź, które strony cytuje. Dopisz u siebie to, czego brakuje: liczbę, przykład albo prostą definicję.\n\n---\n\n## Czego te raporty nie pokażą? {#ograniczenia}\n\nNowe raporty mierzą tylko Google. Nie pokażą ruchu z ChatGPT, Perplexity ani Claude.\n\nRuch z tych asystentów sprawdzisz w Google Analytics 4. Szukaj wejść ze stron chatgpt.com i perplexity.ai.\n\nNie zobaczysz też pojedynczych pytań z AI. Długie pytania widać tylko częściowo w zwykłym raporcie Skuteczność.\n\n**Sprawdziliśmy to na sobie.** W Search Console boostnow.pl od 1 września do 29 listopada 2026 było 323 zapytań.\n\n63 z nich miały 8 lub więcej słów, np. „kto w Polsce zajmuje się SEO, GEO i widocznością marek w odpowiedziach AI?”. Takie pytania nowe grupy zapytań AI połączą w tematy.\n\n---\n\n## Najczęściej zadawane pytania {#faq}\n\n**Gdzie w Search Console są dane z AI Overviews?**\nW raporcie funkcji generatywnej AI. Od 1 grudnia 2026 raport pokazuje kliknięcia, wyświetlenia i CTR z Przeglądu od AI, Trybu AI i Discover. Grupy zapytań AI są w raporcie Statystyki.\n\n**Co to jest udział w wyświetleniach w Search Console?**\nTo odsetek odpowiedzi AI dla danej grupy pytań, w których był link do Twojej strony. Google podaje go w pięciu przedziałach, od 0–20% do 80–100%. Widać go dla grup z ponad 100 wyświetleniami.\n\n**Dlaczego nie widzę grup zapytań AI?**\nGoogle udostępnia je stopniowo, najpierw części właściwości na świecie. Karta pojawia się też tylko wtedy, gdy strona występuje w funkcjach generatywnej AI.\n\n**Czy Search Console pokaże pojedyncze pytania z AI?**\nNie. Pytania do AI są długie i prawie zawsze unikalne, więc Google łączy je w grupy. To zasada ochrony prywatności.\n\n**Czy Search Console mierzy ruch z ChatGPT?**\nNie. Search Console mierzy tylko wyszukiwarkę Google i Discover. Ruch z ChatGPT i Perplexity sprawdzisz w Google Analytics 4 w źródłach wejść.\n\n---\n\n## Źródła {#zrodla}\n\n1. Google Search Central Blog. *Deeper insights into your Search generative AI and property group performance in Search Console*, 1 grudnia 2026. https://developers.google.com/search/blog/2026/12/search-generative-ai-insights\n2. Google Search Central Blog. *Introducing Search Generative AI performance reports in Search Console*, 3 czerwca 2026. https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports\n3. Google Search Central Blog. *See how content from social and video platforms performs on Google Search*, 7 lipca 2026. https://developers.google.com/search/blog/2026/07/search-console-social-video-platforms\n4. Google Search Central. *Optimizing your website for generative AI features on Google Search.* https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\n5. Google Search Console Help. *Property groups.* https://support.google.com/webmasters/answer/18965102\n\n---\n\n## Nie wiesz, co zrobić z danymi z AI?\n\nPrzejrzymy Twoją Search Console i raport AI. Pokażemy, które strony AI cytuje i co poprawić, żeby kierowały do oferty. Audyt jest bezpłatny, potem pozycjonowanie od 800 zł netto miesięcznie.\n\n**[Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)**\n\n---\n\n*Powiązane:*\n*[Jak pojawić się w Google AI Mode →](/blog/jak-pojawic-sie-w-google-ai-mode)*\n*[SEO pod AI Overviews →](/blog/seo-pod-ai-overviews)*\n*[GEO – co to jest →](/blog/geo-co-to-jest)*\n",
+    "title": "Czy Google AI przysyła Ci klientów? Jak to sprawdzić w 5 minut (2026)",
+    "content": "Google AI odpowiada Twoim klientom, zanim zobaczą listę stron.\n\n**Spis treści:**\n- [Co się zmieniło 1 grudnia 2026?](#zmiany)\n- [Co zobaczysz i co to znaczy dla sprzedaży?](#co-zobaczysz)\n- [Jak to sprawdzić w 5 minut?](#jak-sprawdzic)\n- [Co zrobić z wynikiem?](#co-zrobic)\n- [Czego to sprawdzenie nie pokaże?](#ograniczenia)\n- [Najczęściej zadawane pytania](#faq)\n- [Źródła](#zrodla)\n\n---\n\n> **Krótka odpowiedź**\n> Od 1 grudnia 2026 bezpłatne narzędzie Google Search Console pokazuje, ile osób kliknęło Twoją stronę w odpowiedziach AI Google. Chodzi o podsumowania AI nad wynikami Google i czat AI w Google (Google AI Mode). Sprawdzisz to sam w 5 minut, bez specjalisty. Mało wyświetleń znaczy, że AI Google rzadko wybiera Twój sklep albo firmę. Klient dostaje wtedy odpowiedź z innych stron.\n> *Aktualizacja: grudzień 2026*\n\n---\n\nKlient pyta Google: „jaki rower elektryczny do miasta do 6000 zł?”.\n\nZanim zobaczy listę sklepów, czyta odpowiedź AI. Ta odpowiedź linkuje do kilku stron. Może do Twojej, może do konkurencji.\n\nDo tej pory nie dało się sprawdzić, czy ktoś z tej odpowiedzi trafia do Ciebie. Teraz się da, za darmo.\n\n---\n\n## Co się zmieniło 1 grudnia 2026? {#zmiany}\n\nGoogle dodało do Search Console kliknięcia z odpowiedzi AI. Wcześniej narzędzie pokazywało tylko, ile razy strona się w nich pojawiła.\n\nSearch Console to darmowe narzędzie Google dla właścicieli stron. Jeśli Twoją stronę albo sklep prowadzi agencja lub programista, najpewniej już je masz.\n\n| Co widzisz od 1.12.2026 | Co to znaczy dla Ciebie |\n|---|---|\n| Kliknięcia z odpowiedzi AI | Ilu klientów AI Google przysłało na Twoją stronę |\n| Wyświetlenia w odpowiedziach AI | Ile razy AI pokazało Twoją stronę klientom |\n| Odsetek kliknięć (w raporcie: CTR) | Czy klienci po odpowiedzi AI chcą wejść właśnie do Ciebie |\n| Tematy pytań (stopniowo, nie wszyscy) | O co pytali klienci, gdy AI pokazało Twoją stronę |\n\n---\n\n## Co zobaczysz i co to znaczy dla sprzedaży? {#co-zobaczysz}\n\n**Wyświetlenia** mówią, czy AI Google w ogóle zna Twoją ofertę. Zero wyświetleń przy produktach, które ludzie kupują, to sygnał alarmowy.\n\n**Kliknięcia** to klienci, którzy przyszli z odpowiedzi AI. To jedyna liczba, która płaci rachunki.\n\n**Tematy pytań** pokażą, przy jakich pytaniach AI Google wybiera Twoją stronę. Google udostępnia je stopniowo, więc mogą się u Ciebie jeszcze nie pojawić.\n\nPrzy tematach Google pokazuje też **udział w wyświetleniach**. To odsetek odpowiedzi AI na dany temat, w których był link do Ciebie. Udział 0–20% znaczy, że w co najmniej 4 na 5 odpowiedzi nie ma linku do Ciebie.\n\n---\n\n## Jak to sprawdzić w 5 minut? {#jak-sprawdzic}\n\n1. Wejdź na search.google.com/search-console i zaloguj się kontem, które ma dostęp do Twojej strony.\n2. W menu wybierz raport o funkcjach generatywnej AI w wyszukiwarce. Jeśli go nie widzisz, poproś o dostęp osobę, która prowadzi Twoją stronę.\n3. Ustaw ostatnie 3 miesiące i zapisz trzy liczby: kliknięcia, wyświetlenia i odsetek kliknięć (w raporcie: CTR).\n4. Przełącz widok na strony. Sprawdź, czy wśród nich są strony produktów, kategorii albo oferty, a nie tylko wpisy z bloga.\n5. Powtórz za miesiąc i porównaj.\n\n**Nie masz dostępu do Search Console?** Sprawdzimy to za Ciebie w bezpłatnym audycie.\n\n---\n\n## Co zrobić z wynikiem? {#co-zrobic}\n\n| Wynik | Co to znaczy | Co zrobić |\n|---|---|---|\n| Zero albo prawie zero wyświetleń | AI Google nie wybiera Twojej strony do odpowiedzi | Sprawdzić, czy strony produktów odpowiadają na pytania klientów: cena, zastosowanie, dla kogo |\n| Wyświetlenia są, kliknięć prawie nie ma | AI odpowiada za Ciebie i klient nie musi wchodzić | Dać na stronie coś, czego AI nie streści: aktualną cenę, dostępność, konfigurator, porównanie modeli |\n| Wyświetlenia tylko na wpisach z bloga | AI traktuje Cię jak poradnik, nie jak sklep | Dopisać na stronach produktów i kategorii odpowiedzi na pytania zakupowe |\n| Kliknięcia rosną z miesiąca na miesiąc | AI Google zaczyna polecać Twoją ofertę | Sprawdzić, które strony to robią, i rozbudować je |\n\n---\n\n## Czego to sprawdzenie nie pokaże? {#ograniczenia}\n\nSearch Console mierzy tylko Google. Nie pokaże, czy Twój sklep poleca ChatGPT, Gemini w aplikacji ani Perplexity.\n\nRuch z ChatGPT i Perplexity zobaczysz w Google Analytics 4, w źródłach wejść. Szukaj wejść ze stron chatgpt.com i perplexity.ai.\n\nNie zobaczysz też pełnych pytań klientów. Pytania do AI są długie i prawie zawsze inne, więc Google pokazuje tylko ich tematy.\n\n**Jak pytają klienci?** Na naszej stronie od 1 września do 29 listopada 2026 było 323 zapytań z Google.\n\n63 z nich miały 8 lub więcej słów. Tak dziś szukają klienci: pełnym pytaniem, jak w rozmowie.\n\n---\n\n## Najczęściej zadawane pytania {#faq}\n\n**Jak sprawdzić, czy Google AI przysyła mi klientów?**\nW darmowym narzędziu Google Search Console, w raporcie o funkcjach generatywnej AI. Od 1 grudnia 2026 pokazuje on kliknięcia, wyświetlenia i odsetek kliknięć z odpowiedzi AI w Google. Sprawdzenie zajmuje około 5 minut.\n\n**Co znaczy, gdy mam wyświetlenia, ale nie mam kliknięć?**\nAI Google pokazuje Twoją stronę, ale jego odpowiedź wystarcza klientowi. Dodaj na stronie to, czego AI nie streści: aktualną cenę, dostępność, porównanie modeli albo konfigurator.\n\n**Czy muszę płacić za Search Console?**\nNie. Search Console to bezpłatne narzędzie Google. Potrzebujesz tylko konta Google z dostępem do Twojej strony.\n\n**Czy Search Console pokaże, czy ChatGPT poleca mój sklep?**\nNie. Search Console mierzy tylko wyszukiwarkę Google. Wejścia z ChatGPT i Perplexity sprawdzisz w Google Analytics 4, w źródłach ruchu.\n\n**Dlaczego nie widzę tematów pytań?**\nGoogle udostępnia je stopniowo, najpierw części stron. Pojawiają się też tylko wtedy, gdy Twoja strona występuje w odpowiedziach AI.\n\n---\n\n## Źródła {#zrodla}\n\n1. Google Search Central Blog. *Deeper insights into your Search generative AI and property group performance in Search Console*, 1 grudnia 2026. https://developers.google.com/search/blog/2026/12/search-generative-ai-insights\n2. Google Search Central Blog. *Introducing Search Generative AI performance reports in Search Console*, 3 czerwca 2026. https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports\n3. Google Search Central. *Optimizing your website for generative AI features on Google Search.* https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\n\n---\n\n## Sprawdzimy, czy AI poleca Twój sklep\n\nSprawdzimy Twój sklep w Google AI, ChatGPT, Gemini i Perplexity. Pokażemy, przy jakich pytaniach klientów AI poleca konkurencję i co poprawić najpierw. Audyt jest bezpłatny, potem pracujemy od 800 zł netto miesięcznie.\n\n**[Bezpłatny audyt sklepu pod ChatGPT i AI →](/audyt-ai-dla-sklepu)** · Masz firmę bez sklepu? **[Bezpłatny audyt firmy →](/pozycjonowanie-geo#formularz)**\n\n---\n\n*Powiązane:*\n*[ChatGPT nie widzi mojego sklepu? →](/blog/chatgpt-nie-widzi-sklepu)*\n*[Jak pojawić się w Google AI Mode →](/blog/jak-pojawic-sie-w-google-ai-mode)*\n*[Jak pojawić się w ChatGPT →](/blog/jak-pojawic-sie-w-chatgpt)*\n",
     "slug": "search-console-raport-ai",
     "date": "2026-12-02",
-    "excerpt": "Czy ktoś klika Twoją stronę w AI Overviews? Od grudnia 2026 sprawdzisz to w Search Console. Pokazujemy gdzie i jak, w 4 krokach.",
-    "seoTitle": "AI Overviews w Search Console: jak sprawdzić kliknięcia",
-    "keyPhrase": "search console raport ai",
+    "excerpt": "Sprawdź, czy odpowiedzi AI Google przysyłają Ci klientów. Darmowe narzędzie, 5 minut, bez specjalisty. Zobacz, co zrobić z wynikiem.",
+    "seoTitle": "Czy Google AI przysyła Ci klientów? Sprawdź | BoostNow",
+    "keyPhrase": "czy google ai przysyła klientów",
     "category": "General",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Jak sprawdzić ruch z AI Overviews w Search Console (grudzień 2026)",
-          "description": "Czy ktoś klika Twoją stronę w AI Overviews? Od grudnia 2026 sprawdzisz to w Search Console. Pokazujemy gdzie i jak, w 4 krokach.",
+          "headline": "Czy Google AI przysyła Ci klientów? Jak to sprawdzić w 5 minut (2026)",
+          "description": "Sprawdź, czy odpowiedzi AI Google przysyłają Ci klientów. Darmowe narzędzie, 5 minut, bez specjalisty. Zobacz, co zrobić z wynikiem.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-02",
           "dateModified": "2026-12-02",
@@ -1517,22 +1499,7 @@
           "author": {
             "@type": "Person",
             "name": "Mateusz Nowotka",
-            "jobTitle": "Założyciel i CEO",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "BoostNow",
-              "url": "https://boostnow.pl"
-            },
-            "url": "https://boostnow.pl/mateusz-nowotka",
-            "sameAs": [
-              "https://www.linkedin.com/in/mateusz-nowotka-34aa1018a/"
-            ],
-            "knowsAbout": [
-              "SEO",
-              "Generative Engine Optimization",
-              "widoczność w ChatGPT",
-              "Google AI Overviews"
-            ]
+            "url": "https://boostnow.pl/mateusz-nowotka"
           },
           "publisher": {
             "@type": "Organization",
@@ -1541,10 +1508,7 @@
             "logo": {
               "@type": "ImageObject",
               "url": "https://boostnow.pl/images/logo.svg"
-            },
-            "sameAs": [
-              "https://www.linkedin.com/company/boostnowmarketing"
-            ]
+            }
           }
         },
         {
@@ -1552,42 +1516,42 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Gdzie w Search Console są dane z AI Overviews?",
+              "name": "Jak sprawdzić, czy Google AI przysyła mi klientów?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "W raporcie funkcji generatywnej AI. Od 1 grudnia 2026 raport pokazuje kliknięcia, wyświetlenia i CTR z Przeglądu od AI, Trybu AI i Discover. Grupy zapytań AI są w raporcie Statystyki."
+                "text": "W darmowym narzędziu Google Search Console, w raporcie o funkcjach generatywnej AI. Od 1 grudnia 2026 pokazuje on kliknięcia, wyświetlenia i odsetek kliknięć z odpowiedzi AI w Google. Sprawdzenie zajmuje około 5 minut."
               }
             },
             {
               "@type": "Question",
-              "name": "Co to jest udział w wyświetleniach w Search Console?",
+              "name": "Co znaczy, gdy mam wyświetlenia, ale nie mam kliknięć?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "To odsetek odpowiedzi AI dla danej grupy pytań, w których był link do Twojej strony. Google podaje go w pięciu przedziałach, od 0–20% do 80–100%. Widać go dla grup z ponad 100 wyświetleniami."
+                "text": "AI Google pokazuje Twoją stronę, ale jego odpowiedź wystarcza klientowi. Dodaj na stronie to, czego AI nie streści: aktualną cenę, dostępność, porównanie modeli albo konfigurator."
               }
             },
             {
               "@type": "Question",
-              "name": "Dlaczego nie widzę grup zapytań AI?",
+              "name": "Czy muszę płacić za Search Console?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Google udostępnia je stopniowo, najpierw części właściwości na świecie. Karta pojawia się też tylko wtedy, gdy strona występuje w funkcjach generatywnej AI."
+                "text": "Nie. Search Console to bezpłatne narzędzie Google. Potrzebujesz tylko konta Google z dostępem do Twojej strony."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy Search Console pokaże pojedyncze pytania z AI?",
+              "name": "Czy Search Console pokaże, czy ChatGPT poleca mój sklep?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nie. Pytania do AI są długie i prawie zawsze unikalne, więc Google łączy je w grupy. To zasada ochrony prywatności."
+                "text": "Nie. Search Console mierzy tylko wyszukiwarkę Google. Wejścia z ChatGPT i Perplexity sprawdzisz w Google Analytics 4, w źródłach ruchu."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy Search Console mierzy ruch z ChatGPT?",
+              "name": "Dlaczego nie widzę tematów pytań?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nie. Search Console mierzy tylko wyszukiwarkę Google i Discover. Ruch z ChatGPT i Perplexity sprawdzisz w Google Analytics 4 w źródłach wejść."
+                "text": "Google udostępnia je stopniowo, najpierw części stron. Pojawiają się też tylko wtedy, gdy Twoja strona występuje w odpowiedziach AI."
               }
             }
           ]
