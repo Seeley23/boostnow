@@ -1,5 +1,7 @@
 # Plan 30 artykułów: 3.12.2026 – 1.01.2027 (1 dziennie)
 
+**CEL NADRZĘDNY (właściciel, 2.12):** pozyskać klientów, czyli właścicieli sklepów e-commerce, na płatną optymalizację sklepu pod agentów zakupowych AI, ChatGPT, Gemini i Perplexity (pojawianie się i polecanie produktów). Każdy wpis ma prowadzić do /audyt-ai-dla-sklepu. Czytelnik to właściciel sklepu, nie programista.
+
 **Zmiana 2.12 (decyzja właściciela):** zaraz po 3 wpisach zakupowych idzie blok 6 wpisów o poleceniach sklepów przez agentów zakupowych AI i ChatGPT (6–11.12). Polskie wyniki Google na te frazy są pełne wpisów z jesieni 2026, więc to rynek młody, ale już nie pusty. Liczy się szybkość. Wypadły wpisy branżowe bez podpowiedzi Google (do rezerwy).
 
 **Źródła faktów dla bloku 6–11.12:** tylko oficjalne strony OpenAI (openai.com, help.openai.com, chatgpt.com, developers.openai.com), agenticcommerce.dev, Google (support.google.com, blog.google, developers.google.com). Hosty dodane do środowiska 2.12.
@@ -25,9 +27,9 @@
 
 | Dzień | Fraza główna | Int. | Wart. | Dowód popytu | Top 10 Google dziś (typ TOP 1) | Kąt BoostNow / dowód | CTA |
 |---|---|---|---|---|---|---|---|
-| 3.12 | ile kosztuje pozycjonowanie w ai | Z | 3 | SERP: 5 cenników agencji | widoczni, ppcefekt, investnet (cennik) | cena od 800 zł netto, co wchodzi w zakres GEO, Caruma | /pozycjonowanie-geo |
+| 3.12 | ile kosztuje optymalizacja sklepu pod chatgpt i ai (+ ile kosztuje pozycjonowanie w ai) | Z | 3 | SERP: cenniki agencji; AC „sprzedaż w chatgpt ile kosztuje” | widoczni, ppcefekt, investnet (cennik) | cena od 800 zł netto, co wchodzi w zakres dla sklepu, kiedy się zwraca | /audyt-ai-dla-sklepu |
 | 4.12 | ile kosztuje pozycjonowanie sklepu internetowego | Z | 3 | AC „pozycjonowanie sklepu internetowego koszt” | traffictrends (blog), lepszastrona, widoczni | sklep = ChatGPT + Google, SU-2 (TOP 1 w 120 dni) | /audyt-ai-dla-sklepu |
-| 5.12 | jak wybrać agencję seo | P | 3 | AC | ks.pl, eactive (blog) | 10 pytań do agencji, w tym o GEO i dowody | /pozycjonowanie-geo |
+| 5.12 | jak wybrać agencję do widoczności sklepu w chatgpt i ai (+ jak wybrać agencję seo) | P | 3 | AC „jak wybrać agencję seo” | ks.pl, eactive (blog) | 10 pytań, które właściciel sklepu zadaje agencji: dowody z ChatGPT, test przed umową | /audyt-ai-dla-sklepu |
 | 6.12 | agenci zakupowi ai: czy Twój sklep jest polecany | I→Z | 3 | AC „agent zakupowy ai”, „agenci ai zakupy online”, „agentic commerce co to” | ecomplus (19.11.2026), bank.pl, sempai (blog) | język właściciela: co się zmienia w zakupach, test 5 pytań, kiedy zadzwonić do agencji | /audyt-ai-dla-sklepu |
 | 7.12 | jak sprawić żeby chatgpt polecał mój sklep (+ dlaczego chatgpt poleca konkurencję) | Z | 3 | AC „chatgpt poleca sklep internetowy” | budujecommerce (10.11.2026), afterweb, widoczni (blog) | ból właściciela: „ChatGPT poleca konkurencję”; w top 10 na tę frazę są LinkedIn i Facebook (słabe); sprawdzić wspólne wyniki z /blog/chatgpt-nie-widzi-sklepu | /audyt-ai-dla-sklepu |
 | 8.12 | zakupy w chatgpt: co to zmienia dla Twojego sklepu | I→Z | 3 | AC „zakupy w chatgpt”, „chatgpt shopping research”, „…research gone” | chatgpt.com, openai.com, itwiz | skutki dla sprzedaży, nie opis funkcji; zmiany 2026 tylko ze źródeł OpenAI | /audyt-ai-dla-sklepu |
@@ -40,23 +42,25 @@
 | 15.12 | perplexity shopping: czy Twój sklep tam jest | I→Z | 3 | AC „perplexity shopping …” ×10 | 1 PASS: perplexity.ai (2024), harbingers, amicited; 2 strony .pl | test w 5 minut i co poprawić; Caruma i SU-2 jako dowód | /audyt-ai-dla-sklepu |
 | 16.12 | jak chatgpt wybiera dostawców b2b | Z | 3 | „zapomniana strona” konkurenta (ChatGPT B2B: jak AI wybiera dostawców) nie rankuje na tę frazę | 1 PASS: top 10 nie odpowiada na pytanie (ogólne „ChatGPT w firmie”) | Caruma B2B: Przegląd od AI obok KPMG i Komisji Europejskiej | /pozycjonowanie-geo |
 | 17.12 | widoczność sklepu w chatgpt: jak sprawdzić w 10 minut | Z | 3 | AC „widoczność marki w ai”, GSC: „jakie narzędzie pokaże pytania, przy których AI pomija mój sklep” | agencja.com, linkedin, justidea (blog) | test właściciela + darmowy audyt; frazy „widoczność sklepu w chatgpt”, „czy moje produkty są w chatgpt” | /pozycjonowanie-geo |
-| 18.12 | umowa na pozycjonowanie strony internetowej (+ bez umowy) | Z | 2 | AC ×3 („wzór”, „krótkoterminowa”) | kancelarie: obslugaprawna, creativa.legal | lista zapisów do sprawdzenia od strony agencji, bez porady prawnej; bez długich umów | /pozycjonowanie-geo |
-| 19.12 | seo dla software house | Z | 3 | GSC: „jaka agencja seo w ai dla software house’u” (poz. 2,5) | piotrstarzynski, 0101marketing (oferta) | GEO dla firm IT, pytania zakupowe CTO | /pozycjonowanie-geo |
-| 20.12 | efekty pozycjonowania po jakim czasie | I→Z | 2 | AC „efekty pozycjonowania” | verseo, paq-studio | Perplexity ok. 30 dni, Przegląd od AI 60–90, SU-2 120 dni | /pozycjonowanie-geo |
-| 21.12 | pozycjonowanie w perplexity | Z | 3 | AC; top 5 to oferty agencji | sembility, delante, nprofit (oferta) | jak Perplexity wybiera źródła; 9 sesji z Perplexity u Carumy (GA4) | /pozycjonowanie-geo |
-| 22.12 | pozycjonowanie gabinetu stomatologicznego | Z | 2 | AC | sembility, traffictrends, tadamart | wizytówka + AI, link z /blog/gabinet-w-chatgpt | /pozycjonowanie-geo |
-| 23.12 | pozycjonowanie czy google ads | P | 2 | AC | widoczni, verseo, arturkosinski (blog) | tabela koszt/czas/efekt w AI | /pozycjonowanie-geo |
-| 24.12 | pozycjonowanie sklepu woocommerce | Z | 3 | AC „pozycjonowanie sklepu woocommerce/wordpress” | sempai, widoczni, feb (blog) | ustawienia WooCommerce + widoczność w ChatGPT | /audyt-ai-dla-sklepu |
-| 25.12 | seo dla saas (+ geo dla saas) | Z | 3 | AC „seo saas”, GSC „najlepsze agencje geo (aeo) dla saas” | seoptimer, jasiekpokrop (blog) | Caruma (SaaS B2B): 151 795 wyświetleń | /pozycjonowanie-geo |
-| 26.12 | jak pojawić się w gemini | I | 2 | AC ×4 | prompteye, hotchili (blog) | Gemini korzysta z indeksu Google; test | /pozycjonowanie-geo |
-| 27.12 | seo dla firm usługowych / pozycjonowanie firmy usługowej | Z | 2 | AC ×2 | harbingers, studiolokomotywa | usługi = wizytówka + strony usług + AI | /pozycjonowanie-geo |
-| 28.12 | raport seo co powinien zawierać | I→Z | 2 | AC „raport seo co to” | afterweb, sempai | jak czytać raport agencji (w tym GSC AI) | /pozycjonowanie-geo |
+| 18.12 | case study: sklep w chatgpt i google (SU-2) | Z | 3 | SERP „case study sklep w chatgpt”: 1 polskie case study (10.2026), reszta ogólna | pawlosjacek, promptowy, grupa-ai | SU-2: TOP 1–2 w 120 dni, 4 razy w Przeglądzie od AI, obecność w ChatGPT i Perplexity (tylko dane z context.md) | /audyt-ai-dla-sklepu |
+| 19.12 | chatgpt ads czy optymalizacja pod ai: co wybrać dla sklepu | P | 3 | AC „chatgpt ads czy warto”, „…czy google” | afterweb, ftech-online, digitalgrow (blog) | koszt kliknięcia vs trwała obecność w odpowiedziach; kiedy jedno, kiedy drugie | /audyt-ai-dla-sklepu |
+| 20.12 | opisy produktów pod chatgpt: jak pisać, żeby ai polecało | Z | 3 | AC „opisy produktów pod seo”; top 10 mówi głównie o pisaniu opisów Z ChatGPT (inna intencja) | widoczni, charzynska, wenet; tylko 1 wpis o opisach POD AI | co AI czyta w karcie produktu: parametry, zastosowanie, porównanie, opinie | /audyt-ai-dla-sklepu |
+| 21.12 | chatgpt pokazuje złą cenę lub niedostępny produkt: co zrobić | Z | 3 | problem właściciela; SERP: help.openai.com, afterweb, semgence (fact-check cen 11.2026) | help.openai.com, afterweb, semgence | skąd AI bierze ceny i dostępność, jak to poprawić | /audyt-ai-dla-sklepu |
+| 22.12 | jak pojawić się z produktami sklepu w gemini | I→Z | 3 | AC „gemini produkty sklep internetowy” | support.google.com, semgence (10.2026), reddit | Gemini korzysta z Google i Merchant Center; test właściciela | /audyt-ai-dla-sklepu |
+| 23.12 | sklep na shoperze w chatgpt: co musisz mieć | Z | 3 | AC „shoper chatgpt sklep” | shoper.pl (artykuły ogólne), stoklosa | lista dla właściciela bez kodu | /audyt-ai-dla-sklepu |
+| 24.12 | sklep na idosell w chatgpt: co musisz mieć | Z | 3 | AC „idosell chatgpt” | idosell.com (Agentic Checkout), idomods | lista dla właściciela; Agentic Checkout prostym językiem | /audyt-ai-dla-sklepu |
+| 25.12 | ile sprzedaży daje chatgpt: jak to sprawdzić w sklepie | Z | 3 | GSC/Reddit: „how much ChatGPT actually sends”; SERP PL: pro1, stoklosa | pro1, aivisible, hellomarketing | GA4 krok po kroku; Caruma: 41 sesji z Gemini, 9 z Perplexity (GA4) | /audyt-ai-dla-sklepu |
+| 26.12 | opinie klientów a polecenia chatgpt | I→Z | 3 | AC „opinie google” ×10 | fotopro360, support.google | skąd AI bierze opinie o sklepie, jak je zbierać zgodnie z zasadami | /audyt-ai-dla-sklepu |
+| 27.12 | marka modowa i sklep odzieżowy w chatgpt | Z | 3 | SERP: brak poradnika dla branży, newsy o przymierzaniu (10.2026) | help.openai.com, shoper, tabletowo | RudStudio: panel boczny Przeglądu od AI; przymierzanie w ChatGPT | /audyt-ai-dla-sklepu |
+| 28.12 | pozycjonowanie sklepu woocommerce | Z | 3 | AC „pozycjonowanie sklepu woocommerce/wordpress” | sempai, widoczni, feb (blog) | ustawienia WooCommerce + widoczność w ChatGPT | /audyt-ai-dla-sklepu |
 | 29.12 | pozycjonowanie sklepu prestashop | Z | 3 | AC ×2 | digitalk (blog), fabrykamarketingu | j.w. dla PrestaShop | /audyt-ai-dla-sklepu |
-| 30.12 | seo dla firmy produkcyjnej | Z | 3 | SERP: 4 oferty agencji | formarketing, irits, delante (oferta) | B2B: zapytania ofertowe, Przegląd od AI | /pozycjonowanie-geo |
-| 31.12 | jak zdobyć opinie google | I | 2 | AC „opinie google” ×10 | fotopro360, youtube, support.google | zasady Google (bez kupowania opinii), wpływ na mapy i AI | /pozycjonowanie-geo |
-| 1.01 | seo dla e-commerce b2b | Z | 3 | SERP | arturjablonski (blog), fabrykamarketingu | katalog B2B, zapytania ofertowe | /audyt-ai-dla-sklepu |
+| 30.12 | seo dla e-commerce b2b | Z | 3 | SERP | arturjablonski (blog), fabrykamarketingu | katalog B2B, zapytania ofertowe | /audyt-ai-dla-sklepu |
+| 31.12 | chatgpt poleca fałszywe sklepy: jak chronić swój sklep i markę | Z | 3 | news 11.2026 (badanie Podqi), wykop, youtube | interia, spidersweb, martincid (newsy) | co właściciel może zrobić: dane marki, oficjalny sklep, zgłoszenia | /audyt-ai-dla-sklepu |
+| 1.01 | zakupy przez ai: co się zmieniło w grudniu 2026 (przegląd miesiąca) | I | 3 | świeżość: changelogi OpenAI i Google | — | co nowego dla sklepów, tylko oficjalne źródła; odświeżany co miesiąc | /audyt-ai-dla-sklepu |
 
-**Rezerwa:** seo dla małych firm, link building cena, ai overviews co to, dane strukturalne seo, pozycjonowanie biura podróży, shopify chatgpt po polsku, feed produktowy idosell chatgpt, wirtualne przymierzanie chatgpt (sklepy odzieżowe), co robi agencja seo, pozycjonowanie biura rachunkowego, pozycjonowanie gabinetu psychologicznego, pozycjonowanie fizjoterapeuty, pozycjonowanie firmy budowlanej, pozycjonowanie biura nieruchomości, pozycjonowanie restauracji, pozycjonowanie kliniki weterynaryjnej, pozycjonowanie biura projektowego. Wpisy branżowe z rezerwy tylko po bramce (niżej).
+**Rezerwa (sklepy):** pozycjonowanie sklepu internetowego koszt (Google), feed produktowy idosell, shopify chatgpt po polsku, wirtualne przymierzanie chatgpt.
+
+**Poza grupą docelową (nie sklepy, wstrzymane):** efekty pozycjonowania po jakim czasie, jak pojawić się w gemini, jak zdobyć opinie google, pozycjonowanie czy google ads, pozycjonowanie gabinetu stomatologicznego, pozycjonowanie w perplexity, raport seo co powinien zawierać, seo dla firm usługowych / pozycjonowanie firmy usługowej, seo dla firmy produkcyjnej, seo dla saas (+ geo dla saas), seo dla software house, umowa na pozycjonowanie strony internetowej (+ bez umowy), pozycjonowanie gabinetu stomatologicznego, wpisy branżowe usługowe.
 
 ## Język właściciela sklepu (zasada od 2.12)
 Czytelnik to właściciel sklepu, nie programista. W każdym wpisie z bloku 6–17.12:
@@ -76,7 +80,6 @@ Czytelnik to właściciel sklepu, nie programista. W każdym wpisie z bloku 6–
    Dane: Composio `/mnt/files/blueocean_1202.json`, `onepage_1202.json`.
 
 ## Bramki (zasada „nie powielaj szablonu bez dowodu”)
-- Wpisy branżowe z rezerwy piszemy dopiero, gdy wpis o gabinecie stomatologicznym (22.12) i o firmach usługowych (27.12) są „zindeksowane” w inspekcji GSC.
 - **30.12:** w cyklu miesięcznym (zaplanowany) sprawdzamy indeksację wpisów z 3–23.12, w tym bloku o agentach zakupowych AI (6–16.12).
 - Wpisy branżowe mają TOP 1 typu „oferta agencji”. Piszemy je jako stronę z ofertą: krótka odpowiedź z ceną, zakres, proces, FAQ i CTA nad zgięciem.
 
