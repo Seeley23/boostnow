@@ -8,6 +8,7 @@
 - `.htaccess`: mail.boostnow.pl → 301 na boostnow.pl (host miał wyświetlenia w GSC).
 - Różnica z poprzednim planem: Serply nie powtórzony (pomiar z 1.12). Search Analytics API (aktualizacja z 16.11.2026) nie udostępnia danych funkcji AI, więc raport AI czytamy w interfejsie GSC.
 - /blog/search-console-raport-ai: nowy title „AI Overviews w Search Console: jak sprawdzić kliknięcia” i H1 „Jak sprawdzić ruch z AI Overviews w Search Console (grudzień 2026)” (stary był zbyt techniczny: „raport AI”, „grupy zapytań AI” to język panelu, nie wyszukiwań).
+- /blog/search-console-raport-ai: nowy meta description (128 znaków) z pytaniem czytelnika. Zasada: title/meta/tagi zawsze przez 3 skille (context.md).
 - Do zgłoszenia w GSC: /blog/search-console-raport-ai, /blog/jak-pojawic-sie-w-google-ai-mode.
 
 ## 2026-12-01 – 2026-12-02

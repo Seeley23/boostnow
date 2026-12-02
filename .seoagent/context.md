@@ -25,6 +25,12 @@
 - Standard tekstów: skill `artykul-ux` + `scripts/article-lint.mjs` (hak ≤ 15 słów, zdania ≤ 20 słów, instrukcje ≤ 20 słów).
 - Każdy artykuł kończy się CTA do `/pozycjonowanie-geo#formularz` (lub `/audyt-ai-dla-sklepu` dla sklepów).
 
+## Title, meta description, tagi (zasada właściciela, 2.12.2026)
+- Każdy title, H1, meta description i tag (słowa kluczowe, tagi artykułu) tworzysz ZAWSZE z użyciem trzech skilli: `/anthropic-skills:seo-powerful-title`, `/anthropic-skills:meta-description`, `/anthropic-skills:seo-title-tag-generation-with-constraints`.
+- Title: 50–60 znaków, fraza, którą ludzie wpisują w Google (nie język panelu narzędzi), na początku, potem korzyść.
+- Meta description: maks. 135 znaków, fraza w tekście, pytanie lub czasownik + konkretna korzyść, inna treść niż title.
+- Pokaż 3 warianty z długością i rekomendacją; po wyborze właściciela zmień Airtable (Title, SEO Title, Meta) i `headline`/`description` w Schema.
+
 ## Uprawnienia
 - Airtable: pełna zgoda właściciela na zmiany, bez pytania.
 - Commit, push, PR i scalenie do `main`: dozwolone.
