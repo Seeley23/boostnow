@@ -67,6 +67,15 @@ Szczegóły zawsze indywidualne — skontaktuj się po wycenę.
 - [Słownik marketingowy](https://boostnow.pl/glossary)
 - [Słownik](https://boostnow.pl/slownik)
 
+## Sklepy w ChatGPT i agentach zakupowych AI
+
+Dla właścicieli sklepów internetowych: jak sprawić, żeby ChatGPT, Gemini, Perplexity i Google AI polecały sklep i jego produkty. Start od bezpłatnego audytu sklepu: https://boostnow.pl/audyt-ai-dla-sklepu
+
+- [ChatGPT nie widzi mojego sklepu: przyczyny i naprawa](https://boostnow.pl/blog/chatgpt-nie-widzi-sklepu)
+- [Sklep specjalistyczny w ChatGPT](https://boostnow.pl/blog/sklep-specjalistyczny-w-chatgpt)
+- [SEO dla sklepu internetowego](https://boostnow.pl/blog/seo-dla-sklepu-internetowego)
+- [AI Overviews w Search Console: jak sprawdzić kliknięcia](https://boostnow.pl/blog/search-console-raport-ai)
+
 ## Lokalne SEO
 
 - [Agencja Olsztyn](https://boostnow.pl/olsztyn)
@@ -89,7 +98,6 @@ Szczegóły zawsze indywidualne — skontaktuj się po wycenę.
 - [SEO co to](https://boostnow.pl/blog/seo-co-to)
 - [Audyt SEO](https://boostnow.pl/blog/audyt-seo)
 - [Pozycjonowanie GEO](https://boostnow.pl/blog/pozycjonowanie-geo)
-- [Generative Engine Optimization](https://boostnow.pl/blog/generative-engine-optimization)
 - [SEO pod AI Overviews](https://boostnow.pl/blog/seo-pod-ai-overviews)
 - [AI SEO](https://boostnow.pl/blog/ai-seo)
 - [Pozycjonowanie w AI](https://boostnow.pl/blog/pozycjonowanie-w-ai)
