@@ -74,7 +74,7 @@ const FOOTER = [
 const links = (items: string[][]) =>
   items.map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`).join("");
 const header = `<header class="pr-nav"><a class="pr-logo" href="/"><img src="/images/logo.svg" alt="BoostNow" width="160" height="40"></a><nav aria-label="Główna nawigacja"><ul>${links(NAV)}</ul></nav></header>`;
-const footer = `<footer class="pr-foot"><nav aria-label="Stopka"><ul>${links(FOOTER)}</ul></nav><p>BoostNow, agencja SEO AI.</p></footer>`;
+const footer = `<footer class="pr-foot"><nav aria-label="Stopka"><ul>${links(FOOTER)}</ul></nav><address class="pr-nap">BoostNow · ul. Marii Konopnickiej 11, 11-040 Dobre Miasto · <a href="mailto:kontakt@boostnow.pl">kontakt@boostnow.pl</a></address><p>BoostNow: widoczność sklepów i firm w Google, ChatGPT, Gemini i Perplexity. Klienci z całej Polski.</p></footer>`;
 
 // ── Content builders ─────────────────────────────────────────────────────────
 

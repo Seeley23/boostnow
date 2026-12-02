@@ -43,3 +43,18 @@ describe("article breadcrumbs", () => {
     expect(json.match(/"BreadcrumbList"/g)?.length).toBe(1);
   });
 });
+
+describe("NAP", () => {
+  it("homepage schema has address and email, no phone", () => {
+    const json = JSON.stringify(getMetaForPath("/").schema);
+    expect(json).toContain("ul. Marii Konopnickiej 11");
+    expect(json).toContain("kontakt@boostnow.pl");
+    expect(json).not.toContain("telephone");
+    expect(json).not.toContain("667");
+  });
+  it("static footer has address and email", () => {
+    const src = fs.readFileSync(path.join(root, "scripts/prerender-site.ts"), "utf8");
+    expect(src).toContain("ul. Marii Konopnickiej 11, 11-040 Dobre Miasto");
+    expect(src).toContain("mailto:kontakt@boostnow.pl");
+  });
+});

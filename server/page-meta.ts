@@ -88,7 +88,6 @@ const HOME_SCHEMA = {
     "https://www.facebook.com/profile.php?id=61585415810749",
     "https://www.instagram.com/boostnow_marketing/",
   ],
-  telephone: "+48 667 530 936",
   email: "kontakt@boostnow.pl",
   taxID: "7393776527",
 };
