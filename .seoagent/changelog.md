@@ -32,3 +32,8 @@
 - Linki do nowego wpisu: /blog/ile-kosztuje-pozycjonowanie (sekcja AI + Powiązane; „Tryb AI” → Google AI Mode), /blog/seo-pod-ai-overviews.
 - llms.txt: wpis w sekcji „Sklepy w ChatGPT…”.
 - Poprawka: industries.json Caruma „1 209 kliknięć” → „wcześniej 1 209” (to wyświetlenia z poprzednich 90 dni).
+
+## 2026-12-03 — Caruma: 379 kliknięć (decyzja właściciela)
+- Właściciel potwierdził 379 kliknięć (nie 376). Zamiana w 14 wpisach w Airtable przez `scripts/airtable-replace.cjs` (workflow „Airtable find and replace”, ręczne uruchomienie): „376 kliknięć (+974%)” → „379 kliknięć (+983%)” (35 → 379).
+- Właściciel: wpis /blog/ile-kosztuje-pozycjonowanie zostaje z nazwami agencji w cennikach (świadomy wyjątek od zasady).
+- Regulamin i polityka prywatności: nowa lista usług zatwierdzona i scalona (PR #62).
