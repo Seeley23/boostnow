@@ -25,7 +25,7 @@ export default function PolitykaPrywatnosci() {
             <h2 className="text-2xl font-semibold mb-4">1. Informacje ogólne</h2>
             <p>
               Niniejsza Polityka Prywatności określa zasady przetwarzania danych osobowych użytkowników strony internetowej 
-              boostnow.pl (dalej: "Strona"), prowadzonej przez BoostNow - Agencję Aktywacji Klientów (dalej: "Administrator").
+              boostnow.pl (dalej: "Strona"), prowadzonej przez BoostNow Mateusz Nowotka (dalej: "Administrator").
             </p>
             <p>
               Administrator dokłada wszelkich starań, aby zapewnić bezpieczeństwo danych osobowych użytkowników 
@@ -66,7 +66,7 @@ export default function PolitykaPrywatnosci() {
             </p>
             <ul className="list-disc pl-6 space-y-2">
               <li><strong>Obsługa zapytań:</strong> odpowiedź na zapytania wysłane przez formularz kontaktowy (art. 6 ust. 1 lit. f RODO - prawnie uzasadniony interes Administratora)</li>
-              <li><strong>Świadczenie usług:</strong> realizacja umów o świadczenie usług marketingowych, w tym Inżynieria Konwersji, Video Animation, GEO Positioning, SEO Positioning, Social Media Management, Copywriting, Ghostwriting (art. 6 ust. 1 lit. b RODO - wykonanie umowy)</li>
+              <li><strong>Świadczenie usług:</strong> realizacja umów o świadczenie usług marketingowych, w tym audyt widoczności w AI, pozycjonowanie w Google (SEO), pozycjonowanie GEO i tworzenie treści (art. 6 ust. 1 lit. b RODO - wykonanie umowy)</li>
               <li><strong>Marketing:</strong> wysyłka informacji o usługach i promocjach (art. 6 ust. 1 lit. a RODO - zgoda)</li>
               <li><strong>Analityka:</strong> analiza ruchu na Stronie w celu poprawy jej funkcjonalności (art. 6 ust. 1 lit. f RODO - prawnie uzasadniony interes Administratora)</li>
             </ul>
@@ -180,7 +180,7 @@ export default function PolitykaPrywatnosci() {
           </section>
 
           <p className="text-sm text-gray-400 mt-8">
-            Ostatnia aktualizacja: {new Date().toLocaleDateString('pl-PL')}
+            Ostatnia aktualizacja: 2 grudnia 2026
           </p>
         </div>
       </div>
