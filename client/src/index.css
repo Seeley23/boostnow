@@ -326,8 +326,8 @@
 /* ── Article body (shared/markdown.ts), used by prerender and BlogArticle ── */
 .article-body {
   /* Zieleń z logo BoostNow zamiast jaskrawej limonki (feedback 3.12.2026) */
-  --blog-accent: #51b073;
-  --blog-accent-light: #7cc995;
+  --blog-accent: #5ccf86;
+  --blog-accent-light: #93e3ad;
   color: #9aa0b3; line-height: 1.75;
 }
 .article-body > * + * { margin-top: 1rem; }
@@ -349,7 +349,7 @@
 .article-body li::marker { color: var(--blog-accent); }
 .article-body blockquote {
   border-left: 4px solid var(--blog-accent);
-  background: rgba(81, 176, 115, 0.07);
+  background: rgba(92, 207, 134, 0.08);
   padding: 1rem 1.25rem;
   border-radius: 0 0.5rem 0.5rem 0;
   color: #e6e8ee;
