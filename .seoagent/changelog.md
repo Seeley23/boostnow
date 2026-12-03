@@ -45,3 +45,8 @@
 
 ## 2026-12-03 — Krok „Pytania i nowy kąt” w procesie artykułu
 - Właściciel: z `content-research-writer` bierzemy fazę 1. Przed pisaniem: 3–5 pytań czytelnika (PAA, długie pytania z GSC, fora) i luka w top 5. Pytania → H2 i FAQ, kąt → krótka odpowiedź na górze. Zapis w notatce przeglądu.
+
+## 2026-12-03 — Wpis 2: agenci zakupowi AI
+- Nowy wpis /blog/agenci-zakupowi-ai (Airtable recThvTTxgMgB4RWx), Article + FAQPage (5), BreadcrumbList automatycznie. Fakty: openai.com (asystent zakupowy), chatgpt.com/merchants (3.12.2026).
+- Linki do wpisu: /blog/ile-kosztuje-pozycjonowanie-w-chatgpt, /blog/chatgpt-nie-widzi-sklepu (przez airtable-replace), llms.txt.
+- Do zrobienia 4.12: wpis „agentic commerce” musi linkować do tego wpisu i odwrotnie.
