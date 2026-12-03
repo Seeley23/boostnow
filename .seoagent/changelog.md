@@ -42,3 +42,6 @@
 - Decyzja właściciela: piszemy wyłącznie pod frazy błękitnego oceanu. Tabela „Frazy” (100 fraz, 4 grupy) z punktem startowym: TOP 1 = 2, poza top 8/brak danych = reszta, 59 bez strony.
 - Plan: 4.12 rano → agentic commerce; 16.12 → UCP Google; 17.12 → strony internetowe Dobre Miasto; 18.12 → Biskupiec i Lidzbark Warmiński (zamiast fraz z czerwonego oceanu).
 - Nowe zadanie: co poniedziałek pomiar + poprawki fraz z pozycji 2–15 + odświeżenie 2 starych wpisów.
+
+## 2026-12-03 — Krok „Pytania i nowy kąt” w procesie artykułu
+- Właściciel: z `content-research-writer` bierzemy fazę 1. Przed pisaniem: 3–5 pytań czytelnika (PAA, długie pytania z GSC, fora) i luka w top 5. Pytania → H2 i FAQ, kąt → krótka odpowiedź na górze. Zapis w notatce przeglądu.

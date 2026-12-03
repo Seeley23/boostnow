@@ -96,6 +96,11 @@ Czytelnik to właściciel sklepu, nie programista. W każdym wpisie z bloku 6–
 
 ## Proces jednego artykułu (codziennie) i skille
 1. **Dane dnia:** Serper/Serply top 10 dla frazy (pytania, nagłówki konkurencji), GSC dla podobnych zapytań. Sprawdzenie kanibalizacji z `client/src/data/blog/articles.json` (`seo-cluster`, 7+ wspólnych wyników = nie tworzymy nowego wpisu).
+1a. **Pytania i nowy kąt (skill `content-research-writer`, faza 1):**
+   - 3–5 pytań, które zadaje właściciel sklepu: „Ludzie pytają też” z Serpera, długie pytania z GSC (zapytania w stylu czatu AI, np. „mój sklep jest widoczny w google, ale chatgpt poleca konkurencję…”), podpowiedzi Google, wątki z Reddita/forów;
+   - nowy kąt: przeczytaj nagłówki top 5 i zapisz, czego żaden z nich nie mówi (np. brak polskiego przykładu, brak testu „sprawdź sam w 5 minut”, brak ceny, brak odpowiedzi „co zrobić dziś”). Artykuł musi wypełnić tę lukę w pierwszych akapitach;
+   - pytania trafiają do H2 i do FAQ (+ FAQPage), kąt do krótkiej odpowiedzi na górze;
+   - zapisz pytania i kąt w `.seoagent/reviews/<slug>.md` (sekcja „Pytania i kąt”).
 2. **Treść:** `seo-geo-aeo-master` (struktura SEO + GEO + schema) i `artykul-ux` (styl). Lint: `npm run lint:articles` (draft dopisany do listy w package.json).
 3. **Title, H1, meta, tagi:** zawsze `seo-powerful-title`, `meta-description`, `seo-title-tag-generation-with-constraints` (zasada właściciela, `context.md`).
 4. **Przegląd:** `editorial-seo-review`, z notatką w `.seoagent/reviews/<slug>.md`. Liczby tylko z `context.md`, GSC, GA4 albo źródła otwartego w sesji.
