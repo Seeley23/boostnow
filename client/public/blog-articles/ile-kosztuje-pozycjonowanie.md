@@ -70,11 +70,11 @@ Abonament ma sens, bo Google i konkurencja zmieniają się co miesiąc. Jednoraz
 
 Agencje zwykle wyceniają pozycjonowanie w AI jako dodatek do SEO. Cluegroup podaje w cenniku „AI od +1 000 zł do SEO” (listopad 2026).
 
-W BoostNow zaczynasz od bezpłatnego audytu. Pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. GEO to praca nad tym, żeby ChatGPT, Gemini i Tryb AI Google cytowały Twoją stronę.
+W BoostNow zaczynasz od bezpłatnego audytu. Pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. GEO to praca nad tym, żeby ChatGPT, Gemini i czat AI w Google (Google AI Mode) cytowały Twoją stronę.
 
-Dlaczego razem? ChatGPT szuka w sieci przez zewnętrzne wyszukiwarki, a Tryb AI korzysta z indeksu Google. Bez SEO widoczność w AI nie ma podstawy.
+Dlaczego razem? ChatGPT szuka w sieci przez zewnętrzne wyszukiwarki, a Google AI Mode korzysta z indeksu Google. Bez SEO widoczność w AI nie ma podstawy.
 
-Więcej przeczytasz w artykule [co to jest GEO](/blog/geo-co-to-jest).
+Więcej przeczytasz w artykule [co to jest GEO](/blog/geo-co-to-jest). Ile to kosztuje w sklepie i za co nie trzeba płacić, opisujemy w artykule [Ile kosztuje pozycjonowanie w ChatGPT](/blog/ile-kosztuje-pozycjonowanie-w-chatgpt).
 
 ---
 
@@ -161,3 +161,4 @@ Sprawdzimy Twoją stronę i konkurencję w Google i ChatGPT. Dostaniesz wycenę 
 *[Co to jest GEO →](/blog/geo-co-to-jest)*
 *[SEO dla sklepu internetowego →](/blog/seo-dla-sklepu-internetowego)*
 *[Jak pojawić się w ChatGPT →](/blog/jak-pojawic-sie-w-chatgpt)*
+*[Ile kosztuje pozycjonowanie w ChatGPT →](/blog/ile-kosztuje-pozycjonowanie-w-chatgpt)*

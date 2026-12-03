@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2026-12-02
+> Generated: 2026-12-03
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -12,7 +12,7 @@
 
 ### llms.txt — Co to Jest i Jak Dodać do Swojej Strony 2026
 URL: https://boostnow.pl/blog/llms-txt
-Date: 2026-12-02
+Date: 2026-12-03
 
 GPTBot indeksuje Twoją stronę co miesiąc. Bez llms.txt nie wie, co jest na niej ważne dla cytowań AI.
 
@@ -75,7 +75,7 @@ BoostNow wdraża llms.txt jako część kompleksowej strategii GEO dla klientów
 
 ### Jak pojawić się w ChatGPT? Test w 10 minut i 6 kroków dla firmy
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt
-Date: 2026-12-02
+Date: 2026-12-03
 
 Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 
@@ -171,7 +171,7 @@ OpenAI uruchomiło Centrum dla firm. Przejmiesz w nim profil firmy w ChatGPT i u
 
 ### Jak pojawić się w Google AI Mode? 5 kroków, żeby AI Google polecało Twój sklep
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-google-ai-mode
-Date: 2026-12-02
+Date: 2026-12-03
 
 Google ma już czat AI, który odpowiada klientom zamiast listy stron.
 
@@ -267,7 +267,7 @@ Przy pytaniach lokalnych Google korzysta
 
 ### Self storage w ChatGPT: jak sprawić, żeby AI polecało Twój magazyn
 URL: https://boostnow.pl/blog/self-storage-w-chatgpt
-Date: 2026-12-02
+Date: 2026-12-03
 
 Klient pyta ChatGPT o magazyn do wynajęcia. AI poleca trzy firmy, nie Ciebie.
 
@@ -361,7 +361,7 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wys
 
 ### Pozycjonowanie Wrocław: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wroclaw-niedoinwestowany-rynek-seo
-Date: 2026-12-02
+Date: 2026-12-03
 
 Firma z Wrocławia walczy o klientów z miasta i z okolic. Google pokazuje tylko kilka.
 
@@ -455,7 +455,7 @@ Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics
 
 ### SEO dla Kliniki — Pacjenci Szukają Specjalistów w Google
 URL: https://boostnow.pl/blog/seo-dla-kliniki-pacjenci-szukaja-specjalistow-w-google
-Date: 2026-12-02
+Date: 2026-12-03
 
 Pacjent wpisuje w Google nazwę specjalizacji i miasto. Trzy pierwsze gabinety dostają zapis. Reszta — nie.
 
@@ -515,7 +515,7 @@ BoostNow wdraża pięcioobszarową strategię dla placówek medycznych.
 
 ### Pozycjonowanie stron Poznań: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026
-Date: 2026-12-02
+Date: 2026-12-03
 
 Agencja nie musi mieć biura w Poznaniu. Musi pokazać wyniki.
 
@@ -608,7 +608,7 @@ Więcej: [SEO dla sklepu internetowego →](/blog/seo-dla-sklepu-in
 
 ### Optymalizacja SEO — Co Naprawdę Optymalizować w 2026
 URL: https://boostnow.pl/blog/optymalizacja-seo
-Date: 2026-12-02
+Date: 2026-12-03
 
 Optymalizacja SEO to nie checklista 50 zadań. To 4 warstwy, które muszą zagrać razem.
 
@@ -664,7 +664,7 @@ Pełna optymalizacja SEO obejmuje cztery warstwy zintegrowane operacyjnie. Brak 
 
 ### Agencja SEO Barczewo — Pięć Kryteriów Wyboru Wykonawcy Pozycjonowania [2026]
 URL: https://boostnow.pl/blog/agencja-seo-barczewo-pozycjonowanie
-Date: 2026-12-02
+Date: 2026-12-03
 
 Klienci pytają ChatGPT „jaką agencję SEO polecasz w Barczewie". W odpowiedziach AI będzie tylko ta, która wdrożyła GEO.
 
@@ -713,7 +713,7 @@ W okolicach Barczewa i Olsztyna działa kilkadziesiąt agencji oferujących SEO.
 
 ### Ile Kosztuje Strona Internetowa w 2026? Pełny Cennik + Ukryty Koszt
 URL: https://boostnow.pl/blog/ile-kosztuje-strona-internetowa
-Date: 2026-12-02
+Date: 2026-12-03
 
 Strona za 2 000 PLN bez pozycjonowania = 0 zł zwrotu. Większość firm płaci dwa razy.
 
@@ -764,7 +764,7 @@ Uczciwa wycena strony internetowej obejmuje siedem komponentów, których każdy
 
 ### Ile kosztuje pozycjonowanie w 2026? Cennik i ceny agencji
 URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie
-Date: 2026-12-02
+Date: 2026-12-03
 
 500 zł czy 15 000 zł miesięcznie? Różnicę widać dopiero w zakresie umowy.
 
@@ -838,24 +838,17 @@ Abonament ma sens, bo Google i konkurencja zmieniają się co miesiąc. Jednoraz
 
 Agencje zwykle wyceniają pozycjonowanie w AI jako dodatek do SEO. Cluegroup podaje w cenniku „AI od +1 000 zł do SEO” (listopad 2026).
 
-W BoostNow zaczynasz od bezpłatnego audytu. Pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. GEO to praca nad tym, żeby ChatGPT, Gemini i Tryb AI Google cytowały Twoją stronę.
+W BoostNow zaczynasz od bezpłatnego audytu. Pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. GEO to praca nad tym, żeby ChatGPT, Gemini i czat AI w Google (Google AI Mode) cytowały Twoją stronę.
 
-Dlaczego razem? ChatGPT szuka w sieci przez zewnętrzne wyszukiwarki, a Tryb AI korzysta z indeksu Google. Bez SEO widoczność w AI nie ma podstawy.
+Dlaczego razem? ChatGPT szuka w sieci przez zewnętrzne wyszukiwarki, a Google AI Mode korzysta z indeksu Google. Bez SEO widoczność w AI nie ma podstawy.
 
-Więcej przeczytasz w artykule [co to jest GEO](/blog/geo-co-to-jest).
-
----
-
-## Co decyduje o cenie pozycjonowania? {#czynniki}
-
-O cenie decyduje pięć rzeczy:
-1. **Konkurencja w branży.** Kancelaria 
+Więcej przeczytasz w artykule [co to jest GEO](/blog/geo-co-to-jest). Ile to kosztuje w sklepie i za co nie trzeba płacić, opisujemy w artykule [Ile kosztuje pozycjonowanie
 
 ---
 
 ### GEO dla firm B2B: jak zacząć pozycjonowanie w AI [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-geo
-Date: 2026-12-02
+Date: 2026-12-03
 
 Polski rynek pozycjonowania GEO jest pusty. Pierwsze firmy budują monopol cytowań w ChatGPT — zanim konkurencja w ogóle zrozumie temat.
 
@@ -902,7 +895,7 @@ Trzecia: **frazy GEO w Polsce mają
 
 ### Sklep specjalistyczny w ChatGPT: jak nisza wygrywa z dużymi sklepami
 URL: https://boostnow.pl/blog/sklep-specjalistyczny-w-chatgpt
-Date: 2026-12-02
+Date: 2026-12-03
 
 Mały sklep z niszy może wygrać w ChatGPT z dużym marketem. Jest warunek.
 
@@ -999,7 +992,7 @@ Sprawdzisz
 
 ### Agencja SEO AI: kto w Polsce robi GEO i jak wybrać agencję [2026]
 URL: https://boostnow.pl/blog/agencja-seo-ai
-Date: 2026-12-02
+Date: 2026-12-03
 
 Pytasz ChatGPT, kto w Polsce robi GEO. Ten tekst pomoże Ci ocenić odpowiedź.
 
@@ -1087,7 +1080,7 @@ Przykład Carumy, 20 lutego – 20 maja 2026:
 
 ### Pozycjonowanie Stron WWW Dywity — SEO dla Istniejących Stron Firm Satelitarnych [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-www-dywity-seo-dla-istniejacych-stron-firm-satelitarnych-2026
-Date: 2026-12-02
+Date: 2026-12-03
 
 Masz już stronę dla firmy z Dywit, ale nie generuje klientów? Pozycjonowanie zmieni to w 2-4 tygodnie.
 
@@ -1142,7 +1135,7 @@ BoostNow przeprowadził dziesiątki audytów istniejących stron firm z Warmii-M
 
 ### SEO dla Hoteli — Zbieraj Rezerwacje Bezpośrednie, Płać Mniej OTA
 URL: https://boostnow.pl/blog/seo-dla-hoteli-zbieraj-rezerwacje-bezposrednie-plac-mniej-ota
-Date: 2026-12-02
+Date: 2026-12-03
 
 Booking pobiera 15-20% od każdej rezerwacji. Twój hotel z SEO płaci 0%. To różnica liczona w setkach tysięcy złotych rocznie.
 
@@ -1206,7 +1199,7 @@ Caruma osiągnęła 151 000 wyświetleń w 90 dni — dla hotelu z aktywnym popy
 
 ### Czy Google AI przysyła Ci klientów? Jak to sprawdzić w 5 minut (2026)
 URL: https://boostnow.pl/blog/search-console-raport-ai
-Date: 2026-12-02
+Date: 2026-12-03
 
 Google AI odpowiada Twoim klientom, zanim zobaczą listę stron.
 
@@ -1287,7 +1280,7 @@ Przy tematach Google pokazuje też **udział w wyświetleniach**. To odsetek odp
 
 ### Agencja Marketingowa Olsztyn — Pełen Stack SEO + GEO + Ads dla Firm z Miasta [2026]
 URL: https://boostnow.pl/blog/agencja-marketingowa-olsztyn-pelen-stack-seo-geo-ads-dla-firm-z-miasta-2026
-Date: 2026-12-02
+Date: 2026-12-03
 
 Agencja marketingowa w Olsztynie to nie „drogą alternatywa dla Warszawy". To bliższa jakość z niższymi stawkami.
 
@@ -1334,7 +1327,7 @@ Pełna oferta agencji marketingowej dla firm z Olsztyna w 2026 obejmuje sześć 
 
 ### Prowadzenie Social Media Olsztyn — Strategia dla Firm z Miasta i Regionu [2026]
 URL: https://boostnow.pl/blog/prowadzenie-social-media-olsztyn-strategia-dla-firm-z-miasta-i-regionu-2026
-Date: 2026-12-02
+Date: 2026-12-03
 
 Twoje social media firmy z Olsztyna dostają 200 wyświetleń na post. Konkurencja — 20 000. Różnica: strategia.
 
@@ -1387,7 +1380,7 @@ Nie każda platforma pasuje do każdej firmy. Tabela pokazuje które platformy s
 
 ### SEO dla sklepu internetowego: jak SU-2 doszło do TOP 1 w 120 dni
 URL: https://boostnow.pl/blog/seo-dla-sklepu-internetowego
-Date: 2026-12-02
+Date: 2026-12-03
 
 Twój sklep płaci za każde kliknięcie z reklam. Kliknięcie z wyników Google jest bezpłatne.
 
@@ -1487,9 +1480,94 @@ Zadaj agencji cztery pytania:
 
 ---
 
+### Ile kosztuje pozycjonowanie sklepu w ChatGPT i AI? Za co płacisz, a za co nie
+URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie-w-chatgpt
+Date: 2026-12-03
+
+Płacisz za ChatGPT Plus, a ChatGPT poleca inne sklepy? To osobne koszty.
+
+**Spis treści:**
+- [Ile kosztuje pozycjonowanie sklepu w ChatGPT?](#cena)
+- [Za co płacisz, a za co nie trzeba płacić?](#za-co)
+- [Co wchodzi w pracę nad sklepem?](#zakres)
+- [Ile kosztuje to w agencjach?](#agencje)
+- [Kiedy to się zwraca?](#zwrot)
+- [4 sygnały, że oferta jest zła](#flagi)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla)
+
+---
+
+> **Krótka odpowiedź**
+> Pozycjonowanie sklepu w ChatGPT i innych AI to stała praca nad stroną, a nie opłata dla OpenAI czy Google. W BoostNow zaczynamy od bezpłatnego audytu, a potem pracujemy od 800 zł netto miesięcznie, bez długich umów. Za samo pojawienie się w odpowiedzi ChatGPT, Gemini czy Google AI nikomu nie płacisz. Płacisz za pracę: opisy produktów, dane w Google Merchant Center, dostęp robotów AI do strony i comiesięczne sprawdzanie wyników.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Klient pyta ChatGPT: „jaki ekspres do kawy do 1500 zł?”. ChatGPT wymienia trzy sklepy. Twojego nie ma.
+
+Pierwsza myśl: trzeba za to zapłacić. Tylko komu i ile?
+
+Odpowiedź jest prostsza, niż sugerują oferty. Polecenia w ChatGPT nie da się kupić. Da się za to przygotować sklep tak, żeby AI chętniej go polecało.
+
+---
+
+## Ile kosztuje pozycjonowanie sklepu w ChatGPT? {#cena}
+
+Płacisz za pracę nad sklepem, a nie za miejsce w odpowiedzi AI. W BoostNow wygląda to tak:
+
+| Krok | Co dostajesz | Cena |
+|---|---|---|
+| Bezpłatny audyt | Sprawdzamy, czy Google, ChatGPT, Gemini i Perplexity polecają Twój sklep, i wskazujemy 3 najważniejsze poprawki | 0 zł |
+| Stała praca nad widocznością | Pozycjonowanie w Google i w odpowiedziach AI | od 800 zł netto miesięcznie |
+
+Dokładną cenę ustalamy po audycie. Zależy od liczby produktów, stanu strony i tego, jak mocną masz konkurencję.
+
+Pracujemy bez długich umów. Nie obiecujemy konkretnego miejsca w Google ani polecenia w ChatGPT. Nikt nie może tego uczciwie zagwarantować.
+
+---
+
+## Za co płacisz, a za co nie trzeba płacić? {#za-co}
+
+Właściciele sklepów często mylą trzy różne rzeczy:
+
+| Co | Komu płacisz | Czy pomaga, żeby ChatGPT polecał sklep? |
+|---|---|---|
+| Abonament ChatGPT (np. Plus) | OpenAI | Nie. To dostęp do narzędzia dla Ciebie, nie dla Twoich klientów |
+| Reklama w ChatGPT | OpenAI | To płatne miejsce reklamowe. Działa tylko, dopóki płacisz |
+| Pozycjonowanie w AI | agencji albo własnemu zespołowi | Tak, bo poprawia to, co AI czyta o Twoim sklepie |
+
+Google pisze wprost, że do podsumowań AI w wyszukiwarce nie trzeba niczego zgłaszać ani płacić. Strona musi być w Google i móc pokazać swój opis w wynikach.
+
+---
+
+## Co wchodzi w pracę nad sklepem? {#zakres}
+
+Przy sklepie praca zwykle obejmuje sześć rzeczy:
+
+1. **Dostęp robotów AI.** Sprawdzamy, czy ustawienia strony i zapora hostingu wpuszczają roboty ChatGPT, Perplexity i Google.
+2. **Opisy kategorii i produktów.** Na początku strony odpowiedź: co to jest, dla kogo, czym się różni i ile kosztuje.
+3. **Google Merchant Center.** Ceny i dostępność w Google muszą być takie same jak w sklepie.
+4. **Opis produktu w kodzie strony.** Klient go nie widzi, ale Google czyta cenę, dostępność i opinie. Musi zgadzać się z tym, co jest na stronie.
+5. **Wzmianki o sklepie.** Opinie klientów i obecność w serwisach, które czyta AI.
+6. **Comiesięczny test.** Wpisujemy pytania Twoich klientów w ChatGPT, Gemini, Perplexity i Google. Zapisujemy, kto jest polecany.
+
+Zwykłe pozycjonowanie w Google to część tej pracy. Odpowiedzi AI często korzystają ze stron, które są wysoko w Google. Więcej o tym w artykule [SEO dla sklepu internetowego](/blog/seo-dla-sklepu-internetowego).
+
+---
+
+## Ile kosztuje to w agencjach? {#agencje}
+
+3 grudnia 2026 sprawdziliśmy w Google cenniki agencji pozycjonujących sklepy i strony. W tytułach cenników widać stawki „od 1 500 zł” i „od 2 900 zł” netto miesięcznie.
+
+Część agencji sprzedaje pozycjonowanie w AI jako osobną usługę, część dolicza je do zwykłego SEO. Porównując oferty, zapytaj o trzy rzeczy:
+- co dokładnie robicie co m
+
+---
+
 ### Local Pack i wizytówka Google: jak trafić do mapy 3 firm [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wizytowki-google
-Date: 2026-12-02
+Date: 2026-12-03
 
 Klient wpisuje „hydraulik Olsztyn” i widzi mapę z trzema firmami. Tam trafia większość telefonów.
 
@@ -1577,7 +1655,7 @@ Więcej o tym, jak AI wybiera firmy: [Jak pojawić się w
 
 ### Pozycjonowanie Warszawa: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-warszawa-jak-firma-z-warszawy-trafia-do-top-google
-Date: 2026-12-02
+Date: 2026-12-03
 
 W Warszawie na jedno hasło walczą setki firm. Wygrywa ta, która wybierze właściwe.
 
@@ -1669,7 +1747,7 @@ Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics
 
 ### Tworzenie Stron Internetowych Barczewo — Strony dla Firm Lokalnych [2026]
 URL: https://boostnow.pl/blog/tworzenie-stron-internetowych-barczewo-strony-dla-firm-lokalnych-2026
-Date: 2026-12-02
+Date: 2026-12-03
 
 Strona w Barczewie za 2 000 PLN bez SEO = 2 000 PLN straconych. Strona z SEO + GEO od dnia 1 = inwestycja zwracająca się w 6 miesięcy.
 
@@ -1717,7 +1795,7 @@ Pięć decyzji, które musisz podjąć zanim ktokolwiek zacznie projektować str
 
 ### Co to AI SEO i Dlaczego 42% Zapytań Omija Twój Wynik?
 URL: https://boostnow.pl/blog/ai-seo
-Date: 2026-12-02
+Date: 2026-12-03
 
 Sprawdź swoje statystyki Google: ile zapytań, które kiedyś prowadziły do Twojej strony, zostaje teraz w AI Overview bez kliknięcia? Dla większości firm B2B to 30-50%. To nie jest spadek SEO. To migracja zapytań do AI.
 
@@ -1777,7 +1855,7 @@ AI SEO i klasyczne SEO używają częściowo wspólnych technicznych podstaw (Co
 
 ### Marketing Internetowy dla Firm w Dobrym Mieście — Strategia 2026
 URL: https://boostnow.pl/blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026
-Date: 2026-12-02
+Date: 2026-12-03
 
 Dobre Miasto to 10 000 mieszkańców i 700 lat historii. Marketing większości firm? Wciąż offline.
 
@@ -1830,7 +1908,7 @@ Firmy z Dobrego Miasta mogą wybrać jedną z dwóch strategii — lub połączy
 
 ### Co To Jest SEO — Przewodnik dla Właścicieli Firm 2026
 URL: https://boostnow.pl/blog/co-to-jest-seo
-Date: 2026-12-02
+Date: 2026-12-03
 
 Twoja konkurencja zbiera klientów z Google. Ty? To może się zmienić.
 
@@ -1894,7 +1972,7 @@ Jeśli Twoja firma jest poza pierwszą dziesiątką — tracisz praktycznie wsz
 
 ### SEO 2026 — Pełna Mapa Dyscypliny: Od Podstaw do GEO i AEO
 URL: https://boostnow.pl/blog/seo
-Date: 2026-12-02
+Date: 2026-12-03
 
 SEO nie umarło. Ewoluowało. Firmy, które tego nie wiedzą, tracą 40% rynku do AI search.
 
@@ -1944,7 +2022,7 @@ Pełna strategia SEO w 2026 obejmuje cztery warstwy. Brak jednej powoduje **niem
 
 ### Case study Caruma: 151 795 wyświetleń w Google i cytowania w AI w 90 dni
 URL: https://boostnow.pl/blog/case-study-caruma
-Date: 2026-12-02
+Date: 2026-12-03
 
 Nowa domena B2B. 90 dni później: 151 795 wyświetleń w Google i cytowania obok KPMG.
 
@@ -2049,7 +2127,7 @@ Pracowaliśmy na trzech poziomach jednocześnie:
 
 ### SEO dla prawnika i kancelarii: Google, Mapy i ChatGPT [2026]
 URL: https://boostnow.pl/blog/seo-dla-prawnika-widocznosc-z-poszanowaniem-kea-i-krrp
-Date: 2026-12-02
+Date: 2026-12-03
 
 Klient z problemem prawnym najpierw szuka w Google albo pyta ChatGPT.
 
@@ -2131,108 +2209,6 @@ Więcej o cenach: [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjono
 ---
 
 ## Jak wybrać agencję SEO dla kancelarii? 
-
----
-
-### ChatGPT nie widzi mojej strony? 5 przyczyn i test w 10 minut
-URL: https://boostnow.pl/blog/chatgpt-nie-widzi-mojej-strony
-Date: 2026-12-02
-
-ChatGPT nie widzi Twojej strony? Zwykle winna jest jedna z pięciu przyczyn.
-
-**Spis treści:**
-- [Dlaczego ChatGPT nie widzi mojej strony?](#dlaczego)
-- [5 przyczyn i jak je sprawdzić](#przyczyny)
-- [Test w 10 minut](#test)
-- [Co zrobić po naprawie?](#po-naprawie)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **Krótka odpowiedź**
-> ChatGPT nie widzi strony, gdy robot OAI-SearchBot nie ma do niej dostępu albo nie znajduje na niej treści. Najczęstsze przyczyny to blokada w robots.txt i blokada na serwerze. Często winna jest też treść tylko w JavaScript, brak strony w wyszukiwarkach albo niejasny opis firmy. Każdą z nich sprawdzisz sam w kilka minut.
-> *Aktualizacja: listopad 2026*
-
----
-
-Strona działa. Klienci ją otwierają i dzwonią.
-
-A ChatGPT pisze, że nie może jej otworzyć. Albo poleca konkurencję, choć robisz to samo.
-
-Gdzie leży błąd? Zwykle w jednym z pięciu miejsc. Najtrudniejsze do znalezienia leży poza Twoją stroną: na serwerze.
-
-Prowadzisz sklep? Przeczytaj też [wersję dla sklepów](/blog/chatgpt-nie-widzi-sklepu).
-
----
-
-## Dlaczego ChatGPT nie widzi mojej strony? {#dlaczego}
-
-ChatGPT widzi stronę dopiero wtedy, gdy może ją pobrać i przeczytać. Strony pobierają roboty OpenAI.
-
-Za wyszukiwanie w ChatGPT odpowiada robot OAI-SearchBot. Link wklejony w rozmowie otwiera robot ChatGPT-User.
-
-ChatGPT korzysta też z zewnętrznych wyszukiwarek. OpenAI pisze, że każda publiczna strona może pojawić się w wyszukiwaniu ChatGPT. Warunek: robot musi do niej dotrzeć i zrozumieć treść.
-
-Błąd leży więc w jednym z trzech miejsc:
-- dostęp: robot nie może wejść na stronę;
-- treść: robot wchodzi, ale nie widzi tekstu;
-- znaczenie: robot czyta tekst, ale nie wie, czym zajmuje się firma.
-
----
-
-## 5 przyczyn i jak je sprawdzić {#przyczyny}
-
-### 1. Plik robots.txt blokuje OAI-SearchBot
-
-Plik robots.txt mówi robotom, gdzie mogą wejść. Otwórz `twojadomena.pl/robots.txt`.
-
-Szukaj wpisu `User-agent: OAI-SearchBot` z `Disallow: /`. Szukaj też wpisu `User-agent: *` z `Disallow: /`, bo ten blokuje wszystkie roboty. Usuń blokadę dla OAI-SearchBot.
-
-### 2. Serwer lub hosting blokuje roboty AI
-
-Tej przyczyny nie widać w żadnym panelu. Plik robots.txt może wszystko dopuszczać, a serwer i tak odrzuca roboty.
-
-**Sprawdziliśmy to na sobie.** 24 listopada 2026 serwer boostnow.pl zwracał kod 403 robotom GPTBot, PerplexityBot i ClaudeBot. Plik robots.txt je dopuszczał, a blokadę ustawił hosting.
-
-Poproś informatyka, żeby pobrał stronę z nagłówkiem robota (narzędzie `curl` z opcją `-A`). Kod 403 oznacza blokadę.
-
-Zapytaj też hosting i dostawcę CDN (np. Cloudflare), czy blokują boty AI.
-
-### 3. Treść jest tylko w JavaScript
-
-Niektóre strony pokazują tekst dopiero po uruchomieniu skryptów. Roboty AI często tych skryptów nie uruchamiają.
-
-Naciśnij w przeglądarce Ctrl+U i poszukaj w kodzie zdania ze strony. Jeśli go nie ma, robot też go nie widzi.
-
-### 4. Strony nie ma w wyszukiwarkach
-
-ChatGPT korzysta z wyników zewnętrznych wyszukiwarek. Wpisz w Google i w Bing `site:twojadomena.pl`.
-
-Nie widzisz swoich podstron? Dodaj stronę do Google Search Console i Bing Webmaster Tools. Sprawdź też, czy ważne podstrony nie mają znacznika `noindex`.
-
-### 5. ChatGPT nie wie, czym zajmuje się firma
-
-Strona może być dostępna, a mimo to niejasna. Brakuje jednego akapitu: kto, co, dla kogo, gdzie.
-
-Brakuje też cen, obszaru działania i wzmianek w innych serwisach. Dopisz ten akapit na stronie głównej i w zakładce „O nas”.
-
----
-
-## Test w 10 minut {#test}
-
-Sześć kroków pokaże, w którym z trzech miejsc leży błąd.
-
-1. Wklej w ChatGPT link do swojej strony i poproś: „Streść tę stronę w 3 zdaniach”. Brak streszczenia lub błąd to sygnał problemu z dostępem.
-2. Otwórz `twojadomena.pl/robots.txt` i sprawdź wpisy z punktu 1.
-3. Naciśnij Ctrl+U na stronie głównej i znajdź w kodzie opis firmy.
-4. Wpisz w Bing `site:twojadomena.pl`.
-5. Otwórz czat tymczasowy i zapytaj jak klient: „Polecasz firmę od [usługa] w [miasto]?”.
-6. Zapisz wyniki ze zrzutami i datą.
-
----
-
-## Co zrobić po
 
 ---
 

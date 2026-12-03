@@ -50,6 +50,8 @@ Nie. Google pisze wprost, że do podsumowań AI nie ma dodatkowych wymagań. Str
 
 Google dodaje też, że nie potrzebujesz specjalnych plików ani znaczników dla AI. Działa to samo, co w zwykłej wyszukiwarce.
 
+Ile kosztuje praca nad tym w sklepie i za co nie trzeba płacić, opisujemy w artykule [Ile kosztuje pozycjonowanie w ChatGPT](/blog/ile-kosztuje-pozycjonowanie-w-chatgpt).
+
 ---
 
 ## 6 kroków, żeby AI Overviews polecało Twój sklep {#kroki}
@@ -165,3 +167,4 @@ Sprawdzimy Twój sklep w Google AI, ChatGPT, Gemini i Perplexity. Pokażemy, prz
 *[Czy Google AI przysyła Ci klientów? →](/blog/search-console-raport-ai)*
 *[Jak pojawić się w Google AI Mode →](/blog/jak-pojawic-sie-w-google-ai-mode)*
 *[ChatGPT nie widzi mojego sklepu? →](/blog/chatgpt-nie-widzi-sklepu)*
+*[Ile kosztuje pozycjonowanie w ChatGPT →](/blog/ile-kosztuje-pozycjonowanie-w-chatgpt)*
