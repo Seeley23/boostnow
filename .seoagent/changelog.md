@@ -37,3 +37,8 @@
 - Właściciel potwierdził 379 kliknięć (nie 376). Zamiana w 14 wpisach w Airtable przez `scripts/airtable-replace.cjs` (workflow „Airtable find and replace”, ręczne uruchomienie): „376 kliknięć (+974%)” → „379 kliknięć (+983%)” (35 → 379).
 - Właściciel: wpis /blog/ile-kosztuje-pozycjonowanie zostaje z nazwami agencji w cennikach (świadomy wyjątek od zasady).
 - Regulamin i polityka prywatności: nowa lista usług zatwierdzona i scalona (PR #62).
+
+## 2026-12-03 — Tylko błękitny ocean, 100 fraz w Airtable
+- Decyzja właściciela: piszemy wyłącznie pod frazy błękitnego oceanu. Tabela „Frazy” (100 fraz, 4 grupy) z punktem startowym: TOP 1 = 2, poza top 8/brak danych = reszta, 59 bez strony.
+- Plan: 4.12 rano → agentic commerce; 16.12 → UCP Google; 17.12 → strony internetowe Dobre Miasto; 18.12 → Biskupiec i Lidzbark Warmiński (zamiast fraz z czerwonego oceanu).
+- Nowe zadanie: co poniedziałek pomiar + poprawki fraz z pozycji 2–15 + odświeżenie 2 starych wpisów.

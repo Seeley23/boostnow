@@ -63,3 +63,9 @@ Nazwa fachowa może pojawić się raz w nawiasie, jeśli klient wpisuje ją w Go
 - Działamy bez pytania o akceptację: Airtable, commit, PR, scalenie, wdrożenie, publikacja wpisów, skille i agenci.
 - Uprawnienia narzędzi w `.claude/settings.json` (allow); zablokowane tylko force-push i kasowanie całego dysku.
 - Pytamy właściciela tylko o: dokumenty prawne, ceny i warunki oferty, dane klientów, których nie ma w tym pliku.
+
+## Cel: TOP 1 na 100 fraz błękitnego oceanu (3.12.2026)
+- Lista i pozycje: Airtable appB0MrrpweuNvlQd, tabela „Frazy” (tblY67JUNaXiubE8M). Grupy: Sklep w ChatGPT (35), Agenci zakupowi AI (20), Google i Gemini dla sklepu (20), Lokalne (25).
+- Start 3.12: TOP 1 = 2 frazy („sklep w chatgpt”, „chatgpt nie widzi mojego sklepu”); 59 fraz bez strony; lokalne w GSC na pozycjach 14,7–77,9. DR boostnow.pl 21 (Ahrefs).
+- Pomiar co poniedziałek 8:41 (zadanie „Frazy: pomiar i poprawki”). Serper widzi tylko ok. top 8, więc niżej korzystamy ze średniej pozycji z GSC.
+- Ogólnych fraz („pozycjonowanie”, „agencja seo”) nie gonimy.
