@@ -26,3 +26,9 @@
 - Usunięte: „+156% konwersji”, „30-150%”, „80% szybciej”, ROAS 150%, „klient X 300%”, „50% ruchu z AI”.
 - 301: /aio-ecommerce → /audyt-ai-dla-sklepu, /oblicz-straty → /calculator, /slownik → /glossary; sitemap, stopka, llms.txt poprawione.
 - Do decyzji właściciela: sekcje wideo i pozycjonowanie CRO/neuromarketing na stronie głównej.
+
+## 2026-12-03 — Wpis 1: ile kosztuje pozycjonowanie w ChatGPT
+- Nowy wpis /blog/ile-kosztuje-pozycjonowanie-w-chatgpt (Airtable recLh4sodddTcN5ab), Article + FAQPage (5 pytań), BreadcrumbList automatycznie.
+- Linki do nowego wpisu: /blog/ile-kosztuje-pozycjonowanie (sekcja AI + Powiązane; „Tryb AI” → Google AI Mode), /blog/seo-pod-ai-overviews.
+- llms.txt: wpis w sekcji „Sklepy w ChatGPT…”.
+- Poprawka: industries.json Caruma „1 209 kliknięć” → „wcześniej 1 209” (to wyświetlenia z poprzednich 90 dni).
