@@ -128,3 +128,4 @@ Jedna rozmowa. Lista konkretnych poprawek. Bez zobowiązań.
 *[Jak pojawić się w ChatGPT: praktyczny test dla firmy →](https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt)*
 *[SEO dla sklepu internetowego →](https://boostnow.pl/blog/seo-dla-sklepu-internetowego)*
 *[Pozycjonowanie w AI: co musi wiedzieć Twoja firma →](https://boostnow.pl/blog/pozycjonowanie-w-ai)*
+*[Agenci zakupowi AI: czy polecają Twój sklep? →](https://boostnow.pl/blog/agenci-zakupowi-ai)*

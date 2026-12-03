@@ -79,7 +79,7 @@ Część agencji sprzedaje pozycjonowanie w AI jako osobną usługę, część d
 - jak pokażecie, czy AI poleca mój sklep częściej;
 - czy mogę zakończyć współpracę bez kary.
 
-Ogólne widełki cen pozycjonowania opisujemy w artykule [Ile kosztuje pozycjonowanie](/blog/ile-kosztuje-pozycjonowanie).
+Ogólne widełki cen pozycjonowania opisujemy w artykule [Ile kosztuje pozycjonowanie](/blog/ile-kosztuje-pozycjonowanie). Jak asystenci AI wybierają sklepy za klienta, piszemy w artykule [Agenci zakupowi AI](/blog/agenci-zakupowi-ai).
 
 ---
 
