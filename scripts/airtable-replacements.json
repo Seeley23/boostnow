@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "from": "opisujemy w artykule [Ile kosztuje pozycjonowanie](/blog/ile-kosztuje-pozycjonowanie).",
+    "to": "opisujemy w artykule [Ile kosztuje pozycjonowanie](/blog/ile-kosztuje-pozycjonowanie). Jak asystenci AI wybierają sklepy za klienta, piszemy w artykule [Agenci zakupowi AI](/blog/agenci-zakupowi-ai)."
+  },
+  {
+    "from": "*[Pozycjonowanie w AI: co musi wiedzieć Twoja firma →](https://boostnow.pl/blog/pozycjonowanie-w-ai)*",
+    "to": "*[Pozycjonowanie w AI: co musi wiedzieć Twoja firma →](https://boostnow.pl/blog/pozycjonowanie-w-ai)*\n*[Agenci zakupowi AI: czy polecają Twój sklep? →](https://boostnow.pl/blog/agenci-zakupowi-ai)*"
+  }
+]
