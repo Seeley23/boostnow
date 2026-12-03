@@ -3,7 +3,7 @@ import { Menu, X } from "lucide-react";
 
 const navItems = [
   { label: "O nas", href: "/o-nas" },
-  { label: "Audyt sklepu pod AI", href: "/audyt-ai-dla-sklepu", highlight: true },
+  { label: "AIO dla e-commerce", href: "/aio", highlight: true },
   { label: "Oblicz straty", href: "/calculator" },
   { label: "Blog", href: "/blog" },
   { label: "Słownik", href: "/glossary" },
