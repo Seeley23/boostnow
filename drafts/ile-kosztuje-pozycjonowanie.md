@@ -99,7 +99,7 @@ Wzór jest prosty: liczba kliknięć z Google × koszt kliknięcia w reklamie. W
 
 Caruma, nasz klient z branży cyfrowych paszportów produktów (DPP), w 90 dni od wdrożenia osiągnęła:
 - 151 000 wyświetleń w Google (+12 421%);
-- 376 kliknięć (+974%);
+- 379 kliknięć (+983%);
 - 910 zdarzeń konwersji (+2 066%);
 - cytowania w Przeglądzie od AI Google obok KPMG i Komisji Europejskiej.
 
