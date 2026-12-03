@@ -1,6 +1,9 @@
 name: Airtable find and replace (Articles 2)
 
 on:
+  push:
+    branches: [main]
+    paths: [scripts/airtable-replacements.json]
   workflow_dispatch:
     inputs:
       dry_run:
