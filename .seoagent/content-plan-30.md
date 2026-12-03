@@ -1,5 +1,7 @@
 # Plan 30 artykułów: 3.12.2026 – 1.01.2027 (2 dziennie do 14.12, potem 1 dziennie)
 
+**TYLKO BŁĘKITNY OCEAN (decyzja właściciela, 3.12):** piszemy wyłącznie na frazy z tabeli Airtable „Frazy” (100 fraz, 4 grupy: Sklep w ChatGPT, Agenci zakupowi AI, Google i Gemini dla sklepu, Lokalne). Ogólne frazy typu „pozycjonowanie”, „agencja seo”, „pozycjonowanie sklepu X” odpadają, bo tam wygrywają agencje z DR 53–65 (BoostNow: DR 21, Ahrefs 3.12). Nowy temat: najpierw fraza ze statusem „Brak strony”. Długie pytania w stylu czatu AI („mój sklep jest widoczny w Google, ale ChatGPT poleca konkurencję…”) to też nasz ocean: w GSC jesteśmy na nie na pozycjach 2,5–6.
+
 **BRAMKA CZYTELNIKA:** każdy temat i tekst przechodzi przez „Bramkę czytelnika” z `.seoagent/context.md`. Piszemy dla właścicieli sklepów, firm i marek, nigdy dla SEO-wców.
 
 **CEL NADRZĘDNY (właściciel, 2.12):** pozyskać klientów, czyli właścicieli sklepów e-commerce, na płatną optymalizację sklepu pod agentów zakupowych AI, ChatGPT, Gemini i Perplexity (pojawianie się i polecanie produktów). Każdy wpis ma prowadzić do /audyt-ai-dla-sklepu. Czytelnik to właściciel sklepu, nie programista.
@@ -31,7 +33,7 @@
 | Dzień | Fraza główna | Int. | Wart. | Dowód popytu | Top 10 Google dziś (typ TOP 1) | Kąt BoostNow / dowód | CTA |
 |---|---|---|---|---|---|---|---|
 | 3.12 | ile kosztuje optymalizacja sklepu pod chatgpt i ai (+ ile kosztuje pozycjonowanie w ai) | Z | 3 | SERP: cenniki agencji; AC „sprzedaż w chatgpt ile kosztuje” | widoczni, ppcefekt, investnet (cennik) | cena od 800 zł netto, co wchodzi w zakres dla sklepu, kiedy się zwraca | /audyt-ai-dla-sklepu |
-| 4.12 | ile kosztuje pozycjonowanie sklepu internetowego | Z | 3 | AC „pozycjonowanie sklepu internetowego koszt” | traffictrends (blog), lepszastrona, widoczni | sklep = ChatGPT + Google, SU-2 (TOP 1 w 120 dni) | /audyt-ai-dla-sklepu |
+| 4.12 | agentic commerce: co to jest i co zmienia dla Twojego sklepu | I→Z | 3 | Frazy: „agentic commerce”, „agentic commerce co to” (3.12: brak polskiej strony w top 8, wyniki po angielsku) | ibm.com, agenticcommerce.dev | wyjaśnienie dla właściciela sklepu, co zrobić teraz, test 5 pytań | /audyt-ai-dla-sklepu |
 | 5.12 | jak wybrać agencję do widoczności sklepu w chatgpt i ai (+ jak wybrać agencję seo) | P | 3 | AC „jak wybrać agencję seo” | ks.pl, eactive (blog) | 10 pytań, które właściciel sklepu zadaje agencji: dowody z ChatGPT, test przed umową | /audyt-ai-dla-sklepu |
 | 6.12 | case study: sklep w chatgpt i google (SU-2) | Z | 3 | SERP „case study sklep w chatgpt”: 1 polskie case study (10.2026), reszta ogólna | pawlosjacek, promptowy, grupa-ai | SU-2: TOP 1–2 w 120 dni, 4 razy w Przeglądzie od AI, obecność w ChatGPT i Perplexity (tylko dane z context.md) | /audyt-ai-dla-sklepu |
 | 7.12 | chatgpt ads czy optymalizacja pod ai: co wybrać dla sklepu | P | 3 | AC „chatgpt ads czy warto”, „…czy google” | afterweb, ftech-online, digitalgrow (blog) | koszt kliknięcia vs trwała obecność w odpowiedziach; kiedy jedno, kiedy drugie | /audyt-ai-dla-sklepu |
@@ -43,9 +45,9 @@
 | 13.12 | ile sprzedaży daje chatgpt: jak to sprawdzić w sklepie | Z | 3 | GSC/Reddit: „how much ChatGPT actually sends”; SERP PL: pro1, stoklosa | pro1, aivisible, hellomarketing | GA4 krok po kroku; Caruma: 41 sesji z Gemini, 9 z Perplexity (GA4) | /audyt-ai-dla-sklepu |
 | 14.12 | opinie klientów a polecenia chatgpt | I→Z | 3 | AC „opinie google” ×10 | fotopro360, support.google | skąd AI bierze opinie o sklepie, jak je zbierać zgodnie z zasadami | /audyt-ai-dla-sklepu |
 | 15.12 | marka modowa i sklep odzieżowy w chatgpt | Z | 3 | SERP: brak poradnika dla branży, newsy o przymierzaniu (10.2026) | help.openai.com, shoper, tabletowo | RudStudio: panel boczny Przeglądu od AI; przymierzanie w ChatGPT | /audyt-ai-dla-sklepu |
-| 16.12 | pozycjonowanie sklepu woocommerce | Z | 3 | AC „pozycjonowanie sklepu woocommerce/wordpress” | sempai, widoczni, feb (blog) | ustawienia WooCommerce + widoczność w ChatGPT | /audyt-ai-dla-sklepu |
-| 17.12 | pozycjonowanie sklepu prestashop | Z | 3 | AC ×2 | digitalk (blog), fabrykamarketingu | j.w. dla PrestaShop | /audyt-ai-dla-sklepu |
-| 18.12 | seo dla e-commerce b2b | Z | 3 | SERP | arturjablonski (blog), fabrykamarketingu | katalog B2B, zapytania ofertowe | /audyt-ai-dla-sklepu |
+| 16.12 | universal commerce protocol (UCP) Google: co to znaczy dla sklepu | I→Z | 3 | Frazy: „universal commerce protocol”, „ucp google” (3.12: brak polskiej strony) | developers.google.com | jak Google AI kupuje w sklepach, co przygotować | /audyt-ai-dla-sklepu |
+| 17.12 | strony internetowe Dobre Miasto (siedziba BoostNow) | Z | 2 | Fraza „strony internetowe dobre miasto” (3.12: brak strony) | — | lokalnie: adres i e-mail, przykłady, cena od 800 zł | /kontakt |
+| 18.12 | pozycjonowanie Biskupiec i Lidzbark Warmiński | Z | 2 | Frazy „pozycjonowanie biskupiec”, „pozycjonowanie lidzbark warmiński” (3.12: brak strony) | — | lokalne firmy i sklepy, ChatGPT + Google | /olsztyn |
 | 19.12 | chatgpt poleca fałszywe sklepy: jak chronić swój sklep i markę | Z | 3 | news 11.2026 (badanie Podqi), wykop, youtube | interia, spidersweb, martincid (newsy) | co właściciel może zrobić: dane marki, oficjalny sklep, zgłoszenia | /audyt-ai-dla-sklepu |
 | 1.01 | zakupy przez ai: co się zmieniło w grudniu 2026 (przegląd miesiąca) | I | 3 | świeżość: changelogi OpenAI i Google | — | co nowego dla sklepów, tylko oficjalne źródła; odświeżany co miesiąc | /audyt-ai-dla-sklepu |
 
