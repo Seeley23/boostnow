@@ -195,7 +195,7 @@ const BlogArticle: React.FC = () => {
   if (loading) {
     return (
       <div className="min-h-screen bg-[#0b1020] flex items-center justify-center">
-        <div className="w-3 h-3 rounded-full bg-[#51b073] animate-pulse" />
+        <div className="w-3 h-3 rounded-full bg-[#5ccf86] animate-pulse" />
       </div>
     );
   }
@@ -205,7 +205,7 @@ const BlogArticle: React.FC = () => {
       <div className="min-h-screen bg-[#0b1020] flex items-center justify-center">
         <div className="text-center">
           <h1 className="text-2xl font-bold text-white mb-4">Artykuł nie znaleziony</h1>
-          <button onClick={() => navigate('/')} className="px-6 py-2 bg-[#51b073] text-[#0b1020] rounded-lg font-semibold hover:bg-white transition-colors">
+          <button onClick={() => navigate('/')} className="px-6 py-2 bg-[#5ccf86] text-[#0b1020] rounded-lg font-semibold hover:bg-white transition-colors">
             Wróć do strony głównej
           </button>
         </div>
@@ -243,21 +243,21 @@ const BlogArticle: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="lg:col-span-2">
             <nav className="flex items-center gap-2 mb-8 text-sm text-[#9aa0b3]">
-              <button onClick={() => navigate('/')} className="hover:text-[#51b073] transition-colors">Strona główna</button>
+              <button onClick={() => navigate('/')} className="hover:text-[#5ccf86] transition-colors">Strona główna</button>
               <span>/</span>
-              <button onClick={() => navigate('/blog')} className="hover:text-[#51b073] transition-colors">Blog</button>
+              <button onClick={() => navigate('/blog')} className="hover:text-[#5ccf86] transition-colors">Blog</button>
               <span>/</span>
-              <span className="text-[#51b073]">{article.title.substring(0, 40)}...</span>
+              <span className="text-[#5ccf86]">{article.title.substring(0, 40)}...</span>
             </nav>
 
             <div className="mb-8">
               <div className="flex items-center gap-3 mb-4">
-                <span className="text-[#51b073] text-xs font-semibold px-2 py-1 bg-[#51b073]/10 rounded">{article.target_industry}</span>
+                <span className="text-[#5ccf86] text-xs font-semibold px-2 py-1 bg-[#5ccf86]/10 rounded">{article.target_industry}</span>
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 font-playfair leading-tight">{article.title}</h1>
 
-              <div className="mb-6 p-5 rounded-xl bg-[#51b073]/10 border border-[#51b073]/30">
-                <p className="text-[#51b073] font-bold text-sm mb-2 uppercase tracking-wide">Szybka odpowiedź</p>
+              <div className="mb-6 p-5 rounded-xl bg-[#5ccf86]/10 border border-[#5ccf86]/30">
+                <p className="text-[#5ccf86] font-bold text-sm mb-2 uppercase tracking-wide">Szybka odpowiedź</p>
                 <p className="text-white text-lg leading-relaxed">{leadAnswer}</p>
                 <p className="text-[#9aa0b3] text-xs mt-3">Ostatnia aktualizacja: {lastUpdated}</p>
               </div>
@@ -271,7 +271,7 @@ const BlogArticle: React.FC = () => {
 
             <div className="mb-8 flex flex-wrap gap-2">
               {article.semantic_anchors.split(',').map((anchor, i) => (
-                <span key={i} className="text-xs bg-[#51b073]/10 text-[#51b073] px-3 py-1 rounded-full font-medium">{anchor.trim()}</span>
+                <span key={i} className="text-xs bg-[#5ccf86]/10 text-[#5ccf86] px-3 py-1 rounded-full font-medium">{anchor.trim()}</span>
               ))}
             </div>
 
@@ -284,44 +284,44 @@ const BlogArticle: React.FC = () => {
 
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.3 }} className="bg-[#141829] border border-[#2a2f3e] rounded-lg p-6 mb-8">
               <div className="flex items-start gap-4">
-                <img src={AUTHOR.photoSmall} alt={`${AUTHOR.name}, ${AUTHOR.role}`} width={80} height={80} loading="lazy" decoding="async" className="w-20 h-20 rounded-full object-cover flex-shrink-0 border-2 border-[#51b073]/40" />
+                <img src={AUTHOR.photoSmall} alt={`${AUTHOR.name}, ${AUTHOR.role}`} width={80} height={80} loading="lazy" decoding="async" className="w-20 h-20 rounded-full object-cover flex-shrink-0 border-2 border-[#5ccf86]/40" />
                 <div>
                   <p className="text-xs uppercase tracking-wide text-[#9aa0b3] mb-1">Autor</p>
                   <h4 className="text-lg font-bold text-white font-playfair">
-                    <Link href={AUTHOR.path} className="hover:text-[#51b073] transition-colors">{AUTHOR.name}</Link>
+                    <Link href={AUTHOR.path} className="hover:text-[#5ccf86] transition-colors">{AUTHOR.name}</Link>
                   </h4>
                   <p className="text-[#c9cdd6] text-sm font-medium">{AUTHOR.role}</p>
                   <p className="text-[#9aa0b3] text-sm mt-2">{AUTHOR.bio}</p>
                   <p className="text-[#9aa0b3] text-sm mt-2"><span className="text-[#c9cdd6]">Certyfikaty:</span> {AUTHOR.credentials.map(credentialLabel).join(' · ')}</p>
                   <div className="mt-3 flex gap-4 text-sm">
-                    <Link href={AUTHOR.path} className="text-[#51b073] hover:text-white transition-colors">O autorze →</Link>
-                    <a href={AUTHOR.linkedin} target="_blank" rel="noopener noreferrer" className="text-[#51b073] hover:text-white transition-colors">LinkedIn →</a>
+                    <Link href={AUTHOR.path} className="text-[#5ccf86] hover:text-white transition-colors">O autorze →</Link>
+                    <a href={AUTHOR.linkedin} target="_blank" rel="noopener noreferrer" className="text-[#5ccf86] hover:text-white transition-colors">LinkedIn →</a>
                   </div>
                 </div>
               </div>
             </motion.div>
 
             {id && OLSZTYN_ARTICLE_LINK.match.test(id) && (
-              <div className="bg-[#141829] border border-[#51b073]/40 rounded-lg p-6 mb-8">
+              <div className="bg-[#141829] border border-[#5ccf86]/40 rounded-lg p-6 mb-8">
                 <p className="text-white font-bold mb-2">{OLSZTYN_ARTICLE_LINK.text}</p>
-                <Link href={OLSZTYN_ARTICLE_LINK.href} className="text-[#51b073] hover:text-white transition-colors font-semibold">{OLSZTYN_ARTICLE_LINK.cta}</Link>
+                <Link href={OLSZTYN_ARTICLE_LINK.href} className="text-[#5ccf86] hover:text-white transition-colors font-semibold">{OLSZTYN_ARTICLE_LINK.cta}</Link>
               </div>
             )}
 
             {id && AUDIT_ARTICLE_LINKS[id] && (
-              <div className="bg-[#141829] border border-[#51b073]/40 rounded-lg p-8 mb-8">
+              <div className="bg-[#141829] border border-[#5ccf86]/40 rounded-lg p-8 mb-8">
                 <h3 className="text-2xl font-bold text-white mb-3 font-playfair">{AUDIT_CTA_HEADING}</h3>
                 <p className="text-[#c9cdd6] mb-6">{AUDIT_CTA_TEXT}</p>
-                <Link href={AUDIT_URL_PATH} className="inline-block px-8 py-3 bg-[#51b073] text-[#0b1020] rounded-lg font-bold hover:bg-white transition-colors">
+                <Link href={AUDIT_URL_PATH} className="inline-block px-8 py-3 bg-[#5ccf86] text-[#0b1020] rounded-lg font-bold hover:bg-white transition-colors">
                   {AUDIT_ARTICLE_LINKS[id]} →
                 </Link>
               </div>
             )}
 
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.4 }} className="bg-gradient-to-r from-[#51b073]/10 to-[#00c88a]/10 border border-[#51b073]/20 rounded-lg p-8 text-center">
+            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.4 }} className="bg-gradient-to-r from-[#5ccf86]/10 to-[#00c88a]/10 border border-[#5ccf86]/20 rounded-lg p-8 text-center">
               <h3 className="text-2xl font-bold text-white mb-3 font-playfair">{GEO_ARTICLE_CTA.heading}</h3>
               <p className="text-[#c9cdd6] mb-6">{GEO_ARTICLE_CTA.text}</p>
-              <Link href={GEO_ARTICLE_CTA.href} className="inline-block px-8 py-3 bg-[#51b073] text-[#0b1020] rounded-lg font-bold hover:bg-white transition-colors">{GEO_ARTICLE_CTA.cta} →</Link>
+              <Link href={GEO_ARTICLE_CTA.href} className="inline-block px-8 py-3 bg-[#5ccf86] text-[#0b1020] rounded-lg font-bold hover:bg-white transition-colors">{GEO_ARTICLE_CTA.cta} →</Link>
             </motion.div>
           </motion.div>
 
@@ -340,9 +340,9 @@ const BlogArticle: React.FC = () => {
                       className="w-full text-left p-3 rounded-lg bg-[#0b1020] hover:bg-[#1a1f2e] transition-all duration-300 group"
                     >
                       <div className="flex items-start gap-2">
-                        <span className="text-[#51b073] text-xs font-bold flex-shrink-0 mt-1">#{relArticle.id.toString().padStart(2, '0')}</span>
+                        <span className="text-[#5ccf86] text-xs font-bold flex-shrink-0 mt-1">#{relArticle.id.toString().padStart(2, '0')}</span>
                         <div className="flex-1 min-w-0">
-                          <p className="text-sm font-semibold text-white group-hover:text-[#51b073] transition-colors line-clamp-2">{relArticle.title}</p>
+                          <p className="text-sm font-semibold text-white group-hover:text-[#5ccf86] transition-colors line-clamp-2">{relArticle.title}</p>
                           <p className="text-xs text-[#9aa0b3] mt-1">{Math.ceil(relArticle.word_count / 200)} min czytania</p>
                         </div>
                       </div>
