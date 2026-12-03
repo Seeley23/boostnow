@@ -19,5 +19,5 @@ Cel: słuchacz (właściciel sklepu, często w aucie) ma mieć wrażenie, że Ma
 - **Zakazy:** gwarancje pozycji, nazwy konkurentów, żargon ze Słownika w `.seoagent/context.md`.
 
 ## Wyjście
-- `drafts/audio/<slug>.txt`: sam tekst do lektora.
+- `drafts/audio/<slug>.txt`: sam tekst do lektora. Nagranie: skill `audio` (ElevenLabs).
 - Kontrola: przeczytaj na głos w myślach; każde zdanie, przy którym trzeba złapać oddech w środku, skróć.
