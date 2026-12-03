@@ -1,7 +1,39 @@
 {
   "permissions": {
     "allow": [
-      "mcp__Airtable"
+      "mcp__Airtable",
+      "Bash",
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "WebSearch",
+      "Skill",
+      "Agent",
+      "Artifact",
+      "NotebookEdit",
+      "TaskCreate",
+      "TaskUpdate",
+      "TaskList",
+      "TaskGet",
+      "SendUserFile",
+      "mcp__Composio",
+      "mcp__claude-code-remote",
+      "mcp__Ahrefs",
+      "mcp__github",
+      "mcp__Google_Drive",
+      "mcp__Google_Sheets",
+      "mcp__Gmail",
+      "mcp__Canva",
+      "mcp__Gamma"
+    ],
+    "deny": [
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(rm -rf /:*)",
+      "Bash(rm -rf ~:*)"
     ]
   }
 }
