@@ -324,34 +324,39 @@
 .pr .pr-foot ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-bottom: 0.75rem; }
 
 /* ── Article body (shared/markdown.ts), used by prerender and BlogArticle ── */
-.article-body { color: #9aa0b3; line-height: 1.75; }
+.article-body {
+  /* Zieleń z logo BoostNow zamiast jaskrawej limonki (feedback 3.12.2026) */
+  --blog-accent: #51b073;
+  --blog-accent-light: #7cc995;
+  color: #9aa0b3; line-height: 1.75;
+}
 .article-body > * + * { margin-top: 1rem; }
 .article-body h2 {
   font-family: var(--font-heading, Poppins, system-ui, sans-serif);
   font-size: 1.5rem;
   font-weight: 700;
-  color: #c7ff4e;
+  color: var(--blog-accent-light);
   margin-top: 2.25rem;
   line-height: 1.3;
   scroll-margin-top: 6rem;
 }
 .article-body h3 { font-size: 1.25rem; font-weight: 700; color: #fff; margin-top: 1.5rem; }
-.article-body strong { color: #c7ff4e; font-weight: 600; }
-.article-body a { color: #c7ff4e; text-decoration: underline; text-underline-offset: 2px; }
+.article-body strong { color: #e6e8ee; font-weight: 600; }
+.article-body a { color: var(--blog-accent-light); text-decoration: underline; text-underline-offset: 2px; }
 .article-body ul { list-style: disc; padding-left: 1.5rem; }
 .article-body ol { list-style: decimal; padding-left: 1.5rem; }
 .article-body li + li { margin-top: 0.5rem; }
-.article-body li::marker { color: #c7ff4e; }
+.article-body li::marker { color: var(--blog-accent); }
 .article-body blockquote {
-  border-left: 4px solid #c7ff4e;
-  background: rgba(199, 255, 78, 0.06);
+  border-left: 4px solid var(--blog-accent);
+  background: rgba(81, 176, 115, 0.07);
   padding: 1rem 1.25rem;
   border-radius: 0 0.5rem 0.5rem 0;
   color: #e6e8ee;
 }
 .article-body blockquote > * + * { margin-top: 0.5rem; }
 .article-body hr { border: 0; border-top: 1px solid #2a2f3e; margin: 2rem 0; }
-.article-body code { background: #0b1020; color: #c7ff4e; padding: 0.125rem 0.375rem; border-radius: 0.25rem; font-size: 0.875em; }
+.article-body code { background: #0b1020; color: var(--blog-accent-light); padding: 0.125rem 0.375rem; border-radius: 0.25rem; font-size: 0.875em; }
 .article-body table { width: 100%; border-collapse: collapse; font-size: 0.9rem; display: block; overflow-x: auto; }
 .article-body th, .article-body td { border: 1px solid #2a2f3e; padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; }
 .article-body th { background: #141829; color: #fff; font-weight: 600; }
