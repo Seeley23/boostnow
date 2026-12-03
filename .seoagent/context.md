@@ -58,3 +58,8 @@ Nazwa fachowa może pojawić się raz w nawiasie, jeśli klient wpisuje ją w Go
 - Airtable: pełna zgoda właściciela na zmiany, bez pytania.
 - Commit, push, PR i scalenie do `main`: dozwolone.
 - Usuwanie rekordów archiwalnych w Airtable: dozwolone.
+
+## Autonomia (decyzja właściciela, 3.12.2026)
+- Działamy bez pytania o akceptację: Airtable, commit, PR, scalenie, wdrożenie, publikacja wpisów, skille i agenci.
+- Uprawnienia narzędzi w `.claude/settings.json` (allow); zablokowane tylko force-push i kasowanie całego dysku.
+- Pytamy właściciela tylko o: dokumenty prawne, ceny i warunki oferty, dane klientów, których nie ma w tym pliku.
