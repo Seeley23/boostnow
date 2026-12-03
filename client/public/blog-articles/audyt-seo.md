@@ -42,7 +42,7 @@ Każdy problem w raporcie ma trzy atrybuty: wpływ na ruch (wysoki/średni/niski
 
 ## Jak audyt SEO doprowadził Caruma do 151k wyświetleń w 90 dni? {#caruma}
 
-Caruma — klient BoostNow z sektora Digital Product Passport — to dowód, że audyt SEO ma sens tylko wtedy, gdy prowadzi do wdrożenia z konkretnymi efektami. Audyt BoostNow zidentyfikował 23 krytyczne problemy w 7 obszarach. **Po wdrożeniu rekomendacji: 151 000 wyświetleń w Google w 90 dni (+12 421% od zera), 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie na 5+ frazach globalnych EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.**
+Caruma — klient BoostNow z sektora Digital Product Passport — to dowód, że audyt SEO ma sens tylko wtedy, gdy prowadzi do wdrożenia z konkretnymi efektami. Audyt BoostNow zidentyfikował 23 krytyczne problemy w 7 obszarach. **Po wdrożeniu rekomendacji: 151 000 wyświetleń w Google w 90 dni (+12 421% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie na 5+ frazach globalnych EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.**
 
 Ten sam model audytu zastosowaliśmy dla SU-2 Kiteboards (TOP 1 globalnie w 120 dni) i RudStudio (panel boczny Google AI Overview). Audyt SEO to nie raport. To plan biznesowy — z mierzalnymi liczbami.
 

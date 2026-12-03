@@ -63,7 +63,7 @@ Klienci BoostNow nie dostają instrukcji „zrób X, Y, Z” — dostają zinteg
 
 Trzy udokumentowane case studies BoostNow pokazują powtarzalność modelu pozycjonowania GEO w różnych branżach i wielkościach klientów.
 
-**Caruma (B2B Digital Product Passport / regulacja UE):** Nowa domena, zerowy ruch, konkurencja KPMG i Komisja Europejska. W 90 dni: 151 000 wyświetleń organicznych Google (+12 421%), 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, **cytowania w Google AI Overview obok KPMG i Komisji Europejskiej**, 41 sesji w Gemini, 9 w Perplexity. Dominacja kategorii DPP — fashion, textiles, batteries, electronics.
+**Caruma (B2B Digital Product Passport / regulacja UE):** Nowa domena, zerowy ruch, konkurencja KPMG i Komisja Europejska. W 90 dni: 151 000 wyświetleń organicznych Google (+12 421%), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, **cytowania w Google AI Overview obok KPMG i Komisji Europejskiej**, 41 sesji w Gemini, 9 w Perplexity. Dominacja kategorii DPP — fashion, textiles, batteries, electronics.
 
 **SU-2 Kiteboards (e-commerce sportowy):** Konkurencja Nobile, Cabrinha, CrazyFly. W 120 dni od wdrożenia BoostNow: TOP 1 i TOP 2 organicznie globalnie EN, **4-krotne cytowanie w jednym Google AI Overview**, TOP 1 panel boczny AI Overview z obrazkiem na 4 różnych frazach zakupowych, widoczność w ChatGPT i Perplexity.
 

@@ -72,7 +72,7 @@ Wdrożenie obejmuje trzy etapy: audyt widoczności w AI, strategię GEO+AEO, wdr
 2. **Strategia GEO + AEO dla Twojej firmy.** Optymalizujemy treści pod cytowania, wdrażamy Author Entity Schema, budujemy obecność marki w źródłach autorytatywnych dla AI (LinkedIn, branżowe media, Wikidata).
 3. **Wdrożenie z miesięcznym monitoringiem.** Mierzymy częstotliwość cytowań Twojej firmy w odpowiedziach AI. Raportujemy postępy. Iterujemy strategię na podstawie wyników.
 
-**Caruma przeszła ten proces w 90 dni: 151 000 wyświetleń w Google (+12 421% od zera), 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%), cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.** SU-2 Kiteboards osiągnęły TOP 1 i TOP 2 organicznie globalnie w 120 dni i były cytowane 4x w jednym Google AI Overview. RudStudio pojawiła się w panelu bocznym Google AI Overview obok Carbonfact i Renoon.
+**Caruma przeszła ten proces w 90 dni: 151 000 wyświetleń w Google (+12 421% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.** SU-2 Kiteboards osiągnęły TOP 1 i TOP 2 organicznie globalnie w 120 dni i były cytowane 4x w jednym Google AI Overview. RudStudio pojawiła się w panelu bocznym Google AI Overview obok Carbonfact i Renoon.
 
 → [Zarezerwuj bezpłatną konsultację — sprawdzimy Twoją widoczność w AI](/kontakt)
 

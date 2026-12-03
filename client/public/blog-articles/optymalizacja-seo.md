@@ -72,7 +72,7 @@ Trzy udokumentowane case studies BoostNow pokazują efekty pełnej czterowarstwo
 
 **Caruma (B2B Digital Product Passport, 90 dni).** Punkt wyjścia: nowa domena, zerowy ruch, konkurencja KPMG (DR 92) i Komisja Europejska. Wynik wdrożenia równoległej optymalizacji warstw 1, 2 i 4 (z minimalną pracą na warstwie 3 ze względu na czas):
 - **+12 421% wyświetleń organicznych Google** (151 000 w 90 dni)
-- **+974% kliknięć** (376 kliknięć)
+- **+983% kliknięć** (379 kliknięć)
 - **+2 066% zdarzeń konwersji** (910)
 - TOP 1-2 organicznie globalnie EN na 5+ frazach DPP
 - **Cytowania w Google AI Overview obok KPMG i Komisji Europejskiej**

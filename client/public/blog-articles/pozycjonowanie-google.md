@@ -56,7 +56,7 @@ Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny d
 
 **Caruma w 90 dni od zera (B2B Digital Product Passport):**
 - 151 000 wyświetleń organicznych Google (+12 421%)
-- 376 kliknięć (+974%)
+- 379 kliknięć (+983%)
 - 910 zdarzeń konwersji (+2 066%)
 - TOP 1-2 organicznie globalnie EN na 5+ frazach kategorii DPP
 - **Cytowania w Google AI Overview obok KPMG i Komisji Europejskiej**

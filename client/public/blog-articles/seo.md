@@ -70,7 +70,7 @@ Zrozumienie ewolucji SEO pomaga zrozumieć, dlaczego praktyki, które działały
 
 Trzy udokumentowane case studies pokazują powtarzalność czterowarstwowego modelu SEO w różnych branżach i wielkościach klientów.
 
-**Caruma (B2B Digital Product Passport, 90 dni od zera).** Nowa domena, zerowy ruch, konkurencja KPMG i Komisja Europejska. Wynik wdrożenia czterowarstwowej strategii SEO + GEO + AEO przez BoostNow: **151 000 wyświetleń organicznych Google (+12 421%), 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.** Caruma startowała z Domain Rating 0 — wynik osiągnięto bez budowy autorytetu domeny dzięki precyzji warstw 1, 2 i 4.
+**Caruma (B2B Digital Product Passport, 90 dni od zera).** Nowa domena, zerowy ruch, konkurencja KPMG i Komisja Europejska. Wynik wdrożenia czterowarstwowej strategii SEO + GEO + AEO przez BoostNow: **151 000 wyświetleń organicznych Google (+12 421%), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.** Caruma startowała z Domain Rating 0 — wynik osiągnięto bez budowy autorytetu domeny dzięki precyzji warstw 1, 2 i 4.
 
 **SU-2 Kiteboards (e-commerce sportowy, 120 dni).** Konkurencja Nobile, Cabrinha, CrazyFly. Wynik: TOP 1 i TOP 2 organicznie globalnie EN, **4-krotne cytowanie w jednym Google AI Overview**, TOP 1 panel boczny AI Overview z obrazkiem na 4 frazach zakupowych. Model: synchronizacja Bing index (dla ChatGPT) + Google + Knowledge Graph + opinie. **Cztery warstwy SEO w pełni zsynchronizowane.**
 

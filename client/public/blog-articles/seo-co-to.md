@@ -91,7 +91,7 @@ Na pytanie „SEO co to daje w praktyce" — najlepszym odpowiedzią jest realny
 - **Konkurencja**: KPMG (Domain Rating 92), Komisja Europejska, duże międzynarodowe konsulting firmy
 - **Wyniki po 90 dniach**:
   - **+12 421% wyświetleń organicznych Google** (151 000 w 90 dni)
-  - **+974% kliknięć** (376 kliknięć)
+  - **+983% kliknięć** (379 kliknięć)
   - **+2 066% zdarzeń konwersji** (910 conversion events)
   - **TOP 1-2 organicznie globalnie EN** na 5+ frazach DPP
   - **Cytowania w Google AI Overview** obok KPMG i Komisji Europejskiej

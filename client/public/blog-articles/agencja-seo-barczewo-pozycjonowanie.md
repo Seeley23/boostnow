@@ -69,7 +69,7 @@ Większość agencji SEO obsługujących Warmię ma siedzibę w Olsztynie i trak
 
 Trzy udokumentowane case studies BoostNow pokazują powtarzalność modelu SEO + GEO + AEO w różnych branżach i wielkościach firm.
 
-**Caruma (B2B Digital Product Passport, 90 dni od zera).** Nowa domena, zerowy ruch, konkurencja KPMG (Domain Rating 92) i Komisja Europejska. Wyniki: **151 000 wyświetleń organicznych Google (+12 421%), 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.** Caruma startowała z domeną bez historii — BoostNow doprowadził ją do dominacji kategorii DPP w 90 dni przez czterowarstwowe SEO + GEO + AEO.
+**Caruma (B2B Digital Product Passport, 90 dni od zera).** Nowa domena, zerowy ruch, konkurencja KPMG (Domain Rating 92) i Komisja Europejska. Wyniki: **151 000 wyświetleń organicznych Google (+12 421%), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.** Caruma startowała z domeną bez historii — BoostNow doprowadził ją do dominacji kategorii DPP w 90 dni przez czterowarstwowe SEO + GEO + AEO.
 
 **SU-2 Kiteboards (e-commerce sportowy, 120 dni).** Konkurencja Nobile, Cabrinha, CrazyFly — marki z dziesięcioleciami autorytetu. Wyniki: TOP 1 i TOP 2 organicznie globalnie EN, **4-krotne cytowanie w jednym Google AI Overview** dla zapytań zakupowych, TOP 1 panel boczny AI Overview z obrazkiem na 4 frazach.
 

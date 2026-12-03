@@ -53,7 +53,7 @@ Każdy z tych botów inaczej interpretuje strukturę llms.txt. PerplexityBot wyk
 
 BoostNow wdraża llms.txt jako część kompleksowej strategii GEO dla klientów B2B. Trzy udokumentowane case studies pokazują wpływ tego elementu na widoczność w AI.
 
-**Caruma (B2B RegTech / Digital Product Passport, 90 dni od zera):** llms.txt zaprojektowany pod priorytetowe encje DPP, ESPR i CSRD. Wynik: 151 000 wyświetleń organicznych Google (+12 421% od zera), 376 kliknięć (+974%), 910 zdarzeń konwersji (+2 066%). Aktywne cytowania w Gemini (41 sesji), Perplexity (9 sesji), Google AI Overview obok KPMG i Komisji Europejskiej. Domena nowa, ruch zerowy na starcie.
+**Caruma (B2B RegTech / Digital Product Passport, 90 dni od zera):** llms.txt zaprojektowany pod priorytetowe encje DPP, ESPR i CSRD. Wynik: 151 000 wyświetleń organicznych Google (+12 421% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%). Aktywne cytowania w Gemini (41 sesji), Perplexity (9 sesji), Google AI Overview obok KPMG i Komisji Europejskiej. Domena nowa, ruch zerowy na starcie.
 
 **SU-2 Kiteboards (e-commerce / sport, 120 dni):** llms.txt + entity schema + Bing indexing. Wynik: TOP 1 i TOP 2 organicznie globalnie dla fraz zakupowych EN, 4-krotne cytowanie w jednym Google AI Overview, TOP 1 panel boczny AI Overview z obrazkiem na 4 różnych frazach, widoczność w ChatGPT i Perplexity. Konkurencja: Nobile, Cabrinha, CrazyFly.
 
