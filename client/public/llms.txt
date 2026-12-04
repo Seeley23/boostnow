@@ -74,6 +74,7 @@ Dla właścicieli sklepów internetowych: jak sprawić, żeby ChatGPT, Gemini, P
 - [AI Overviews w Search Console: jak sprawdzić kliknięcia](https://boostnow.pl/blog/search-console-raport-ai)
 - [Ile kosztuje pozycjonowanie sklepu w ChatGPT i AI](https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie-w-chatgpt)
 - [Agenci zakupowi AI: czy polecają Twój sklep](https://boostnow.pl/blog/agenci-zakupowi-ai)
+- [Agentic commerce: co to jest i co zmienia dla sklepu w Polsce](https://boostnow.pl/blog/agentic-commerce): handel agentowy po polsku, ACP w ChatGPT, UCP w Google, stan w Polsce i 5 kroków dla sklepu
 
 ## Lokalne SEO
 

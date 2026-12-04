@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "from": "Dziś w Polsce liczy się więc głównie to, co AI widzi na stronie sklepu i co piszą o nim inni.",
+    "to": "Dziś w Polsce liczy się więc głównie to, co AI widzi na stronie sklepu i co piszą o nim inni.\n\nCo dokładnie zmienia się w zakupach z AI i jak Google oraz OpenAI to budują, wyjaśniamy w artykule [Agentic commerce: co to jest?](/blog/agentic-commerce)."
+  },
+  {
+    "from": "Liczy się tylko to, czy Twoja strona jest wśród źródeł odpowiedzi.",
+    "to": "Liczy się tylko to, czy Twoja strona jest wśród źródeł odpowiedzi.\n\nKolejny krok to zakupy w samym czacie AI. Piszemy o tym w artykule [Agentic commerce: co to jest?](/blog/agentic-commerce)."
+  }
+]

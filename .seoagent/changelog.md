@@ -1,5 +1,10 @@
 # Changelog SEO / GEO
 
+## 2026-12-04 (wpis rano)
+- Nowy wpis /blog/agentic-commerce (fraza „agentic commerce” + „agentic commerce co to”, grupa Agenci zakupowi AI, wcześniej „Brak strony”). Źródła: blog.google, developers.google.com/merchant/ucp, openai.com (3 strony), chatgpt.com/merchants.
+- Linki do wpisu: /blog/agenci-zakupowi-ai (sekcja Polska), /blog/jak-pojawic-sie-w-google-ai-mode (sekcja Czym jest). llms.txt uzupełniony.
+- Do zgłoszenia w GSC: /blog/agentic-commerce.
+
 ## 2026-12-02 (cykl 1, audyt + plan)
 - Audyt: `.seoagent/audit/latest.md`. Najważniejsze: 403 dla GPTBot/ClaudeBot/PerplexityBot/CCBot z zapory hostingu; 60/72 adresów z mapy w indeksie.
 - Punkt startowy GSC (1.09–29.11): 323 zapytania, 15 na TOP 1, 49 z kanibalizacją, 63 długie (8+ słów).
