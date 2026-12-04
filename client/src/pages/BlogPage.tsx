@@ -137,7 +137,7 @@ const BlogPage: React.FC = () => {
 
       <section className="py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6" style={{ contentVisibility: 'auto' }}>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {paginatedArticles.map((article, index) => (
               <motion.article
                 key={article.id}

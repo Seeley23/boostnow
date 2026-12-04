@@ -275,7 +275,7 @@ const BlogArticle: React.FC = () => {
               ))}
             </div>
 
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.6, delay: 0.2 }} className="max-w-none mb-12" style={{ contentVisibility: 'auto' }}>
+            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.6, delay: 0.2 }} className="max-w-none mb-12">
               <div className="bg-[#141829] border border-[#2a2f3e] rounded-lg p-8 text-[#9aa0b3]">
                 <div className="article-body" dangerouslySetInnerHTML={{ __html: articleHtml }} />
               </div>
