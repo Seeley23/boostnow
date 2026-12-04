@@ -1,5 +1,12 @@
 # Changelog SEO / GEO
 
+## 2026-12-04 (szybkość strony)
+- Lighthouse (telefon, lokalnie): strona główna 67→96, /blog 77→97, /o-nas 73→94, wpis 79→96.
+- JS: każda podstrona w osobnym pliku (React.lazy), baner cookies i powiadomienia ładowane osobno, jsxLocPlugin tylko w trybie dev. Główny plik 1,2 MB → ok. 400 KB.
+- LCP: prerender ma te same rozmiary nagłówka i akapitów co React, więc podmiana nie przesuwa LCP.
+- CLS na /blog 0,206→0: usunięte content-visibility z siatki wpisów i treści artykułu.
+- .htaccess: Cache-Control (JS/CSS z hashem rok, fonty rok, obrazy 30 dni, HTML no-cache).
+
 ## 2026-12-04 (wpis rano)
 - Nowy wpis /blog/agentic-commerce (fraza „agentic commerce” + „agentic commerce co to”, grupa Agenci zakupowi AI, wcześniej „Brak strony”). Źródła: blog.google, developers.google.com/merchant/ucp, openai.com (3 strony), chatgpt.com/merchants.
 - Linki do wpisu: /blog/agenci-zakupowi-ai (sekcja Polska), /blog/jak-pojawic-sie-w-google-ai-mode (sekcja Czym jest). llms.txt uzupełniony.

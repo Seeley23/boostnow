@@ -1,32 +1,37 @@
-import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { HelmetProvider } from "react-helmet-async";
 import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
-import CookieBanner from "./components/CookieBanner";
 import ScrollDepthTracker from "./components/ScrollDepthTracker";
 import OrganizationSchema from "./components/OrganizationSchema";
-import Home from "./pages/Home";
-import CalculatorPage from "./pages/CalculatorPage";
-import BlogArticle from "./components/BlogArticle";
-import BlogPage from "./pages/BlogPage";
-import Regulamin from "./pages/Regulamin";
-import PolitykaPrywatnosci from "./pages/PolitykaPrywatnosci";
-import PolitykaCookies from "./pages/PolitykaCookies";
-import AdminCRM from "./pages/AdminCRM";
-import Glossary from "./pages/Glossary";
-import BlogArticleKonwersja from "./pages/BlogArticleKonwersja";
-import AIOPage from "./pages/AIOPage";
-import DynamicPage from "./pages/DynamicPage";
-import AuthorPage from "./pages/AuthorPage";
-import AiCommerceAuditPage from "./pages/AiCommerceAuditPage";
-import GeoServicePage from "./pages/GeoServicePage";
-import OlsztynPage from "./pages/OlsztynPage";
+import { lazy, Suspense } from "react";
+// Baner cookies (pokazuje się po 1 s) i powiadomienia ciągną bibliotekę animacji: osobny plik.
+const CookieBanner = lazy(() => import("./components/CookieBanner"));
+const Toaster = lazy(() => import("@/components/ui/sonner").then(m => ({ default: m.Toaster })));
+// Każda podstrona to osobny plik JS: przeglądarka pobiera tylko kod otwartej strony.
+// Do czasu załadowania widać prerender (main.tsx), więc fallback może być pusty.
+const Home = lazy(() => import("./pages/Home"));
+const CalculatorPage = lazy(() => import("./pages/CalculatorPage"));
+const BlogArticle = lazy(() => import("./components/BlogArticle"));
+const BlogPage = lazy(() => import("./pages/BlogPage"));
+const Regulamin = lazy(() => import("./pages/Regulamin"));
+const PolitykaPrywatnosci = lazy(() => import("./pages/PolitykaPrywatnosci"));
+const PolitykaCookies = lazy(() => import("./pages/PolitykaCookies"));
+const AdminCRM = lazy(() => import("./pages/AdminCRM"));
+const Glossary = lazy(() => import("./pages/Glossary"));
+const BlogArticleKonwersja = lazy(() => import("./pages/BlogArticleKonwersja"));
+const AIOPage = lazy(() => import("./pages/AIOPage"));
+const DynamicPage = lazy(() => import("./pages/DynamicPage"));
+const AuthorPage = lazy(() => import("./pages/AuthorPage"));
+const AiCommerceAuditPage = lazy(() => import("./pages/AiCommerceAuditPage"));
+const GeoServicePage = lazy(() => import("./pages/GeoServicePage"));
+const OlsztynPage = lazy(() => import("./pages/OlsztynPage"));
 
 function Router() {
   return (
+    <Suspense fallback={null}>
     <Switch>
       <Route path={"/"} component={Home} />
       <Route path={"/calculator"} component={CalculatorPage} />
@@ -51,6 +56,7 @@ function Router() {
       <Route path={"/404"} component={NotFound} />
       <Route component={NotFound} />
     </Switch>
+    </Suspense>
   );
 }
 
@@ -61,9 +67,11 @@ function App() {
         <ThemeProvider defaultTheme="dark">
           <TooltipProvider>
             <OrganizationSchema />
-            <Toaster />
+            <Suspense fallback={null}>
+              <Toaster />
+              <CookieBanner />
+            </Suspense>
             <Router />
-            <CookieBanner />
             <ScrollDepthTracker />
           </TooltipProvider>
         </ThemeProvider>

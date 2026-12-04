@@ -291,22 +291,27 @@
 .pr .pr-logo img { height: 3rem; width: auto; display: block; }
 .pr .pr-nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; font-size: 0.875rem; }
 .pr .pr-nav a { color: color-mix(in oklab, var(--foreground) 70%, transparent); }
+/* Rozmiary jak w wersji React (h1 text-4xl/5xl, akapity text-lg, margines 1rem na telefonie).
+   Gdy React podmienia prerender na element tej samej wielkości, LCP zostaje przy
+   pierwszym wyświetleniu zamiast przesuwać się o 2–3 s (pomiar 4.12.2026). */
 .pr .pr-main {
   max-width: 48rem;
   margin: 0 auto;
-  padding: 2.5rem 1.5rem 4rem;
+  padding: 2.5rem 1rem 4rem;
   line-height: 1.7;
 }
+@media (min-width: 640px) { .pr .pr-main { padding-inline: 1.5rem; } }
 .pr .pr-main > nav { font-size: 0.875rem; color: var(--muted-foreground); margin-bottom: 1.5rem; }
 .pr .pr-main h1 {
   font-family: var(--font-heading, Poppins, system-ui, sans-serif);
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: 2.25rem;
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.25; /* leading-tight jak w React */
   margin-bottom: 1rem;
 }
 .pr .pr-main section + section { margin-top: 2rem; }
-.pr .pr-main > p, .pr .pr-main section p { color: var(--muted-foreground); margin-bottom: 1rem; }
+.pr .pr-main > p, .pr .pr-main section p { color: var(--muted-foreground); margin-bottom: 1rem; font-size: 1.125rem; }
+@media (min-width: 768px) { .pr .pr-main h1 { font-size: 3rem; } }
 .pr .pr-main aside { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
 .pr .pr-main aside h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; }
 .pr .pr-main aside li { margin-bottom: 0.5rem; }

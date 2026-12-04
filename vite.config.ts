@@ -6,10 +6,9 @@ import path from "path";
 import { defineConfig } from "vite";
 
 
-const plugins = [react(), tailwindcss(), jsxLocPlugin()];
-
-export default defineConfig({
-  plugins,
+// jsxLocPlugin dopisuje data-loc do każdego elementu: przydatne tylko w trybie deweloperskim.
+export default defineConfig(({ command }) => ({
+  plugins: [react(), tailwindcss(), ...(command === "serve" ? [jsxLocPlugin()] : [])],
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "client", "src"),
@@ -40,4 +39,4 @@ export default defineConfig({
       deny: ["**/.*"],
     },
   },
-});
+}));
