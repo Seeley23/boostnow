@@ -109,7 +109,7 @@ export default function CookieBanner() {
                 <p className="text-sm text-muted-foreground leading-snug">
                   <span className="font-semibold text-foreground">Używamy plików cookies</span>{" "}
                   do działania strony i analizy ruchu. Niezbędne są zawsze aktywne.{" "}
-                  <Link href="/polityka-cookies" className="text-primary hover:underline">
+                  <Link href="/polityka-cookies" className="text-primary underline underline-offset-2 hover:no-underline">
                     Polityka cookies
                   </Link>
                 </p>
