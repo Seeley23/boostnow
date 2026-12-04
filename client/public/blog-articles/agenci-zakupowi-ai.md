@@ -58,6 +58,8 @@ Wyniki zakupowe oparte na plikach z listą produktów działają na razie w USA.
 
 Dziś w Polsce liczy się więc głównie to, co AI widzi na stronie sklepu i co piszą o nim inni.
 
+Co dokładnie zmienia się w zakupach z AI i jak Google oraz OpenAI to budują, wyjaśniamy w artykule [Agentic commerce: co to jest?](/blog/agentic-commerce).
+
 ---
 
 ## Test w 10 minut: czy AI poleca Twój sklep? {#test}

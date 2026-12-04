@@ -40,6 +40,8 @@ To co innego niż podsumowanie AI nad zwykłymi wynikami Google (AI Overviews):
 
 **Dlaczego to ważne?** Klient może wybrać firmę bez oglądania listy 10 linków. Liczy się tylko to, czy Twoja strona jest wśród źródeł odpowiedzi.
 
+Kolejny krok to zakupy w samym czacie AI. Piszemy o tym w artykule [Agentic commerce: co to jest?](/blog/agentic-commerce).
+
 ---
 
 ## Czy trzeba coś zgłosić do Google? {#zgloszenie}

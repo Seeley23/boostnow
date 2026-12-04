@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2026-12-03
+> Generated: 2026-12-04
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -12,7 +12,7 @@
 
 ### llms.txt — Co to Jest i Jak Dodać do Swojej Strony 2026
 URL: https://boostnow.pl/blog/llms-txt
-Date: 2026-12-03
+Date: 2026-12-04
 
 GPTBot indeksuje Twoją stronę co miesiąc. Bez llms.txt nie wie, co jest na niej ważne dla cytowań AI.
 
@@ -75,7 +75,7 @@ BoostNow wdraża llms.txt jako część kompleksowej strategii GEO dla klientów
 
 ### Jak pojawić się w ChatGPT? Test w 10 minut i 6 kroków dla firmy
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt
-Date: 2026-12-03
+Date: 2026-12-04
 
 Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 
@@ -171,7 +171,7 @@ OpenAI uruchomiło Centrum dla firm. Przejmiesz w nim profil firmy w ChatGPT i u
 
 ### Jak pojawić się w Google AI Mode? 5 kroków, żeby AI Google polecało Twój sklep
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-google-ai-mode
-Date: 2026-12-03
+Date: 2026-12-04
 
 Google ma już czat AI, który odpowiada klientom zamiast listy stron.
 
@@ -215,6 +215,8 @@ To co innego niż podsumowanie AI nad zwykłymi wynikami Google (AI Overviews):
 
 **Dlaczego to ważne?** Klient może wybrać firmę bez oglądania listy 10 linków. Liczy się tylko to, czy Twoja strona jest wśród źródeł odpowiedzi.
 
+Kolejny krok to zakupy w samym czacie AI. Piszemy o tym w artykule [Agentic commerce: co to jest?](/blog/agentic-commerce).
+
 ---
 
 ## Czy trzeba coś zgłosić do Google? {#zgloszenie}
@@ -257,17 +259,13 @@ To opis oferty w kodzie strony, którego klient nie widzi, a Google czyta (facho
 - dla sklepu: dane produktu z ceną, dostępnością i opiniami;
 - dla firmy usługowej: nazwę, adres, telefon i obszar działania.
 
-Dane muszą zgadzać się z tym, co widać na stronie.
-
-### 5. Zadbaj o wizytówkę Google i opinie
-
-Przy pytaniach lokalnych Google korzysta
+Dane muszą
 
 ---
 
 ### Self storage w ChatGPT: jak sprawić, żeby AI polecało Twój magazyn
 URL: https://boostnow.pl/blog/self-storage-w-chatgpt
-Date: 2026-12-03
+Date: 2026-12-04
 
 Klient pyta ChatGPT o magazyn do wynajęcia. AI poleca trzy firmy, nie Ciebie.
 
@@ -361,7 +359,7 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wys
 
 ### Pozycjonowanie Wrocław: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wroclaw-niedoinwestowany-rynek-seo
-Date: 2026-12-03
+Date: 2026-12-04
 
 Firma z Wrocławia walczy o klientów z miasta i z okolic. Google pokazuje tylko kilka.
 
@@ -455,7 +453,7 @@ Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics
 
 ### SEO dla Kliniki — Pacjenci Szukają Specjalistów w Google
 URL: https://boostnow.pl/blog/seo-dla-kliniki-pacjenci-szukaja-specjalistow-w-google
-Date: 2026-12-03
+Date: 2026-12-04
 
 Pacjent wpisuje w Google nazwę specjalizacji i miasto. Trzy pierwsze gabinety dostają zapis. Reszta — nie.
 
@@ -515,7 +513,7 @@ BoostNow wdraża pięcioobszarową strategię dla placówek medycznych.
 
 ### Pozycjonowanie stron Poznań: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026
-Date: 2026-12-03
+Date: 2026-12-04
 
 Agencja nie musi mieć biura w Poznaniu. Musi pokazać wyniki.
 
@@ -608,7 +606,7 @@ Więcej: [SEO dla sklepu internetowego →](/blog/seo-dla-sklepu-in
 
 ### Optymalizacja SEO — Co Naprawdę Optymalizować w 2026
 URL: https://boostnow.pl/blog/optymalizacja-seo
-Date: 2026-12-03
+Date: 2026-12-04
 
 Optymalizacja SEO to nie checklista 50 zadań. To 4 warstwy, które muszą zagrać razem.
 
@@ -664,7 +662,7 @@ Pełna optymalizacja SEO obejmuje cztery warstwy zintegrowane operacyjnie. Brak 
 
 ### Agencja SEO Barczewo — Pięć Kryteriów Wyboru Wykonawcy Pozycjonowania [2026]
 URL: https://boostnow.pl/blog/agencja-seo-barczewo-pozycjonowanie
-Date: 2026-12-03
+Date: 2026-12-04
 
 Klienci pytają ChatGPT „jaką agencję SEO polecasz w Barczewie". W odpowiedziach AI będzie tylko ta, która wdrożyła GEO.
 
@@ -713,7 +711,7 @@ W okolicach Barczewa i Olsztyna działa kilkadziesiąt agencji oferujących SEO.
 
 ### Ile Kosztuje Strona Internetowa w 2026? Pełny Cennik + Ukryty Koszt
 URL: https://boostnow.pl/blog/ile-kosztuje-strona-internetowa
-Date: 2026-12-03
+Date: 2026-12-04
 
 Strona za 2 000 PLN bez pozycjonowania = 0 zł zwrotu. Większość firm płaci dwa razy.
 
@@ -764,7 +762,7 @@ Uczciwa wycena strony internetowej obejmuje siedem komponentów, których każdy
 
 ### Ile kosztuje pozycjonowanie w 2026? Cennik i ceny agencji
 URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie
-Date: 2026-12-03
+Date: 2026-12-04
 
 500 zł czy 15 000 zł miesięcznie? Różnicę widać dopiero w zakresie umowy.
 
@@ -846,9 +844,101 @@ Więcej przeczytasz w artykule [co to jest GEO](/blog/geo-co-to-jest). Ile to ko
 
 ---
 
+### Agentic commerce: co to jest i co zmienia dla Twojego sklepu w Polsce
+URL: https://boostnow.pl/blog/agentic-commerce
+Date: 2026-12-04
+
+AI szuka, porównuje i kupuje za klienta. To właśnie agentic commerce.
+
+**Spis treści:**
+- [Co to jest agentic commerce?](#co-to)
+- [Jak to wygląda w ChatGPT?](#chatgpt)
+- [Jak to wygląda w Google?](#google)
+- [Czy agentic commerce działa już w Polsce?](#polska)
+- [Co to zmienia dla Twojego sklepu?](#zmiany)
+- [Co zrobić już teraz?](#co-zrobic)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla)
+
+---
+
+> **Krótka odpowiedź**
+> Agentic commerce (po polsku: handel agentowy) to zakupy, w których asystent AI wykonuje zadania w imieniu klienta: szuka produktów, porównuje oferty, a coraz częściej także pomaga je kupić. Rozwijają go OpenAI i Google. Kupowanie bezpośrednio w czacie działa na razie głównie w USA, ale polecanie produktów przez AI dotyczy polskich sklepów już dziś. Wygrają sklepy, o których AI ma pełne i aktualne dane.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Wszystkie wyniki Google na hasło „agentic commerce” są po angielsku. Piszą o nich banki, platformy płatnicze i duże firmy doradcze.
+
+Brakuje odpowiedzi na proste pytanie właściciela polskiego sklepu: co to znaczy dla mnie i co mam z tym zrobić?
+
+Ten artykuł odpowiada właśnie na to, bez technicznego żargonu.
+
+---
+
+## Co to jest agentic commerce? {#co-to}
+
+Agentic commerce to zakupy, w których część pracy klienta przejmuje asystent AI, czyli agent. Google opisuje to jako handel, w którym AI wykonuje zadania w imieniu ludzi.
+
+W praktyce wygląda to tak:
+- klient mówi, czego potrzebuje, na przykład „buty do biegania dla początkującego do 400 zł”;
+- agent zadaje pytania, przeszukuje oferty i porównuje produkty;
+- klient dostaje kilka propozycji, a czasem może kupić bez wychodzenia z czatu.
+
+Różnica wobec zwykłego sklepu internetowego jest jedna, ale duża. Klient nie przegląda Twojej strony. Czyta to, co agent o niej powiedział.
+
+Jak sprawdzić, czy asystenci polecają Twój sklep, piszemy w artykule [Agenci zakupowi AI: czy polecają Twój sklep?](/blog/agenci-zakupowi-ai).
+
+---
+
+## Jak to wygląda w ChatGPT? {#chatgpt}
+
+OpenAI stworzyło razem z firmą Stripe otwarty standard o nazwie Agentic Commerce Protocol. To wspólny „język”, w którym sklep przekazuje ChatGPT dane o produktach.
+
+Według OpenAI sklepy przekazują przez niego pliki z listą produktów i promocjami, także przez systemy, których już używają. ChatGPT pokazuje potem produkty obok siebie: z ceną, opiniami i najważniejszymi cechami.
+
+OpenAI pisze, że te zakupy w ChatGPT są dostępne dla użytkowników planów Free, Go, Plus i Pro. Wyniki oparte na plikach od sklepów działają na razie w USA.
+
+---
+
+## Jak to wygląda w Google? {#google}
+
+Google ma własny otwarty standard: Universal Commerce Protocol. Według Google obejmuje on całe zakupy, od znalezienia produktu przez zakup po obsługę po zakupie.
+
+Google pisze, że standard współtworzyły m.in. Shopify, Etsy, Wayfair, Target i Walmart.
+
+Dzięki niemu klient może kupić produkt bezpośrednio w czacie AI w Google (Google AI Mode) i w aplikacji Gemini. Sklep pozostaje sprzedawcą i zachowuje kontakt z klientem.
+
+Ta funkcja działa na razie u wybranych sprzedawców w USA. Google zapowiada rozszerzenie na kolejne kraje.
+
+Google dodał też nowe pola danych w Merchant Center. Według Google pomagają one sklepom być znalezionym, gdy klient rozmawia z AI o zakupach.
+
+---
+
+## Czy agentic commerce działa już w Polsce? {#polska}
+
+Częściowo. Trzeba rozdzielić dwie rzeczy:
+
+| Co | Stan w grudniu 2026 |
+|---|---|
+| Kupowanie bezpośrednio w czacie AI | na razie głównie USA, zapowiedziane kolejne kraje |
+| Polecanie produktów i sklepów przez AI | działa także w Polsce, bo AI przeszukuje internet |
+
+Polski klient już dziś pyta ChatGPT czy Gemini, co kupić. Agent nie kupi jeszcze za niego w Twoim sklepie, ale wskaże, do którego sklepu ma pójść.
+
+To jest moment, w którym warto się przygotować. Kiedy zakupy w czacie wejdą do Polski, AI będzie już wiedziało, które sklepy ma dobrze opisane.
+
+---
+
+## Co to zmienia dla Twojego sklepu? {#zmiany}
+
+**1. Mniej odwiedzin, więcej decyzji poza stroną.** Klient poró
+
+---
+
 ### GEO dla firm B2B: jak zacząć pozycjonowanie w AI [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-geo
-Date: 2026-12-03
+Date: 2026-12-04
 
 Polski rynek pozycjonowania GEO jest pusty. Pierwsze firmy budują monopol cytowań w ChatGPT — zanim konkurencja w ogóle zrozumie temat.
 
@@ -895,7 +985,7 @@ Trzecia: **frazy GEO w Polsce mają
 
 ### Sklep specjalistyczny w ChatGPT: jak nisza wygrywa z dużymi sklepami
 URL: https://boostnow.pl/blog/sklep-specjalistyczny-w-chatgpt
-Date: 2026-12-03
+Date: 2026-12-04
 
 Mały sklep z niszy może wygrać w ChatGPT z dużym marketem. Jest warunek.
 
@@ -992,7 +1082,7 @@ Sprawdzisz
 
 ### Agencja SEO AI: kto w Polsce robi GEO i jak wybrać agencję [2026]
 URL: https://boostnow.pl/blog/agencja-seo-ai
-Date: 2026-12-03
+Date: 2026-12-04
 
 Pytasz ChatGPT, kto w Polsce robi GEO. Ten tekst pomoże Ci ocenić odpowiedź.
 
@@ -1080,7 +1170,7 @@ Przykład Carumy, 20 lutego – 20 maja 2026:
 
 ### Pozycjonowanie Stron WWW Dywity — SEO dla Istniejących Stron Firm Satelitarnych [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-www-dywity-seo-dla-istniejacych-stron-firm-satelitarnych-2026
-Date: 2026-12-03
+Date: 2026-12-04
 
 Masz już stronę dla firmy z Dywit, ale nie generuje klientów? Pozycjonowanie zmieni to w 2-4 tygodnie.
 
@@ -1135,7 +1225,7 @@ BoostNow przeprowadził dziesiątki audytów istniejących stron firm z Warmii-M
 
 ### SEO dla Hoteli — Zbieraj Rezerwacje Bezpośrednie, Płać Mniej OTA
 URL: https://boostnow.pl/blog/seo-dla-hoteli-zbieraj-rezerwacje-bezposrednie-plac-mniej-ota
-Date: 2026-12-03
+Date: 2026-12-04
 
 Booking pobiera 15-20% od każdej rezerwacji. Twój hotel z SEO płaci 0%. To różnica liczona w setkach tysięcy złotych rocznie.
 
@@ -1199,7 +1289,7 @@ Caruma osiągnęła 151 000 wyświetleń w 90 dni — dla hotelu z aktywnym popy
 
 ### Czy Google AI przysyła Ci klientów? Jak to sprawdzić w 5 minut (2026)
 URL: https://boostnow.pl/blog/search-console-raport-ai
-Date: 2026-12-03
+Date: 2026-12-04
 
 Google AI odpowiada Twoim klientom, zanim zobaczą listę stron.
 
@@ -1280,7 +1370,7 @@ Przy tematach Google pokazuje też **udział w wyświetleniach**. To odsetek odp
 
 ### Agencja Marketingowa Olsztyn — Pełen Stack SEO + GEO + Ads dla Firm z Miasta [2026]
 URL: https://boostnow.pl/blog/agencja-marketingowa-olsztyn-pelen-stack-seo-geo-ads-dla-firm-z-miasta-2026
-Date: 2026-12-03
+Date: 2026-12-04
 
 Agencja marketingowa w Olsztynie to nie „drogą alternatywa dla Warszawy". To bliższa jakość z niższymi stawkami.
 
@@ -1327,7 +1417,7 @@ Pełna oferta agencji marketingowej dla firm z Olsztyna w 2026 obejmuje sześć 
 
 ### Prowadzenie Social Media Olsztyn — Strategia dla Firm z Miasta i Regionu [2026]
 URL: https://boostnow.pl/blog/prowadzenie-social-media-olsztyn-strategia-dla-firm-z-miasta-i-regionu-2026
-Date: 2026-12-03
+Date: 2026-12-04
 
 Twoje social media firmy z Olsztyna dostają 200 wyświetleń na post. Konkurencja — 20 000. Różnica: strategia.
 
@@ -1380,7 +1470,7 @@ Nie każda platforma pasuje do każdej firmy. Tabela pokazuje które platformy s
 
 ### SEO dla sklepu internetowego: jak SU-2 doszło do TOP 1 w 120 dni
 URL: https://boostnow.pl/blog/seo-dla-sklepu-internetowego
-Date: 2026-12-03
+Date: 2026-12-04
 
 Twój sklep płaci za każde kliknięcie z reklam. Kliknięcie z wyników Google jest bezpłatne.
 
@@ -1482,7 +1572,7 @@ Zadaj agencji cztery pytania:
 
 ### Ile kosztuje pozycjonowanie sklepu w ChatGPT i AI? Za co płacisz, a za co nie
 URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie-w-chatgpt
-Date: 2026-12-03
+Date: 2026-12-04
 
 Płacisz za ChatGPT Plus, a ChatGPT poleca inne sklepy? To osobne koszty.
 
@@ -1567,7 +1657,7 @@ Część agencji sprzedaje pozycjonowanie w AI jako osobną usługę, część d
 
 ### Local Pack i wizytówka Google: jak trafić do mapy 3 firm [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wizytowki-google
-Date: 2026-12-03
+Date: 2026-12-04
 
 Klient wpisuje „hydraulik Olsztyn” i widzi mapę z trzema firmami. Tam trafia większość telefonów.
 
@@ -1655,7 +1745,7 @@ Więcej o tym, jak AI wybiera firmy: [Jak pojawić się w
 
 ### Pozycjonowanie Warszawa: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-warszawa-jak-firma-z-warszawy-trafia-do-top-google
-Date: 2026-12-03
+Date: 2026-12-04
 
 W Warszawie na jedno hasło walczą setki firm. Wygrywa ta, która wybierze właściwe.
 
@@ -1747,7 +1837,7 @@ Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics
 
 ### Tworzenie Stron Internetowych Barczewo — Strony dla Firm Lokalnych [2026]
 URL: https://boostnow.pl/blog/tworzenie-stron-internetowych-barczewo-strony-dla-firm-lokalnych-2026
-Date: 2026-12-03
+Date: 2026-12-04
 
 Strona w Barczewie za 2 000 PLN bez SEO = 2 000 PLN straconych. Strona z SEO + GEO od dnia 1 = inwestycja zwracająca się w 6 miesięcy.
 
@@ -1795,7 +1885,7 @@ Pięć decyzji, które musisz podjąć zanim ktokolwiek zacznie projektować str
 
 ### Co to AI SEO i Dlaczego 42% Zapytań Omija Twój Wynik?
 URL: https://boostnow.pl/blog/ai-seo
-Date: 2026-12-03
+Date: 2026-12-04
 
 Sprawdź swoje statystyki Google: ile zapytań, które kiedyś prowadziły do Twojej strony, zostaje teraz w AI Overview bez kliknięcia? Dla większości firm B2B to 30-50%. To nie jest spadek SEO. To migracja zapytań do AI.
 
@@ -1855,7 +1945,7 @@ AI SEO i klasyczne SEO używają częściowo wspólnych technicznych podstaw (Co
 
 ### Marketing Internetowy dla Firm w Dobrym Mieście — Strategia 2026
 URL: https://boostnow.pl/blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026
-Date: 2026-12-03
+Date: 2026-12-04
 
 Dobre Miasto to 10 000 mieszkańców i 700 lat historii. Marketing większości firm? Wciąż offline.
 
@@ -1908,7 +1998,7 @@ Firmy z Dobrego Miasta mogą wybrać jedną z dwóch strategii — lub połączy
 
 ### Co To Jest SEO — Przewodnik dla Właścicieli Firm 2026
 URL: https://boostnow.pl/blog/co-to-jest-seo
-Date: 2026-12-03
+Date: 2026-12-04
 
 Twoja konkurencja zbiera klientów z Google. Ty? To może się zmienić.
 
@@ -1972,7 +2062,7 @@ Jeśli Twoja firma jest poza pierwszą dziesiątką — tracisz praktycznie wsz
 
 ### SEO 2026 — Pełna Mapa Dyscypliny: Od Podstaw do GEO i AEO
 URL: https://boostnow.pl/blog/seo
-Date: 2026-12-03
+Date: 2026-12-04
 
 SEO nie umarło. Ewoluowało. Firmy, które tego nie wiedzą, tracą 40% rynku do AI search.
 
@@ -2022,7 +2112,7 @@ Pełna strategia SEO w 2026 obejmuje cztery warstwy. Brak jednej powoduje **niem
 
 ### Case study Caruma: 151 795 wyświetleń w Google i cytowania w AI w 90 dni
 URL: https://boostnow.pl/blog/case-study-caruma
-Date: 2026-12-03
+Date: 2026-12-04
 
 Nowa domena B2B. 90 dni później: 151 795 wyświetleń w Google i cytowania obok KPMG.
 
@@ -2122,93 +2212,6 @@ Liczby z AI są małe, ale pokazują nowy kanał. **Klient z AI przychodzi już 
 Pracowaliśmy na trzech poziomach jednocześnie:
 1. **Treść pod pytania klientów:** każda ważna podstrona odpowiada na jedno pytanie, np. o terminy i wymagania DPP.
 2. **Zaufanie:** autor z imieniem i kompetencjami, źródła przy licz
-
----
-
-### SEO dla prawnika i kancelarii: Google, Mapy i ChatGPT [2026]
-URL: https://boostnow.pl/blog/seo-dla-prawnika-widocznosc-z-poszanowaniem-kea-i-krrp
-Date: 2026-12-03
-
-Klient z problemem prawnym najpierw szuka w Google albo pyta ChatGPT.
-
-**Spis treści:**
-- [Czym SEO dla kancelarii różni się od SEO innych firm?](#czym-jest)
-- [Co decyduje o widoczności kancelarii w Google?](#czynniki)
-- [Jak pozycjonujemy kancelarie?](#zakres)
-- [Ile kosztuje SEO dla kancelarii?](#cena)
-- [Jak wybrać agencję SEO dla kancelarii?](#wybor)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **Krótka odpowiedź**
-> SEO dla prawnika to pozycjonowanie strony kancelarii w Google, w Mapach Google i w odpowiedziach ChatGPT, zgodne z zasadami etyki adwokatów i radców prawnych. Działa przez treści informacyjne, profil prawnika z kompetencjami, wizytówkę Google i frazy ze specjalizacją oraz miastem. W BoostNow zaczynasz od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie.
-> *Aktualizacja: grudzień 2026*
-
----
-
-Kancelaria, która żyje z poleceń, ma stałych klientów. Nowych z internetu nie dostaje.
-
-Klient wpisuje „adwokat sprawy spadkowe Olsztyn” albo pyta ChatGPT, do kogo pójść. Wybiera z tego, co zobaczy.
-
-SEO sprawia, że widzi Twoją kancelarię. Nie wymaga przy tym agresywnej reklamy.
-
----
-
-## Czym SEO dla kancelarii różni się od SEO innych firm? {#czym-jest}
-
-SEO dla kancelarii różni się trzema rzeczami: zasadami etyki zawodu, wymaganiami Google wobec porad prawnych i wagą specjalizacji.
-
-- **Etyka zawodu:** informacja o kancelarii musi być rzetelna i nie może obiecywać wyniku sprawy. Zasady opisują Kodeks Etyki Adwokackiej i Kodeks Etyki Radcy Prawnego.
-- **Porady prawne a Google:** Google szczególnie ocenia wiarygodność treści, które mogą wpłynąć na czyjeś pieniądze albo sytuację prawną. Liczy się autor z imieniem i kompetencjami.
-- **Specjalizacja:** „kancelaria Warszawa” to bardzo trudna fraza. „Adwokat rozwód z orzekaniem o winie Olsztyn” jest łatwiejsza i daje klienta z konkretną sprawą.
-
-**SEO informacyjne pasuje do etyki zawodu.** Wyjaśniasz procedury i odpowiadasz na pytania, zamiast reklamować się hasłami.
-
----
-
-## Co decyduje o widoczności kancelarii w Google? {#czynniki}
-
-O widoczności kancelarii decydują autor, specjalizacja, wizytówka i treści odpowiadające na pytania klientów.
-
-| Czynnik | Co zrobić |
-|---|---|
-| Autor z kompetencjami | podpisuj teksty imieniem prawnika, z tytułem zawodowym i specjalizacją |
-| Specjalizacja | osobna podstrona dla każdej specjalizacji, z miastem |
-| Wizytówka Google | kategoria zgodna ze specjalizacją, opinie i odpowiedzi na nie |
-| Treści informacyjne | procedury, terminy, koszty postępowania, najczęstsze pytania |
-| Widoczność w AI | jasne odpowiedzi, które ChatGPT może zacytować |
-
-Odpowiadając na opinie, nie podawaj szczegółów sprawy. Obowiązuje Cię tajemnica zawodowa także w internecie.
-
----
-
-## Jak pozycjonujemy kancelarie? {#zakres}
-
-Pozycjonujemy kancelarie w Google, w Mapach i w ChatGPT jednocześnie. Kolejność prac ustalamy po audycie.
-
-1. **Audyt:** sprawdzamy frazy ze specjalizacją i miastem, wizytówkę oraz to, kogo poleca ChatGPT.
-2. **Profil prawnika:** opis kompetencji na stronie i w danych strukturalnych (Person Schema).
-3. **Podstrony specjalizacji:** jedna specjalizacja, jedna podstrona, z miastem i odpowiedziami na pytania klientów.
-4. **Wizytówka Google:** właściwa kategoria, usługi i odpowiedzi na opinie bez szczegółów spraw.
-5. **Pomiar co miesiąc:** pozycje, ruch i to, czy AI poleca Twoją kancelarię.
-
-Jak kancelaria trafia do poleceń ChatGPT, opisaliśmy osobno: [Kancelaria w ChatGPT →](/blog/kancelaria-w-chatgpt)
-
----
-
-## Ile kosztuje SEO dla kancelarii? {#cena}
-
-W BoostNow zaczynasz od bezpłatnego audytu. Potem pozycjonowanie kancelarii kosztuje od 800 zł netto miesięcznie.
-
-Cena zależy od liczby specjalizacji, miast i konkurencji. Kancelaria z jedną specjalizacją w średnim mieście potrzebuje mniej pracy niż kancelaria z pięcioma w Warszawie. Dokładną cenę podajemy po audycie.
-
-Więcej o cenach: [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
-
----
-
-## Jak wybrać agencję SEO dla kancelarii? 
 
 ---
 
