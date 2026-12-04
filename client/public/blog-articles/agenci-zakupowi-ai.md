@@ -70,7 +70,7 @@ Co dokładnie zmienia się w zakupach z AI i jak Google oraz OpenAI to budują, 
 4. Powtórz te same pytania w Gemini i w Google, gdzie nad wynikami pojawia się odpowiedź AI.
 5. Policz, ile razy pojawił się Twój sklep, a ile razy konkurencja.
 
-Jeśli Twojego sklepu nie ma w żadnej odpowiedzi, przyczyna zwykle leży w jednym z pięciu punktów poniżej.
+Jeśli Twojego sklepu nie ma w żadnej odpowiedzi, przyczyna zwykle leży w jednym z pięciu punktów poniżej. Gdy AI poleca konkretny sklep konkurencji, porównaj się z nim. Opisujemy to w artykule [ChatGPT poleca konkurencję?](/blog/chatgpt-poleca-konkurencje).
 
 ---
 

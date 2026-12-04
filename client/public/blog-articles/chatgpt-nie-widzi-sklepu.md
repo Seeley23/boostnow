@@ -78,6 +78,8 @@ ChatGPT poleca konkurencję, gdy konkurencja ma lepsze dane albo więcej wzmiane
 2. **Uzupełnij dane produktu.** Dodaj schemat Product z ceną, dostępnością i opiniami. Opisz zastosowanie produktu zwykłymi słowami klienta.
 3. **Zbuduj wzmianki.** Zbieraj opinie w serwisach zewnętrznych. Zgłoś sklep do rankingów i porównań w swojej branży.
 
+Jak krok po kroku porównać swój sklep z tym, który poleca ChatGPT, pokazujemy w artykule [ChatGPT poleca konkurencję?](/blog/chatgpt-poleca-konkurencje).
+
 BoostNow robi ten audyt dla sklepów internetowych. Sprawdzamy dostęp robotów, dane produktów i odpowiedzi ChatGPT w Twojej kategorii.
 
 → [Zamów bezpłatny audyt widoczności sklepu w AI](https://boostnow.pl/aio)

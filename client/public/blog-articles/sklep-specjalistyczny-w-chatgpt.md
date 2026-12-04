@@ -93,6 +93,8 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania doradcze swoich klientów. W�
 2. Zadaj każde w nowej rozmowie w ChatGPT, Gemini i Perplexity.
 3. Zapisz, które sklepy i produkty AI poleca oraz jakie strony podaje jako źródła.
 
+Poleca konkurencję? Test porównawczy opisujemy w artykule [ChatGPT poleca konkurencję?](/blog/chatgpt-poleca-konkurencje).
+
 **Nie ma Cię na liście? To najczęstszy wynik.** Zrobimy test za Ciebie: 20 pytań w ChatGPT, Gemini i Perplexity oraz źródła, z których AI bierze konkurencję. [Zamów bezpłatny test →](/audyt-ai-dla-sklepu)
 
 ---
