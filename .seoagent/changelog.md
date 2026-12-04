@@ -1,5 +1,10 @@
 # Changelog SEO / GEO
 
+## 2026-12-04 (wpis po południu)
+- Nowy wpis /blog/chatgpt-poleca-konkurencje (frazy „chatgpt poleca konkurencję”, „jak sprawić żeby chatgpt polecał mój sklep”). Kąt: test porównawczy z konkretnym sklepem konkurencji (odróżnia od /blog/chatgpt-nie-widzi-sklepu). Źródła: help.openai.com (2 strony), chatgpt.com/merchants, support.google.com.
+- Linki do wpisu: /blog/chatgpt-nie-widzi-sklepu, /blog/sklep-specjalistyczny-w-chatgpt, /blog/agenci-zakupowi-ai. llms.txt uzupełniony.
+- Do zgłoszenia w GSC: /blog/chatgpt-poleca-konkurencje.
+
 ## 2026-12-04 (szybkość strony)
 - Lighthouse (telefon, lokalnie): strona główna 67→96, /blog 77→97, /o-nas 73→94, wpis 79→96.
 - JS: każda podstrona w osobnym pliku (React.lazy), baner cookies i powiadomienia ładowane osobno, jsxLocPlugin tylko w trybie dev. Główny plik 1,2 MB → ok. 400 KB.
