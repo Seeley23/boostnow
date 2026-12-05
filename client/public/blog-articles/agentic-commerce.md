@@ -49,6 +49,8 @@ Według OpenAI sklepy przekazują przez niego pliki z listą produktów i promoc
 
 OpenAI pisze, że te zakupy w ChatGPT są dostępne dla użytkowników planów Free, Go, Plus i Pro. Wyniki oparte na plikach od sklepów działają na razie w USA.
 
+Co te zakupy zmieniają w sprzedaży, opisujemy w artykule [Zakupy w ChatGPT: 6 zmian dla Twojego sklepu](/blog/zakupy-w-chatgpt).
+
 ---
 
 ## Jak to wygląda w Google? {#google}

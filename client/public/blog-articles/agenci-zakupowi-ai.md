@@ -34,6 +34,8 @@ OpenAI opisuje to wprost na swojej stronie. Asystent zakupowy w ChatGPT zadaje p
 
 Dla sklepu to zmiana zasad gry. Klient może zobaczyć tylko kilka produktów, które wybrało AI. Reszta sklepów w ogóle do niego nie dociera.
 
+Szczegóły zmian opisujemy w artykule [Zakupy w ChatGPT: 6 zmian dla Twojego sklepu](/blog/zakupy-w-chatgpt).
+
 ---
 
 ## Skąd agent zakupowy wie o Twoim sklepie? {#skad-wie}

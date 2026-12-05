@@ -899,6 +899,8 @@ Według OpenAI sklepy przekazują przez niego pliki z listą produktów i promoc
 
 OpenAI pisze, że te zakupy w ChatGPT są dostępne dla użytkowników planów Free, Go, Plus i Pro. Wyniki oparte na plikach od sklepów działają na razie w USA.
 
+Co te zakupy zmieniają w sprzedaży, opisujemy w artykule [Zakupy w ChatGPT: 6 zmian dla Twojego sklepu](/blog/zakupy-w-chatgpt).
+
 ---
 
 ## Jak to wygląda w Google? {#google}
@@ -926,13 +928,7 @@ Częściowo. Trzeba rozdzielić dwie rzeczy:
 
 Polski klient już dziś pyta ChatGPT czy Gemini, co kupić. Agent nie kupi jeszcze za niego w Twoim sklepie, ale wskaże, do którego sklepu ma pójść.
 
-To jest moment, w którym warto się przygotować. Kiedy zakupy w czacie wejdą do Polski, AI będzie już wiedziało, które sklepy ma dobrze opisane.
-
----
-
-## Co to zmienia dla Twojego sklepu? {#zmiany}
-
-**1. Mniej odwiedzin, więcej decyzji poza stroną.** Klient poró
+To jest moment, w którym warto się przygotować. Kiedy zakupy w czacie wejdą do Polski, AI będzie już wiedziało, które sklepy ma dob
 
 ---
 
