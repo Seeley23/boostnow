@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "from": "OpenAI pisze, że te zakupy w ChatGPT są dostępne dla użytkowników planów Free, Go, Plus i Pro. Wyniki oparte na plikach od sklepów działają na razie w USA.",
+    "to": "OpenAI pisze, że te zakupy w ChatGPT są dostępne dla użytkowników planów Free, Go, Plus i Pro. Wyniki oparte na plikach od sklepów działają na razie w USA.\n\nCo te zakupy zmieniają w sprzedaży, opisujemy w artykule [Zakupy w ChatGPT: 6 zmian dla Twojego sklepu](/blog/zakupy-w-chatgpt)."
+  },
+  {
+    "from": "Dla sklepu to zmiana zasad gry. Klient może zobaczyć tylko kilka produktów, które wybrało AI. Reszta sklepów w ogóle do niego nie dociera.",
+    "to": "Dla sklepu to zmiana zasad gry. Klient może zobaczyć tylko kilka produktów, które wybrało AI. Reszta sklepów w ogóle do niego nie dociera.\n\nSzczegóły zmian opisujemy w artykule [Zakupy w ChatGPT: 6 zmian dla Twojego sklepu](/blog/zakupy-w-chatgpt)."
+  }
+]
