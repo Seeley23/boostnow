@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "from": "Zwykle różnica jest w 2–3 wierszach. Od nich zacznij.",
+    "to": "Zwykle różnica jest w 2–3 wierszach. Od nich zacznij.\n\nJesteś producentem, a ChatGPT poleca Twój produkt w innym sklepie? Opisujemy to w artykule [ChatGPT poleca Twój produkt u innego sprzedawcy?](/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy)."
+  },
+  {
+    "from": "Sprzedajesz na Shopify albo Etsy? Według OpenAI Twój katalog jest już podłączony i nie musisz nic zgłaszać.",
+    "to": "Sprzedajesz na Shopify albo Etsy? Według OpenAI Twój katalog jest już podłączony i nie musisz nic zgłaszać. Producentów, których produkty ChatGPT poleca u innych sprzedawców, odsyłamy do artykułu [ChatGPT poleca Twój produkt u innego sprzedawcy?](/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy)."
+  }
+]

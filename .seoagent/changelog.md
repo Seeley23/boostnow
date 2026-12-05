@@ -1,5 +1,11 @@
 # Changelog SEO / GEO
 
+## 2026-12-05 (wpis rano)
+- Zmiana tematu: „jak wybrać agencję…” (czerwony ocean: strony agencji i artykuły sponsorowane, fraza spoza tabeli Frazy) zamieniona na „chatgpt poleca mój produkt u innego sprzedawcy” (z 10.12). 10.12 po południu: „jak dodać sklep do chatgpt” (Business Hub).
+- Nowy wpis /blog/chatgpt-poleca-produkt-u-innego-sprzedawcy. Nowy fakt: od 19.11.2026 sklepy spoza USA mogą przejąć firmę w ChatGPT (Business Hub, openai.com).
+- Linki do wpisu: /blog/chatgpt-poleca-konkurencje, /blog/agenci-zakupowi-ai. llms.txt uzupełniony.
+- Do zgłoszenia w GSC: /blog/chatgpt-poleca-produkt-u-innego-sprzedawcy.
+
 ## 2026-12-04 (wpis po południu)
 - Nowy wpis /blog/chatgpt-poleca-konkurencje (frazy „chatgpt poleca konkurencję”, „jak sprawić żeby chatgpt polecał mój sklep”). Kąt: test porównawczy z konkretnym sklepem konkurencji (odróżnia od /blog/chatgpt-nie-widzi-sklepu). Źródła: help.openai.com (2 strony), chatgpt.com/merchants, support.google.com.
 - Linki do wpisu: /blog/chatgpt-nie-widzi-sklepu, /blog/sklep-specjalistyczny-w-chatgpt, /blog/agenci-zakupowi-ai. llms.txt uzupełniony.
