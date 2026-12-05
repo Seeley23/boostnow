@@ -12,7 +12,7 @@
 
 ### llms.txt — Co to Jest i Jak Dodać do Swojej Strony 2026
 URL: https://boostnow.pl/blog/llms-txt
-Date: 2026-12-05
+Date: 2026-06-02
 
 GPTBot indeksuje Twoją stronę co miesiąc. Bez llms.txt nie wie, co jest na niej ważne dla cytowań AI.
 
@@ -75,7 +75,7 @@ BoostNow wdraża llms.txt jako część kompleksowej strategii GEO dla klientów
 
 ### Jak pojawić się w ChatGPT? Test w 10 minut i 6 kroków dla firmy
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt
-Date: 2026-12-05
+Date: 2026-12-01
 
 Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 
@@ -171,7 +171,7 @@ OpenAI uruchomiło Centrum dla firm. Przejmiesz w nim profil firmy w ChatGPT i u
 
 ### Jak pojawić się w Google AI Mode? 5 kroków, żeby AI Google polecało Twój sklep
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-google-ai-mode
-Date: 2026-12-05
+Date: 2026-12-02
 
 Google ma już czat AI, który odpowiada klientom zamiast listy stron.
 
@@ -265,7 +265,7 @@ Dane muszą
 
 ### Self storage w ChatGPT: jak sprawić, żeby AI polecało Twój magazyn
 URL: https://boostnow.pl/blog/self-storage-w-chatgpt
-Date: 2026-12-05
+Date: 2026-12-01
 
 Klient pyta ChatGPT o magazyn do wynajęcia. AI poleca trzy firmy, nie Ciebie.
 
@@ -359,7 +359,7 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wys
 
 ### Pozycjonowanie Wrocław: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wroclaw-niedoinwestowany-rynek-seo
-Date: 2026-12-05
+Date: 2026-12-01
 
 Firma z Wrocławia walczy o klientów z miasta i z okolic. Google pokazuje tylko kilka.
 
@@ -453,7 +453,7 @@ Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics
 
 ### SEO dla Kliniki — Pacjenci Szukają Specjalistów w Google
 URL: https://boostnow.pl/blog/seo-dla-kliniki-pacjenci-szukaja-specjalistow-w-google
-Date: 2026-12-05
+Date: 2026-06-02
 
 Pacjent wpisuje w Google nazwę specjalizacji i miasto. Trzy pierwsze gabinety dostają zapis. Reszta — nie.
 
@@ -513,7 +513,7 @@ BoostNow wdraża pięcioobszarową strategię dla placówek medycznych.
 
 ### Pozycjonowanie stron Poznań: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026
-Date: 2026-12-05
+Date: 2026-12-01
 
 Agencja nie musi mieć biura w Poznaniu. Musi pokazać wyniki.
 
@@ -606,7 +606,7 @@ Więcej: [SEO dla sklepu internetowego →](/blog/seo-dla-sklepu-in
 
 ### Optymalizacja SEO — Co Naprawdę Optymalizować w 2026
 URL: https://boostnow.pl/blog/optymalizacja-seo
-Date: 2026-12-05
+Date: 2026-06-26
 
 Optymalizacja SEO to nie checklista 50 zadań. To 4 warstwy, które muszą zagrać razem.
 
@@ -662,7 +662,7 @@ Pełna optymalizacja SEO obejmuje cztery warstwy zintegrowane operacyjnie. Brak 
 
 ### Agencja SEO Barczewo — Pięć Kryteriów Wyboru Wykonawcy Pozycjonowania [2026]
 URL: https://boostnow.pl/blog/agencja-seo-barczewo-pozycjonowanie
-Date: 2026-12-05
+Date: 2026-06-29
 
 Klienci pytają ChatGPT „jaką agencję SEO polecasz w Barczewie". W odpowiedziach AI będzie tylko ta, która wdrożyła GEO.
 
@@ -711,7 +711,7 @@ W okolicach Barczewa i Olsztyna działa kilkadziesiąt agencji oferujących SEO.
 
 ### Ile Kosztuje Strona Internetowa w 2026? Pełny Cennik + Ukryty Koszt
 URL: https://boostnow.pl/blog/ile-kosztuje-strona-internetowa
-Date: 2026-12-05
+Date: 2026-06-26
 
 Strona za 2 000 PLN bez pozycjonowania = 0 zł zwrotu. Większość firm płaci dwa razy.
 
@@ -762,7 +762,7 @@ Uczciwa wycena strony internetowej obejmuje siedem komponentów, których każdy
 
 ### Ile kosztuje pozycjonowanie w 2026? Cennik i ceny agencji
 URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie
-Date: 2026-12-05
+Date: 2026-11-27
 
 500 zł czy 15 000 zł miesięcznie? Różnicę widać dopiero w zakresie umowy.
 
@@ -846,7 +846,7 @@ Więcej przeczytasz w artykule [co to jest GEO](/blog/geo-co-to-jest). Ile to ko
 
 ### Agentic commerce: co to jest i co zmienia dla Twojego sklepu w Polsce
 URL: https://boostnow.pl/blog/agentic-commerce
-Date: 2026-12-05
+Date: 2026-12-04
 
 AI szuka, porównuje i kupuje za klienta. To właśnie agentic commerce.
 
@@ -934,7 +934,7 @@ To jest moment, w którym warto się przygotować. Kiedy zakupy w czacie wejdą 
 
 ### GEO dla firm B2B: jak zacząć pozycjonowanie w AI [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-geo
-Date: 2026-12-05
+Date: 2026-06-12
 
 Polski rynek pozycjonowania GEO jest pusty. Pierwsze firmy budują monopol cytowań w ChatGPT — zanim konkurencja w ogóle zrozumie temat.
 
@@ -981,7 +981,7 @@ Trzecia: **frazy GEO w Polsce mają
 
 ### Sklep specjalistyczny w ChatGPT: jak nisza wygrywa z dużymi sklepami
 URL: https://boostnow.pl/blog/sklep-specjalistyczny-w-chatgpt
-Date: 2026-12-05
+Date: 2026-12-01
 
 Mały sklep z niszy może wygrać w ChatGPT z dużym marketem. Jest warunek.
 
@@ -1078,7 +1078,7 @@ Sprawdzisz
 
 ### Agencja SEO AI: kto w Polsce robi GEO i jak wybrać agencję [2026]
 URL: https://boostnow.pl/blog/agencja-seo-ai
-Date: 2026-12-05
+Date: 2026-12-01
 
 Pytasz ChatGPT, kto w Polsce robi GEO. Ten tekst pomoże Ci ocenić odpowiedź.
 
@@ -1166,7 +1166,7 @@ Przykład Carumy, 20 lutego – 20 maja 2026:
 
 ### Pozycjonowanie Stron WWW Dywity — SEO dla Istniejących Stron Firm Satelitarnych [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-www-dywity-seo-dla-istniejacych-stron-firm-satelitarnych-2026
-Date: 2026-12-05
+Date: 2026-06-29
 
 Masz już stronę dla firmy z Dywit, ale nie generuje klientów? Pozycjonowanie zmieni to w 2-4 tygodnie.
 
@@ -1221,7 +1221,7 @@ BoostNow przeprowadził dziesiątki audytów istniejących stron firm z Warmii-M
 
 ### SEO dla Hoteli — Zbieraj Rezerwacje Bezpośrednie, Płać Mniej OTA
 URL: https://boostnow.pl/blog/seo-dla-hoteli-zbieraj-rezerwacje-bezposrednie-plac-mniej-ota
-Date: 2026-12-05
+Date: 2026-06-02
 
 Booking pobiera 15-20% od każdej rezerwacji. Twój hotel z SEO płaci 0%. To różnica liczona w setkach tysięcy złotych rocznie.
 
@@ -1285,7 +1285,7 @@ Caruma osiągnęła 151 000 wyświetleń w 90 dni — dla hotelu z aktywnym popy
 
 ### Czy Google AI przysyła Ci klientów? Jak to sprawdzić w 5 minut (2026)
 URL: https://boostnow.pl/blog/search-console-raport-ai
-Date: 2026-12-05
+Date: 2026-12-02
 
 Google AI odpowiada Twoim klientom, zanim zobaczą listę stron.
 
@@ -1366,7 +1366,7 @@ Przy tematach Google pokazuje też **udział w wyświetleniach**. To odsetek odp
 
 ### Agencja Marketingowa Olsztyn — Pełen Stack SEO + GEO + Ads dla Firm z Miasta [2026]
 URL: https://boostnow.pl/blog/agencja-marketingowa-olsztyn-pelen-stack-seo-geo-ads-dla-firm-z-miasta-2026
-Date: 2026-12-05
+Date: 2026-07-02
 
 Agencja marketingowa w Olsztynie to nie „drogą alternatywa dla Warszawy". To bliższa jakość z niższymi stawkami.
 
@@ -1413,7 +1413,7 @@ Pełna oferta agencji marketingowej dla firm z Olsztyna w 2026 obejmuje sześć 
 
 ### Prowadzenie Social Media Olsztyn — Strategia dla Firm z Miasta i Regionu [2026]
 URL: https://boostnow.pl/blog/prowadzenie-social-media-olsztyn-strategia-dla-firm-z-miasta-i-regionu-2026
-Date: 2026-12-05
+Date: 2026-07-02
 
 Twoje social media firmy z Olsztyna dostają 200 wyświetleń na post. Konkurencja — 20 000. Różnica: strategia.
 
@@ -1466,7 +1466,7 @@ Nie każda platforma pasuje do każdej firmy. Tabela pokazuje które platformy s
 
 ### SEO dla sklepu internetowego: jak SU-2 doszło do TOP 1 w 120 dni
 URL: https://boostnow.pl/blog/seo-dla-sklepu-internetowego
-Date: 2026-12-05
+Date: 2026-11-27
 
 Twój sklep płaci za każde kliknięcie z reklam. Kliknięcie z wyników Google jest bezpłatne.
 
@@ -1665,7 +1665,7 @@ Uwaga: polska strona OpenAI dl
 
 ### Ile kosztuje pozycjonowanie sklepu w ChatGPT i AI? Za co płacisz, a za co nie
 URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie-w-chatgpt
-Date: 2026-12-05
+Date: 2026-12-03
 
 Płacisz za ChatGPT Plus, a ChatGPT poleca inne sklepy? To osobne koszty.
 
@@ -1750,7 +1750,7 @@ Część agencji sprzedaje pozycjonowanie w AI jako osobną usługę, część d
 
 ### Local Pack i wizytówka Google: jak trafić do mapy 3 firm [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wizytowki-google
-Date: 2026-12-05
+Date: 2026-12-01
 
 Klient wpisuje „hydraulik Olsztyn” i widzi mapę z trzema firmami. Tam trafia większość telefonów.
 
@@ -1838,7 +1838,7 @@ Więcej o tym, jak AI wybiera firmy: [Jak pojawić się w
 
 ### Pozycjonowanie Warszawa: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-warszawa-jak-firma-z-warszawy-trafia-do-top-google
-Date: 2026-12-05
+Date: 2026-12-01
 
 W Warszawie na jedno hasło walczą setki firm. Wygrywa ta, która wybierze właściwe.
 
@@ -1930,7 +1930,7 @@ Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics
 
 ### Tworzenie Stron Internetowych Barczewo — Strony dla Firm Lokalnych [2026]
 URL: https://boostnow.pl/blog/tworzenie-stron-internetowych-barczewo-strony-dla-firm-lokalnych-2026
-Date: 2026-12-05
+Date: 2026-06-30
 
 Strona w Barczewie za 2 000 PLN bez SEO = 2 000 PLN straconych. Strona z SEO + GEO od dnia 1 = inwestycja zwracająca się w 6 miesięcy.
 
@@ -1978,7 +1978,7 @@ Pięć decyzji, które musisz podjąć zanim ktokolwiek zacznie projektować str
 
 ### Co to AI SEO i Dlaczego 42% Zapytań Omija Twój Wynik?
 URL: https://boostnow.pl/blog/ai-seo
-Date: 2026-12-05
+Date: 2026-06-02
 
 Sprawdź swoje statystyki Google: ile zapytań, które kiedyś prowadziły do Twojej strony, zostaje teraz w AI Overview bez kliknięcia? Dla większości firm B2B to 30-50%. To nie jest spadek SEO. To migracja zapytań do AI.
 
@@ -2038,7 +2038,7 @@ AI SEO i klasyczne SEO używają częściowo wspólnych technicznych podstaw (Co
 
 ### Marketing Internetowy dla Firm w Dobrym Mieście — Strategia 2026
 URL: https://boostnow.pl/blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026
-Date: 2026-12-05
+Date: 2026-06-29
 
 Dobre Miasto to 10 000 mieszkańców i 700 lat historii. Marketing większości firm? Wciąż offline.
 
@@ -2091,7 +2091,7 @@ Firmy z Dobrego Miasta mogą wybrać jedną z dwóch strategii — lub połączy
 
 ### Co To Jest SEO — Przewodnik dla Właścicieli Firm 2026
 URL: https://boostnow.pl/blog/co-to-jest-seo
-Date: 2026-12-05
+Date: 2026-06-02
 
 Twoja konkurencja zbiera klientów z Google. Ty? To może się zmienić.
 
@@ -2155,7 +2155,7 @@ Jeśli Twoja firma jest poza pierwszą dziesiątką — tracisz praktycznie wsz
 
 ### SEO 2026 — Pełna Mapa Dyscypliny: Od Podstaw do GEO i AEO
 URL: https://boostnow.pl/blog/seo
-Date: 2026-12-05
+Date: 2026-06-26
 
 SEO nie umarło. Ewoluowało. Firmy, które tego nie wiedzą, tracą 40% rynku do AI search.
 
