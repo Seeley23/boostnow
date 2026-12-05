@@ -1,5 +1,8 @@
 # Changelog SEO / GEO
 
+## 2026-12-05 (mapa strony)
+- sitemap.xml: 78 adresów, wszystkie 200, 64/64 wpisy, brak zbędnych. Błąd: lastmod = dzień synchronizacji dla wszystkich wpisów (sync-airtable.cjs ustawiał date na „dziś”). Poprawka: data z Article.dateModified/datePublished, potem data utworzenia rekordu.
+
 ## 2026-12-05 (wpis po południu)
 - Nowy wpis /blog/zakupy-w-chatgpt (fraza „zakupy w chatgpt”). Kąt: 6 elementów wyników zakupowych wg pomocy OpenAI i skutki dla sprzedaży.
 - Linki do wpisu: /blog/agentic-commerce, /blog/agenci-zakupowi-ai. llms.txt uzupełniony.
