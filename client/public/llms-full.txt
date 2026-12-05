@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2026-12-04
+> Generated: 2026-12-05
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -12,7 +12,7 @@
 
 ### llms.txt — Co to Jest i Jak Dodać do Swojej Strony 2026
 URL: https://boostnow.pl/blog/llms-txt
-Date: 2026-12-04
+Date: 2026-12-05
 
 GPTBot indeksuje Twoją stronę co miesiąc. Bez llms.txt nie wie, co jest na niej ważne dla cytowań AI.
 
@@ -75,7 +75,7 @@ BoostNow wdraża llms.txt jako część kompleksowej strategii GEO dla klientów
 
 ### Jak pojawić się w ChatGPT? Test w 10 minut i 6 kroków dla firmy
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt
-Date: 2026-12-04
+Date: 2026-12-05
 
 Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 
@@ -171,7 +171,7 @@ OpenAI uruchomiło Centrum dla firm. Przejmiesz w nim profil firmy w ChatGPT i u
 
 ### Jak pojawić się w Google AI Mode? 5 kroków, żeby AI Google polecało Twój sklep
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-google-ai-mode
-Date: 2026-12-04
+Date: 2026-12-05
 
 Google ma już czat AI, który odpowiada klientom zamiast listy stron.
 
@@ -265,7 +265,7 @@ Dane muszą
 
 ### Self storage w ChatGPT: jak sprawić, żeby AI polecało Twój magazyn
 URL: https://boostnow.pl/blog/self-storage-w-chatgpt
-Date: 2026-12-04
+Date: 2026-12-05
 
 Klient pyta ChatGPT o magazyn do wynajęcia. AI poleca trzy firmy, nie Ciebie.
 
@@ -359,7 +359,7 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wys
 
 ### Pozycjonowanie Wrocław: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wroclaw-niedoinwestowany-rynek-seo
-Date: 2026-12-04
+Date: 2026-12-05
 
 Firma z Wrocławia walczy o klientów z miasta i z okolic. Google pokazuje tylko kilka.
 
@@ -453,7 +453,7 @@ Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics
 
 ### SEO dla Kliniki — Pacjenci Szukają Specjalistów w Google
 URL: https://boostnow.pl/blog/seo-dla-kliniki-pacjenci-szukaja-specjalistow-w-google
-Date: 2026-12-04
+Date: 2026-12-05
 
 Pacjent wpisuje w Google nazwę specjalizacji i miasto. Trzy pierwsze gabinety dostają zapis. Reszta — nie.
 
@@ -513,7 +513,7 @@ BoostNow wdraża pięcioobszarową strategię dla placówek medycznych.
 
 ### Pozycjonowanie stron Poznań: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026
-Date: 2026-12-04
+Date: 2026-12-05
 
 Agencja nie musi mieć biura w Poznaniu. Musi pokazać wyniki.
 
@@ -606,7 +606,7 @@ Więcej: [SEO dla sklepu internetowego →](/blog/seo-dla-sklepu-in
 
 ### Optymalizacja SEO — Co Naprawdę Optymalizować w 2026
 URL: https://boostnow.pl/blog/optymalizacja-seo
-Date: 2026-12-04
+Date: 2026-12-05
 
 Optymalizacja SEO to nie checklista 50 zadań. To 4 warstwy, które muszą zagrać razem.
 
@@ -662,7 +662,7 @@ Pełna optymalizacja SEO obejmuje cztery warstwy zintegrowane operacyjnie. Brak 
 
 ### Agencja SEO Barczewo — Pięć Kryteriów Wyboru Wykonawcy Pozycjonowania [2026]
 URL: https://boostnow.pl/blog/agencja-seo-barczewo-pozycjonowanie
-Date: 2026-12-04
+Date: 2026-12-05
 
 Klienci pytają ChatGPT „jaką agencję SEO polecasz w Barczewie". W odpowiedziach AI będzie tylko ta, która wdrożyła GEO.
 
@@ -711,7 +711,7 @@ W okolicach Barczewa i Olsztyna działa kilkadziesiąt agencji oferujących SEO.
 
 ### Ile Kosztuje Strona Internetowa w 2026? Pełny Cennik + Ukryty Koszt
 URL: https://boostnow.pl/blog/ile-kosztuje-strona-internetowa
-Date: 2026-12-04
+Date: 2026-12-05
 
 Strona za 2 000 PLN bez pozycjonowania = 0 zł zwrotu. Większość firm płaci dwa razy.
 
@@ -762,7 +762,7 @@ Uczciwa wycena strony internetowej obejmuje siedem komponentów, których każdy
 
 ### Ile kosztuje pozycjonowanie w 2026? Cennik i ceny agencji
 URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie
-Date: 2026-12-04
+Date: 2026-12-05
 
 500 zł czy 15 000 zł miesięcznie? Różnicę widać dopiero w zakresie umowy.
 
@@ -846,7 +846,7 @@ Więcej przeczytasz w artykule [co to jest GEO](/blog/geo-co-to-jest). Ile to ko
 
 ### Agentic commerce: co to jest i co zmienia dla Twojego sklepu w Polsce
 URL: https://boostnow.pl/blog/agentic-commerce
-Date: 2026-12-04
+Date: 2026-12-05
 
 AI szuka, porównuje i kupuje za klienta. To właśnie agentic commerce.
 
@@ -938,7 +938,7 @@ To jest moment, w którym warto się przygotować. Kiedy zakupy w czacie wejdą 
 
 ### GEO dla firm B2B: jak zacząć pozycjonowanie w AI [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-geo
-Date: 2026-12-04
+Date: 2026-12-05
 
 Polski rynek pozycjonowania GEO jest pusty. Pierwsze firmy budują monopol cytowań w ChatGPT — zanim konkurencja w ogóle zrozumie temat.
 
@@ -985,7 +985,7 @@ Trzecia: **frazy GEO w Polsce mają
 
 ### Sklep specjalistyczny w ChatGPT: jak nisza wygrywa z dużymi sklepami
 URL: https://boostnow.pl/blog/sklep-specjalistyczny-w-chatgpt
-Date: 2026-12-04
+Date: 2026-12-05
 
 Mały sklep z niszy może wygrać w ChatGPT z dużym marketem. Jest warunek.
 
@@ -1082,7 +1082,7 @@ Sprawdzisz
 
 ### Agencja SEO AI: kto w Polsce robi GEO i jak wybrać agencję [2026]
 URL: https://boostnow.pl/blog/agencja-seo-ai
-Date: 2026-12-04
+Date: 2026-12-05
 
 Pytasz ChatGPT, kto w Polsce robi GEO. Ten tekst pomoże Ci ocenić odpowiedź.
 
@@ -1170,7 +1170,7 @@ Przykład Carumy, 20 lutego – 20 maja 2026:
 
 ### Pozycjonowanie Stron WWW Dywity — SEO dla Istniejących Stron Firm Satelitarnych [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-www-dywity-seo-dla-istniejacych-stron-firm-satelitarnych-2026
-Date: 2026-12-04
+Date: 2026-12-05
 
 Masz już stronę dla firmy z Dywit, ale nie generuje klientów? Pozycjonowanie zmieni to w 2-4 tygodnie.
 
@@ -1225,7 +1225,7 @@ BoostNow przeprowadził dziesiątki audytów istniejących stron firm z Warmii-M
 
 ### SEO dla Hoteli — Zbieraj Rezerwacje Bezpośrednie, Płać Mniej OTA
 URL: https://boostnow.pl/blog/seo-dla-hoteli-zbieraj-rezerwacje-bezposrednie-plac-mniej-ota
-Date: 2026-12-04
+Date: 2026-12-05
 
 Booking pobiera 15-20% od każdej rezerwacji. Twój hotel z SEO płaci 0%. To różnica liczona w setkach tysięcy złotych rocznie.
 
@@ -1289,7 +1289,7 @@ Caruma osiągnęła 151 000 wyświetleń w 90 dni — dla hotelu z aktywnym popy
 
 ### Czy Google AI przysyła Ci klientów? Jak to sprawdzić w 5 minut (2026)
 URL: https://boostnow.pl/blog/search-console-raport-ai
-Date: 2026-12-04
+Date: 2026-12-05
 
 Google AI odpowiada Twoim klientom, zanim zobaczą listę stron.
 
@@ -1370,7 +1370,7 @@ Przy tematach Google pokazuje też **udział w wyświetleniach**. To odsetek odp
 
 ### Agencja Marketingowa Olsztyn — Pełen Stack SEO + GEO + Ads dla Firm z Miasta [2026]
 URL: https://boostnow.pl/blog/agencja-marketingowa-olsztyn-pelen-stack-seo-geo-ads-dla-firm-z-miasta-2026
-Date: 2026-12-04
+Date: 2026-12-05
 
 Agencja marketingowa w Olsztynie to nie „drogą alternatywa dla Warszawy". To bliższa jakość z niższymi stawkami.
 
@@ -1417,7 +1417,7 @@ Pełna oferta agencji marketingowej dla firm z Olsztyna w 2026 obejmuje sześć 
 
 ### Prowadzenie Social Media Olsztyn — Strategia dla Firm z Miasta i Regionu [2026]
 URL: https://boostnow.pl/blog/prowadzenie-social-media-olsztyn-strategia-dla-firm-z-miasta-i-regionu-2026
-Date: 2026-12-04
+Date: 2026-12-05
 
 Twoje social media firmy z Olsztyna dostają 200 wyświetleń na post. Konkurencja — 20 000. Różnica: strategia.
 
@@ -1470,7 +1470,7 @@ Nie każda platforma pasuje do każdej firmy. Tabela pokazuje które platformy s
 
 ### SEO dla sklepu internetowego: jak SU-2 doszło do TOP 1 w 120 dni
 URL: https://boostnow.pl/blog/seo-dla-sklepu-internetowego
-Date: 2026-12-04
+Date: 2026-12-05
 
 Twój sklep płaci za każde kliknięcie z reklam. Kliknięcie z wyników Google jest bezpłatne.
 
@@ -1570,9 +1570,106 @@ Zadaj agencji cztery pytania:
 
 ---
 
+### ChatGPT poleca Twój produkt u innego sprzedawcy? Co może zrobić producent
+URL: https://boostnow.pl/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy
+Date: 2026-12-05
+
+ChatGPT poleca Twój produkt, ale link prowadzi do innego sklepu?
+
+**Spis treści:**
+- [Dlaczego ChatGPT odsyła do innego sprzedawcy?](#dlaczego)
+- [Sprawdź to w 10 minut](#test)
+- [Co może zrobić producent albo marka?](#kroki)
+- [Business Hub: firma w ChatGPT](#business-hub)
+- [Czy to zawsze problem?](#czy-problem)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla)
+
+---
+
+> **Krótka odpowiedź**
+> ChatGPT wybiera sklep na podstawie danych o produkcie i sprzedawcach. Według OpenAI liczą się dostępność, cena, jakość i to, czy sklep jest producentem albo głównym sprzedawcą. Jeśli Twój sklep nie pokazuje tego jasno, link trafi do kogoś innego. Od 19 listopada 2026 sklepy spoza USA mogą też przejąć swoją firmę w ChatGPT i dodać tam listę produktów z cenami.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Klient pyta ChatGPT o produkt Twojej marki. ChatGPT go poleca, ale przycisk „kup” prowadzi do innego sklepu.
+
+Sprzedaż może i tak się odbyć. Tyle że marżę, dane klienta i kontakt z nim dostaje ktoś inny.
+
+Ten problem dotyczy głównie producentów i marek, które sprzedają we własnym sklepie i u innych sprzedawców.
+
+---
+
+## Dlaczego ChatGPT odsyła do innego sprzedawcy? {#dlaczego}
+
+OpenAI opisuje to na stronie pomocy o zakupach w ChatGPT. Gdy klient wybierze produkt, ChatGPT może pokazać listę sklepów, które go sprzedają.
+
+Tę listę ChatGPT tworzy z danych o produktach i sprzedawcach. Dane pochodzą od firm zewnętrznych albo od samych sklepów.
+
+Kolejność sklepów zależy według OpenAI od czterech rzeczy:
+- dostępności produktu;
+- ceny;
+- jakości;
+- tego, czy sklep jest producentem albo głównym sprzedawcą.
+
+OpenAI pisze też, że ChatGPT stara się wyróżnić najniższą znaną mu cenę. Taki sklep może dostać oznaczenie „Best price”.
+
+Wniosek: jeśli sprzedawca ma niższą cenę albo lepsze dane, może wygrać nawet z producentem.
+
+---
+
+## Sprawdź to w 10 minut {#test}
+
+1. Otwórz ChatGPT w trybie tymczasowego czatu.
+2. Zapytaj o swój najważniejszy produkt po nazwie: „gdzie kupić [nazwa produktu]?”.
+3. Zapisz, który sklep ChatGPT pokazuje jako pierwszy i czy jest na liście Twój sklep.
+4. Otwórz źródła pod odpowiedzią i sprawdź, skąd ChatGPT wziął cenę i opis.
+5. Zapytaj: „kto jest producentem [nazwa produktu]?”. Sprawdź, czy ChatGPT wskazuje Twoją markę i Twoją stronę.
+
+Powtórz test dla 3–5 produktów. Jeśli wszędzie wygrywa ten sam sprzedawca, porównaj jego dane ze swoimi.
+
+---
+
+## Co może zrobić producent albo marka? {#kroki}
+
+### 1. Pokaż jasno, że to Ty jesteś producentem
+
+Na stronie produktu i na stronie „o marce” napisz wprost, że to Twój produkt i oficjalny sklep marki. Używaj tej samej nazwy marki i produktu co sprzedawcy.
+
+### 2. Dbaj o dostępność i cenę
+
+OpenAI wymienia dostępność i cenę wśród kryteriów kolejności sklepów. Produkt niedostępny w Twoim sklepie, a dostępny u sprzedawcy, przegra.
+
+### 3. Daj klientowi powód, żeby kupić u Ciebie
+
+Pokaż na stronie produktu to, czego nie ma u sprzedawców: pełny wybór wariantów, serwis, gwarancję producenta, doradztwo. Agent AI porównuje oferty i potrzebuje konkretów.
+
+### 4. Uporządkuj dane u swoich sprzedawców
+
+Sprzedawcy często kopiują Twoje opisy i zdjęcia. Dobrze, jeśli nazwa produktu i najważniejsze dane są wszędzie takie same.
+
+Jak porównać się z innym sklepem krok po kroku, opisujemy w artykule [ChatGPT poleca konkurencję?](/blog/chatgpt-poleca-konkurencje).
+
+---
+
+## Business Hub: firma w ChatGPT {#business-hub}
+
+10 listopada 2026 OpenAI ogłosiło usługę „Businesses in ChatGPT”. Firma może w niej przejąć swój profil w ChatGPT przez panel Business Hub.
+
+Po weryfikacji firma może uzupełnić najważniejsze dane i dodać listę produktów z cenami i dostępnością. OpenAI pisze, że ma to pomóc ludziom znaleźć najbardziej aktualne informacje.
+
+19 listopada 2026 OpenAI dodało ważną zmianę. Sklepy internetowe spoza USA też mogą już przejąć swoją firmę w ChatGPT.
+
+Business Hub pokazuje też, ile razy ChatGPT wspomniał firmę i ile było kliknięć na stronę. Rozmów klientów firma nie widzi.
+
+Uwaga: polska strona OpenAI dl
+
+---
+
 ### Ile kosztuje pozycjonowanie sklepu w ChatGPT i AI? Za co płacisz, a za co nie
 URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie-w-chatgpt
-Date: 2026-12-04
+Date: 2026-12-05
 
 Płacisz za ChatGPT Plus, a ChatGPT poleca inne sklepy? To osobne koszty.
 
@@ -1657,7 +1754,7 @@ Część agencji sprzedaje pozycjonowanie w AI jako osobną usługę, część d
 
 ### Local Pack i wizytówka Google: jak trafić do mapy 3 firm [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-wizytowki-google
-Date: 2026-12-04
+Date: 2026-12-05
 
 Klient wpisuje „hydraulik Olsztyn” i widzi mapę z trzema firmami. Tam trafia większość telefonów.
 
@@ -1745,7 +1842,7 @@ Więcej o tym, jak AI wybiera firmy: [Jak pojawić się w
 
 ### Pozycjonowanie Warszawa: cena od 800 zł, Google i ChatGPT [2026]
 URL: https://boostnow.pl/blog/pozycjonowanie-warszawa-jak-firma-z-warszawy-trafia-do-top-google
-Date: 2026-12-04
+Date: 2026-12-05
 
 W Warszawie na jedno hasło walczą setki firm. Wygrywa ta, która wybierze właściwe.
 
@@ -1837,7 +1934,7 @@ Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics
 
 ### Tworzenie Stron Internetowych Barczewo — Strony dla Firm Lokalnych [2026]
 URL: https://boostnow.pl/blog/tworzenie-stron-internetowych-barczewo-strony-dla-firm-lokalnych-2026
-Date: 2026-12-04
+Date: 2026-12-05
 
 Strona w Barczewie za 2 000 PLN bez SEO = 2 000 PLN straconych. Strona z SEO + GEO od dnia 1 = inwestycja zwracająca się w 6 miesięcy.
 
@@ -1885,7 +1982,7 @@ Pięć decyzji, które musisz podjąć zanim ktokolwiek zacznie projektować str
 
 ### Co to AI SEO i Dlaczego 42% Zapytań Omija Twój Wynik?
 URL: https://boostnow.pl/blog/ai-seo
-Date: 2026-12-04
+Date: 2026-12-05
 
 Sprawdź swoje statystyki Google: ile zapytań, które kiedyś prowadziły do Twojej strony, zostaje teraz w AI Overview bez kliknięcia? Dla większości firm B2B to 30-50%. To nie jest spadek SEO. To migracja zapytań do AI.
 
@@ -1945,7 +2042,7 @@ AI SEO i klasyczne SEO używają częściowo wspólnych technicznych podstaw (Co
 
 ### Marketing Internetowy dla Firm w Dobrym Mieście — Strategia 2026
 URL: https://boostnow.pl/blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026
-Date: 2026-12-04
+Date: 2026-12-05
 
 Dobre Miasto to 10 000 mieszkańców i 700 lat historii. Marketing większości firm? Wciąż offline.
 
@@ -1998,7 +2095,7 @@ Firmy z Dobrego Miasta mogą wybrać jedną z dwóch strategii — lub połączy
 
 ### Co To Jest SEO — Przewodnik dla Właścicieli Firm 2026
 URL: https://boostnow.pl/blog/co-to-jest-seo
-Date: 2026-12-04
+Date: 2026-12-05
 
 Twoja konkurencja zbiera klientów z Google. Ty? To może się zmienić.
 
@@ -2062,7 +2159,7 @@ Jeśli Twoja firma jest poza pierwszą dziesiątką — tracisz praktycznie wsz
 
 ### SEO 2026 — Pełna Mapa Dyscypliny: Od Podstaw do GEO i AEO
 URL: https://boostnow.pl/blog/seo
-Date: 2026-12-04
+Date: 2026-12-05
 
 SEO nie umarło. Ewoluowało. Firmy, które tego nie wiedzą, tracą 40% rynku do AI search.
 
@@ -2107,111 +2204,6 @@ Pełna strategia SEO w 2026 obejmuje cztery warstwy. Brak jednej powoduje **niem
 | **2. Content** | Frazy kluczowe, intencja użytkownika, E-E-A-T, struktura nagłówków, FAQ | Autorytet autora, semantyka tematyczna | 3-9 miesięcy |
 | **3. Autorytet** | Backlinki z autorytetatywnych źródeł, wzmianki w mediach, Knowledge Graph, opinie | Domain Rating, citation flow, brand mentions | 6-18 miesięcy |
 | **4. AI (GEO + AEO)** | Person Schema, llms.txt, chun
-
----
-
-### Case study Caruma: 151 795 wyświetleń w Google i cytowania w AI w 90 dni
-URL: https://boostnow.pl/blog/case-study-caruma
-Date: 2026-12-04
-
-Nowa domena B2B. 90 dni później: 151 795 wyświetleń w Google i cytowania obok KPMG.
-
-**Spis treści:**
-- [Kim jest Caruma i od czego zaczynaliśmy?](#start)
-- [Jakie wyniki Caruma osiągnęła w 90 dni?](#wyniki)
-- [Na jakie frazy Caruma była widoczna?](#frazy)
-- [Jak Caruma trafiła do odpowiedzi AI?](#ai)
-- [Co zrobiliśmy?](#praca)
-- [Czy ten sam model zadziała w Twojej firmie?](#twoja-firma)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **Krótka odpowiedź**
-> Caruma, firma B2B od cyfrowych paszportów produktów (DPP), współpracowała z BoostNow przy SEO i GEO. Między 20 lutego a 20 maja 2026 strona dpp.caruma.io miała 151 795 wyświetleń i 379 kliknięć w Google. W poprzednich 90 dniach było to 1 209 wyświetleń i 35 kliknięć. Strona trafiła do Przeglądu od AI Google obok KPMG i Komisji Europejskiej.
-> *Dane: Google Search Console i Google Analytics 4, grudzień 2026*
-
----
-
-Caruma startowała z nową domeną i bez rozpoznawalnej marki. W wynikach Google o paszportach produktów rządziły KPMG, Komisja Europejska i duże firmy doradcze.
-
-Większość agencji powiedziałaby: na efekty poczekajcie rok.
-
-Czy mała firma B2B może w kwartał pojawić się obok takich nazw? Liczby z Search Console odpowiadają same.
-
----
-
-## Kim jest Caruma i od czego zaczynaliśmy? {#start}
-
-Caruma tworzy oprogramowanie do cyfrowych paszportów produktów (DPP), które Unia Europejska wprowadza rozporządzeniem ESPR. Klienci to firmy z branży tekstylnej, elektroniki i baterii, głównie spoza Polski.
-
-Punkt wyjścia w Google Search Console, 22 listopada 2025 – 19 lutego 2026:
-- 1 209 wyświetleń w Google;
-- 35 kliknięć;
-- brak obecności w odpowiedziach AI.
-
-**Konkurencja była poza zasięgiem budżetu Carumy:** KPMG, Komisja Europejska i kancelarie compliance.
-
----
-
-## Jakie wyniki Caruma osiągnęła w 90 dni? {#wyniki}
-
-W 90 dni Caruma zwiększyła wyświetlenia w Google ponad 100 razy. Okres: 20 lutego – 20 maja 2026.
-
-| Wskaźnik | 90 dni przed | 90 dni z BoostNow | Źródło |
-|---|---|---|---|
-| Wyświetlenia w Google | 1 209 | 151 795 | Google Search Console |
-| Kliknięcia z Google | 35 | 379 | Google Search Console |
-| Zdarzenia konwersji | – | 910 | Google Analytics 4 klienta |
-| Sesje z Gemini | – | 41 | Google Analytics 4 klienta |
-| Sesje z Perplexity | – | 9 | Google Analytics 4 klienta |
-
-Wzrost trwał dalej. Wyświetlenia w poszczególnych miesiącach (Google Search Console):
-
-| Miesiąc 2026 | Wyświetlenia | Kliknięcia |
-|---|---|---|
-| luty | 424 | 16 |
-| marzec | 46 936 | 143 |
-| kwiecień | 48 972 | 117 |
-| maj | 77 715 | 185 |
-| czerwiec | 91 322 | 371 |
-
-Najwięcej wyświetleń dały Stany Zjednoczone: 80 358 w badanym okresie. Caruma zdobywała klientów poza Polską, po angielsku.
-
----
-
-## Na jakie frazy Caruma była widoczna? {#frazy}
-
-Caruma była widoczna na frazy, które wpisują osoby przygotowujące firmę do przepisów o DPP. Średnie pozycje z Google Search Console, 20 lutego – 20 maja 2026:
-
-| Fraza | Średnia pozycja |
-|---|---|
-| dpp updates | 1,9 |
-| dpp requirements 2026 | 2,2 |
-| caruma | 3,0 |
-| digital product passport updates | 3,4 |
-| digital product passport 2026 | 5,3 |
-
-**Dlaczego to ważne?** Te frazy wpisuje osoba, która właśnie szuka rozwiązania. To potencjalny klient, a nie przypadkowy czytelnik.
-
----
-
-## Jak Caruma trafiła do odpowiedzi AI? {#ai}
-
-Caruma trafiła do Przeglądu od AI Google obok KPMG i Komisji Europejskiej. Przegląd od AI to odpowiedź, którą Google pokazuje nad zwykłymi wynikami.
-
-W tym samym czasie Google pokazywał panel marki Caruma (Knowledge Graph). W Google Analytics 4 pojawiły się pierwsze wizyty z asystentów AI: 41 sesji z Gemini i 9 z Perplexity.
-
-Liczby z AI są małe, ale pokazują nowy kanał. **Klient z AI przychodzi już z polecenia, a nie z listy dziesięciu linków.**
-
----
-
-## Co zrobiliśmy? {#praca}
-
-Pracowaliśmy na trzech poziomach jednocześnie:
-1. **Treść pod pytania klientów:** każda ważna podstrona odpowiada na jedno pytanie, np. o terminy i wymagania DPP.
-2. **Zaufanie:** autor z imieniem i kompetencjami, źródła przy licz
 
 ---
 

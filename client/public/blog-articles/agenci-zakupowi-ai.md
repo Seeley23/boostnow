@@ -104,7 +104,7 @@ Więcej o samej widoczności w ChatGPT piszemy w artykule [ChatGPT nie widzi moj
 
 Nie trzeba. Plik z listą produktów jest dobrowolny, a w Polsce te wyniki jeszcze nie działają. OpenAI pisze też, że od zakupów rozpoczętych w ChatGPT nie pobiera opłat, a zakup kończy się na stronie sklepu.
 
-Sprzedajesz na Shopify albo Etsy? Według OpenAI Twój katalog jest już podłączony i nie musisz nic zgłaszać.
+Sprzedajesz na Shopify albo Etsy? Według OpenAI Twój katalog jest już podłączony i nie musisz nic zgłaszać. Producentów, których produkty ChatGPT poleca u innych sprzedawców, odsyłamy do artykułu [ChatGPT poleca Twój produkt u innego sprzedawcy?](/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy).
 
 Uważaj na oferty „zgłoszenia sklepu do AI” za opłatą. Nikt nie może zagwarantować, że agent wybierze Twój sklep.
 

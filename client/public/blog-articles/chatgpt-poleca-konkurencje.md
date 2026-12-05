@@ -66,6 +66,8 @@ Powtórz test dla 3–5 pytań klientów. Jeden sklep konkurencji pojawi się na
 
 Zwykle różnica jest w 2–3 wierszach. Od nich zacznij.
 
+Jesteś producentem, a ChatGPT poleca Twój produkt w innym sklepie? Opisujemy to w artykule [ChatGPT poleca Twój produkt u innego sprzedawcy?](/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy).
+
 ---
 
 ## Jak sprawić, żeby ChatGPT polecał Twój sklep? {#kroki}
