@@ -1,5 +1,10 @@
 # Changelog SEO / GEO
 
+## 2026-12-05 (wpis po południu)
+- Nowy wpis /blog/zakupy-w-chatgpt (fraza „zakupy w chatgpt”). Kąt: 6 elementów wyników zakupowych wg pomocy OpenAI i skutki dla sprzedaży.
+- Linki do wpisu: /blog/agentic-commerce, /blog/agenci-zakupowi-ai. llms.txt uzupełniony.
+- Do zgłoszenia w GSC: /blog/zakupy-w-chatgpt.
+
 ## 2026-12-05 (wpis rano)
 - Zmiana tematu: „jak wybrać agencję…” (czerwony ocean: strony agencji i artykuły sponsorowane, fraza spoza tabeli Frazy) zamieniona na „chatgpt poleca mój produkt u innego sprzedawcy” (z 10.12). 10.12 po południu: „jak dodać sklep do chatgpt” (Business Hub).
 - Nowy wpis /blog/chatgpt-poleca-produkt-u-innego-sprzedawcy. Nowy fakt: od 19.11.2026 sklepy spoza USA mogą przejąć firmę w ChatGPT (Business Hub, openai.com).
