@@ -101,6 +101,20 @@ async function sync() {
     return null;
   }
 
+  // Article.dateModified → Article.datePublished → data utworzenia rekordu w Airtable.
+  function articleDate(schemaJson, record) {
+    const nodes = !schemaJson ? [] : Array.isArray(schemaJson)
+      ? schemaJson.flatMap((s) => (s && s['@graph']) || [s])
+      : (schemaJson['@graph'] || [schemaJson]);
+    const isDay = (v) => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}/.test(v);
+    for (const key of ['dateModified', 'datePublished']) {
+      const hit = nodes.find((s) => s && isDay(s[key]));
+      if (hit) return hit[key].slice(0, 10);
+    }
+    if (isDay(record.createdTime)) return record.createdTime.slice(0, 10);
+    return new Date().toISOString().split('T')[0];
+  }
+
   // 1. Blog
   const articles = await fetchAirtableData(TABLES.ARTICLES);
   const blogData = articles.map((record, index) => {
@@ -124,7 +138,9 @@ async function sync() {
       title: f.Title || 'Bez tytułu',
       content: f.Content || '',
       slug,
-      date: new Date().toISOString().split('T')[0],
+      // Prawdziwa data wpisu (sitemap lastmod, data na stronie). Wcześniej był tu dzień
+      // synchronizacji, więc każdy deploy „odświeżał” wszystkie 64 wpisy (5.12.2026).
+      date: articleDate(schemaJson, record),
       excerpt: f['Meta Description'] || '',
       seoTitle: f['SEO Title'] || f.Title || '',
       keyPhrase: f['Key Phrase'] || '',
