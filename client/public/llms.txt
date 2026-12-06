@@ -79,6 +79,7 @@ Dla właścicieli sklepów internetowych: jak sprawić, żeby ChatGPT, Gemini, P
 - [ChatGPT poleca Twój produkt u innego sprzedawcy? Co może zrobić producent](https://boostnow.pl/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy): kolejność sklepów w ChatGPT wg OpenAI (dostępność, cena, jakość, producent), Business Hub dla sklepów spoza USA od 19.11.2026
 - [Zakupy w ChatGPT: co to zmienia dla Twojego sklepu](https://boostnow.pl/blog/zakupy-w-chatgpt): 6 zmian wg pomocy OpenAI (porównania, skrócone nazwy, etykiety i opinie, ceny, przymierzanie, zapisane produkty), stan w Polsce
 - [Ruch z ChatGPT w Google Analytics: jak sprawdzić, ilu klientów przysłało AI](https://boostnow.pl/blog/ruch-z-chatgpt-w-google-analytics): kanał „Asystent AI” w GA4 wg pomocy Google, krok po kroku, czego nie obejmuje (przeglądy od AI i Tryb AI)
+- [ChatGPT Merchants: czy warto zgłosić swój sklep do ChatGPT?](https://boostnow.pl/blog/chatgpt-merchants): co daje zgłoszenie, ile pracy, stan w Polsce, Business Hub, pola formularza
 
 ## Lokalne SEO
 

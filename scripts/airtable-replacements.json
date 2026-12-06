@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "from": "Kupowanie bezpośrednio w czacie, czyli Natychmiastowy Zakup, OpenAI uruchomiło w USA. Działa ono u sprzedawców z platformy Etsy i ma objąć sprzedawców z Shopify.",
+    "to": "Kupowanie bezpośrednio w czacie, czyli Natychmiastowy Zakup, OpenAI uruchomiło w USA. Na stronie dla sprzedawców OpenAI pisze jednak, że rezygnuje z własnej płatności w czacie. Zakupy kończą się na stronach sklepów.\n\nCzy zgłaszać sklep do OpenAI, opisujemy w artykule [ChatGPT Merchants: czy warto zgłosić sklep?](/blog/chatgpt-merchants)."
+  },
+  {
+    "from": "Uważaj na oferty „zgłoszenia sklepu do AI” za opłatą. Nikt nie może zagwarantować, że agent wybierze Twój sklep.",
+    "to": "Uważaj na oferty „zgłoszenia sklepu do AI” za opłatą. Nikt nie może zagwarantować, że agent wybierze Twój sklep.\n\nCo daje bezpłatne zgłoszenie do OpenAI i kiedy warto, opisujemy w artykule [ChatGPT Merchants: czy warto zgłosić sklep?](/blog/chatgpt-merchants)."
+  }
+]

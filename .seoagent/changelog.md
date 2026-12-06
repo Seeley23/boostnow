@@ -1,5 +1,11 @@
 # Changelog SEO / GEO
 
+## 2026-12-06 (wpis po południu)
+- Nowy wpis /blog/chatgpt-merchants (frazy „chatgpt merchants”, „chatgpt merchants polska”): decyzja, czy zgłaszać sklep; formularz na końcu.
+- Nowy fakt (chatgpt.com/pl-PL/merchants, 6.12): OpenAI rezygnuje z Natychmiastowej płatności w ChatGPT. Poprawiony akapit w /blog/zakupy-w-chatgpt.
+- Linki do wpisu: /blog/zakupy-w-chatgpt, /blog/agenci-zakupowi-ai. llms.txt uzupełniony.
+- Do zgłoszenia w GSC: /blog/chatgpt-merchants.
+
 ## 2026-12-06 (wpis rano)
 - Zmiana tematu: case study SU-2 przeniesione (brak danych klienta). Nowy wpis /blog/ruch-z-chatgpt-w-google-analytics: kanał „Asystent AI” w GA4 wg pomocy Google.
 - Linki do wpisu: /blog/search-console-raport-ai, /blog/chatgpt-poleca-konkurencje. llms.txt uzupełniony.
