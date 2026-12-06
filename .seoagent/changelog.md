@@ -1,5 +1,10 @@
 # Changelog SEO / GEO
 
+## 2026-12-06 (wpis rano)
+- Zmiana tematu: case study SU-2 przeniesione (brak danych klienta). Nowy wpis /blog/ruch-z-chatgpt-w-google-analytics: kanał „Asystent AI” w GA4 wg pomocy Google.
+- Linki do wpisu: /blog/search-console-raport-ai, /blog/chatgpt-poleca-konkurencje. llms.txt uzupełniony.
+- Do zgłoszenia w GSC: /blog/ruch-z-chatgpt-w-google-analytics.
+
 ## 2026-12-05 (mapa strony)
 - sitemap.xml: 78 adresów, wszystkie 200, 64/64 wpisy, brak zbędnych. Błąd: lastmod = dzień synchronizacji dla wszystkich wpisów (sync-airtable.cjs ustawiał date na „dziś”). Poprawka: data z Article.dateModified/datePublished, potem data utworzenia rekordu.
 
