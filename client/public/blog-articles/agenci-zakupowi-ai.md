@@ -110,6 +110,8 @@ Sprzedajesz na Shopify albo Etsy? Według OpenAI Twój katalog jest już podłą
 
 Uważaj na oferty „zgłoszenia sklepu do AI” za opłatą. Nikt nie może zagwarantować, że agent wybierze Twój sklep.
 
+Co daje bezpłatne zgłoszenie do OpenAI i kiedy warto, opisujemy w artykule [ChatGPT Merchants: czy warto zgłosić sklep?](/blog/chatgpt-merchants).
+
 Ile kosztuje praca nad tym, żeby AI polecało sklep, opisujemy w artykule [Ile kosztuje pozycjonowanie w ChatGPT](/blog/ile-kosztuje-pozycjonowanie-w-chatgpt).
 
 ---
