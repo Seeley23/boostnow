@@ -81,6 +81,8 @@ Search Console mierzy tylko Google. Nie pokaże, czy Twój sklep poleca ChatGPT,
 
 Ruch z ChatGPT i Perplexity zobaczysz w Google Analytics 4, w źródłach wejść. Szukaj wejść ze stron chatgpt.com i perplexity.ai.
 
+Google Analytics ma też osobny kanał „Asystent AI”. Jak go znaleźć, opisujemy w artykule [Ruch z ChatGPT w Google Analytics](/blog/ruch-z-chatgpt-w-google-analytics).
+
 Nie zobaczysz też pełnych pytań klientów. Pytania do AI są długie i prawie zawsze inne, więc Google pokazuje tylko ich tematy.
 
 **Jak pytają klienci?** Na naszej stronie od 1 września do 29 listopada 2026 było 323 zapytań z Google.

@@ -51,6 +51,8 @@ Jeśli ChatGPT w ogóle nie widzi Twojej strony, przyczyna jest zwykle techniczn
 
 Powtórz test dla 3–5 pytań klientów. Jeden sklep konkurencji pojawi się najczęściej i to z nim się porównujesz.
 
+Ilu klientów już przysłał Ci ChatGPT, sprawdzisz w Google Analytics. Opisujemy to w artykule [Ruch z ChatGPT w Google Analytics](/blog/ruch-z-chatgpt-w-google-analytics).
+
 ---
 
 ## 6 rzeczy, które porównasz z konkurentem {#porownanie}

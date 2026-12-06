@@ -1566,7 +1566,7 @@
     "meta_description": "Sprawdź, czy odpowiedzi AI Google przysyłają Ci klientów. Darmowe narzędzie, 5 minut, bez specjalisty. Zobacz, co zrobić z wynikiem.",
     "semantic_anchors": "czy google ai przysyła klientów",
     "target_industry": "General",
-    "word_count": 1037,
+    "word_count": 1057,
     "slug": "search-console-raport-ai",
     "date": "2026-12-02",
     "schemaJson": {
@@ -3847,7 +3847,7 @@
     "meta_description": "Dlaczego ChatGPT poleca konkurencję i jak sprawić, żeby polecał Twój sklep. Test w 15 minut + 6 rzeczy do porównania.",
     "semantic_anchors": "chatgpt poleca konkurencję",
     "target_industry": "General",
-    "word_count": 1175,
+    "word_count": 1195,
     "slug": "chatgpt-poleca-konkurencje",
     "date": "2026-12-04",
     "schemaJson": {
@@ -4827,6 +4827,93 @@
   },
   {
     "id": 54,
+    "title": "Ruch z ChatGPT w Google Analytics: jak sprawdzić, ilu klientów przysłało AI",
+    "seoTitle": "Ruch z ChatGPT w Google Analytics: jak go znaleźć | BoostNow",
+    "meta_description": "Jak sprawdzić ruch z ChatGPT w Google Analytics 4? Kanał „Asystent AI” krok po kroku i czego nie pokazuje. Instrukcja dla sklepu.",
+    "semantic_anchors": "ruch z chatgpt w google analytics",
+    "target_industry": "General",
+    "word_count": 718,
+    "slug": "ruch-z-chatgpt-w-google-analytics",
+    "date": "2026-12-06",
+    "schemaJson": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Ruch z ChatGPT w Google Analytics: jak sprawdzić, ilu klientów przysłało AI",
+          "description": "Jak sprawdzić ruch z ChatGPT w Google Analytics 4? Kanał „Asystent AI” krok po kroku i czego nie pokazuje. Instrukcja dla sklepu.",
+          "inLanguage": "pl-PL",
+          "datePublished": "2026-12-06",
+          "dateModified": "2026-12-06",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/ruch-z-chatgpt-w-google-analytics"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka",
+            "url": "https://boostnow.pl/mateusz-nowotka"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "BoostNow",
+            "url": "https://boostnow.pl",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://boostnow.pl/images/logo.svg"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Jak sprawdzić ruch z ChatGPT w Google Analytics?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Otwórz raport pozyskiwania ruchu i znajdź kanał „Asystent AI” w domyślnej grupie kanałów. Żeby zobaczyć sam ChatGPT, zmień wymiar na źródło sesji."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy trzeba coś ustawiać, żeby widzieć ruch z ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Według pomocy Google kanał „Asystent AI” jest jednym z domyślnych kanałów. Analytics przypisuje do niego wizyty z asystentów AI z listy Google."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy ruch z przeglądów od AI w Google też jest w kanale „Asystent AI”?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Google pisze, że ten kanał nie obejmuje przeglądów od AI i Trybu AI w Google. Te kliknięcia sprawdzisz w Google Search Console."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Jakie asystenty AI obejmuje ten kanał?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Google wymienia jako przykłady ChatGPT, Gemini, Deepseek, Copilot i Grok."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Mój sklep nie ma ruchu z ChatGPT. Co zrobić?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sprawdź, czy ChatGPT w ogóle poleca Twój sklep. Zadaj mu pytania, które zadają Twoi klienci, i zapisz, kogo poleca."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 55,
     "title": "Pozycjonowanie Google — Jak Działa Algorytm i Co Decyduje o Pozycji [2026]",
     "seoTitle": "Pozycjonowanie Google — Sygnały Rankingowe 2026",
     "meta_description": "Pozycjonowanie Google — jak działa algorytm i co decyduje o pozycji w 2026. 200+ sygnałów rankingowych. Case Caruma: TOP 1-2 w 90 dni. BoostNow.",
@@ -4928,7 +5015,7 @@
     }
   },
   {
-    "id": 55,
+    "id": 56,
     "title": "Agencja Reklamowa Stawiguda — Meta Ads, Google Ads, Social Media, Branding [2026]",
     "seoTitle": "Agencja Reklamowa Stawiguda — Meta + Google Ads 2026",
     "meta_description": "Agencja reklamowa Stawiguda 2026 — Meta Ads, Google Ads, social media, branding dla firm z gminy. Pakiety od 1 500 PLN. BoostNow.",
@@ -5010,7 +5097,7 @@
     }
   },
   {
-    "id": 56,
+    "id": 57,
     "title": "Projektowanie Stron WWW Stawiguda — Strony dla Firm Lokalnych [2026]",
     "seoTitle": "Projektowanie Stron WWW Stawiguda — Pakiety 2026",
     "meta_description": "Projektowanie stron www Stawiguda 2026 — strona dla firmy z gminy z SEO od dnia 1. Pakiety od 4 500 PLN. BoostNow.",
@@ -5092,7 +5179,7 @@
     }
   },
   {
-    "id": 57,
+    "id": 58,
     "title": "Tworzenie Stron Internetowych Olsztyn — Strony z SEO + GEO od Dnia 1 [2026]",
     "seoTitle": "Tworzenie Stron Internetowych Olsztyn 2026",
     "meta_description": "Tworzenie stron internetowych Olsztyn 2026 — strony z SEO + GEO od dnia 1 dla firm miejskich. Pakiety od 6 500 PLN. BoostNow.",
@@ -5174,7 +5261,7 @@
     }
   },
   {
-    "id": 58,
+    "id": 59,
     "title": "Pozycjonowanie w AI: Co Musi Wiedzieć Twoja Firma w 2026",
     "seoTitle": "Pozycjonowanie w AI — Czy ChatGPT Zna Twoją Firmę?",
     "meta_description": "Pozycjonowanie w AI — case Caruma: 151k wyświetleń w 90 dni, cytowania w Google AI Overview obok KPMG. Sprawdź widoczność Twojej firmy z BoostNow.",
@@ -5278,7 +5365,7 @@
     }
   },
   {
-    "id": 59,
+    "id": 60,
     "title": "Pozycjonowanie Katowice: cena od 800 zł, Google i ChatGPT [2026]",
     "seoTitle": "Pozycjonowanie Katowice: od 800 zł | BoostNow",
     "meta_description": "Ile kosztuje pozycjonowanie w Katowicach? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
@@ -5360,7 +5447,7 @@
     }
   },
   {
-    "id": 60,
+    "id": 61,
     "title": "Marketing dla Małych Firm Olsztynek — Strategia 2026 dla Historycznej Gminy",
     "seoTitle": "Marketing dla Małych Firm Olsztynek — Strategia 2026",
     "meta_description": "Marketing dla małych firm Olsztynek 2026 — strategia dla gminy historycznej i bramy autostrady A7. Pakiety od 900 PLN. BoostNow.",
@@ -5442,7 +5529,7 @@
     }
   },
   {
-    "id": 61,
+    "id": 62,
     "title": "Agencja Marketingowa Blisko Jaroty Olsztyn — Hiperlokalna Strategia [2026]",
     "seoTitle": "Agencja Marketingowa Blisko Jaroty Olsztyn 2026",
     "meta_description": "Agencja marketingowa blisko Jaroty Olsztyn 2026 — hiperlokalna strategia dla firm z największej dzielnicy Olsztyna. Pakiety od 1 200 PLN. BoostNow.",
@@ -5524,7 +5611,7 @@
     }
   },
   {
-    "id": 62,
+    "id": 63,
     "title": "Jak pojawić się w Google AI Overviews? 6 kroków, żeby AI polecało Twój sklep",
     "seoTitle": "Jak pojawić się w Google AI Overviews? 6 kroków | BoostNow",
     "meta_description": "Chcesz, żeby Google AI polecało Twój sklep nad wynikami? 6 kroków, test w 5 minut i przykład sklepu, który to osiągnął.",
@@ -5611,7 +5698,7 @@
     }
   },
   {
-    "id": 63,
+    "id": 64,
     "title": "AEO Co To Jest — Answer Engine Optimization Wyjaśnione",
     "seoTitle": "AEO Co To Jest — Answer Engine Optimization 2026",
     "meta_description": "AEO co to jest? Optymalizacja pod Google AI Overview i Featured Snippet. Case Caruma — cytowania obok KPMG i Komisji Europejskiej w 90 dni.",
@@ -5713,7 +5800,7 @@
     }
   },
   {
-    "id": 64,
+    "id": 65,
     "title": "Gabinet w ChatGPT: jak dentysta, fizjoterapeuta i psycholog trafiają do poleceń AI",
     "seoTitle": "Gabinet w ChatGPT: jak AI poleca dentystę i fizjo | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój gabinet? Co podać na stronie, jak pisać o zdrowiu (YMYL) i jak sprawdzić polecenia AI.",
