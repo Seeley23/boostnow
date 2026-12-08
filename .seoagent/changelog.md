@@ -1,6 +1,7 @@
 # Changelog SEO / GEO
 
 ## 2026-12-08: poprawka tytułu (uwaga właściciela)
+- /blog/chatgpt-instant-checkout, druga poprawka (właściciel nie zrozumiał „bez Twojego sklepu”): title „Płatność w ChatGPT: klient zapłaci w czacie czy w sklepie?”, nowe H1 i meta, przez seo-powerful-title i meta-description.
 - /blog/opisy-produktow-pod-chatgpt: tytuł przepuszczony przez seo-powerful-title. Title „Opisy produktów pod ChatGPT: 7 zasad, by AI polecało sklep”, H1 „…jak pisać, żeby AI polecało Twój sklep”. Warianty w reviews.
 - /blog/chatgpt-instant-checkout: title „Instant Checkout w ChatGPT: czy działa w Polsce?” był niezrozumiały dla właściciela sklepu i łamał zasadę „Język właściciela sklepu” z 2.12. Nowy: title „Czy klient kupi w ChatGPT bez Twojego sklepu? | BoostNow”, H1 „Czy klient kupi w ChatGPT bez Twojego sklepu? (Instant Checkout)”, nowa meta. Airtable + schema.
 - Plan: dodany krok 3a „Test właściciela” (bloker) w procesie artykułu.

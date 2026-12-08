@@ -6,3 +6,12 @@
 - Ryzyko: rozbieżność źródeł OpenAI. Nie podajemy daty rezygnacji (brak na stronie). Nie nazywamy „dot” – opisowo „osobisty agent ChatGPT”.
 - Lint OK. Title 53 zn., SEO title 59, meta 124.
 - Google UCP (zakup w AI Mode w USA) pominięty: nie sprawdzony dziś na stronie Google; jest w /blog/agentic-commerce.
+
+## Tytuł (skill seo-powerful-title + meta-description, 8.12, druga poprawka)
+Właściciel nie zrozumiał „Czy klient kupi w ChatGPT bez Twojego sklepu?” (dwuznaczne „bez sklepu”). Wcześniej odrzucony „Instant Checkout w ChatGPT: czy działa w Polsce?” (angielska nazwa).
+- A: „Płatność w ChatGPT: klient zapłaci w czacie czy w sklepie?” (58) – proste słowa, dwie jasne możliwości, fraza „płatność w chatgpt” na początku. WYBRANY.
+- B: „Czy w ChatGPT można kupić produkt? Odpowiedź dla sklepu” (55) – jasny, ale słabsza korzyść.
+- C: „Czy w ChatGPT można zapłacić za produkt? Stan na 2026” (53) – jasny, bez odniesienia do sklepu.
+- H1: „Płatność w ChatGPT: czy klient zapłaci w czacie, czy w Twoim sklepie?”
+- Meta (meta-description, wariant A z 3): „W Polsce nie da się zapłacić w ChatGPT. Klient znajduje tam produkt, ale płaci w Twoim sklepie. Sprawdź, co to znaczy dla sprzedaży.” (132)
+- Test właściciela: 1 tak, 2 tak (gdzie płaci klient = jego sprzedaż), 3 tak („płatność w chatgpt”, „czy można zapłacić w chatgpt”).
