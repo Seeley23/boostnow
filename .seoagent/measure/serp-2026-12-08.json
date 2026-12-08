@@ -1,0 +1,22 @@
+{
+ "note": "Serper gl/hl=pl, 8.12.2026, run 1. top='' = pusta odpowiedź Serpera (do powtórki) | run 2: 30 pustych powtórzone, wszystkie zwróciły wyniki",
+ "hits": {
+  "chatgpt nie widzi mojego sklepu": [
+   2,
+   "https://boostnow.pl/blog/chatgpt-nie-widzi-mojej-strony"
+  ],
+  "jak sprawdzić czy chatgpt poleca mój sklep": [
+   3,
+   "https://boostnow.pl/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy"
+  ],
+  "strony internetowe dywity": [
+   6,
+   "https://www.boostnow.pl/blog/kto-robi-dobre-strony-internetowe-w-dywitach"
+  ],
+  "marketing dobre miasto": [
+   6,
+   "https://boostnow.pl/blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026"
+  ]
+ },
+ "empty": []
+}
