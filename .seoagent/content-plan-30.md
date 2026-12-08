@@ -58,7 +58,7 @@ Dodane z pomiaru 8.12 (frazy „Brak strony”, TOP 1 to słaba lub nietrafiona 
 | Dzień | Fraza główna | Int. | Wart. | Dowód popytu | TOP 1 Google 8.12 | Kąt BoostNow | CTA |
 |---|---|---|---|---|---|---|---|
 | 20.12 | przygotowanie sklepu na agentów ai (+ „sklep gotowy na agentów ai”) | Z | 3 | 2 frazy w Airtable, obie bez naszej strony | thestory.is (blog agencji) | lista kontrolna dla właściciela, bez żargonu; link do /blog/agenci-zakupowi-ai | /audyt-ai-dla-sklepu |
-| 21.12 | ai kupuje za klienta (+ „zakupy przez ai”, „zakupy z ai”) | I→Z | 2 | 3 frazy w Airtable, żadna nie nasza | retailhub.cc, pwc.pl, investors.shoper.pl | co AI naprawdę robi dziś za klienta (oficjalne źródła), co z tego ma sklep; przed pisaniem sprawdzić kanibalizację z /blog/agentic-commerce | /audyt-ai-dla-sklepu |
+| 21.12 | ai kupuje za klienta (+ „zakupy przez ai”, „zakupy z ai”) | I→Z | 2 | 3 frazy w Airtable, żadna nie nasza | retailhub.cc, pwc.pl, investors.shoper.pl | WSTRZYMANE 8.12: /blog/agentic-commerce ma teraz w tytule „AI kupuje za klienta”, więc te frazy przypisujemy do niego (kanibalizacja); 21.12 weź inną frazę „Brak strony” | /audyt-ai-dla-sklepu |
 | 22.12 | pozycjonowanie jonkowo | Z | 2 | fraza lokalna w Airtable, brak strony | seosem24 (ranking) | wzór jak 18.12: lokalne firmy i sklepy, ChatGPT + Google | /olsztyn |
 
 ### Wpis 2: po południu (13:17) – blok „sklep w ChatGPT i agentach AI” (zaakceptowany 2.12)

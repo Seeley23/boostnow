@@ -13,3 +13,12 @@
 
 ## Poprawka w tym samym wdrożeniu
 - /blog/zakupy-w-chatgpt: akapit o Natychmiastowym Zakupie zaktualizowany (OpenAI rezygnuje z płatności w czacie) + link.
+
+## Tytuł (skill seo-powerful-title + meta-description, 8.12, przegląd testem właściciela)
+Fraza: chatgpt merchants.
+- A „Zgłoszenie sklepu do ChatGPT: czy warto? (ChatGPT Merchants)” (60) – polska czynność na początku, nazwa w nawiasie. WYBRANY.
+- B „ChatGPT Merchants: czy zgłaszać sklep do ChatGPT już teraz?” (59) – angielska nazwa na początku.
+- C „Jak zgłosić sklep do ChatGPT (Merchants) i czy to się opłaca?” (61) – za długi, ryzyko kanibalizacji z planem „jak dodać sklep do chatgpt”.
+- H1: „Zgłoszenie sklepu do ChatGPT (ChatGPT Merchants): czy to się opłaca?”
+- Meta (wariant B z 3): „Zgłoszenie sklepu do ChatGPT nic nie kosztuje, ale wymaga pliku z produktami. Sprawdź, co daje i czy w Polsce opłaca się już dziś.” (130)
+- Test właściciela: 1 tak (polski sens przed/obok angielskiej nazwy), 2 tak (sklep/sprzedaż), 3 tak.

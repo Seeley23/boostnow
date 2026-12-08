@@ -19,3 +19,12 @@
 
 ## Czeka
 - Kontrola na żywo.
+
+## Tytuł (skill seo-powerful-title + meta-description, 8.12, przegląd testem właściciela)
+Fraza: Agentic commerce (GSC śr. 11.8, 17 wyśw.; zostaje na początku).
+- A „Agentic commerce: AI kupuje za klienta. Co to dla sklepu?” (57) – fraza + objaśnienie po polsku + skutek. WYBRANY.
+- B „Agentic commerce, czyli zakupy przez AI: co to znaczy dla sklepu” (64) – za długi.
+- C obecny „Agentic commerce: co to jest? Prosto dla sklepów” (59) – bez wyjaśnienia, co to znaczy.
+- H1: „Agentic commerce: gdy AI kupuje za klienta. Co to zmienia dla Twojego sklepu?”
+- Meta (wariant B z 3): „Agentic commerce po polsku: AI szuka, porównuje i kupuje za klienta. Zobacz, co to zmienia dla sklepu i 5 rzeczy do zrobienia.” (126)
+- Test właściciela: 1 tak (polski sens przed/obok angielskiej nazwy), 2 tak (sklep/sprzedaż), 3 tak.
