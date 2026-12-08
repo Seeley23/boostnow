@@ -1,5 +1,12 @@
 # Changelog SEO / GEO
 
+## 2026-12-08: wpis 1 (rano): opisy produktów pod ChatGPT
+- Nowy wpis /blog/opisy-produktow-pod-chatgpt (Airtable recKZ2433LmpX0Hfd), frazy „opisy produktów pod chatgpt”, „jak pisać opisy produktów pod ai”. Article + FAQPage (5).
+- Fakty: help.openai.com 11128490 (ChatGPT może upraszczać nazwy i opisy; źródła danych), Google Merchant Center: opis (5000 zn., 160–500 zn.) i tytuł (150 zn., 70 widocznych). Przykład przed/po oznaczony jako wymyślony.
+- Kąt: SERP TOP 1 to poradniki z poleceniami do ChatGPT; my piszemy, jak ChatGPT czyta opis.
+- Linki do wpisu: /blog/chatgpt-poleca-konkurencje, /blog/zakupy-w-chatgpt (airtable-replace), llms.txt.
+- Do zgłoszenia w GSC: /blog/opisy-produktow-pod-chatgpt.
+
 ## 2026-12-08: cotygodniowy pomiar 100 fraz (zaległy z 7.12)
 - Serper (gl/hl=pl, 8.12, jeden pomiar, wyniki z jednej chwili) + GSC 8.11–6.12. Dane: .seoagent/measure/serp-2026-12-08.json, top1.json.
 - TOP 1: 0 (tydzień temu 2). TOP 3: 2. TOP 10: 4.
