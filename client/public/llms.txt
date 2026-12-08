@@ -74,7 +74,8 @@ Dla właścicieli sklepów internetowych: jak sprawić, żeby ChatGPT, Gemini, P
 - [AI Overviews w Search Console: jak sprawdzić kliknięcia](https://boostnow.pl/blog/search-console-raport-ai)
 - [Ile kosztuje pozycjonowanie sklepu w ChatGPT i AI](https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie-w-chatgpt)
 - [Agenci zakupowi AI: czy polecają Twój sklep](https://boostnow.pl/blog/agenci-zakupowi-ai)
-- [Agentic commerce: co to jest i co zmienia dla sklepu w Polsce](https://boostnow.pl/blog/agentic-commerce): handel agentowy po polsku, ACP w ChatGPT, UCP w Google, stan w Polsce i 5 kroków dla sklepu
+- [Agentic commerce: gdy AI kupuje za klienta. Co to zmienia dla Twojego sklepu?](https://boostnow.pl/blog/agentic-commerce): handel agentowy po polsku, ACP w ChatGPT, UCP w Google, stan w Polsce i 5 kroków dla sklepu
+- [Jak pojawić się w Google AI Mode (Tryb AI)? 5 kroków, żeby Google polecało Twój sklep](https://boostnow.pl/blog/jak-pojawic-sie-w-google-ai-mode): czat AI w Google (Tryb AI), 5 kroków dla sklepu i test widoczności
 - [ChatGPT poleca konkurencję? Jak sprawić, żeby polecał Twój sklep](https://boostnow.pl/blog/chatgpt-poleca-konkurencje): dlaczego ChatGPT wybiera inny sklep (wg OpenAI), test porównawczy w 15 minut, 6 różnic do sprawdzenia
 - [ChatGPT poleca Twój produkt u innego sprzedawcy? Co może zrobić producent](https://boostnow.pl/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy): kolejność sklepów w ChatGPT wg OpenAI (dostępność, cena, jakość, producent), Business Hub dla sklepów spoza USA od 19.11.2026
 - [Zakupy w ChatGPT: co to zmienia dla Twojego sklepu](https://boostnow.pl/blog/zakupy-w-chatgpt): 6 zmian wg pomocy OpenAI (porównania, skrócone nazwy, etykiety i opinie, ceny, przymierzanie, zapisane produkty), stan w Polsce
