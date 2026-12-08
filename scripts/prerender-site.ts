@@ -158,8 +158,11 @@ function genericPage(meta: { title: string; description: string }): string {
 // React-only pages rendered by the SSR bundle (optional: falls back to genericPage).
 const ssrEntry = path.join(ROOT, "dist/ssr/prerender-entry.js");
 let renderReact: ((route: string) => string | null) | null = null;
+let fullPages: Set<string> = new Set();
 if (fs.existsSync(ssrEntry)) {
-  renderReact = (await import(ssrEntry)).render;
+  const ssr = await import(ssrEntry);
+  renderReact = ssr.render;
+  fullPages = ssr.FULL_PAGES ?? new Set();
 } else {
   console.warn("dist/ssr/prerender-entry.js missing: React-only pages get title + description only.");
 }
@@ -167,8 +170,9 @@ if (fs.existsSync(ssrEntry)) {
 function reactPage(route: string): string | null {
   const html = renderReact?.(route);
   if (!html) return null;
-  // framer-motion renders its initial state (opacity:0); show the text until React mounts.
-  return html.replace(/opacity:0;?/g, "");
+  // framer-motion renders its initial state (opacity:0 and an offset transform);
+  // show the final state so nothing jumps when React takes over.
+  return html.replace(/opacity:0;?/g, "").replace(/transform:[^;"]*;?/g, "");
 }
 
 // ── HTML assembly ────────────────────────────────────────────────────────────
@@ -195,7 +199,9 @@ function render(route: string): string | null {
   const meta = getMetaForPath(route);
   if (!meta) return null;
   let body: string | null;
-  if (route.startsWith("/blog/")) body = articlePage(route.slice(6), meta);
+  const full = fullPages.has(route) ? reactPage(route) : null;
+  if (full) body = full;
+  else if (route.startsWith("/blog/")) body = articlePage(route.slice(6), meta);
   else if (route === "/blog") body = blogIndex(meta);
   else
     body =
@@ -225,7 +231,13 @@ function render(route: string): string | null {
     .replace("</head>", `  ${head}\n  </head>`)
     // data-prerender: styled by index.css and kept on screen by main.tsx until
     // React has rendered the page, so visitors never see unstyled text.
-    .replace('<div id="root"></div>', `<div id="root"><div data-prerender class="pr">${header}${body}${footer}</div></div>`);
+    .replace(
+      '<div id="root"></div>',
+      full
+        ? // The real page (own Navigation/Footer, site CSS): looks the same as after React mounts.
+          `<div id="root"><div data-prerender>${body}</div></div>`
+        : `<div id="root"><div data-prerender class="pr">${header}${body}${footer}</div></div>`
+    );
 }
 
 /**
