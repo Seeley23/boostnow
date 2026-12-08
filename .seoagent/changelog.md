@@ -1,5 +1,16 @@
 # Changelog SEO / GEO
 
+## 2026-12-08: cotygodniowy pomiar 100 fraz (zaległy z 7.12)
+- Serper (gl/hl=pl, 8.12, jeden pomiar, wyniki z jednej chwili) + GSC 8.11–6.12. Dane: .seoagent/measure/serp-2026-12-08.json, top1.json.
+- TOP 1: 0 (tydzień temu 2). TOP 3: 2. TOP 10: 4.
+  - „chatgpt nie widzi mojego sklepu”: 1 → 2; Google pokazuje teraz /blog/chatgpt-nie-widzi-mojej-strony zamiast /blog/chatgpt-nie-widzi-sklepu.
+  - „sklep w chatgpt”: 1 → poza widocznymi wynikami (pierwsza jest pomoc OpenAI).
+  - Nowe: „jak sprawdzić czy chatgpt poleca mój sklep” #3 (/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy), „strony internetowe dywity” #6, „marketing dobre miasto” #6.
+- GSC (28 dni): „agentic commerce” 11.8 (17 wyśw., 1 klik), „pozycjonowanie stron olsztyn” 15.9, „seo olsztyn” 16.4.
+- Airtable Frazy: wszystkie 100 rekordów (status, pozycje, URL, wynik nr 1, data, historia).
+- Plan: 3 frazy „Brak strony” dopisane na 20–22.12.
+- Uwaga: pierwszy przebieg Serpera zwrócił 30 pustych wyników; powtórzone i wszystkie dały dane. Pustych wyników nie zapisujemy jako „poza top 10”.
+
 ## 2026-12-08 (wpis z 7.12 rano, opóźniony przez restarty)
 - Nowy wpis /blog/chatgpt-ads-czy-pozycjonowanie (frazy „chatgpt ads czy pozycjonowanie”, „reklama w chatgpt dla sklepu”). Fakty z 7 stron help.openai.com; Polska w samoobsłudze reklam.
 - Linki do wpisu: /blog/ile-kosztuje-pozycjonowanie-w-chatgpt (FAQ), /blog/chatgpt-poleca-konkurencje. llms.txt uzupełniony.
