@@ -21,8 +21,10 @@ import PolitykaCookies from "./pages/PolitykaCookies";
 import AiCommerceAuditPage from "./pages/AiCommerceAuditPage";
 import GeoServicePage from "./pages/GeoServicePage";
 import OlsztynPage from "./pages/OlsztynPage";
+import Home from "./pages/Home";
 
 const PAGES: Record<string, ComponentType> = {
+  "/": Home,
   "/aio": AIOPage,
   "/glossary": Glossary,
   "/mateusz-nowotka": AuthorPage,
@@ -34,6 +36,14 @@ const PAGES: Record<string, ComponentType> = {
   "/pozycjonowanie-geo": GeoServicePage,
   "/olsztyn": OlsztynPage,
 };
+
+// Pages that render their own Navigation and Footer. Their static HTML is the
+// real page, so the prerender wrapper must not add the simplified header/footer
+// (otherwise visitors see a text-only page that React then swaps out).
+export const FULL_PAGES = new Set([
+  "/", "/aio", "/mateusz-nowotka", "/calculator",
+  "/audyt-ai-dla-sklepu", "/pozycjonowanie-geo", "/olsztyn",
+]);
 
 export function render(route: string): string | null {
   const Page = PAGES[route];

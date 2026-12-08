@@ -1,5 +1,11 @@
 # Changelog SEO / GEO
 
+## 2026-12-08: koniec „podwójnego ładowania” strony
+- Problem (zgłosił właściciel): najpierw uproszczona wersja tekstowa (prerender z własnym nagłówkiem .pr), po 1–2 s podmieniana przez właściwą stronę React. Do tego <html> bez klasy „dark” do czasu startu Reacta.
+- Poprawka: strona główna, /aio, /mateusz-nowotka, /calculator, /audyt-ai-dla-sklepu, /pozycjonowanie-geo, /olsztyn mają w HTML prawdziwy wygląd strony (render komponentu z Navigation/Footer, bez wrappera .pr); usunięte startowe przesunięcia animacji; <html class="dark"> w szablonie.
+- Test (Playwright, wolne łącze, CPU x4): pierwszy widoczny kadr = docelowy wygląd; różnica przed/po starcie Reacta tylko baner cookies.
+- Zostało: wpisy blogowe, /blog, /glossary, regulamin i polityki nadal mają wersję tekstową (.pr) dopasowaną wcześniej rozmiarami; do przeglądu osobno.
+
 ## 2026-12-08: korekta pomiaru „sklep w chatgpt”
 - Błąd w raporcie z pomiaru: napisałem „1 → poza top 10”. Serper zwraca tylko 8 wyników organicznych (strona 2 i num=20 nie działają), więc prawda to „nie ma nas w top 8”.
 - Search Console (30 dni): 0 wyświetleń na zapytania zawierające „sklep w chat” i 0 wyświetleń strony /blog/sklep-specjalistyczny-w-chatgpt. TOP 1 z 3.12 to jeden pomiar Serpera, niepotwierdzony w Google.
