@@ -102,6 +102,8 @@ Czytelnik to właściciel sklepu, nie programista. W każdym wpisie z bloku 6–
 - **30.12:** w cyklu miesięcznym (zaplanowany) sprawdzamy indeksację wpisów z 3–23.12, w tym bloku o agentach zakupowych AI (6–16.12).
 - Wpisy branżowe mają TOP 1 typu „oferta agencji”. Piszemy je jako stronę z ofertą: krótka odpowiedź z ceną, zakres, proces, FAQ i CTA nad zgięciem.
 
+**Pomiar pozycji (korekta 8.12):** Serper zwraca 8 wyników, więc status „Poza top 10” znaczy „nie w top 8”. Zmianę pozycji raportujemy właścicielowi dopiero po potwierdzeniu w GSC albo w 2 kolejnych pomiarach.
+
 ## Proces jednego artykułu (codziennie) i skille
 1. **Dane dnia:** Serper/Serply top 10 dla frazy (pytania, nagłówki konkurencji), GSC dla podobnych zapytań. Sprawdzenie kanibalizacji z `client/src/data/blog/articles.json` (`seo-cluster`, 7+ wspólnych wyników = nie tworzymy nowego wpisu).
 1a. **Pytania i nowy kąt (skill `content-research-writer`, faza 1):**

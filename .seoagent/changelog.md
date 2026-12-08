@@ -1,5 +1,11 @@
 # Changelog SEO / GEO
 
+## 2026-12-08: korekta pomiaru „sklep w chatgpt”
+- Błąd w raporcie z pomiaru: napisałem „1 → poza top 10”. Serper zwraca tylko 8 wyników organicznych (strona 2 i num=20 nie działają), więc prawda to „nie ma nas w top 8”.
+- Search Console (30 dni): 0 wyświetleń na zapytania zawierające „sklep w chat” i 0 wyświetleń strony /blog/sklep-specjalistyczny-w-chatgpt. TOP 1 z 3.12 to jeden pomiar Serpera, niepotwierdzony w Google.
+- Dziś top 3 na „sklep w chatgpt” to strony OpenAI (pomoc, merchants, chatgpt.com); intencja: oficjalne informacje. Nasz wpis o sklepie niszowym jest #1 na „sklep niszowy w chatgpt”.
+- Zasada na przyszłość: spadek/wzrost raportujemy dopiero po potwierdzeniu w GSC albo w 2 kolejnych pomiarach; Serper opisujemy jako „top 8”.
+
 ## 2026-12-08: poprawka tytułu (uwaga właściciela)
 - Przegląd 4 tytułów testem właściciela przez seo-powerful-title i meta-description: agentic-commerce, chatgpt-merchants, chatgpt-ads-czy-pozycjonowanie, jak-pojawic-sie-w-google-ai-mode (title, H1, meta, schema; warianty w reviews). Wiersz 21.12 („ai kupuje za klienta”) wstrzymany: kanibalizacja z /blog/agentic-commerce.
 - /blog/chatgpt-instant-checkout, druga poprawka (właściciel nie zrozumiał „bez Twojego sklepu”): title „Płatność w ChatGPT: klient zapłaci w czacie czy w sklepie?”, nowe H1 i meta, przez seo-powerful-title i meta-description.
