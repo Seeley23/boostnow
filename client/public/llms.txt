@@ -82,7 +82,7 @@ Dla właścicieli sklepów internetowych: jak sprawić, żeby ChatGPT, Gemini, P
 - [ChatGPT Merchants: czy warto zgłosić swój sklep do ChatGPT?](https://boostnow.pl/blog/chatgpt-merchants): co daje zgłoszenie, ile pracy, stan w Polsce, Business Hub, pola formularza
 - [ChatGPT Ads czy pozycjonowanie w ChatGPT: co wybrać dla sklepu?](https://boostnow.pl/blog/chatgpt-ads-czy-pozycjonowanie): reklama wg pomocy OpenAI (kto widzi, rozliczanie, brak wpływu na odpowiedzi, Polska w samoobsłudze) vs polecenia w odpowiedziach
 - [Opisy produktów pod ChatGPT: jak pisać, by AI polecało](https://boostnow.pl/blog/opisy-produktow-pod-chatgpt): skąd ChatGPT bierze opisy (pomoc OpenAI), 7 zasad, przykład przed i po, czego nie wpisywać wg Google Merchant Center
-- [ChatGPT Instant Checkout: czy klient kupi bez sklepu?](https://boostnow.pl/blog/chatgpt-instant-checkout): stan na 12.2026 wg stron OpenAI: rezygnacja z własnej płatności w czacie, zakup u sprzedawcy, USA, brak opłat; co to znaczy dla polskiego sklepu
+- [Czy klient kupi w ChatGPT bez Twojego sklepu? (Instant Checkout)](https://boostnow.pl/blog/chatgpt-instant-checkout): stan na 12.2026 wg stron OpenAI: rezygnacja z własnej płatności w czacie, zakup u sprzedawcy, USA, brak opłat; co to znaczy dla polskiego sklepu
 
 ## Lokalne SEO
 

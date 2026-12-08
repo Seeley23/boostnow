@@ -111,6 +111,11 @@ Czytelnik to właściciel sklepu, nie programista. W każdym wpisie z bloku 6–
    - zapisz pytania i kąt w `.seoagent/reviews/<slug>.md` (sekcja „Pytania i kąt”).
 2. **Treść:** `seo-geo-aeo-master` (struktura SEO + GEO + schema) i `artykul-ux` (styl). Lint: `npm run lint:articles` (draft dopisany do listy w package.json).
 3. **Title, H1, meta, tagi:** zawsze `seo-powerful-title`, `meta-description`, `seo-title-tag-generation-with-constraints` (zasada właściciela, `context.md`).
+3a. **Test właściciela (BLOKER, dodany 8.12 po błędzie z „Instant Checkout w ChatGPT: czy działa w Polsce?”):** przed zapisem w Airtable title, H1 i meta muszą przejść 3 pytania, odpowiedzi w notatce review:
+   - Czy właściciel sklepu bez wiedzy technicznej zrozumie tytuł bez klikania? Angielska nazwa funkcji (Instant Checkout, Merchants, feed, agentic) nie może stać na początku; najwyżej w nawiasie albo po dwukropku.
+   - Czy tytuł mówi o skutku dla jego sprzedaży (klient, sklep, polecenie, sprzedaż), a nie o funkcji?
+   - Czy właściciel tak by to wpisał w Google albo zapytał w ChatGPT? Fraza z Airtable to wskazówka, nie gotowy tytuł.
+   Jeśli choć jedna odpowiedź brzmi „nie”, tytuł do poprawy przed publikacją.
 4. **Przegląd:** `editorial-seo-review`, z notatką w `.seoagent/reviews/<slug>.md`. Liczby tylko z `context.md`, GSC, GA4 albo źródła otwartego w sesji.
 5. **Publikacja:** rekord w Airtable (Title, SEO Title, Meta, Key Phrase, Content, Schema: `Article` z autorem `Person` i wydawcą, `FAQPage` z tymi samymi pytaniami co w treści; `BreadcrumbList` dodaje automatycznie `server/page-meta.ts`); dopisanie wpisu do sekcji „Sklepy w ChatGPT i agentach zakupowych AI” w `client/public/llms.txt` → commit → PR → scalenie → wdrożenie.
 6. **Kontrola na żywo:** title, H1, canonical, treść = draft, widok 390 px.
