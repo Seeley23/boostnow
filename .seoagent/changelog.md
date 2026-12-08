@@ -1,5 +1,10 @@
 # Changelog SEO / GEO
 
+## 2026-12-08: poprawka tytułu (uwaga właściciela)
+- /blog/chatgpt-instant-checkout: title „Instant Checkout w ChatGPT: czy działa w Polsce?” był niezrozumiały dla właściciela sklepu i łamał zasadę „Język właściciela sklepu” z 2.12. Nowy: title „Czy klient kupi w ChatGPT bez Twojego sklepu? | BoostNow”, H1 „Czy klient kupi w ChatGPT bez Twojego sklepu? (Instant Checkout)”, nowa meta. Airtable + schema.
+- Plan: dodany krok 3a „Test właściciela” (bloker) w procesie artykułu.
+- Do przeglądu tym samym testem: agentic-commerce, chatgpt-merchants, chatgpt-ads-czy-pozycjonowanie, jak-pojawic-sie-w-google-ai-mode (ostrożnie: część ma wyświetlenia w GSC na angielską frazę).
+
 ## 2026-12-08: wpis 2 (po południu): ChatGPT Instant Checkout
 - Nowy wpis /blog/chatgpt-instant-checkout (Airtable recpunJb4w66ZDofJ), frazy „chatgpt instant checkout”, „instant checkout chatgpt polska”, „agentic checkout chatgpt”. Article + FAQPage (5).
 - Nowy kąt zamiast planowanego: OpenAI rezygnuje z własnej płatności w czacie (chatgpt.com/pl-PL/merchants, 8.12). Zestawienie 2025 (openai.com, 29.09.2025: prowizja, Etsy) z dziś (brak opłat, zakup u sprzedawcy, USA). Wallet (help.openai.com 20001654): część płatnych użytkowników w USA, agent kończy zakup, zamówienie obsługuje sklep.
