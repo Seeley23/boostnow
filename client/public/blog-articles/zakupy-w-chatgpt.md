@@ -44,7 +44,7 @@ Porównanie, które klient robił w kilku kartach przeglądarki, dzieje się ter
 
 OpenAI pisze, że ChatGPT może tworzyć uproszczone nazwy i opisy produktów. Powód: sklepy nazywają ten sam produkt na różne sposoby.
 
-**Co to znaczy dla Ciebie:** nazwa produktu powinna być jasna od pierwszych słów. Marka, model i najważniejsza cecha wygrywają z długą listą słów kluczowych.
+**Co to znaczy dla Ciebie:** nazwa produktu powinna być jasna od pierwszych słów. Marka, model i najważniejsza cecha wygrywają z długą listą słów kluczowych. Więcej w artykule [Opisy produktów pod ChatGPT](/blog/opisy-produktow-pod-chatgpt).
 
 ### 3. Etykiety i podsumowania opinii tworzy ChatGPT
 

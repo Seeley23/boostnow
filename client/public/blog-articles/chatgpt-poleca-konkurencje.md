@@ -80,7 +80,7 @@ OpenAI pisze, że strona może trafić do wyników ChatGPT, gdy wpuszcza robota 
 
 ### 2. Odpowiedz w opisie na pytanie klienta
 
-Na początku opisu produktu napisz: co to jest, dla kogo, czym się różni i ile kosztuje. ChatGPT porównuje produkty, więc konkret wygrywa z ogólnikami.
+Na początku opisu produktu napisz: co to jest, dla kogo, czym się różni i ile kosztuje. ChatGPT porównuje produkty, więc konkret wygrywa z ogólnikami. Jak pisać takie opisy, pokazujemy w artykule [Opisy produktów pod ChatGPT](/blog/opisy-produktow-pod-chatgpt).
 
 ### 3. Pilnuj ceny i dostępności
 

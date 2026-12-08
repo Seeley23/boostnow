@@ -1663,6 +1663,91 @@ Uwaga: polska strona OpenAI dl
 
 ---
 
+### Opisy produktów pod ChatGPT: jak pisać, by AI polecało
+URL: https://boostnow.pl/blog/opisy-produktow-pod-chatgpt
+Date: 2026-12-08
+
+ChatGPT może skrócić opis Twojego produktu. Zadbaj, żeby zostało w nim to, co ważne.
+
+**Spis treści:**
+- [Skąd ChatGPT bierze opis produktu?](#skad)
+- [Co ChatGPT robi z Twoim opisem?](#co-robi)
+- [Jak pisać opis produktu pod AI: 7 zasad](#zasady)
+- [Przykład: opis przed i po](#przyklad)
+- [Czego nie wpisywać do opisu?](#czego-nie)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla)
+
+---
+
+> **Krótka odpowiedź**
+> Opis produktu pod ChatGPT zaczyna się od najważniejszych faktów: czym jest produkt, dla kogo i czym się różni. ChatGPT bierze opisy z danych o produktach od sklepów i firm zewnętrznych. Według OpenAI może je sam uprościć. Dlatego kluczowe cechy muszą być na początku i takie same w sklepie, w Google Merchant Center i w innych plikach.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Większość poradników o opisach pod AI podsuwa gotowe polecenia dla ChatGPT. Uczą, jak pisać opisy z pomocą AI.
+
+Ten artykuł mówi o czymś innym. Jak napisać opis, który ChatGPT dobrze zrozumie i pokaże klientowi.
+
+---
+
+## Skąd ChatGPT bierze opis produktu? {#skad}
+
+OpenAI wymienia wśród źródeł uporządkowane dane od sklepów i firm zewnętrznych. Podaje przykłady: cenę i opis produktu.
+
+Listę sprzedawców ChatGPT buduje z danych od firm zewnętrznych albo bezpośrednio od sklepów. Sklepy z platformy Shopify trafiają tam przez katalog Shopify.
+
+Wniosek dla sklepu: opis żyje nie tylko na stronie produktu. Krąży też w plikach produktowych, porównywarkach i katalogach.
+
+---
+
+## Co ChatGPT robi z Twoim opisem? {#co-robi}
+
+OpenAI pisze, że ChatGPT może tworzyć uproszczone nazwy i opisy produktów. Powód: sklepy opisują ten sam produkt na różne sposoby.
+
+ChatGPT dodaje też własne etykiety, na przykład „budżetowy”. OpenAI zaznacza, że to nie są sprawdzone ani gwarantowane informacje.
+
+Sprzedawców przy produkcie ChatGPT układa między innymi według dostępności, ceny, jakości i tego, czy sklep jest producentem. Opis ma więc wpływ na to, jak produkt zostanie streszczony. O kolejności sklepów decydują też inne dane.
+
+---
+
+## Jak pisać opis produktu pod AI: 7 zasad {#zasady}
+
+1. **Najważniejsze na początku.** Google radzi wpisać kluczowe informacje w pierwszych 160–500 znakach opisu. To samo pomaga przy skracaniu przez ChatGPT.
+2. **Konkretne cechy zamiast przymiotników.** Wymiary, materiał, skład, pojemność, wersje. „Wysoka jakość” niczego nie mówi.
+3. **Dla kogo jest produkt.** Napisz wprost, do czego służy i komu się przyda. Klient pyta ChatGPT właśnie tak: „co kupić do…”.
+4. **Nazwa jasna od pierwszych słów.** Google podaje, że użytkownicy widzą zwykle tylko pierwsze 70 znaków tytułu. Marka, model i główna cecha idą na start.
+5. **Te same dane wszędzie.** Opis i tytuł mają się zgadzać ze stroną produktu i z plikiem produktowym. Tak wymaga Google Merchant Center.
+6. **Osobny opis dla każdego produktu.** Bez opisu produkt w Merchant Center dostaje ostrzeżenie. Google pisze, że jego skuteczność może być wtedy ograniczona.
+7. **Pytania klientów w treści strony.** Rozmiar, zwroty, pielęgnacja, zgodność. Te informacje lepiej dać na stronę produktu, a nie do opisu w pliku.
+
+Opinie też się liczą. OpenAI pisze, że ChatGPT streszcza opinie z publicznych stron. Więcej o tym w artykule [Zakupy w ChatGPT: 6 zmian dla Twojego sklepu](/blog/zakupy-w-chatgpt).
+
+---
+
+## Przykład: opis przed i po {#przyklad}
+
+Poniższy przykład jest wymyślony, żeby pokazać zasadę.
+
+**Przed:**
+„Najlepszy kubek na rynku!!! SUPER PROMOCJA, darmowa dostawa. Lepszy niż inne kubki, sprawdź nasz sklep!”
+
+**Po:**
+„Kubek termiczny 450 ml ze stali nierdzewnej, trzyma ciepło napoju do 6 godzin. Dla osób, które piją kawę w drodze: szczelna pokrywka, mieści się w uchwycie samochodowym. Kolory: czarny, zielony, beżowy.”
+
+Wersja „po” mówi, czym jest produkt, dla kogo jest i czym się wyróżnia. Wersja „przed” łamie kilka zasad Google naraz.
+
+Jeśli piszesz o czasie trzymania ciepła, podawaj tylko wartość sprawdzoną przez producenta.
+
+---
+
+## Czego nie wpisywać do opisu? {#czego-nie}
+
+Google Merchant Center wymienia
+
+---
+
 ### ChatGPT Ads czy pozycjonowanie w ChatGPT: co wybrać dla sklepu?
 URL: https://boostnow.pl/blog/chatgpt-ads-czy-pozycjonowanie
 Date: 2026-12-08
@@ -2178,70 +2263,6 @@ Firmy z Dobrego Miasta mogą wybrać jedną z dwóch strategii — lub połączy
 | **Liczba podstron lokalnych** | 3-5 | 8-15 |
 | **Budżet miesięczny** | 900-1 400 PLN | 1 800-3 500 PLN |
 | **Czas do ef
-
----
-
-### Co To Jest SEO — Przewodnik dla Właścicieli Firm 2026
-URL: https://boostnow.pl/blog/co-to-jest-seo
-Date: 2026-06-02
-
-Twoja konkurencja zbiera klientów z Google. Ty? To może się zmienić.
-
-**W tym artykule:**
-- [Co to jest SEO i dlaczego Twoja firma go potrzebuje?](#czym-jest)
-- [Jak SEO przekłada się na klientów — na przykładzie Caruma](#caruma)
-- [Ile klientów tracisz miesięcznie bez SEO?](#tracisz)
-- [Jak wybrać agencję SEO, która faktycznie dowiezie wyniki?](#wybor)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> Co to jest SEO — to skrót od Search Engine Optimization, czyli pozycjonowania strony w wyszukiwarce Google tak, żeby pojawiała się na pierwszych pozycjach gdy klienci szukają Twoich usług. Strona na pozycji 1 Google zbiera 27.6% kliknięć (Backlinko, 2024). BoostNow doprowadził Caruma z zera do 151 000 wyświetleń w Google w 90 dni (+12 421%), z TOP 1-2 organicznie na 5+ frazach globalnych. SEO to nie wydatek, to inwestycja która po 9-18 miesiącach generuje klientów bez płacenia za każde kliknięcie.
-> *Zaktualizowano: czerwiec 2026*
-
----
-
-Wpisz w Google główne zapytanie Twojego klienta — np. „[Twoja usługa] [Twoje miasto]”. Kto jest na pierwszych trzech pozycjach? To są firmy które dostają klientów którzy mogą być Twoi. Jeśli Twojej tam nie ma — każde wyszukanie tej frazy to klient idący gdzie indziej. SEO odwraca tę sytuację. 93% doświadczeń online zaczyna się od wyszukiwarki (Search Engine Journal, 2025) — strona bez SEO jest niewidoczna dla całej tej grupy.
-
----
-
-## Co to jest SEO i dlaczego Twoja firma go potrzebuje? {#czym-jest}
-
-Co to jest SEO — to systematyczna optymalizacja strony tak, żeby Google wybierał ją jako wynik dla zapytań Twoich potencjalnych klientów. SEO nie polega na sztuczkach ani trikach — bazuje na zrozumieniu jak Google ocenia strony i dostarczeniu mu sygnałów, których szuka: jakość treści, autorytet domeny, szybkość strony, doświadczenie autora.
-
-SEO różni się od reklam Google Ads jedną fundamentalną cechą: **ruch organiczny nie kosztuje za kliknięcie.** Raz zbudowana pozycja generuje klientów miesiącami i latami. Badanie Ahrefs (2024) pokazuje, że strony w TOP 3 zdobyły tę pozycję średnio po 2-3 latach budowania autorytetu — z BoostNow Caruma osiągnęła to w 90 dni, dla 5+ fraz globalnych.
-
-Dla Twojej firmy SEO oznacza widoczność dla osób które aktywnie szukają Twoich usług — w momencie gdy są gotowi kupić.
-
----
-
-## Jak SEO przekłada się na klientów — na przykładzie Caruma {#caruma}
-
-Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny przykład, że SEO działa szybko gdy strategia jest właściwa. **W 90 dni od wdrożenia BoostNow Caruma osiągnęła: 151 000 wyświetleń w Google (+12 421% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie na 5+ frazach globalnych EN.**
-
-Caruma zdominowała kategorię DPP — fashion, textiles, batteries, electronics — wyprzedzając globalnych konkurentów. Drugi klient BoostNow, SU-2 Kiteboards, osiągnął TOP 1 i TOP 2 organicznie globalnie w 120 dni dla fraz e-commerce. To nie obietnice — to udokumentowane wyniki.
-
-SEO przekłada się na klientów wtedy, gdy strategia obejmuje trzy obszary jednocześnie: technikalia (szybkość, indeksowanie), content (słowa kluczowe, jakość) i autorytet domeny (linki, wzmianki).
-
----
-
-## Ile klientów tracisz miesięcznie bez SEO? {#tracisz}
-
-Liczba klientów których tracisz bez SEO zależy od Twojej branży i lokalizacji — ale każda firma traci konkretną, mierzalną liczbę. **Strona na pozycji 1 Google dla frazy o 1 000 wyszukań miesięcznie zbiera średnio 276 odwiedzin.** Przy konwersji 3% to 8 zapytań ofertowych miesięcznie z jednej frazy. Twoja branża ma zazwyczaj 20-50 wartościowych fraz głównych.
-
-Tabela poniżej pokazuje rozkład kliknięć w Google według pozycji — dane Backlinko (2024):
-
-| Pozycja w Google | % kliknięć | Liczba klientów z 1000 wyszukań/mies. |
-|---|---|---|
-| 1 | 27.6% | ~276 |
-| 2 | 15.8% | ~158 |
-| 3 | 11.0% | ~110 |
-| 4-10 | 5-2% | 50-20 każda |
-| 11+ | <1% | <10 |
-
-Jeśli Twoja firma jest poza pierwszą dziesiątką — tracisz praktycznie wsz
 
 ---
 
