@@ -13,3 +13,12 @@
 - 20001210 Campaigns: CPM, CPC, konwersje; „You do not pay per conversion”; minimalny budżet zależy od waluty (tabeli nie odczytano – brak kwoty w tekście).
 - 20001268 Product feeds: reklamy z pliku wśród najlepszych w programie; w becie produkty tylko w reklamach, nie w organicznych rozmowach.
 - 20001220 FAQ: beta, brak benchmarków.
+
+## Tytuł (skill seo-powerful-title + meta-description, 8.12, przegląd testem właściciela)
+Fraza: reklama w chatgpt dla sklepu / chatgpt ads czy pozycjonowanie.
+- A „Reklama w ChatGPT czy pozycjonowanie: co wybrać dla sklepu?” (59) – polska nazwa zamiast „ChatGPT Ads”. WYBRANY.
+- B „Płatna reklama w ChatGPT czy polecenie AI: co da więcej?” (56) – bez frazy „pozycjonowanie”.
+- C „Reklama w ChatGPT: płacić czy postawić na polecenia AI?” (55) – mniej jasne porównanie.
+- H1: „Reklama w ChatGPT czy polecenie w odpowiedzi: co wybrać dla sklepu?”
+- Meta (wariant B z 3): „Reklama w ChatGPT nie sprawi, że ChatGPT poleci Twój sklep. Zobacz różnice: kto widzi reklamy, za co płacisz i co wybrać.” (121)
+- Test właściciela: 1 tak (polski sens przed/obok angielskiej nazwy), 2 tak (sklep/sprzedaż), 3 tak.
