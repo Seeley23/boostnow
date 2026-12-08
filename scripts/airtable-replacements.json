@@ -1,10 +1,1 @@
-[
-  {
-    "from": "Na stronie dla sprzedawców OpenAI pisze jednak, że rezygnuje z własnej płatności w czacie. Zakupy kończą się na stronach sklepów.",
-    "to": "Na stronie dla sprzedawców OpenAI pisze jednak, że rezygnuje z własnej płatności w czacie. Zakupy kończą się na stronach sklepów. Co to zmienia, opisujemy w artykule [Instant Checkout w ChatGPT](/blog/chatgpt-instant-checkout)."
-  },
-  {
-    "from": "Wyniki oparte na plikach od sklepów działają na razie w USA.",
-    "to": "Wyniki oparte na plikach od sklepów działają na razie w USA. Gdzie klient płaci za taki zakup, piszemy w artykule [Instant Checkout w ChatGPT](/blog/chatgpt-instant-checkout)."
-  }
-]
+[]
