@@ -1,5 +1,12 @@
 # Changelog SEO / GEO
 
+## 2026-12-08: wpis 2 (po południu): ChatGPT Instant Checkout
+- Nowy wpis /blog/chatgpt-instant-checkout (Airtable recpunJb4w66ZDofJ), frazy „chatgpt instant checkout”, „instant checkout chatgpt polska”, „agentic checkout chatgpt”. Article + FAQPage (5).
+- Nowy kąt zamiast planowanego: OpenAI rezygnuje z własnej płatności w czacie (chatgpt.com/pl-PL/merchants, 8.12). Zestawienie 2025 (openai.com, 29.09.2025: prowizja, Etsy) z dziś (brak opłat, zakup u sprzedawcy, USA). Wallet (help.openai.com 20001654): część płatnych użytkowników w USA, agent kończy zakup, zamówienie obsługuje sklep.
+- Uwaga: źródła OpenAI nie są w pełni spójne (strona sprzedawców vs pomoc o Wallet); we wpisie oba stany opisane osobno, bez dat, których OpenAI nie podaje.
+- Linki do wpisu: /blog/zakupy-w-chatgpt, /blog/agentic-commerce (airtable-replace), llms.txt.
+- Do zgłoszenia w GSC: /blog/chatgpt-instant-checkout.
+
 ## 2026-12-08: wpis 1 (rano): opisy produktów pod ChatGPT
 - Nowy wpis /blog/opisy-produktow-pod-chatgpt (Airtable recKZ2433LmpX0Hfd), frazy „opisy produktów pod chatgpt”, „jak pisać opisy produktów pod ai”. Article + FAQPage (5).
 - Fakty: help.openai.com 11128490 (ChatGPT może upraszczać nazwy i opisy; źródła danych), Google Merchant Center: opis (5000 zn., 160–500 zn.) i tytuł (150 zn., 70 widocznych). Przykład przed/po oznaczony jako wymyślony.
