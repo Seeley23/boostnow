@@ -102,7 +102,7 @@ Zakupy z pomocą AI szybko się zmieniają. Co nadchodzi, opisujemy w artykule [
 
 - **Nie kupuj opinii.** Google zabrania opinii w zamian za pieniądze, rabaty albo darmowe produkty i usuwa takie opinie.
 - **Nie płać za „zgłoszenie sklepu do ChatGPT”.** Według OpenAI wyniki zakupowe nie są reklamami, a miejsca w wynikach nikt nie gwarantuje.
-- **Nie myl reklamy z poleceniem.** OpenAI pisze, że reklamy w ChatGPT są oddzielone od wyników zakupowych.
+- **Nie myl reklamy z poleceniem.** OpenAI pisze, że reklamy w ChatGPT są oddzielone od wyników zakupowych. Porównanie obu dróg: [ChatGPT Ads czy pozycjonowanie?](/blog/chatgpt-ads-czy-pozycjonowanie).
 - **Nie zmieniaj wszystkiego naraz.** Popraw 2–3 rzeczy z testu i powtórz go po kilku tygodniach.
 
 Ile kosztuje taka praca, opisujemy w artykule [Ile kosztuje pozycjonowanie w ChatGPT](/blog/ile-kosztuje-pozycjonowanie-w-chatgpt).

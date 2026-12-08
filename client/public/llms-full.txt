@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2026-12-06
+> Generated: 2026-12-08
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -1663,6 +1663,98 @@ Uwaga: polska strona OpenAI dl
 
 ---
 
+### ChatGPT Ads czy pozycjonowanie w ChatGPT: co wybrać dla sklepu?
+URL: https://boostnow.pl/blog/chatgpt-ads-czy-pozycjonowanie
+Date: 2026-12-08
+
+Reklama w ChatGPT czy polecenie w samej odpowiedzi? To dwie różne rzeczy.
+
+**Spis treści:**
+- [Czym jest reklama w ChatGPT?](#reklama)
+- [Czym jest pozycjonowanie w ChatGPT?](#pozycjonowanie)
+- [Porównanie: reklama czy pozycjonowanie](#porownanie)
+- [Reklamy z pliku produktowego](#plik)
+- [Co wybrać dla sklepu?](#wybor)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla)
+
+---
+
+> **Krótka odpowiedź**
+> Reklama w ChatGPT to płatne, oznaczone miejsce pod odpowiedzią czatu. Według OpenAI reklamy nie wpływają na to, co ChatGPT odpowiada i kogo poleca. Pozycjonowanie w ChatGPT to praca nad tym, żeby sam ChatGPT wybierał Twój sklep w odpowiedzi. Reklama działa, dopóki płacisz, a pozycjonowanie buduje obecność, która zostaje. Polskie firmy mogą już zakładać konto reklamowe samodzielnie.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Właściciel sklepu widzi dziś dwie oferty. Jedna mówi: kup reklamę w ChatGPT. Druga: zadbaj, żeby ChatGPT sam Cię polecał.
+
+Obie dotyczą ChatGPT, ale działają zupełnie inaczej. Ten artykuł zestawia je na podstawie stron pomocy OpenAI.
+
+---
+
+## Czym jest reklama w ChatGPT? {#reklama}
+
+OpenAI opisuje reklamy tak: to płatne miejsca, wyraźnie oznaczone i pokazywane osobno od odpowiedzi ChatGPT. Pojawiają się pod odpowiedzią czatu.
+
+Według OpenAI reklamy mogą zobaczyć użytkownicy darmowego planu Free i planu Go. Użytkownicy planów Plus, Pro i biznesowych reklam nie widzą. Nie widzą ich też osoby poniżej 18 lat.
+
+Najważniejsze zdanie z pomocy OpenAI: reklamy nie wpływają na odpowiedzi ChatGPT. Reklamodawca nie może zmienić ani ustawić kolejności tego, co ChatGPT odpowiada.
+
+Którą reklamę pokazać, system wybiera według rozmowy, strony docelowej, treści reklamy i wskazówek od reklamodawcy. OpenAI zaznacza, że te wskazówki to nie dokładne słowa kluczowe i nie gwarantują wyświetlenia.
+
+---
+
+## Czym jest pozycjonowanie w ChatGPT? {#pozycjonowanie}
+
+Pozycjonowanie w ChatGPT to praca nad tym, żeby ChatGPT sam wybierał Twój sklep w odpowiedzi. Tego miejsca nie da się kupić.
+
+OpenAI pisze, że wyniki zakupowe w ChatGPT nie są reklamami. ChatGPT bierze pod uwagę dane o produktach, opinie i treści z innych stron.
+
+Co dokładnie decyduje o poleceniu, opisujemy w artykule [ChatGPT poleca konkurencję?](/blog/chatgpt-poleca-konkurencje).
+
+---
+
+## Porównanie: reklama czy pozycjonowanie {#porownanie}
+
+| | Reklama w ChatGPT | Pozycjonowanie w ChatGPT |
+|---|---|---|
+| Gdzie się pokazuje | pod odpowiedzią, z oznaczeniem reklamy | w samej odpowiedzi ChatGPT |
+| Kto to widzi | użytkownicy planów Free i Go | wszyscy użytkownicy |
+| Za co płacisz | za wyświetlenia albo kliknięcia | za pracę nad sklepem |
+| Jak długo działa | dopóki płacisz | efekt zostaje, ale trzeba go pilnować |
+| Wpływ na odpowiedź | według OpenAI żaden | to jest cel tej pracy |
+
+OpenAI pisze też, że w kampanii nastawionej na sprzedaż nadal płacisz za kliknięcia albo wyświetlenia, a nie za sprzedaż.
+
+---
+
+## Reklamy z pliku produktowego {#plik}
+
+Sklep może wgrać do panelu reklamowego plik z listą produktów. Reklama pokazuje wtedy kartę produktu ze zdjęciem, nazwą, oceną i ceną.
+
+OpenAI pisze, że reklamy z pliku produktowego należą do najlepiej działających w programie. Jest jednak ważne zastrzeżenie.
+
+Produkty z tego pliku są w czasie testów używane tylko w reklamach. Nie pojawiają się w zwykłych odpowiedziach ChatGPT.
+
+Plik do reklam to więc co innego niż zgłoszenie sklepu do ChatGPT. O tym drugim piszemy w artykule [ChatGPT Merchants: czy warto zgłosić sklep?](/blog/chatgpt-merchants).
+
+---
+
+## Co wybrać dla sklepu? {#wybor}
+
+| Twoja sytuacja | Co ma sens |
+|---|---|
+| ChatGPT w ogóle nie zna Twojego sklepu | najpierw pozycjonowanie: dane, opisy, opinie |
+| Masz sezonową promocję i budżet na test | reklama jako krótki test |
+| Twoi klienci to głównie firmy | pamiętaj, że plany biznesowe nie widzą reklam |
+| Chcesz efektu, który zostaje | pozycjonowanie |
+
+OpenAI pisze, że reklamy są w fazie testów. Nie ma jeszcze porównań wyników między branżami.
+
+W Europejskim Obszar
+
+---
+
 ### Ile kosztuje pozycjonowanie sklepu w ChatGPT i AI? Za co płacisz, a za co nie
 URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie-w-chatgpt
 Date: 2026-12-03
@@ -2150,56 +2242,6 @@ Tabela poniżej pokazuje rozkład kliknięć w Google według pozycji — dane B
 | 11+ | <1% | <10 |
 
 Jeśli Twoja firma jest poza pierwszą dziesiątką — tracisz praktycznie wsz
-
----
-
-### SEO 2026 — Pełna Mapa Dyscypliny: Od Podstaw do GEO i AEO
-URL: https://boostnow.pl/blog/seo
-Date: 2026-06-26
-
-SEO nie umarło. Ewoluowało. Firmy, które tego nie wiedzą, tracą 40% rynku do AI search.
-
-**W tym artykule:**
-- [Czym jest SEO w 2026 — definicja po ewolucji](#czym-jest)
-- [Architektura SEO 2026: cztery warstwy, które muszą zagrać razem](#architektura)
-- [Jak SEO ewoluowało od 2010 do 2026 — trzy ery](#ewolucja)
-- [Case studies BoostNow: jak nowoczesne SEO buduje widoczność klientów](#case-studies)
-- [Mapa klasterów SEO w BoostNow — gdzie zacząć dla Twojej firmy](#mapa)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> SEO (Search Engine Optimization) to dyscyplina optymalizacji widoczności strony w wyszukiwarkach — w 2026 obejmująca **cztery zintegrowane warstwy: techniczną** (Core Web Vitals, indeksowalność, Schema), **content** (E-E-A-T, fraza kluczowa, intencja użytkownika), **autorytet** (backlinki, wzmianki, Knowledge Graph) i **AI** (GEO + AEO dla ChatGPT, Perplexity, Gemini, Google AI Overview). W 2026 klasyczne pozycje Google obsługują ~60% zapytań informacyjnych — pozostałe ~40% trafia do AI search (Search Engine Land, Q1 2026). **Firma z SEO tylko w klasycznym sensie traci 40% potencjalnych klientów.** BoostNow buduje strategie SEO + GEO + AEO dla klientów B2B w Polsce i globalnie. Caruma (Digital Product Passport) osiągnęła 151 000 wyświetleń organicznych Google w 90 dni i cytowania w Google AI Overview **obok KPMG i Komisji Europejskiej** — od zera ruchu i zerowej rozpoznawalności marki.
-> *Zaktualizowano: czerwiec 2026*
-
----
-
-W Polsce o SEO mówi się od około 2008 roku — dyscyplina ewoluowała w trzech wyraźnych erach. Największy błąd polskich firm w 2026 to traktowanie SEO jak listy czynności z lat 2015-2018: meta tagi, frazy w nagłówkach, linki z katalogów. **Współczesne SEO to architektura, nie lista zadań.** Cztery warstwy, które muszą zagrać razem — i firma, która pracuje tylko na jednej z nich, marnuje budżet pozostałych.
-
----
-
-## Czym jest SEO w 2026 — definicja po ewolucji {#czym-jest}
-
-SEO w 2026 to **dyscyplina optymalizacji widoczności marki w ekosystemie wyszukiwań** — Google, Bing, ChatGPT, Perplexity, Gemini, Google AI Overview, Google Maps, YouTube. Definicja musiała się rozszerzyć, bo same wyszukiwarki się rozszerzyły. W 2018 SEO oznaczało w praktyce „optymalizację pod Google". W 2026 SEO obsługuje co najmniej osiem równoległych kanałów, które mogą odpowiadać na to samo zapytanie klienta.
-
-Kluczowa konsekwencja: **SEO przestało być walką o pozycję**. Stało się walką o **widoczność marki w pierwszym ekranie odpowiedzi** — niezależnie od formatu tego ekranu. Pozycja 1 w klasycznym Google jest jednym z kilku celi. Równie ważne: Local Pack (46% kliknięć dla zapytań lokalnych), Featured Snippet (najwyższa pozycja informacyjna), AI Overview (top wyników dla 40% zapytań informacyjnych), Knowledge Panel (autorytet encji marki), cytowanie w ChatGPT lub Perplexity.
-
-BoostNow definiuje SEO jako **architekturę widoczności marki w czterech warstwach** — nie listę czynności do odhaczenia. To różnica między strategią a checkliste.
-
----
-
-## Architektura SEO 2026: cztery warstwy, które muszą zagrać razem {#architektura}
-
-Pełna strategia SEO w 2026 obejmuje cztery warstwy. Brak jednej powoduje **niemożliwość osiągnięcia pełnych efektów pozostałych trzech** — to nie jest pięć niezależnych obszarów, to zintegrowana architektura. Tabela pokazuje, co obejmuje każda warstwa.
-
-| Warstwa | Co obejmuje | Kluczowe sygnały | Czas do efektów |
-|---|---|---|---|
-| **1. Techniczna** | Core Web Vitals, indeksowalność, struktura URL, Schema markup, sitemap, robots.txt | LCP < 2.5s, CLS < 0.1, INP < 200ms | 4-12 tygodni |
-| **2. Content** | Frazy kluczowe, intencja użytkownika, E-E-A-T, struktura nagłówków, FAQ | Autorytet autora, semantyka tematyczna | 3-9 miesięcy |
-| **3. Autorytet** | Backlinki z autorytetatywnych źródeł, wzmianki w mediach, Knowledge Graph, opinie | Domain Rating, citation flow, brand mentions | 6-18 miesięcy |
-| **4. AI (GEO + AEO)** | Person Schema, llms.txt, chun
 
 ---
 

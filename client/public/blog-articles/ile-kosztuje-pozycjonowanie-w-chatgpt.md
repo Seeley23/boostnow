@@ -115,7 +115,7 @@ Kliknięcia z AI w Google sprawdzisz w Search Console. Opisujemy to w artykule [
 W BoostNow audyt jest bezpłatny, a stała praca kosztuje od 800 zł netto miesięcznie. Płacisz za pracę nad sklepem, nie za miejsce w odpowiedzi ChatGPT, którego nie da się kupić.
 
 **Czy za polecenie w ChatGPT trzeba płacić OpenAI?**
-Nie. ChatGPT sam wybiera, kogo poleca. Płatna jest tylko reklama w ChatGPT. To osobna usługa, która działa tylko, dopóki płacisz.
+Nie. ChatGPT sam wybiera, kogo poleca. Płatna jest tylko reklama w ChatGPT, która działa, dopóki płacisz. Porównanie opisujemy w artykule [ChatGPT Ads czy pozycjonowanie?](/blog/chatgpt-ads-czy-pozycjonowanie).
 
 **Czy abonament ChatGPT Plus pomaga mojemu sklepowi?**
 Nie. Abonament daje dostęp do narzędzia Tobie. Nie wpływa na to, co ChatGPT poleca Twoim klientom.
