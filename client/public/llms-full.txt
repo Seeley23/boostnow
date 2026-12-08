@@ -169,9 +169,9 @@ OpenAI uruchomiło Centrum dla firm. Przejmiesz w nim profil firmy w ChatGPT i u
 
 ---
 
-### Jak pojawić się w Google AI Mode? 5 kroków, żeby AI Google polecało Twój sklep
+### Jak pojawić się w Google AI Mode (Tryb AI)? 5 kroków, żeby Google polecało Twój sklep
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-google-ai-mode
-Date: 2026-12-02
+Date: 2026-12-08
 
 Google ma już czat AI, który odpowiada klientom zamiast listy stron.
 
@@ -844,9 +844,9 @@ Więcej przeczytasz w artykule [co to jest GEO](/blog/geo-co-to-jest). Ile to ko
 
 ---
 
-### Agentic commerce: co to jest i co zmienia dla Twojego sklepu w Polsce
+### Agentic commerce: gdy AI kupuje za klienta. Co to zmienia dla Twojego sklepu?
 URL: https://boostnow.pl/blog/agentic-commerce
-Date: 2026-12-04
+Date: 2026-12-08
 
 AI szuka, porównuje i kupuje za klienta. To właśnie agentic commerce.
 
@@ -1748,7 +1748,7 @@ Google Merchant Center wymienia
 
 ---
 
-### ChatGPT Ads czy pozycjonowanie w ChatGPT: co wybrać dla sklepu?
+### Reklama w ChatGPT czy polecenie w odpowiedzi: co wybrać dla sklepu?
 URL: https://boostnow.pl/blog/chatgpt-ads-czy-pozycjonowanie
 Date: 2026-12-08
 
