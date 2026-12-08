@@ -110,7 +110,7 @@ Czytelnik to właściciel sklepu, nie programista. W każdym wpisie z bloku 6–
    - pytania trafiają do H2 i do FAQ (+ FAQPage), kąt do krótkiej odpowiedzi na górze;
    - zapisz pytania i kąt w `.seoagent/reviews/<slug>.md` (sekcja „Pytania i kąt”).
 2. **Treść:** `seo-geo-aeo-master` (struktura SEO + GEO + schema) i `artykul-ux` (styl). Lint: `npm run lint:articles` (draft dopisany do listy w package.json).
-3. **Title, H1, meta, tagi:** zawsze `seo-powerful-title`, `meta-description`, `seo-title-tag-generation-with-constraints` (zasada właściciela, `context.md`).
+3. **Title, H1, meta, tagi:** zawsze `seo-powerful-title`, `meta-description`, `seo-title-tag-generation-with-constraints` (zasada właściciela, `context.md`). BLOKER (8.12): skill wywołany narzędziem Skill, a jego 3 warianty i wybór zapisane w `.seoagent/reviews/<slug>.md`, sekcja „Tytuł”. Bez tego nie ma publikacji.
 3a. **Test właściciela (BLOKER, dodany 8.12 po błędzie z „Instant Checkout w ChatGPT: czy działa w Polsce?”):** przed zapisem w Airtable title, H1 i meta muszą przejść 3 pytania, odpowiedzi w notatce review:
    - Czy właściciel sklepu bez wiedzy technicznej zrozumie tytuł bez klikania? Angielska nazwa funkcji (Instant Checkout, Merchants, feed, agentic) nie może stać na początku; najwyżej w nawiasie albo po dwukropku.
    - Czy tytuł mówi o skutku dla jego sprzedaży (klient, sklep, polecenie, sprzedaż), a nie o funkcji?
