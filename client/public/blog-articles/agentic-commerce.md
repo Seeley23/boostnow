@@ -47,7 +47,7 @@ OpenAI stworzyło razem z firmą Stripe otwarty standard o nazwie Agentic Commer
 
 Według OpenAI sklepy przekazują przez niego pliki z listą produktów i promocjami, także przez systemy, których już używają. ChatGPT pokazuje potem produkty obok siebie: z ceną, opiniami i najważniejszymi cechami.
 
-OpenAI pisze, że te zakupy w ChatGPT są dostępne dla użytkowników planów Free, Go, Plus i Pro. Wyniki oparte na plikach od sklepów działają na razie w USA.
+OpenAI pisze, że te zakupy w ChatGPT są dostępne dla użytkowników planów Free, Go, Plus i Pro. Wyniki oparte na plikach od sklepów działają na razie w USA. Gdzie klient płaci za taki zakup, piszemy w artykule [Instant Checkout w ChatGPT](/blog/chatgpt-instant-checkout).
 
 Co te zakupy zmieniają w sprzedaży, opisujemy w artykule [Zakupy w ChatGPT: 6 zmian dla Twojego sklepu](/blog/zakupy-w-chatgpt).
 

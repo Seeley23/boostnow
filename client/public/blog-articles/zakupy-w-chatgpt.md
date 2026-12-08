@@ -82,7 +82,7 @@ Klient może zapisać produkt w swojej bibliotece w ChatGPT i ułożyć zapisane
 
 Częściowo. Polska strona OpenAI dla sprzedawców podaje, że funkcje zakupowe ChatGPT działają na razie w USA. Z czasem mają trafić do kolejnych regionów.
 
-Kupowanie bezpośrednio w czacie, czyli Natychmiastowy Zakup, OpenAI uruchomiło w USA. Na stronie dla sprzedawców OpenAI pisze jednak, że rezygnuje z własnej płatności w czacie. Zakupy kończą się na stronach sklepów.
+Kupowanie bezpośrednio w czacie, czyli Natychmiastowy Zakup, OpenAI uruchomiło w USA. Na stronie dla sprzedawców OpenAI pisze jednak, że rezygnuje z własnej płatności w czacie. Zakupy kończą się na stronach sklepów. Co to zmienia, opisujemy w artykule [Instant Checkout w ChatGPT](/blog/chatgpt-instant-checkout).
 
 Czy zgłaszać sklep do OpenAI, opisujemy w artykule [ChatGPT Merchants: czy warto zgłosić sklep?](/blog/chatgpt-merchants).
 

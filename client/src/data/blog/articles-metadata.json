@@ -1048,7 +1048,7 @@
     "meta_description": "Agentic commerce po polsku: co to jest, czy działa w Polsce i 5 rzeczy, które sklep może zrobić już dziś.",
     "semantic_anchors": "agentic commerce",
     "target_industry": "General",
-    "word_count": 1123,
+    "word_count": 1136,
     "slug": "agentic-commerce",
     "date": "2026-12-04",
     "schemaJson": {
@@ -2906,7 +2906,7 @@
     "meta_description": "Zakupy w ChatGPT po polsku: 6 zmian, które dotyczą Twojego sklepu, czy działa to w Polsce i co zrobić już teraz.",
     "semantic_anchors": "zakupy w chatgpt",
     "target_industry": "General",
-    "word_count": 1068,
+    "word_count": 1078,
     "slug": "zakupy-w-chatgpt",
     "date": "2026-12-05",
     "schemaJson": {
@@ -5277,6 +5277,93 @@
   },
   {
     "id": 59,
+    "title": "ChatGPT Instant Checkout: czy klient kupi bez sklepu?",
+    "seoTitle": "Instant Checkout w ChatGPT: czy działa w Polsce? | BoostNow",
+    "meta_description": "Czy klient kupi w ChatGPT bez wchodzenia do sklepu? Co OpenAI zmieniło w Instant Checkout i co to znaczy dla Twojego sklepu.",
+    "semantic_anchors": "chatgpt instant checkout",
+    "target_industry": "General",
+    "word_count": 912,
+    "slug": "chatgpt-instant-checkout",
+    "date": "2026-12-08",
+    "schemaJson": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "ChatGPT Instant Checkout: czy klient kupi bez sklepu?",
+          "description": "Czy klient kupi w ChatGPT bez wchodzenia do sklepu? Co OpenAI zmieniło w Instant Checkout i co to znaczy dla Twojego sklepu.",
+          "inLanguage": "pl-PL",
+          "datePublished": "2026-12-08",
+          "dateModified": "2026-12-08",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/chatgpt-instant-checkout"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka",
+            "url": "https://boostnow.pl/mateusz-nowotka"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "BoostNow",
+            "url": "https://boostnow.pl",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://boostnow.pl/images/logo.svg"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Czy Instant Checkout w ChatGPT działa w Polsce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Według OpenAI zakupy w ChatGPT działają na razie w USA. OpenAI pisze też, że rezygnuje z własnej płatności w czacie."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Gdzie klient kończy zakup, gdy znajdzie produkt w ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Według polskiej strony OpenAI dla sprzedawców na stronie internetowej lub w aplikacji sprzedawcy."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy sklep płaci OpenAI za sprzedaż z ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Według OpenAI za zakupy rozpoczęte w ChatGPT nie ma opłat. W 2025 roku przy Instant Checkout sklep płacił niewielką prowizję."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czym jest Agentic Commerce Protocol?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "To otwarty standard OpenAI do handlu z pomocą AI. Według OpenAI dziś usprawnia wyszukiwanie produktów, a z czasem ma obsłużyć cały zakup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Co sklep może zrobić już teraz?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Zadbać o aktualne ceny i dostępność, jasne opisy produktów, prosty koszyk i pomiar ruchu z ChatGPT w Google Analytics."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 60,
     "title": "Agencja Reklamowa Stawiguda — Meta Ads, Google Ads, Social Media, Branding [2026]",
     "seoTitle": "Agencja Reklamowa Stawiguda — Meta + Google Ads 2026",
     "meta_description": "Agencja reklamowa Stawiguda 2026 — Meta Ads, Google Ads, social media, branding dla firm z gminy. Pakiety od 1 500 PLN. BoostNow.",
@@ -5358,7 +5445,7 @@
     }
   },
   {
-    "id": 60,
+    "id": 61,
     "title": "Projektowanie Stron WWW Stawiguda — Strony dla Firm Lokalnych [2026]",
     "seoTitle": "Projektowanie Stron WWW Stawiguda — Pakiety 2026",
     "meta_description": "Projektowanie stron www Stawiguda 2026 — strona dla firmy z gminy z SEO od dnia 1. Pakiety od 4 500 PLN. BoostNow.",
@@ -5440,7 +5527,7 @@
     }
   },
   {
-    "id": 61,
+    "id": 62,
     "title": "Tworzenie Stron Internetowych Olsztyn — Strony z SEO + GEO od Dnia 1 [2026]",
     "seoTitle": "Tworzenie Stron Internetowych Olsztyn 2026",
     "meta_description": "Tworzenie stron internetowych Olsztyn 2026 — strony z SEO + GEO od dnia 1 dla firm miejskich. Pakiety od 6 500 PLN. BoostNow.",
@@ -5522,7 +5609,7 @@
     }
   },
   {
-    "id": 62,
+    "id": 63,
     "title": "Pozycjonowanie w AI: Co Musi Wiedzieć Twoja Firma w 2026",
     "seoTitle": "Pozycjonowanie w AI — Czy ChatGPT Zna Twoją Firmę?",
     "meta_description": "Pozycjonowanie w AI — case Caruma: 151k wyświetleń w 90 dni, cytowania w Google AI Overview obok KPMG. Sprawdź widoczność Twojej firmy z BoostNow.",
@@ -5626,7 +5713,7 @@
     }
   },
   {
-    "id": 63,
+    "id": 64,
     "title": "Pozycjonowanie Katowice: cena od 800 zł, Google i ChatGPT [2026]",
     "seoTitle": "Pozycjonowanie Katowice: od 800 zł | BoostNow",
     "meta_description": "Ile kosztuje pozycjonowanie w Katowicach? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
@@ -5708,7 +5795,7 @@
     }
   },
   {
-    "id": 64,
+    "id": 65,
     "title": "Marketing dla Małych Firm Olsztynek — Strategia 2026 dla Historycznej Gminy",
     "seoTitle": "Marketing dla Małych Firm Olsztynek — Strategia 2026",
     "meta_description": "Marketing dla małych firm Olsztynek 2026 — strategia dla gminy historycznej i bramy autostrady A7. Pakiety od 900 PLN. BoostNow.",
@@ -5790,7 +5877,7 @@
     }
   },
   {
-    "id": 65,
+    "id": 66,
     "title": "Agencja Marketingowa Blisko Jaroty Olsztyn — Hiperlokalna Strategia [2026]",
     "seoTitle": "Agencja Marketingowa Blisko Jaroty Olsztyn 2026",
     "meta_description": "Agencja marketingowa blisko Jaroty Olsztyn 2026 — hiperlokalna strategia dla firm z największej dzielnicy Olsztyna. Pakiety od 1 200 PLN. BoostNow.",
@@ -5872,7 +5959,7 @@
     }
   },
   {
-    "id": 66,
+    "id": 67,
     "title": "Jak pojawić się w Google AI Overviews? 6 kroków, żeby AI polecało Twój sklep",
     "seoTitle": "Jak pojawić się w Google AI Overviews? 6 kroków | BoostNow",
     "meta_description": "Chcesz, żeby Google AI polecało Twój sklep nad wynikami? 6 kroków, test w 5 minut i przykład sklepu, który to osiągnął.",
@@ -5959,7 +6046,7 @@
     }
   },
   {
-    "id": 67,
+    "id": 68,
     "title": "AEO Co To Jest — Answer Engine Optimization Wyjaśnione",
     "seoTitle": "AEO Co To Jest — Answer Engine Optimization 2026",
     "meta_description": "AEO co to jest? Optymalizacja pod Google AI Overview i Featured Snippet. Case Caruma — cytowania obok KPMG i Komisji Europejskiej w 90 dni.",
@@ -6061,7 +6148,7 @@
     }
   },
   {
-    "id": 68,
+    "id": 69,
     "title": "Gabinet w ChatGPT: jak dentysta, fizjoterapeuta i psycholog trafiają do poleceń AI",
     "seoTitle": "Gabinet w ChatGPT: jak AI poleca dentystę i fizjo | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój gabinet? Co podać na stronie, jak pisać o zdrowiu (YMYL) i jak sprawdzić polecenia AI.",
