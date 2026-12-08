@@ -1,5 +1,10 @@
 # Changelog SEO / GEO
 
+## 2026-12-08 (wpis z 7.12 rano, opóźniony przez restarty)
+- Nowy wpis /blog/chatgpt-ads-czy-pozycjonowanie (frazy „chatgpt ads czy pozycjonowanie”, „reklama w chatgpt dla sklepu”). Fakty z 7 stron help.openai.com; Polska w samoobsłudze reklam.
+- Linki do wpisu: /blog/ile-kosztuje-pozycjonowanie-w-chatgpt (FAQ), /blog/chatgpt-poleca-konkurencje. llms.txt uzupełniony.
+- Do zgłoszenia w GSC: /blog/chatgpt-ads-czy-pozycjonowanie.
+
 ## 2026-12-06 (wpis po południu)
 - Nowy wpis /blog/chatgpt-merchants (frazy „chatgpt merchants”, „chatgpt merchants polska”): decyzja, czy zgłaszać sklep; formularz na końcu.
 - Nowy fakt (chatgpt.com/pl-PL/merchants, 6.12): OpenAI rezygnuje z Natychmiastowej płatności w ChatGPT. Poprawiony akapit w /blog/zakupy-w-chatgpt.
