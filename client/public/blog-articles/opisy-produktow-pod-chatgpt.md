@@ -49,7 +49,7 @@ Sprzedawców przy produkcie ChatGPT układa między innymi według dostępności
 2. **Konkretne cechy zamiast przymiotników.** Wymiary, materiał, skład, pojemność, wersje. „Wysoka jakość” niczego nie mówi.
 3. **Dla kogo jest produkt.** Napisz wprost, do czego służy i komu się przyda. Klient pyta ChatGPT właśnie tak: „co kupić do…”.
 4. **Nazwa jasna od pierwszych słów.** Google podaje, że użytkownicy widzą zwykle tylko pierwsze 70 znaków tytułu. Marka, model i główna cecha idą na start.
-5. **Te same dane wszędzie.** Opis i tytuł mają się zgadzać ze stroną produktu i z plikiem produktowym. Tak wymaga Google Merchant Center.
+5. **Te same dane wszędzie.** Opis i tytuł mają się zgadzać ze stroną produktu i z plikiem produktowym. Tak wymaga Google Merchant Center. To samo dotyczy ceny, zobacz [ChatGPT pokazuje złą cenę produktu?](/blog/chatgpt-zla-cena-produktu).
 6. **Osobny opis dla każdego produktu.** Bez opisu produkt w Merchant Center dostaje ostrzeżenie. Google pisze, że jego skuteczność może być wtedy ograniczona.
 7. **Pytania klientów w treści strony.** Rozmiar, zwroty, pielęgnacja, zgodność. Te informacje lepiej dać na stronę produktu, a nie do opisu w pliku.
 

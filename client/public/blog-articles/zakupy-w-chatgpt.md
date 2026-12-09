@@ -58,7 +58,7 @@ ChatGPT może też pokazać podsumowanie opinii z publicznych stron. OpenAI zazn
 
 OpenAI pisze, że cena w pierwszej odpowiedzi to zwykle cena pierwszego sprzedawcy na liście. ChatGPT stara się wyróżnić najniższą znaną mu cenę etykietą „Best price”.
 
-Zmiany cen mogą docierać do ChatGPT z opóźnieniem. Klient może więc zobaczyć starą cenę.
+Zmiany cen mogą docierać do ChatGPT z opóźnieniem. Klient może więc zobaczyć starą cenę. Co wtedy zrobić, opisujemy w artykule [ChatGPT pokazuje złą cenę produktu?](/blog/chatgpt-zla-cena-produktu).
 
 **Co to znaczy dla Ciebie:** pilnuj, żeby ceny w sklepie i w plikach z listą produktów były takie same.
 
