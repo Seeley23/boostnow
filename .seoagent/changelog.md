@@ -1,5 +1,9 @@
 # Changelog SEO / GEO
 
+## 2026-12-09: poziome przewijanie wpisów na telefonie
+- Kontrola na żywo nowego wpisu (390 px) wykazała szerokość 592 px: długie adresy w „Źródłach” nie łamały się. Dotyczyło wszystkich wpisów ze źródłami (np. opisy 509 px, zakupy 421 px).
+- Poprawka: overflow-wrap:anywhere dla linków, akapitów i list w treści wpisu (i w wersji startowej .pr). Test lokalny: 390 px na 3 wpisach.
+
 ## 2026-12-09: wpis 1 (rano): ChatGPT pokazuje złą cenę produktu
 - Nowy wpis /blog/chatgpt-zla-cena-produktu (Airtable recQRrYKMgW2nvMNE), fraza „chatgpt pokazuje złą cenę produktu”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
 - Fakty: help.openai.com 11128490, chatgpt.com/pl-PL/merchants, Google Merchant Center 6098334, Google product-snippet.
