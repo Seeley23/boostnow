@@ -365,3 +365,12 @@
 .article-body table { width: 100%; border-collapse: collapse; font-size: 0.9rem; display: block; overflow-x: auto; }
 .article-body th, .article-body td { border: 1px solid #2a2f3e; padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; }
 .article-body th { background: #141829; color: #fff; font-weight: 600; }
+
+/* Długie adresy (np. w „Źródłach”) łamią się zamiast rozpychać stronę na telefonie (9.12.2026). */
+.article-body a,
+.article-body p,
+.article-body li,
+.pr .pr-main a,
+.pr .pr-main li {
+  overflow-wrap: anywhere;
+}
