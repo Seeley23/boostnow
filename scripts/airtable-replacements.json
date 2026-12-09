@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "from": "OpenAI pisze, że sklepy z platform Shopify i Etsy mają katalog już podłączony. Nie muszą niczego zgłaszać.",
+    "to": "OpenAI pisze, że sklepy z platform Shopify i Etsy mają katalog już podłączony. Nie muszą niczego zgłaszać. Masz sklep na WooCommerce? Zobacz [Sklep na WooCommerce w ChatGPT](/blog/sklep-woocommerce-w-chatgpt)."
+  },
+  {
+    "from": "Sklep, który wpuszcza OAI-SearchBot, może trafić do odpowiedzi. Sklep, który go blokuje, nie trafi tam wcale.",
+    "to": "Sklep, który wpuszcza OAI-SearchBot, może trafić do odpowiedzi. Sklep, który go blokuje, nie trafi tam wcale. Lista dla sklepów na WooCommerce: [Sklep na WooCommerce w ChatGPT](/blog/sklep-woocommerce-w-chatgpt)."
+  }
+]
