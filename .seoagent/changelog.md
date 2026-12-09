@@ -1,5 +1,11 @@
 # Changelog SEO / GEO
 
+## 2026-12-09: wpis 1 (rano): ChatGPT pokazuje złą cenę produktu
+- Nowy wpis /blog/chatgpt-zla-cena-produktu (Airtable recQRrYKMgW2nvMNE), fraza „chatgpt pokazuje złą cenę produktu”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
+- Fakty: help.openai.com 11128490, chatgpt.com/pl-PL/merchants, Google Merchant Center 6098334, Google product-snippet.
+- Linki do wpisu: /blog/zakupy-w-chatgpt, /blog/opisy-produktow-pod-chatgpt (airtable-replace), llms.txt.
+- Do zgłoszenia w GSC: /blog/chatgpt-zla-cena-produktu.
+
 ## 2026-12-08: koniec „podwójnego ładowania” strony
 - Problem (zgłosił właściciel): najpierw uproszczona wersja tekstowa (prerender z własnym nagłówkiem .pr), po 1–2 s podmieniana przez właściwą stronę React. Do tego <html> bez klasy „dark” do czasu startu Reacta.
 - Poprawka: strona główna, /aio, /mateusz-nowotka, /calculator, /audyt-ai-dla-sklepu, /pozycjonowanie-geo, /olsztyn mają w HTML prawdziwy wygląd strony (render komponentu z Navigation/Footer, bez wrappera .pr); usunięte startowe przesunięcia animacji; <html class="dark"> w szablonie.

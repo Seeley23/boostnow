@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "from": "Klient może więc zobaczyć starą cenę.",
+    "to": "Klient może więc zobaczyć starą cenę. Co wtedy zrobić, opisujemy w artykule [ChatGPT pokazuje złą cenę produktu?](/blog/chatgpt-zla-cena-produktu)."
+  },
+  {
+    "from": "Opis i tytuł mają się zgadzać ze stroną produktu i z plikiem produktowym. Tak wymaga Google Merchant Center.",
+    "to": "Opis i tytuł mają się zgadzać ze stroną produktu i z plikiem produktowym. Tak wymaga Google Merchant Center. To samo dotyczy ceny, zobacz [ChatGPT pokazuje złą cenę produktu?](/blog/chatgpt-zla-cena-produktu)."
+  }
+]
