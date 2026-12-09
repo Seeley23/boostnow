@@ -979,6 +979,97 @@ Trzecia: **frazy GEO w Polsce mają
 
 ---
 
+### Sklep na WooCommerce w ChatGPT: 5 rzeczy, żeby AI polecało Twój sklep
+URL: https://boostnow.pl/blog/sklep-woocommerce-w-chatgpt
+Date: 2026-12-09
+
+Masz sklep na WooCommerce i chcesz, żeby ChatGPT go polecał? Zacznij od tej listy.
+
+**Spis treści:**
+- [Czy WooCommerce jest połączony z ChatGPT?](#polaczenie)
+- [Co musisz mieć: 5 punktów](#lista)
+- [A plik z produktami dla ChatGPT?](#plik)
+- [Co zrobisz sam, a co zlecisz?](#kto)
+- [Szczegóły dla osoby od sklepu](#technika)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla)
+
+---
+
+> **Krótka odpowiedź**
+> Sklep na WooCommerce nie jest automatycznie połączony z ChatGPT. OpenAI podaje, że gotową integrację mają sklepy z Shopify i Etsy. Twój sklep ChatGPT może jednak znaleźć na stronie, jeśli jej nie blokujesz. Najważniejsze są: dostęp dla robota OpenAI, aktualne ceny i jasne opisy produktów. Plik z produktami dla ChatGPT jest na razie przygotowany głównie pod USA.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Większość poradników o WooCommerce i ChatGPT jest po angielsku. Wiele z nich zaczyna od instalowania dodatków.
+
+Ten artykuł zaczyna od pytania, które warto zadać najpierw: czy ChatGPT w ogóle widzi Twój sklep.
+
+---
+
+## Czy WooCommerce jest połączony z ChatGPT? {#polaczenie}
+
+Nie automatycznie. Na stronie OpenAI dla sprzedawców gotową integrację mają tylko sklepy z Shopify i Etsy. Ich katalog jest już w ChatGPT bez dodatkowej pracy.
+
+Inne sklepy mogą przekazać dane o produktach na dwa sposoby. Pierwszy to sama strona sklepu, którą ChatGPT czyta w internecie. Drugi to plik z produktami wysłany do OpenAI.
+
+OpenAI pisze w pytaniach i odpowiedziach, że plik daje większą kontrolę nad tym, jak produkty są pokazane. Nie jest więc jedyną drogą.
+
+---
+
+## Co musisz mieć: 5 punktów {#lista}
+
+### 1. Robot OpenAI musi mieć dostęp do sklepu
+
+ChatGPT korzysta z robota OAI-SearchBot, który odwiedza strony. OpenAI pisze, że strony, które go blokują, nie pojawią się w odpowiedziach z wyszukiwania ChatGPT.
+
+OpenAI zaleca wpuścić tego robota. Po zmianie ustawień może minąć około 24 godzin, zanim ChatGPT to uwzględni.
+
+### 2. Cena i dostępność widoczne od razu
+
+Cena i stan magazynu powinny być w kodzie strony produktu od pierwszej chwili. Jeśli ładują się dopiero po chwili, roboty mogą odczytać je rzadziej i mniej pewnie. Tak pisze Google o danych produktu.
+
+Gdy ChatGPT pokazuje złą cenę, zobacz [ChatGPT pokazuje złą cenę produktu?](/blog/chatgpt-zla-cena-produktu).
+
+### 3. Jasne nazwy i opisy produktów
+
+OpenAI pisze, że ChatGPT może skracać nazwy i opisy produktów. Najważniejsze informacje muszą więc być na początku. Zasady opisujemy w artykule [Opisy produktów pod ChatGPT](/blog/opisy-produktow-pod-chatgpt).
+
+### 4. Te same dane wszędzie
+
+Cena na stronie, w danych dla wyszukiwarek i w pliku dla Google Merchant Center musi być taka sama. Według OpenAI ceny w ChatGPT pochodzą od firm zewnętrznych, więc nie wiesz, którą wersję zobaczy klient.
+
+### 5. Profil firmy w ChatGPT
+
+Od 19 listopada 2026 sklepy spoza USA mogą przejąć swój profil firmy w ChatGPT. Robi się to w Business Hub. Szczegóły opisujemy w artykule [ChatGPT poleca Twój produkt u innego sprzedawcy?](/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy).
+
+---
+
+## A plik z produktami dla ChatGPT? {#plik}
+
+Plik z produktami wysyła się do OpenAI przez Business Hub. OpenAI wymaga przy tym weryfikacji tożsamości firmy.
+
+Według specyfikacji OpenAI standardowy plik jest na razie przygotowany pod USA. Zakupy w ChatGPT też działają na razie w USA.
+
+Dla polskiego sklepu ważniejsze dziś są więc punkty 1–5. Czy i kiedy zgłaszać sklep, opisujemy w artykule [Zgłoszenie sklepu do ChatGPT: czy warto?](/blog/chatgpt-merchants).
+
+---
+
+## Co zrobisz sam, a co zlecisz? {#kto}
+
+| Punkt | Zrobisz sam | Lepiej zlecić |
+|---|---|---|
+| Profil firmy w Business Hub | tak | – |
+| Opisy i nazwy produktów | tak | przy setkach produktów |
+| Zgodność cen w sklepie i w Google | sprawdzisz sam | poprawki w ustawieniach |
+| Dostęp dla robota OpenAI | – | tak |
+| Cena widoczna od razu w kodzie | – | tak |
+
+Najpierw sprawdź, czy ChatGPT w ogóle widzi Twój sklep. Test opisujemy w artykule [ChatGPT nie widzi mojego sklepu?](/bl
+
+---
+
 ### Sklep specjalistyczny w ChatGPT: jak nisza wygrywa z dużymi sklepami
 URL: https://boostnow.pl/blog/sklep-specjalistyczny-w-chatgpt
 Date: 2026-12-01
@@ -2204,59 +2295,6 @@ Co z tym zrobić: wdrożyć AI SEO, które obsługuje wszystkie trzy typy zapyta
 ## AI SEO vs klasyczne SEO — kluczowe różnice operacyjne {#porownanie}
 
 AI SEO i klasyczne SEO używają częściowo wspólnych technicznych podstaw (Core Web Vitals, indeksacja, struktura URL), ale fundament
-
----
-
-### Marketing Internetowy dla Firm w Dobrym Mieście — Strategia 2026
-URL: https://boostnow.pl/blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026
-Date: 2026-06-29
-
-Dobre Miasto to 10 000 mieszkańców i 700 lat historii. Marketing większości firm? Wciąż offline.
-
-**W tym artykule:**
-- [Co czyni Dobre Miasto unikalnym rynkiem dla marketingu internetowego?](#unikalny)
-- [Dwie strategie dla firm z Dobrego Miasta: lokalna i regionalna](#strategie)
-- [Co BoostNow buduje dla firm z Dobrego Miasta](#zakres)
-- [Jak skalić firmę z Dobrego Miasta na całe Warmię?](#skalowanie)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> Marketing internetowy dla firm w Dobrym Mieście to **strategia widoczności online dla firm z miasta i gminy Dobre Miasto** — ok. 10 000 mieszkańców, miasto w powiecie olsztyńskim, **30 km na północ od Olsztyna**. Dobre Miasto wyróżnia się **siedmioma stuleciami historii** — zabytkowa Kolegiata Najświętszego Zbawiciela z XIV wieku, klasztor kanoników, ratusz — oraz położeniem na trasie krajowej DK51 między Olsztynem a Lidzbarkiem Warmińskim. To **gmina o bardziej stabilnym, lokalnym charakterze niż Olsztynek czy Stawiguda** — z mniejszym ruchem turystycznym, ale **silnym lokalnym rynkiem powtarzalnych klientów**. Marketing internetowy dla firm z Dobrego Miasta to przede wszystkim **pełna dominacja lokalnego rynku gminy plus rozszerzenie na okoliczne miejscowości** (Smolajny, Knopin, Cerkiewnik, Mawry, Praslity). Pakiety w BoostNow: **900–2 200 PLN miesięcznie**.
-> *Zaktualizowano: czerwiec 2026*
-
----
-
-Dobre Miasto to gmina, w której **wiele firm istnieje 20-30 lat** dzięki stałej społeczności i lokalnym poleceniom. To działa stabilnie. Ale **nowi mieszkańcy gminy oraz odwiedzający zabytkową Kolegiatę nie znają lokalnych firm** — wpisują frazy w Google i wybierają te firmy, które tam są widoczne. Brak marketingu internetowego to nie zachowawcze stanowisko — to oddanie wzrostu konkurencji, która **rozumie zmianę z 2024-2026**.
-
----
-
-## Co czyni Dobre Miasto unikalnym rynkiem dla marketingu internetowego? {#unikalny}
-
-Dobre Miasto różni się od sąsiednich gmin Warmii trzema cechami, które wymagają specyficznej strategii marketingowej.
-
-**Cecha 1: stabilna lokalna gospodarka z długą historią.** Firmy w Dobrym Mieście często działają dziesięciolecia. Pokoleniowi klienci, lokalne polecenia, niska rotacja. To **mocna baza klientów stałych**, ale jednocześnie ryzyko stagnacji — bo bez aktywnego marketingu firma traci nowych mieszkańców (gmina rośnie powoli, ale rośnie), ich dzieci (młode pokolenie wybiera usługi przez Google), oraz przyjezdnych z sąsiednich gmin (Lidzbark Warmiński, Olsztyn).
-
-**Cecha 2: turystyka religijna i kulturalna.** Kolegiata Najświętszego Zbawiciela z XIV wieku to **jedna z najstarszych świątyń Warmii** — przyciąga pielgrzymki, wycieczki szkolne, turystów zainteresowanych historią. Sezonowość inna niż w Olsztynku: szczyt to wiosna (pielgrzymki) i jesień (wycieczki szkolne), nie wakacje letnie. Frazy turystyczne typu „kolegiata dobre miasto", „wizyta Dobre Miasto", „zabytki Warmia" mają stały, ale niski volume.
-
-**Cecha 3: położenie na DK51 między Olsztynem a Lidzbarkiem.** Mniejszy ruch tranzytowy niż Olsztynek przy A7, ale stabilny. Podróżni z Olsztyna do Lidzbarka (i odwrotnie) szukają sklepów, gastronomii, stacji benzynowych w drodze. **Frazy „blisko DK51" lub „na trasie Olsztyn Lidzbark" mają niszą wartość dla branż usługowych.**
-
-Dobre Miasto to rynek lokalny z domieszką turystyki religijnej i tranzytu — inna struktura niż gminy sąsiednie.
-
----
-
-## Dwie strategie dla firm z Dobrego Miasta: lokalna i regionalna {#strategie}
-
-Firmy z Dobrego Miasta mogą wybrać jedną z dwóch strategii — lub połączyć je zależnie od skali biznesu. Tabela pokazuje różnice operacyjne.
-
-| Wymiar | Strategia lokalna (gmina) | Strategia regionalna (powiat + Warmia) |
-|---|---|---|
-| **Zasięg geograficzny** | Dobre Miasto + okoliczne wsie (Smolajny, Knopin, Cerkiewnik) | Powiat olsztyński + Lidzbark + Reszel + Bisztynek |
-| **Liczba podstron lokalnych** | 3-5 | 8-15 |
-| **Budżet miesięczny** | 900-1 400 PLN | 1 800-3 500 PLN |
-| **Czas do ef
 
 ---
 

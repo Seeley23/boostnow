@@ -29,7 +29,7 @@ ChatGPT nie widzi sklepu z jednego z dwóch powodów: robot nie wchodzi albo nic
 
 Wiele sklepów blokuje roboty AI bez wiedzy właściciela. Blokadę ustawia wtyczka, firma hostingowa albo zapora sieciowa. Na przykład zapory takie jak Cloudflare mają przełącznik do blokowania botów AI. Ponadto część sklepów ładuje opis i cenę dopiero po uruchomieniu JavaScriptu. Robot dostaje wtedy szablon bez produktu.
 
-Sklep, który wpuszcza OAI-SearchBot, może trafić do odpowiedzi. Sklep, który go blokuje, nie trafi tam wcale.
+Sklep, który wpuszcza OAI-SearchBot, może trafić do odpowiedzi. Sklep, który go blokuje, nie trafi tam wcale. Lista dla sklepów na WooCommerce: [Sklep na WooCommerce w ChatGPT](/blog/sklep-woocommerce-w-chatgpt).
 
 ## Jak ChatGPT wybiera sklepy, które poleca? {#jak-wybiera}
 

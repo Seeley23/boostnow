@@ -28,7 +28,7 @@ Ten artykuł pomaga podjąć decyzję. Instrukcja wypełnienia jest na końcu, b
 
 To strona OpenAI, na której sklep może zgłosić chęć przekazania danych o produktach do ChatGPT. Dane trafiają w formie pliku produktowego, czyli listy produktów z cenami, zdjęciami i dostępnością.
 
-OpenAI pisze, że sklepy z platform Shopify i Etsy mają katalog już podłączony. Nie muszą niczego zgłaszać.
+OpenAI pisze, że sklepy z platform Shopify i Etsy mają katalog już podłączony. Nie muszą niczego zgłaszać. Masz sklep na WooCommerce? Zobacz [Sklep na WooCommerce w ChatGPT](/blog/sklep-woocommerce-w-chatgpt).
 
 ---
 
