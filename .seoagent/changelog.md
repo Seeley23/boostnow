@@ -1,5 +1,10 @@
 # Changelog SEO / GEO
 
+## 2026-12-09: wpis 2 (po południu): sklep na WooCommerce w ChatGPT
+- Nowy wpis /blog/sklep-woocommerce-w-chatgpt (Airtable recEvsiFn9AaM3Ute), frazy „sklep woocommerce w chatgpt”, „woocommerce chatgpt”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
+- Linki do wpisu: /blog/chatgpt-merchants, /blog/chatgpt-nie-widzi-sklepu (airtable-replace), llms.txt.
+- Do zgłoszenia w GSC: /blog/sklep-woocommerce-w-chatgpt.
+
 ## 2026-12-09: poziome przewijanie wpisów na telefonie
 - Kontrola na żywo nowego wpisu (390 px) wykazała szerokość 592 px: długie adresy w „Źródłach” nie łamały się. Dotyczyło wszystkich wpisów ze źródłami (np. opisy 509 px, zakupy 421 px).
 - Poprawka: overflow-wrap:anywhere dla linków, akapitów i list w treści wpisu (i w wersji startowej .pr). Test lokalny: 390 px na 3 wpisach.
