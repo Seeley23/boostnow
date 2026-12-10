@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2026-12-09
+> Generated: 2026-12-10
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -235,7 +235,7 @@ Jest jeden wyjątek. Ustawienie, które ukrywa opis strony w wynikach, wyklucza 
 
 ### 1. Sprawdź, czy Google zna Twoje strony produktów
 
-AI poleca tylko strony, które Google już zna. W darmowym Google Search Console wklej adres strony produktu w pole „Sprawdź adres URL”.
+AI poleca tylko strony, które Google już zna. W darmowym Google Search Console wklej adres strony produktu w pole „Sprawdź adres URL”. Produkty z Google Merchant Center mogą trafić też do Gemini: [Produkty sklepu w Gemini](/blog/sklep-w-gemini).
 
 Jeśli status nie mówi, że strona jest w Google, kliknij „Poproś o zindeksowanie”.
 
@@ -256,10 +256,100 @@ Jeśli Twoja karta produktu tego nie mówi, AI wybierze sklep, który to mówi.
 ### 4. Opisz sklep i produkty w kodzie strony
 
 To opis oferty w kodzie strony, którego klient nie widzi, a Google czyta (fachowo: dane strukturalne). Poproś osobę, która prowadzi Twoją stronę, o:
-- dla sklepu: dane produktu z ceną, dostępnością i opiniami;
-- dla firmy usługowej: nazwę, adres, telefon i obszar działania.
+- dla sklepu: dane produkt
 
-Dane muszą
+---
+
+### Jak pojawić się z produktami sklepu w Gemini? 4 kroki, żeby Google pokazywało Twoje produkty
+URL: https://boostnow.pl/blog/sklep-w-gemini
+Date: 2026-12-10
+
+Chcesz, żeby Gemini pokazywało produkty Twojego sklepu? Zacznij od Google Merchant Center.
+
+**Spis treści:**
+- [Czy zakupy w Gemini działają w Polsce?](#polska)
+- [Skąd Gemini bierze produkty?](#zrodla-produktow)
+- [4 kroki, żeby Twoje produkty trafiły do Gemini](#kroki)
+- [A przycisk „Kup” w Gemini?](#kup)
+- [Test: co Gemini mówi o Twoich produktach](#test)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla)
+
+---
+
+> **Krótka odpowiedź**
+> Zakupy w Gemini nie działają jeszcze w Polsce: Polski nie ma na liście krajów w pomocy Google. Możesz się jednak przygotować już dziś. Gemini korzysta z danych zakupowych Google. Darmowe informacje o produktach z Google Merchant Center mogą pojawiać się w Gemini. Kluczowe są więc: konto w Merchant Center, włączone darmowe informacje o produktach i zgodne dane w sklepie.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Większość polskich tekstów o Gemini i sklepach opisuje nowości z USA. Mało który mówi, co polski sklep może zrobić dziś.
+
+Ten artykuł zaczyna od tego, co działa w Polsce, a co jeszcze nie.
+
+---
+
+## Czy zakupy w Gemini działają w Polsce? {#polska}
+
+Jeszcze nie. Pomoc Google wymienia kraje, w których działają zakupy w Gemini.
+
+Są wśród nich m.in. USA, Kanada, Australia, Japonia i Indie. Polski na tej liście nie ma (stan na 10 grudnia 2026).
+
+Zakupy w Gemini wymagają też konta osobistego Google i wieku 18+. Działają w aplikacji Gemini, na stronie gemini.google.com i w Gemini w przeglądarce Chrome.
+
+Polska nie jest więc dziś rynkiem tej funkcji. Dane, z których korzysta Gemini, budujesz jednak już teraz.
+
+---
+
+## Skąd Gemini bierze produkty? {#zrodla-produktow}
+
+Google pisze, że Gemini korzysta z danych zakupowych Google (Shopping Graph). Pomagają one znaleźć i porównać produkty.
+
+Te dane pochodzą z dwóch miejsc. Pierwsze to informacje, które sklepy wysyłają do Google Merchant Center. Drugie to to, co sklepy i marki publikują w internecie.
+
+Google podaje też, że darmowe informacje o produktach z Merchant Center mogą pojawiać się w Gemini. Pokazują się też w wyszukiwarce, Grafice, Lens, YouTube i karcie Zakupy.
+
+---
+
+## 4 kroki, żeby Twoje produkty trafiły do Gemini {#kroki}
+
+### 1. Załóż konto w Google Merchant Center
+
+To panel Google, do którego sklep wysyła listę produktów. Bez niego Google zna Twoje produkty tylko ze strony sklepu.
+
+Google pisze, że produkty ze strony sklepu też mogą pojawić się w Google. Merchant Center daje Ci jednak kontrolę nad danymi.
+
+### 2. Sprawdź, czy darmowe informacje o produktach są włączone
+
+Google podaje, że ta funkcja jest zwykle włączona domyślnie. Status sprawdzisz w Merchant Center, na stronie darmowych informacji o produktach.
+
+Włączenie nie gwarantuje pokazania produktów. Google dopasowuje je do pytań klientów na podstawie danych, które podasz.
+
+### 3. Ustaw koszty wysyłki
+
+W Polsce Google wymaga ustawień wysyłki dla darmowych informacji o produktach. Ustawisz je w Merchant Center albo podasz w pliku z produktami.
+
+### 4. Dbaj o te same dane wszędzie
+
+Cena i dostępność w sklepie, w Merchant Center i w danych strony muszą być takie same. Gdy się różnią, klient może zobaczyć złą cenę. Opisujemy to w artykule [ChatGPT pokazuje złą cenę produktu?](/blog/chatgpt-zla-cena-produktu).
+
+Nazwy i opisy produktów też mają znaczenie. Google dopasowuje produkty do pytań na podstawie Twoich danych. Zasady opisujemy w artykule [Opisy produktów pod ChatGPT](/blog/opisy-produktow-pod-chatgpt).
+
+---
+
+## A przycisk „Kup” w Gemini? {#kup}
+
+Google ma też zakupy bez wychodzenia z czatu. Działają na nowym standardzie Universal Commerce Protocol (UCP).
+
+Według pomocy Merchant Center ta funkcja dotyczy produktów w USA, Kanadzie i Australii. Na razie mają ją wybrane sklepy, które zgłosiły się przez formularz. Google pisze, że sklep pozostaje wtedy sprzedawcą.
+
+Dla polskiego sklepu to temat na później. Szerzej opisujemy go w artykule [Agentic commerce: AI kupuje za klienta](/blog/agentic-commerce).
+
+---
+
+## Test: co Gemini mówi o Twoich produktach {#test}
+
+Sprawdź to sam w 
 
 ---
 
@@ -2235,66 +2325,6 @@ Dla firm z Barczewa z dodatkowym komponentem turystycznym (agroturystyka nad jez
 Pięć decyzji, które musisz podjąć zanim ktokolwiek zacznie projektować stronę. Pominięcie którejkolwiek = strona, która nie będzie generować klientów.
 
 **Decyzja 1: jakie frazy kluczowe ma rankować ta strona?** Lista konkretnych fraz dla branży: „usługa Barczewo", „usługa Olsztyn", „usługa Biskupiec", „usługa gmina Barczewo", „usługa warmia-mazury". 20-50 fraz dla typowej firmy us
-
----
-
-### Co to AI SEO i Dlaczego 42% Zapytań Omija Twój Wynik?
-URL: https://boostnow.pl/blog/ai-seo
-Date: 2026-06-02
-
-Sprawdź swoje statystyki Google: ile zapytań, które kiedyś prowadziły do Twojej strony, zostaje teraz w AI Overview bez kliknięcia? Dla większości firm B2B to 30-50%. To nie jest spadek SEO. To migracja zapytań do AI.
-
-**W tym artykule:**
-- [Co to jest AI SEO i dlaczego pojawiło się w 2024-2025?](#czym-jest)
-- [Dlaczego 42% zapytań omija Twoją stronę (i co z tym zrobić)?](#42-procent)
-- [AI SEO vs klasyczne SEO — kluczowe różnice operacyjne](#porownanie)
-- [Jak małe firmy wyprzedzają liderów branży bez backlinków?](#male-firmy)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **BEZPOŚREDNIA ODPOWIEDŹ**
-> AI SEO to optymalizacja strony pod widoczność w wyszukiwarkach AI — ChatGPT, Perplexity, Gemini i Google AI Mode. Różni się od klasycznego SEO trzema rzeczami: nie wymaga setek backlinków, premiuje autorytet encji autora (Person Schema) zamiast autorytetu domeny, i nagradza strukturę chunków 120-180 słów zamiast długiego contentu. W 2026 roku 42% zapytań informacyjnych kończy się w AI Overview bez kliknięcia w jakąkolwiek stronę (Search Engine Land, Q1 2026). Firma bez AI SEO traci ten ruch — niezależnie od pozycji w Google. BoostNow wdrożył AI SEO dla Caruma: cytowania w Google AI Overview obok KPMG, 151 000 wyświetleń w 90 dni od nowej domeny.
-> *Zaktualizowano: czerwiec 2026*
-
----
-
-Klasyczne SEO budowano w czasach, gdy Google było jedyną bramką do informacji. W 2026 każda druga firma B2B traci pacjentów/klientów przez AI Overview — i nie ma pojęcia, że to się dzieje. AI SEO odwraca tę sytuację, ale wymaga technik których klasyczna agencja SEO nie ma w warsztacie.
-
----
-
-## Co to jest AI SEO i dlaczego pojawiło się w 2024-2025? {#czym-jest}
-
-AI SEO to nowa dyscyplina optymalizacji stron — ukierunkowana na cytowania przez generatywne modele AI, a nie na pozycje w klasycznym Google. Termin pojawił się jako odpowiedź na konkretne zjawisko: w 2024-2025 Google wdrożył AI Overviews, ChatGPT przekroczył 800 milionów użytkowników tygodniowo, Perplexity osiągnęło 500 milionów zapytań miesięcznie. Zachowanie użytkowników zmieniło się radykalnie.
-
-Klasyczne SEO bazuje na trzech filarach: backlinki, content quality, technikalia. AI SEO dokłada czwarty: **autorytet encji autora (Author Entity).** Bez Person Schema z `jobTitle`, `affiliation`, `knowsAbout` i `sameAs` modele AI nie mają sygnałów, których potrzebują do oceny wiarygodności treści.
-
-Dla Twojej firmy oznacza to konkretną rzecz: **strona z 50 backlinkami i poprawnym AI SEO zostaje cytowana częściej niż strona z 5000 backlinków bez Person Schema.** To równoważy pole gry między małymi i dużymi firmami.
-
----
-
-## Dlaczego 42% zapytań omija Twoją stronę (i co z tym zrobić)? {#42-procent}
-
-Google AI Overview obsługuje w 2026 roku 42% wyszukiwań informacyjnych w sposób „zero-click” — użytkownik dostaje odpowiedź bez klikania w żadną stronę (Search Engine Land, 2026). To znaczy: 42% Twojego potencjalnego ruchu organicznego kończy się na stronie Google. Twoja firma może być częścią tej odpowiedzi (cytowana w AI Overview) — albo pominięta na rzecz konkurenta.
-
-Tabela pokazuje, jak rozkładają się typy wyszukiwań w 2026 dla średniej firmy B2B (BoostNow benchmark 2025):
-
-| Typ zapytania | % ruchu | Cel optymalizacji |
-|---|---|---|
-| Informacyjne (jak/co/dlaczego) | 55% | AEO + GEO (AI Overview, Featured Snippet) |
-| Transakcyjne (kup/zamów) | 30% | SEO klasyczne (pozycje Google) |
-| Nawigacyjne (nazwa marki) | 15% | SEO + GEO (Knowledge Graph) |
-
-**Firma optymalizowana wyłącznie pod transakcyjne SEO traci 70% rynku informacyjnego — a to tam buduje się brand awareness i lejek lead generation.**
-
-Co z tym zrobić: wdrożyć AI SEO, które obsługuje wszystkie trzy typy zapytań jednocześnie. BoostNow projektuje strategie każdej firmie indywidualnie — nie ma jednego szablonu.
-
----
-
-## AI SEO vs klasyczne SEO — kluczowe różnice operacyjne {#porownanie}
-
-AI SEO i klasyczne SEO używają częściowo wspólnych technicznych podstaw (Core Web Vitals, indeksacja, struktura URL), ale fundament
 
 ---
 

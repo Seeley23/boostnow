@@ -60,7 +60,7 @@ Jest jeden wyjątek. Ustawienie, które ukrywa opis strony w wynikach, wyklucza 
 
 ### 1. Sprawdź, czy Google zna Twoje strony produktów
 
-AI poleca tylko strony, które Google już zna. W darmowym Google Search Console wklej adres strony produktu w pole „Sprawdź adres URL”.
+AI poleca tylko strony, które Google już zna. W darmowym Google Search Console wklej adres strony produktu w pole „Sprawdź adres URL”. Produkty z Google Merchant Center mogą trafić też do Gemini: [Produkty sklepu w Gemini](/blog/sklep-w-gemini).
 
 Jeśli status nie mówi, że strona jest w Google, kliknij „Poproś o zindeksowanie”.
 

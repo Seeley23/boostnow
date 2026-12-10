@@ -97,7 +97,7 @@ To jest moment, w którym warto się przygotować. Kiedy zakupy w czacie wejdą 
 ## Co zrobić już teraz? {#co-zrobic}
 
 1. **Sprawdź, czy AI widzi Twój sklep.** Zadaj ChatGPT i Gemini 5 pytań, które zadaje Twój klient, i zapisz, kogo polecają.
-2. **Uzupełnij Google Merchant Center.** Pełne i aktualne dane produktów to dziś najprostsza droga do agentów Google.
+2. **Uzupełnij Google Merchant Center.** Pełne i aktualne dane produktów to dziś najprostsza droga do agentów Google. Krok po kroku opisujemy to w artykule [Produkty sklepu w Gemini](/blog/sklep-w-gemini).
 3. **Popraw opisy produktów.** Na początku opisu odpowiedz: co to jest, dla kogo, czym się różni i ile kosztuje.
 4. **Wpuść roboty AI na stronę.** Poproś osobę od sklepu, żeby sprawdziła ustawienia strony i zaporę hostingu.
 5. **Zbieraj opinie.** Opinie w sklepie i w innych serwisach pomagają AI ocenić, komu ufać.

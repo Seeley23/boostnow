@@ -58,7 +58,7 @@ Ile kosztuje praca nad tym w sklepie i za co nie trzeba płacić, opisujemy w ar
 
 ### 1. Sprawdź, czy Google zna Twoje produkty i kategorie
 
-AI poleca tylko strony, które Google już zna. W darmowym Google Search Console wklej adres strony produktu w pole „Sprawdź adres URL”.
+AI poleca tylko strony, które Google już zna. W darmowym Google Search Console wklej adres strony produktu w pole „Sprawdź adres URL”. Produkty z Google Merchant Center mogą trafić też do Gemini: [Produkty sklepu w Gemini](/blog/sklep-w-gemini).
 
 Sprawdź 5 najważniejszych produktów i 3 kategorie. Jeśli któraś strona nie jest w Google, kliknij „Poproś o zindeksowanie”.
 
