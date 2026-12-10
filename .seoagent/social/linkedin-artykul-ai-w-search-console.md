@@ -47,11 +47,11 @@ Byłem pewien, że ta pierwsza będzie mocna także w AI. Ma najwięcej wyświet
 
 Kiedy zajrzałem do zwykłego raportu, wszystko się wyjaśniło.
 
-Pierwsza strona wyświetla się na krótkie, konkurencyjne frazy. Jestem tam daleko, na trzeciej, czwartej stronie wyników. Dużo wyświetleń bierze się stąd, że to popularne frazy, a nie z tego, że jestem wysoko.
+Pierwsza strona wyświetla się na krótkie, konkurencyjne frazy. Jest na nich daleko, na trzeciej, czwartej stronie wyników. Dużo wyświetleń bierze się stąd, że to popularne frazy, a nie z tego, że strona jest wysoko.
 
-Druga strona łapie też długie pytania, takie, jakie ludzie zadają czatom. Na takie pytania jestem w pierwszej dziesiątce.
+Druga strona łapie też długie pytania, takie, jakie ludzie zadają czatom. Na takie pytania jest w pierwszej dziesiątce.
 
-Wniosek: liczba wyświetleń w Google nic nie mówi o obecności w AI. Liczy się fraza i to, jak daleko jesteś.
+Wniosek: liczba wyświetleń w Google nic nie mówi o obecności w AI. Liczy się fraza i to, jak daleko jest na niej strona.
 
 ## 2. Im dalej w wynikach, tym mniej AI
 
@@ -71,7 +71,7 @@ Zastrzeżenie: to średnia pozycja całej strony, ze wszystkich fraz naraz. Goog
 CTR w odpowiedziach AI: 1,6%.
 CTR całej witryny w zwykłym Google: 0,6%.
 
-Mała próba, a w Google jestem średnio na dalekich pozycjach, co zaniża zwykły CTR. Nie robiłbym z tego reguły.
+Mała próba, a witryna jest w Google średnio na dalekich pozycjach, co zaniża zwykły CTR. Nie robiłbym z tego reguły.
 
 Ale to podważa popularną tezę, że z odpowiedzi AI nikt nie klika. U mnie klikają, i to częściej.
 
