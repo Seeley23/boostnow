@@ -14,6 +14,7 @@ Zasada: bez fraz i tematów wpisów (polecenie właściciela 10.12). Bez oferty 
 - Rozkład wg śr. pozycji strony: 1–10 14,6%, 10–20 10,2%, 20–40 2,4%, 40+ 0,5%.
 - Strona 1: 2911 wyśw., 0,8% w AI, frazy krótkie poz. 28–40. Strona 2: 625 wyśw., 21,8% w AI, fraza główna poz. 19, długie pytania poz. 2–7.
 - Listopad 176 wyśw. AI (≈6/dzień), 1–7.12 219 (≈31/dzień); strony z wyśw. w AI: listopad 24, 1–8.12 36 (z duplikatami www).
+- API: developers.google.com/webmaster-tools/v1/searchanalytics/query (scope: overall domyślnie, generativeAi dla web/webMultimodal/discover, dane od 18.05.2026, bez position; siteUrl sc-domain:/prefiks URL; „Try it now” → APIs Explorer). Logowanie w Explorerze nie potwierdzone na stronie – standardowe logowanie kontem Google.
 - Google: developers.google.com/search/blog/2026/12/search-console-api-ai-platforms; developers.google.com/search/docs/appearance/ai-features; support.google.com/webmasters/answer/7042828.
 
 ---
@@ -100,17 +101,57 @@ Moje dane to potwierdzają. Strona na czwartej stronie wyników nie zyska w AI t
 
 ## Jak to sprawdzić u siebie
 
-**Bez programisty:** Search Console ma już raport AI. Zobaczysz w nim wyświetlenia, kliknięcia i CTR z odpowiedzi AI.
+Są dwa sposoby. Żaden nie wymaga pisania kodu.
 
-**Z API:** w zapytaniu do Search Analytics dodajesz parametr `scope` z wartością `generativeAi`. Dostajesz dane dla każdej strony, kraju, urządzenia i dnia.
+### Sposób 1: w panelu Search Console (5 minut)
 
-**Najciekawsza analiza zajmuje 15 minut:**
+1. Wejdź na search.google.com/search-console i zaloguj się kontem, które ma dostęp do strony.
+2. W menu otwórz raport o funkcjach generatywnej AI w wyszukiwarce.
+3. Ustaw zakres dat, np. ostatnie 3 miesiące.
+4. Zapisz trzy liczby: wyświetlenia, kliknięcia i CTR.
+5. Przełącz widok na strony. Zobaczysz, które podstrony AI pokazuje najczęściej.
 
-1. Pobierz listę stron z wyświetleniami w Google.
-2. Pobierz tę samą listę z wyświetleniami w AI.
-3. Dla każdej strony policz, jaka część wyświetleń to AI.
-4. Dopisz średnią pozycję strony.
-5. Posortuj. Strony z dużą liczbą wyświetleń i prawie zerem w AI to Twoja lista do poprawy.
+To wystarczy, żeby wiedzieć, czy w ogóle jesteś w AI.
+
+### Sposób 2: porównanie stron przez API, bez kodu (ok. 15 minut)
+
+Tak zrobiłem analizę z tego artykułu. Google ma na stronie dokumentacji okienko, w którym uruchomisz zapytanie w przeglądarce.
+
+1. Otwórz stronę: developers.google.com/webmaster-tools/v1/searchanalytics/query
+2. Kliknij „Try it now”. Po prawej otworzy się panel APIs Explorer.
+3. W polu siteUrl wpisz swoją witrynę tak, jak jest w Search Console:
+   - usługa domeny: sc-domain:twojadomena.pl
+   - usługa z prefiksem URL: https://www.twojadomena.pl/
+4. W polu Request body wklej:
+
+```
+{
+  "startDate": "2026-05-18",
+  "endDate": "2026-12-08",
+  "type": "web",
+  "dimensions": ["page"],
+  "rowLimit": 1000
+}
+```
+
+5. Kliknij Execute i zaloguj się kontem Google, które ma dostęp do Search Console. Dostaniesz listę stron z wyświetleniami, kliknięciami i średnią pozycją w całym Google.
+6. Zapytaj drugi raz, z jednym dodatkowym wierszem w Request body:
+
+```
+  "scope": "generativeAi",
+```
+
+Teraz dostaniesz tę samą listę, ale tylko z odpowiedzi AI. Bez pozycji, bo Google jej tu nie podaje.
+
+7. Skopiuj obie listy do arkusza (Google Sheets albo Excel). Połącz je po adresie strony.
+8. Dla każdej strony policz: wyświetlenia w AI ÷ wszystkie wyświetlenia. To jej udział w AI.
+9. Dopisz średnią pozycję z pierwszej listy i posortuj od największej liczby wyświetleń.
+
+Strony na górze listy z prawie zerowym udziałem w AI to Twoja lista do poprawy. Średnia pozycja od razu podpowie, czy problemem jest sama pozycja w Google.
+
+Dwie wskazówki:
+- Dane z AI są dostępne od 18 maja 2026, więc wcześniejsza data początkowa nic nie da.
+- Zamiast "page" możesz wpisać "date". Zobaczysz wtedy, jak udział AI zmieniał się dzień po dniu.
 
 ## Co robię dalej
 
@@ -125,4 +166,5 @@ A jak to wygląda u Ciebie? Która Twoja strona ma największą różnicę międ
 Źródła:
 - Google Search Central Blog: Search Console API, dane z AI i profile platform (9.12.2026): https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms
 - Google: AI features and your website: https://developers.google.com/search/docs/appearance/ai-features
+- Dokumentacja API Search Analytics: https://developers.google.com/webmaster-tools/v1/searchanalytics/query
 - Pomoc Search Console: jak liczone są wyświetlenia, pozycja i kliknięcia: https://support.google.com/webmasters/answer/7042828
