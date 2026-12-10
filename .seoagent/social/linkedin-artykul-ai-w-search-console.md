@@ -43,7 +43,7 @@ W odpowiedziach AI: 0,8% z tego.
 
 Inna strona: 625 wyświetleń, z czego 21,8% w AI.
 
-Byłem pewien, że ta pierwsza będzie mocna także w AI. Ma najwięcej wyświetleń, „działa”. Dla AI prawie nie istnieje.
+Ta pierwsza ma najwięcej wyświetleń ze wszystkich stron. A dla AI prawie nie istnieje.
 
 Kiedy zajrzałem do zwykłego raportu, wszystko się wyjaśniło.
 
