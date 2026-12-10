@@ -27,7 +27,7 @@ Po raz pierwszy można sprawdzić, strona po stronie, ile razy Google dał link 
 
 Następnego dnia sprawdziłem to na jednej ze swoich najmłodszych stron. Dane od 18 maja do początku grudnia.
 
-Część wyników się spodziewałem. Jeden mnie zaskoczył.
+Jeden wynik szczególnie warto pokazać.
 
 ## Najpierw liczby
 
@@ -75,7 +75,7 @@ Mała próba, a witryna jest w Google średnio na dalekich pozycjach, co zaniża
 
 Ale to podważa popularną tezę, że z odpowiedzi AI nikt nie klika. U mnie klikają, i to częściej.
 
-## 4. Po fali nowych wpisów AI pokazuje mnie częściej
+## 4. Po fali nowych wpisów AI pokazuje stronę częściej
 
 Pod koniec listopada mocno ruszyłem z publikacją: nowe wpisy i odświeżenie starych.
 
