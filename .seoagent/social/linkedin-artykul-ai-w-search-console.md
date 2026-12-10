@@ -25,7 +25,7 @@ Zasada: bez fraz i tematów wpisów (polecenie właściciela 10.12). Bez oferty 
 
 Po raz pierwszy można sprawdzić, strona po stronie, ile razy Google dał link do Twojej witryny w odpowiedzi AI. I ile osób w ten link kliknęło.
 
-Następnego dnia podpiąłem pod to swoją firmową stronę. Dane od 18 maja do początku grudnia.
+Następnego dnia sprawdziłem to na jednej ze swoich najmłodszych stron. Dane od 18 maja do początku grudnia.
 
 Część wyników się spodziewałem. Jeden mnie zaskoczył.
 
@@ -47,9 +47,9 @@ Byłem pewien, że ta pierwsza będzie mocna także w AI. Ma najwięcej wyświet
 
 Kiedy zajrzałem do zwykłego raportu, wszystko się wyjaśniło.
 
-Pierwsza strona wyświetla się na krótkie, konkurencyjne frazy. Jesteśmy tam daleko, na trzeciej, czwartej stronie wyników. Dużo wyświetleń bierze się stąd, że to popularne frazy, a nie z tego, że jesteśmy wysoko.
+Pierwsza strona wyświetla się na krótkie, konkurencyjne frazy. Jestem tam daleko, na trzeciej, czwartej stronie wyników. Dużo wyświetleń bierze się stąd, że to popularne frazy, a nie z tego, że jestem wysoko.
 
-Druga strona łapie też długie pytania, takie, jakie ludzie zadają czatom. Na takie pytania jesteśmy w pierwszej dziesiątce.
+Druga strona łapie też długie pytania, takie, jakie ludzie zadają czatom. Na takie pytania jestem w pierwszej dziesiątce.
 
 Wniosek: liczba wyświetleń w Google nic nie mówi o obecności w AI. Liczy się fraza i to, jak daleko jesteś.
 
@@ -64,20 +64,20 @@ Sprawdziłem to na wszystkich stronach witryny. Podzieliłem je według średnie
 
 Wzór jest wyraźny. Strony z czołówki AI pokazuje prawie 30 razy częściej niż strony z końca (14,6% wobec 0,5%).
 
-Zastrzeżenie: to średnia pozycja całej strony, ze wszystkich fraz naraz. Google pisze też, że AI zadaje dodatkowe, pokrewne pytania. Strona spoza czołówki dla głównej frazy może więc czasem trafić do odpowiedzi. U nas zdarza się to jednak rzadko.
+Zastrzeżenie: to średnia pozycja całej strony, ze wszystkich fraz naraz. Google pisze też, że AI zadaje dodatkowe, pokrewne pytania. Strona spoza czołówki dla głównej frazy może więc czasem trafić do odpowiedzi. U mnie zdarza się to jednak rzadko.
 
-## 3. Z AI klikają chętniej, przynajmniej u nas
+## 3. Z AI klikają chętniej, przynajmniej u mnie
 
 CTR w odpowiedziach AI: 1,6%.
 CTR całej witryny w zwykłym Google: 0,6%.
 
-Mała próba, a w Google jesteśmy średnio na dalekich pozycjach, co zaniża zwykły CTR. Nie robiłbym z tego reguły.
+Mała próba, a w Google jestem średnio na dalekich pozycjach, co zaniża zwykły CTR. Nie robiłbym z tego reguły.
 
-Ale to podważa popularną tezę, że z odpowiedzi AI nikt nie klika. U nas klikają, i to częściej.
+Ale to podważa popularną tezę, że z odpowiedzi AI nikt nie klika. U mnie klikają, i to częściej.
 
-## 4. Po fali nowych wpisów AI pokazuje nas częściej
+## 4. Po fali nowych wpisów AI pokazuje mnie częściej
 
-Pod koniec listopada mocno ruszyliśmy z publikacją: nowe wpisy i odświeżenie starych.
+Pod koniec listopada mocno ruszyłem z publikacją: nowe wpisy i odświeżenie starych.
 
 - listopad: średnio 6 wyświetleń w AI dziennie, 24 strony w odpowiedziach AI,
 - pierwszy tydzień grudnia: średnio 31 dziennie, 36 stron.
