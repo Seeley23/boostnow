@@ -142,15 +142,17 @@ Tak zrobiłem analizę z tego artykułu. Google ma na stronie dokumentacji okien
   "scope": "generativeAi",
 ```
 
-Teraz dostaniesz tę samą listę, ale tylko z odpowiedzi AI. Bez pozycji, bo Google jej tu nie podaje.
+Teraz dostaniesz krótszą listę: tylko strony, które pojawiły się w odpowiedziach AI. Bez pozycji, bo Google jej tu nie podaje.
 
-8. Skopiuj obie listy do arkusza (Google Sheets albo Excel). Połącz je po adresie strony.
-9. Dla każdej strony policz: wyświetlenia w AI ÷ wszystkie wyświetlenia. To jej udział w AI.
-10. Dopisz średnią pozycję z pierwszej listy i posortuj od największej liczby wyświetleń.
+8. Wynik dostaniesz w formacie JSON, nie jako tabelę. Najprościej zamienić go przez czat AI. Wklej obie odpowiedzi do ChatGPT albo Claude i napisz: „Zrób z tego jedną tabelę: adres strony, wszystkie wyświetlenia, średnia pozycja, wyświetlenia w AI, udział AI w procentach. Posortuj od największej liczby wszystkich wyświetleń.”
+9. Sprawdź wynik w tabeli. Udział AI to: wyświetlenia w AI ÷ wszystkie wyświetlenia strony.
 
 Strony na górze listy z prawie zerowym udziałem w AI to Twoja lista do poprawy. Średnia pozycja od razu podpowie, czy problemem jest sama pozycja w Google.
 
-Dwie wskazówki:
+Na co uważać:
+- CTR w wyniku to ułamek: 0.073 oznacza 7,3%.
+- Ta sama strona może pojawić się kilka razy, np. z www na początku adresu i bez. Zsumuj takie wiersze.
+- Google zwraca domyślnie do 1000 stron. Przy większej witrynie zmień "rowLimit" na wyższy, maksymalnie 25000.
 - Dane z AI są dostępne od 18 maja 2026, więc wcześniejsza data początkowa nic nie da.
 - Zamiast "page" możesz wpisać "date". Zobaczysz wtedy, jak udział AI zmieniał się dzień po dniu.
 
