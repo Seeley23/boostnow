@@ -5,9 +5,9 @@ Fakty o API: developers.google.com/search/blog/2026/12/search-console-api-ai-pla
 
 ---
 
-Wczoraj Google udostępnił w API Search Console dane z AI Overviews.
+Wczoraj Google udostępnił w API Search Console dane z AI Overviews i trybu AI.
 
-W skrócie: ile razy AI Google pokazało Twoją stronę klientom?
+W skrócie: ile razy Google dał link do Twojej strony w odpowiedzi AI.
 
 Sprawdziłem na swojej stronie. Wnioski:
 
@@ -18,7 +18,13 @@ Druga: 625 wyświetleń w Google, 136 w AI.
 
 Ta pierwsza to nasza najczęściej wyświetlana strona w Google. Byłem pewien, że w AI też będzie mocna. Dla AI prawie nie istnieje.
 
-Różnica? Pierwsza jest średnio na 31. pozycji, druga na 13. AI sięga po strony z czołówki.
+Różnica? Pierwsza jest średnio na 31. pozycji, druga na 13.
+
+Na całej stronie wygląda to tak:
+→ pozycje 1–10: 14,6% wyświetleń to odpowiedzi AI,
+→ 10–20: 10,2%,
+→ 20–40: 2,4%,
+→ dalej: 0,5%.
 
 2. Z AI klikają chętniej, przynajmniej u nas.
 
@@ -33,15 +39,15 @@ Pod koniec listopada mocno ruszyliśmy z publikacją.
 Listopad: średnio 6 wyświetleń w AI dziennie.
 Pierwszy tydzień grudnia: średnio 31 dziennie.
 
-Czy to tylko efekt nowych treści? Nie wiem na pewno. Wzrost zaczął się trochę wcześniej. Ale nowe wpisy już pojawiają się w odpowiedziach AI.
+Czy to tylko efekt nowych treści? Nie wiem na pewno. Wzrost zaczął się trochę wcześniej. Ale wpisy sprzed kilku dni już są w odpowiedziach AI.
 
 4. Mierzysz stronę, nie frazę.
 
-Nie zobaczysz, na jakie pytanie AI wybrało stronę, ani średniej pozycji.
+Nie zobaczysz, na jakie pytanie AI wybrało stronę, ani pozycji.
 
 5. Najpierw popraw pozycję w Google, potem licz na AI.
 
-Porównaj dwie listy: wyświetlenia w Google i w AI. Strona z dużym ruchem i prawie zerem w AI to często strona z daleką pozycją.
+Google pisze wprost: do AI nie potrzeba specjalnej optymalizacji ani plików. Strona ma być zaindeksowana i móc pojawić się w wynikach. Podstawy SEO nadal obowiązują.
 
 Jak to sprawdzić:
 → Bez programisty: Search Console ma już raport AI.
@@ -51,9 +57,11 @@ Sprawdzałeś już, które Twoje strony AI Google pokazuje, a które pomija?
 
 ## Pierwszy komentarz (zaraz po publikacji)
 
-Ogłoszenie Google z przykładem zapytania: https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms
+Ogłoszenie Google: https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms
+Wymagania Google dla AI: https://developers.google.com/search/docs/appearance/ai-features
 
 ## Uwagi
+- Wersja 8 (weryfikacja merytoryczna 10.12): API obejmuje AI Overviews i tryb AI (oba w danych type=web). Wyświetlenie = link na stronie wyników, niekoniecznie przewinięty (support.google.com/webmasters/answer/7042828: standard impression rules). Klik w link w AI = klik. Pkt 1 rozkład wg śr. pozycji strony (GSC 18.05–8.12, suma po stronach): 1–10 14,6%, 10–20 10,2%, 20–40 2,4%, 40+ 0,5%; korelacja, Google wspomina query fan-out. Pkt 5: developers.google.com/search/docs/appearance/ai-features („best practices for SEO continue to be relevant”, brak specjalnych plików/znaczników, strona zaindeksowana i z fragmentem).
 - Wersja 7 (po weryfikacji 10.12): pkt 1 – śr. pozycja 31,4 vs 12,9 (GSC, 18.05–8.12), wniosek „wyświetlenia ≠ AI”, nie „pozycja ≠ AI”. Pkt 2 – CTR całej witryny, mała próba (9 kliknięć, 5 na stronę główną i /mateusz-nowotka). Pkt 3 – średnie dzienne: listopad 176/30 ≈ 6, 1–7.12 219/7 ≈ 31; publikacja: 3 wpisy 27.11, 19 aktualizacji 1.12 (articles.json); wzrost w AI zaczął się ok. 7.11, więc tylko korelacja. „Wczoraj” = publikacja 10.12.
 - Punkt 2 (GSC API, 18.05–7.12.2026): AI 9 kliknięć / 551 wyśw. = 1,6%; całe Google 71 / 11 738 = 0,6%, śr. pozycja 30,3. Niski CTR w Google wynika częściowo z dalekich pozycji; mieć to gotowe na pytania w komentarzach. Właściciel podał 1,8%, dane API dają 1,6%.
 - Bez linku do audytu i bez oferty w poście (prośba właściciela: wartość, nie marketing).
