@@ -17,9 +17,12 @@ Jedna strona: 2911 wyświetleń w Google, 24 w odpowiedziach AI.
 Druga: 625 wyświetleń w Google, 136 w AI.
 Ta sama domena, zupełnie inny wynik.
 
-2. Kliknięcia z AI to słaba miara. Liczy się, ile razy AI Cię pokazuje.
+2. Kto trafia przez AI, częściej klika.
 
-Od 18 maja: kilkaset wyświetleń w odpowiedziach AI, kliknięcia: 9.
+Od 18 maja CTR w odpowiedziach AI: 1,6%.
+W zwykłym Google ta sama strona: 0,6%.
+
+AI pokazuje Cię rzadziej, ale te wyświetlenia są więcej warte.
 
 3. Więcej treści = więcej miejsc w odpowiedziach AI.
 
@@ -47,8 +50,9 @@ Sprawdzałeś już, które Twoje strony AI Google pokazuje, a które pomija?
 Ogłoszenie Google z przykładem zapytania: https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms
 
 ## Uwagi
+- Punkt 2 (GSC API, 18.05–7.12.2026): AI 9 kliknięć / 551 wyśw. = 1,6%; całe Google 71 / 11 738 = 0,6%, śr. pozycja 30,3. Niski CTR w Google wynika częściowo z dalekich pozycji; mieć to gotowe na pytania w komentarzach. Właściciel podał 1,8%, dane API dają 1,6%.
 - Bez linku do audytu i bez oferty w poście (prośba właściciela: wartość, nie marketing).
 - Hashtagi: brak albo maks. 2: #SEO #SearchConsole
-- „Kilkaset wyświetleń”: suma dzienna z API 18.05–8.12, bez podawania dokładnej liczby, żeby nie mylić się z sumą po stronach (różne agregacje: byProperty vs byPage).
+- (nieaktualne od wersji 5) „Kilkaset wyświetleń”: suma dzienna z API 18.05–8.12, bez podawania dokładnej liczby, żeby nie mylić się z sumą po stronach (różne agregacje: byProperty vs byPage).
 - Nie pisać, że nowe wpisy podniosły stare strony (brak dowodu; tylko korelacja w czasie).
 - Nie pisać, że AI „kradnie ruch”: mamy tylko 9 kliknięć i brak porównania z kliknięciami z AI sprzed maja.
