@@ -11,14 +11,15 @@ W skrócie: ile razy Google dał link do Twojej strony w odpowiedzi AI.
 
 Sprawdziłem na swojej stronie. Wnioski:
 
-1. Dużo wyświetleń w Google nie znaczy, że jesteś w AI.
+1. To, czy jesteś w AI, zależy od frazy i od tego, jak daleko jesteś.
 
 Jedna strona: 2911 wyświetleń w Google, z czego 0,8% w odpowiedziach AI.
 Druga: 625 wyświetleń, z czego 21,8% w AI.
 
 Ta pierwsza to nasza najczęściej wyświetlana strona w Google. Byłem pewien, że w AI też będzie mocna. Dla AI prawie nie istnieje.
 
-Różnica? Pierwsza jest średnio na 31. pozycji, druga na 13.
+Dlaczego? Pierwsza wyświetla się na krótkie, konkurencyjne frazy, na których jesteśmy daleko.
+Druga łapie też długie pytania, takie, jakie ludzie zadają czatom. Tam jesteśmy w pierwszej dziesiątce.
 
 Na całej stronie wygląda to tak:
 → pozycje 1–10: 14,6% wyświetleń to odpowiedzi AI,
@@ -61,6 +62,7 @@ Ogłoszenie Google: https://developers.google.com/search/blog/2026/12/search-con
 Wymagania Google dla AI: https://developers.google.com/search/docs/appearance/ai-features
 
 ## Uwagi
+- NIE podawać w poście fraz ani tematów wpisów (polecenie właściciela 10.12). Pkt 1 „dlaczego”: GSC zwykły raport, strona 1 frazy krótkie poz. 28–40, strona 2 fraza główna poz. 19, długie pytania czatowe poz. 2–7. Że wyświetlenia AI pochodzą z tych pytań: dopasowanie, nie dowód (API bez fraz).
 - Pkt 1 odsetki: 24/2911 = 0,8%, 136/625 = 21,8% (GSC 18.05–8.12).
 - Wersja 8 (weryfikacja merytoryczna 10.12): API obejmuje AI Overviews i tryb AI (oba w danych type=web). Wyświetlenie = link na stronie wyników, niekoniecznie przewinięty (support.google.com/webmasters/answer/7042828: standard impression rules). Klik w link w AI = klik. Pkt 1 rozkład wg śr. pozycji strony (GSC 18.05–8.12, suma po stronach): 1–10 14,6%, 10–20 10,2%, 20–40 2,4%, 40+ 0,5%; korelacja, Google wspomina query fan-out. Pkt 5: developers.google.com/search/docs/appearance/ai-features („best practices for SEO continue to be relevant”, brak specjalnych plików/znaczników, strona zaindeksowana i z fragmentem).
 - Wersja 7 (po weryfikacji 10.12): pkt 1 – śr. pozycja 31,4 vs 12,9 (GSC, 18.05–8.12), wniosek „wyświetlenia ≠ AI”, nie „pozycja ≠ AI”. Pkt 2 – CTR całej witryny, mała próba (9 kliknięć, 5 na stronę główną i /mateusz-nowotka). Pkt 3 – średnie dzienne: listopad 176/30 ≈ 6, 1–7.12 219/7 ≈ 31; publikacja: 3 wpisy 27.11, 19 aktualizacji 1.12 (articles.json); wzrost w AI zaczął się ok. 7.11, więc tylko korelacja. „Wczoraj” = publikacja 10.12.
