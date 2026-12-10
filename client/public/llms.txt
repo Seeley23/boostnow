@@ -85,6 +85,7 @@ Dla właścicieli sklepów internetowych: jak sprawić, żeby ChatGPT, Gemini, P
 - [Opisy produktów pod ChatGPT: jak pisać, żeby AI polecało Twój sklep](https://boostnow.pl/blog/opisy-produktow-pod-chatgpt): skąd ChatGPT bierze opisy (pomoc OpenAI), 7 zasad, przykład przed i po, czego nie wpisywać wg Google Merchant Center
 - [ChatGPT pokazuje złą cenę Twojego produktu? 4 powody i jak to naprawić](https://boostnow.pl/blog/chatgpt-zla-cena-produktu): skąd ChatGPT bierze ceny (pomoc OpenAI), opóźnienia, cena innego sprzedawcy, zgodność cen wg Google Merchant Center, 5 kroków
 - [Sklep na WooCommerce w ChatGPT: 5 rzeczy, żeby AI polecało Twój sklep](https://boostnow.pl/blog/sklep-woocommerce-w-chatgpt): brak gotowej integracji (tylko Shopify i Etsy wg OpenAI), dostęp OAI-SearchBot, dane produktu, Business Hub, plik produktowy (USA), co zlecić
+- [Jak pojawić się z produktami sklepu w Gemini? 4 kroki, żeby Google pokazywało Twoje produkty](https://boostnow.pl/blog/sklep-w-gemini): zakupy w Gemini nie działają w Polsce (pomoc Google), Shopping Graph, darmowe informacje o produktach z Merchant Center w Gemini, wysyłka, przycisk Kup (UCP: USA, Kanada, Australia), test 10 minut
 - [Płatność w ChatGPT: czy klient zapłaci w czacie, czy w Twoim sklepie?](https://boostnow.pl/blog/chatgpt-instant-checkout): stan na 12.2026 wg stron OpenAI: rezygnacja z własnej płatności w czacie, zakup u sprzedawcy, USA, brak opłat; co to znaczy dla polskiego sklepu
 
 ## Lokalne SEO

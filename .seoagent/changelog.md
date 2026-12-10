@@ -1,5 +1,11 @@
 # Changelog SEO / GEO
 
+## 2026-12-10: wpis 1 (rano): produkty sklepu w Gemini
+- Nowy wpis /blog/sklep-w-gemini (Airtable rec56YzGYB6sv42Ua), fraza „jak pojawić się z produktami sklepu w gemini”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
+- Kąt: zakupy w Gemini nie działają w Polsce (pomoc Google 10.12), ale darmowe informacje o produktach z Merchant Center mogą być w Gemini; 4 kroki na dziś.
+- Linki do wpisu: /blog/agentic-commerce, /blog/jak-pojawic-sie-w-google-ai-mode, /blog/seo-pod-ai-overviews (airtable-replace), llms.txt.
+- Do zgłoszenia w GSC: /blog/sklep-w-gemini.
+
 ## 2026-12-09: wpis 2 (po południu): sklep na WooCommerce w ChatGPT
 - Nowy wpis /blog/sklep-woocommerce-w-chatgpt (Airtable recEvsiFn9AaM3Ute), frazy „sklep woocommerce w chatgpt”, „woocommerce chatgpt”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
 - Linki do wpisu: /blog/chatgpt-merchants, /blog/chatgpt-nie-widzi-sklepu (airtable-replace), llms.txt.

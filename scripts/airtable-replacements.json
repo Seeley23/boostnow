@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "from": "Pełne i aktualne dane produktów to dziś najprostsza droga do agentów Google.",
+    "to": "Pełne i aktualne dane produktów to dziś najprostsza droga do agentów Google. Krok po kroku opisujemy to w artykule [Produkty sklepu w Gemini](/blog/sklep-w-gemini)."
+  },
+  {
+    "from": "W darmowym Google Search Console wklej adres strony produktu w pole „Sprawdź adres URL”.",
+    "to": "W darmowym Google Search Console wklej adres strony produktu w pole „Sprawdź adres URL”. Produkty z Google Merchant Center mogą trafić też do Gemini: [Produkty sklepu w Gemini](/blog/sklep-w-gemini)."
+  }
+]
