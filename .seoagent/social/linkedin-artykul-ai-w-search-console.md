@@ -8,6 +8,11 @@ Zasada: bez fraz i tematów wpisów (polecenie właściciela 10.12). Bez oferty 
 - B „Moja najpopularniejsza strona w Google prawie nie istnieje w AI” (63) – WYBRANY: osobiste zaskoczenie, prawdziwe (0,8% wyświetleń w AI).
 - C „Dane z AI Overviews w Search Console: co wyszło na mojej stronie” (65) – chłodny.
 
+## Tytuł i opis (skille, 10.12, druga runda)
+- Tytuł (seo-powerful-title): A „Moja najpopularniejsza strona w Google prawie nie istnieje w AI” (63) – WYBRANY; B „Sprawdziłem, ile razy AI Google pokazuje moją stronę. 5 wniosków” (68); C „Im dalej w Google, tym mniej AI: 14,6% kontra 0,5% na mojej stronie” (67) – użyty jako tytuł grafiki.
+- Opis (meta-description): A „Sprawdziłem w Search Console, ile razy AI Google pokazuje moją stronę. Wnioski z danych i instrukcja krok po kroku, bez kodu.” (128); B „W top 10 Google 14,6% wyświetleń to AI, dalej tylko 0,5%. …” (127, odrzucony: brzmi jak ogólna reguła); C „Czy AI Google pokazuje Twoją stronę? Moje dane z Search Console, 5 wniosków i instrukcja, jak sprawdzić to u siebie w 15 minut.” (131) – WYBRANY.
+- Grafika okładki: .seoagent/social/grafika/ai-wg-pozycji.png (1200x627 @2x), źródło HTML obok.
+
 ## Źródła liczb
 - GSC API, sc-domain:boostnow.pl, type=web, 18.05–7.12/8.12.2026, pobrane 10.12.2026.
 - AI (scope=generativeAi): 551 wyśw., 9 kliknięć (1,6%); całe Google: 11 738 wyśw., 71 kliknięć (0,6%), śr. poz. 30,3 → AI = 4,7% wyświetleń.

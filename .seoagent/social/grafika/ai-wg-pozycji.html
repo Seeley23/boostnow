@@ -1,0 +1,25 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><style>
+:root{--s:#ffffff;--t1:#191919;--t2:#666666;--bar:#257de0;--grid:#e6e6e6}
+*{margin:0;box-sizing:border-box}
+body{width:1200px;height:627px;background:var(--s);font-family:"Inter","Segoe UI",Arial,sans-serif;color:var(--t1);padding:56px 72px 40px}
+h1{font-size:52px;font-weight:700;letter-spacing:-.5px}
+.sub{font-size:24px;color:var(--t2);margin-top:10px}
+svg{display:block;margin-top:24px}
+.lbl{font-size:24px;fill:var(--t2)}
+.val{font-size:30px;font-weight:700;fill:var(--t1)}
+.src{position:absolute;left:72px;bottom:30px;font-size:18px;color:var(--t2)}
+</style></head><body>
+<h1>Im dalej w Google, tym mniej AI</h1>
+<div class="sub">Część wyświetleń strony, która trafia do odpowiedzi AI, wg średniej pozycji w Google</div>
+<svg id="c" width="1056" height="360"></svg>
+<div class="src">Źródło: Google Search Console, jedna witryna, 18.05–8.12.2026</div>
+<script>
+const d=[["pozycje 1–10",14.6],["10–20",10.2],["20–40",2.4],["dalej niż 40",0.5]];
+const svg=document.getElementById('c'),W=1056,H=360,base=300,tp=50,max=16,bw=150,gap=(W-4*bw)/4;
+const y=v=>base-(v/max)*(base-tp);let s=`<line x1="0" x2="${W}" y1="${base}" y2="${base}" stroke="#cccccc" stroke-width="2"/>`;
+d.forEach(([k,v],i)=>{const x=gap/2+i*(bw+gap),h=base-y(v),r=Math.min(4,h);
+s+=`<path d="M${x},${base} V${y(v)+r} Q${x},${y(v)} ${x+r},${y(v)} H${x+bw-r} Q${x+bw},${y(v)} ${x+bw},${y(v)+r} V${base} Z" fill="var(--bar)"/>`;
+s+=`<text class="val" x="${x+bw/2}" y="${y(v)-14}" text-anchor="middle">${String(v).replace('.',',')}%</text>`;
+s+=`<text class="lbl" x="${x+bw/2}" y="${base+38}" text-anchor="middle">${k}</text>`;});
+svg.innerHTML=s;
+</script></body></html>
