@@ -34,7 +34,7 @@ Część wyników się spodziewałem. Jeden mnie zaskoczył.
 W tym okresie cała witryna miała w Google 11 738 wyświetleń.
 Z tego 551 to wyświetlenia w odpowiedziach AI. To 4,7%.
 
-Brzmi skromnie. Ale ciekawsze jest to, które strony AI wybiera.
+Brzmi skromnie. Ale to młoda strona, która dopiero buduje pozycje w Google. Ciekawsze jest to, które podstrony AI wybiera.
 
 ## 1. Najpopularniejsza strona prawie nie istnieje w AI
 
