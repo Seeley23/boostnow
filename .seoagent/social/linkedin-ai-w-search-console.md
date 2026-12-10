@@ -15,7 +15,8 @@ Sprawdziłem na swojej stronie. Wnioski:
 
 Jedna strona: 2911 wyświetleń w Google, 24 w odpowiedziach AI.
 Druga: 625 wyświetleń w Google, 136 w AI.
-Ta sama domena, zupełnie inny wynik.
+
+Ta pierwsza to nasza najczęściej wyświetlana strona w Google. Byłem pewien, że w AI też będzie mocna. Dla AI prawie nie istnieje.
 
 2. Kto trafia przez AI, częściej klika.
 
