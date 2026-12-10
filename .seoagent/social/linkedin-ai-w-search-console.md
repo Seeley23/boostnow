@@ -1,13 +1,15 @@
 # LinkedIn (profil prywatny): pomiar widoczności w AI Google na własnych danych
 
-Stan: wersja 2 (10.12.2026), bez nazw wpisów na prośbę właściciela. Liczby: Search Console API dla boostnow.pl, zakres 18.05–8.12.2026 (scope=generativeAi), pobrane 10.12.2026.
+Stan: wersja 3 (10.12.2026): bez nazw wpisów, prosty wstęp, punkt 3 = efekt częstszego publikowania. Punkt 3: GSC scope=generativeAi, listopad 24 strony/176 wyśw. (suma dzienna), 1–8.12 36 stron/224 wyśw. (suma po stronach); ok. 103 z 224 z adresów bez wyświetleń w AI w listopadzie. Liczby: Search Console API dla boostnow.pl, zakres 18.05–8.12.2026 (scope=generativeAi), pobrane 10.12.2026.
 Fakty o API: developers.google.com/search/blog/2026/12/search-console-api-ai-platforms (9.12.2026).
 
 ---
 
-Wczoraj Google udostępnił w API Search Console dane z AI Overviews i trybu AI.
+Ile razy AI Google pokazało Twoją stronę klientom?
 
-Podpiąłem swoją stronę. Trzy rzeczy mnie zaskoczyły.
+Od wczoraj da się to sprawdzić automatycznie, dla każdej podstrony osobno. Chodzi o podsumowania AI nad wynikami wyszukiwania i czat AI w Google. Google dodał te dane do API Search Console.
+
+Sprawdziłem na swojej stronie. Wyszły trzy rzeczy, których się nie spodziewałem.
 
 1. Ranking w Google ≠ obecność w AI.
 
@@ -25,18 +27,21 @@ Kliknięcia: 9.
 Kliknięcia z AI to słaba miara.
 Liczy się, ile razy AI pokazuje stronę. I którą.
 
-3. Zmiana przyszła nagle.
+3. Więcej treści = więcej miejsc w odpowiedziach AI.
 
-Cały listopad: 176 wyświetleń w AI.
-Pierwsze 7 dni grudnia: 219.
+Pod koniec listopada zaczęliśmy publikować dużo częściej.
 
-Bez tych danych bym tego nie zauważył.
+Listopad: AI pokazało 24 nasze strony, 176 razy.
+Pierwsze 8 dni grudnia: 36 stron, 224 razy.
+
+Około połowy tego wzrostu dały strony, których w listopadzie w AI w ogóle nie było.
+Reszta to starsze strony, które AI zaczęło pokazywać częściej.
 
 Wnioski:
 
 → Pozycja w Google nie mówi, czy jesteś w AI. Trzeba to mierzyć osobno.
-→ Mierzysz stronę, nie frazę. API nie pokazuje, na jakie pytanie AI wybrało stronę, ani średniej pozycji.
-→ Najwięcej da porównanie dwóch list: wszystkie wyświetlenia w Google i wyświetlenia w AI. Strony z dużym ruchem w Google i prawie zerem w AI warto poprawić najpierw.
+→ Mierzysz stronę, nie frazę. Nie zobaczysz, na jakie pytanie AI wybrało stronę, ani średniej pozycji.
+→ Porównaj dwie listy: wszystkie wyświetlenia w Google i wyświetlenia w AI. Strony z dużym ruchem w Google i prawie zerem w AI warto poprawić najpierw.
 
 Jak to sprawdzić:
 
@@ -53,4 +58,5 @@ Ogłoszenie Google z przykładem zapytania: https://developers.google.com/search
 - Bez linku do audytu i bez oferty w poście (prośba właściciela: wartość, nie marketing).
 - Hashtagi: brak albo maks. 2: #SEO #SearchConsole
 - „Kilkaset wyświetleń”: suma dzienna z API 18.05–8.12, bez podawania dokładnej liczby, żeby nie mylić się z sumą po stronach (różne agregacje: byProperty vs byPage).
+- Nie pisać, że nowe wpisy podniosły stare strony (brak dowodu; tylko korelacja w czasie).
 - Nie pisać, że AI „kradnie ruch”: mamy tylko 9 kliknięć i brak porównania z kliknięciami z AI sprzed maja.
