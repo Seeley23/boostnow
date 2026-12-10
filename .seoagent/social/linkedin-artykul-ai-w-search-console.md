@@ -111,7 +111,7 @@ Są dwa sposoby. Żaden nie wymaga pisania kodu.
 4. Zapisz trzy liczby: wyświetlenia, kliknięcia i CTR.
 5. Przełącz widok na strony. Zobaczysz, które podstrony AI pokazuje najczęściej.
 
-To wystarczy, żeby wiedzieć, czy w ogóle jesteś w AI.
+To wystarczy, żeby wiedzieć, czy Twoja strona w ogóle jest w AI.
 
 ### Sposób 2: porównanie stron przez API, bez kodu (ok. 15 minut)
 
