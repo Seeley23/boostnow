@@ -72,7 +72,7 @@ Co dokładnie widzi klient w wynikach zakupowych, opisujemy w artykule [Zakupy w
 
 ## Business Hub: druga droga od listopada 2026 {#business-hub}
 
-W listopadzie 2026 OpenAI uruchomiło Business Hub. Firma może tam przejąć swój profil w ChatGPT, a po weryfikacji sama dodać listę produktów z cenami i dostępnością.
+W listopadzie 2026 OpenAI uruchomiło Business Hub. Firma może tam przejąć swój profil w ChatGPT, a po weryfikacji sama dodać listę produktów z cenami i dostępnością. Instrukcję krok po kroku podajemy w artykule [Jak dodać sklep do ChatGPT](/blog/jak-dodac-sklep-do-chatgpt).
 
 Od 19 listopada 2026 mogą to zrobić także sklepy internetowe spoza USA. Szczegóły opisujemy w artykule [ChatGPT poleca Twój produkt u innego sprzedawcy?](/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy).
 

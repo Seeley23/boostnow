@@ -79,7 +79,7 @@ Jak porównać się z innym sklepem krok po kroku, opisujemy w artykule [ChatGPT
 
 ## Business Hub: firma w ChatGPT {#business-hub}
 
-10 listopada 2026 OpenAI ogłosiło usługę „Businesses in ChatGPT”. Firma może w niej przejąć swój profil w ChatGPT przez panel Business Hub.
+10 listopada 2026 OpenAI ogłosiło usługę „Businesses in ChatGPT”. Firma może w niej przejąć swój profil w ChatGPT przez panel Business Hub. Jak to zrobić, opisujemy w artykule [Jak dodać sklep do ChatGPT](/blog/jak-dodac-sklep-do-chatgpt).
 
 Po weryfikacji firma może uzupełnić najważniejsze dane i dodać listę produktów z cenami i dostępnością. OpenAI pisze, że ma to pomóc ludziom znaleźć najbardziej aktualne informacje.
 
