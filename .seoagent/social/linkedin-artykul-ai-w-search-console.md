@@ -61,7 +61,7 @@ Sprawdziłem to na wszystkich stronach witryny. Podzieliłem je według średnie
 - 20–40: 2,4%,
 - dalej: 0,5%.
 
-Wzór jest wyraźny. Strony z czołówki AI pokazuje kilkanaście razy częściej niż strony z końca.
+Wzór jest wyraźny. Strony z czołówki AI pokazuje prawie 30 razy częściej niż strony z końca (14,6% wobec 0,5%).
 
 Zastrzeżenie: to średnia pozycja całej strony, ze wszystkich fraz naraz. Google pisze też, że AI zadaje dodatkowe, pokrewne pytania. Strona spoza czołówki dla głównej frazy może więc czasem trafić do odpowiedzi. U nas zdarza się to jednak rzadko.
 
