@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "from": "W listopadzie 2026 OpenAI uruchomiło Business Hub. Firma może tam przejąć swój profil w ChatGPT, a po weryfikacji sama dodać listę produktów z cenami i dostępnością.",
+    "to": "W listopadzie 2026 OpenAI uruchomiło Business Hub. Firma może tam przejąć swój profil w ChatGPT, a po weryfikacji sama dodać listę produktów z cenami i dostępnością. Instrukcję krok po kroku podajemy w artykule [Jak dodać sklep do ChatGPT](/blog/jak-dodac-sklep-do-chatgpt)."
+  },
+  {
+    "from": "10 listopada 2026 OpenAI ogłosiło usługę „Businesses in ChatGPT”. Firma może w niej przejąć swój profil w ChatGPT przez panel Business Hub.",
+    "to": "10 listopada 2026 OpenAI ogłosiło usługę „Businesses in ChatGPT”. Firma może w niej przejąć swój profil w ChatGPT przez panel Business Hub. Jak to zrobić, opisujemy w artykule [Jak dodać sklep do ChatGPT](/blog/jak-dodac-sklep-do-chatgpt)."
+  }
+]

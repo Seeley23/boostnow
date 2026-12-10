@@ -1,5 +1,11 @@
 # Changelog SEO / GEO
 
+## 2026-12-10: wpis 2 (po południu): jak dodać sklep do ChatGPT
+- Nowy wpis /blog/jak-dodac-sklep-do-chatgpt (Airtable recNZHUj2dNhjLJ2H), frazy „jak dodać sklep do chatgpt”, „jak dodać produkty do chatgpt”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
+- SERP 10.12: 5 polskich instrukcji „jak dodać firmę do ChatGPT” od połowy listopada – temat już nie błękitny; kąt sklepu (produkty, statystyki, czego profil nie da).
+- Linki do wpisu: /blog/chatgpt-merchants, /blog/chatgpt-poleca-produkt-u-innego-sprzedawcy (airtable-replace), llms.txt.
+- Do zgłoszenia w GSC: /blog/jak-dodac-sklep-do-chatgpt.
+
 ## 2026-12-10: wpis 1 (rano): produkty sklepu w Gemini
 - Nowy wpis /blog/sklep-w-gemini (Airtable rec56YzGYB6sv42Ua), fraza „jak pojawić się z produktami sklepu w gemini”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
 - Kąt: zakupy w Gemini nie działają w Polsce (pomoc Google 10.12), ale darmowe informacje o produktach z Merchant Center mogą być w Gemini; 4 kroki na dziś.
