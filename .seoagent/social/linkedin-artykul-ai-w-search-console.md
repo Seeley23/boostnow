@@ -122,7 +122,7 @@ Tak zrobiłem analizę z tego artykułu. Google ma na stronie dokumentacji okien
 3. W polu siteUrl wpisz swoją witrynę tak, jak jest w Search Console:
    - usługa domeny: sc-domain:twojadomena.pl
    - usługa z prefiksem URL: https://www.twojadomena.pl/
-4. W polu Request body wklej:
+4. Pole Request body ma już puste nawiasy { }. Zaznacz wszystko w polu (Ctrl+A), usuń i wklej:
 
 ```
 {
@@ -134,8 +134,9 @@ Tak zrobiłem analizę z tego artykułu. Google ma na stronie dokumentacji okien
 }
 ```
 
-5. Kliknij Execute i zaloguj się kontem Google, które ma dostęp do Search Console. Dostaniesz listę stron z wyświetleniami, kliknięciami i średnią pozycją w całym Google.
-6. Zapytaj drugi raz, z jednym dodatkowym wierszem w Request body:
+5. Pod Credentials zaznacz Google OAuth 2.0 i odznacz API key. Sam klucz API nie da dostępu do danych Search Console.
+6. Kliknij Execute. Wybierz konto Google, które ma dostęp do Search Console, i zezwól na odczyt. Dostaniesz listę stron z wyświetleniami, kliknięciami i średnią pozycją w całym Google.
+7. Zapytaj drugi raz. W Request body pod linijką "type": "web", dopisz:
 
 ```
   "scope": "generativeAi",
@@ -143,9 +144,9 @@ Tak zrobiłem analizę z tego artykułu. Google ma na stronie dokumentacji okien
 
 Teraz dostaniesz tę samą listę, ale tylko z odpowiedzi AI. Bez pozycji, bo Google jej tu nie podaje.
 
-7. Skopiuj obie listy do arkusza (Google Sheets albo Excel). Połącz je po adresie strony.
-8. Dla każdej strony policz: wyświetlenia w AI ÷ wszystkie wyświetlenia. To jej udział w AI.
-9. Dopisz średnią pozycję z pierwszej listy i posortuj od największej liczby wyświetleń.
+8. Skopiuj obie listy do arkusza (Google Sheets albo Excel). Połącz je po adresie strony.
+9. Dla każdej strony policz: wyświetlenia w AI ÷ wszystkie wyświetlenia. To jej udział w AI.
+10. Dopisz średnią pozycję z pierwszej listy i posortuj od największej liczby wyświetleń.
 
 Strony na górze listy z prawie zerowym udziałem w AI to Twoja lista do poprawy. Średnia pozycja od razu podpowie, czy problemem jest sama pozycja w Google.
 
