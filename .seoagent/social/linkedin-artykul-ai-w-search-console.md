@@ -31,7 +31,7 @@ Część wyników się spodziewałem. Jeden mnie zaskoczył.
 
 ## Najpierw liczby
 
-W tym okresie strona miała w Google 11 738 wyświetleń.
+W tym okresie cała witryna miała w Google 11 738 wyświetleń.
 Z tego 551 to wyświetlenia w odpowiedziach AI. To 4,7%.
 
 Brzmi skromnie. Ale ciekawsze jest to, które strony AI wybiera.
