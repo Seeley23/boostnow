@@ -26,5 +26,32 @@ Analiza strony z 11.12.2026 (przeczytana w przeglądarce, wersja v2.14.1 z chang
 | Strony „vs” | Strony kategorii i porównania produktów, odpowiedzi na pytania kupujących |
 | Raport w poniedziałek | Raport w poniedziałek (mamy już pomiar GSC AI i cotygodniowy trigger) |
 
+## Koszty tańszego pakietu (policzone 11.12.2026)
+Ceny sprawdzone 11.12.2026:
+- OpenAI (developers.openai.com/api/docs/pricing):
+  - gpt-5.4-mini kosztuje $0.75 za 1M tokenów wejścia i $4.50 za 1M tokenów wyjścia.
+  - Web search to $10 za 1k wywołań. Do tego dochodzą tokeny z wyników wyszukiwania, liczone po stawce modelu.
+- Claude (platform.claude.com/docs/en/about-claude/pricing):
+  - Sonnet 5.5 kosztuje $2 za 1M tokenów wejścia i $10 za 1M wyjścia. Opus 5.5 kosztuje $4 i $20.
+  - Web search to $10 za 1k wyszukiwań. Batch daje 50% zniżki.
+
+Założenia na jednego klienta miesięcznie (moje, do skorygowania po pierwszych testach):
+| Pozycja | Założenie | Koszt |
+|---|---|---|
+| Pomiar ChatGPT | 30 pytań co tydzień, 1 wyszukiwanie i ok. 10k tokenów wyników na pytanie | $2.77 |
+| Raport tygodniowy (Sonnet) | 30k tokenów wejścia i 5k wyjścia tygodniowo | $0.48 |
+| Zadania i poprawki (Sonnet) | 10 zadań po 50k/8k tokenów i 5 wyszukiwań | $2.30 |
+| **Razem** | | **$5.55 (ok. 22 zł)** |
+| Z buforem ×2 | | $11.09 (ok. 44 zł) |
+| Jednorazowo: audyt startowy | 150k/20k tokenów | $0.50 |
+| Darmowy test (koszt za 1 lead) | 20 pytań i analiza strony | $0.56 (ok. 2,2 zł) |
+
+Kurs 1 $ = 4,00 zł to założenie, nie kurs NBP.
+
+Nie sprawdzono:
+- **Gemini / Google AI Mode:** cennik przeniesiono na aistudio.google.com, którego nie ma na liście dozwolonych hostów. Google AI w Search Console jest za darmo.
+- **Perplexity:** strona z cennikiem blokuje automatyczne wejścia.
+- **Serwer (Hetzner):** ceny ładują się z cdn.hetzner.com, który jest niedozwolony.
+
 ## Lejek
 Wpis na blogu → darmowy test AI sklepu (zastępuje /audyt-ai-dla-sklepu) → raport mailem → agent w abonamencie.
