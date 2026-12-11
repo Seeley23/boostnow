@@ -109,7 +109,7 @@ Ruch z ChatGPT zmierzysz też w Google Analytics. Opisujemy to w artykule [Ruch 
 - **Sprzedaży w czacie.** Sklep może uruchomić w ChatGPT własnego asystenta, który odpowiada w jego imieniu (OpenAI nazywa go agentem firmy). Asystent opisze produkty i zasady sklepu oraz poda link do strony. Zamówienia nie przyjmie ani nie sprawdzi jego statusu.
 - **Wpływu przez reklamy.** OpenAI zapewnia, że reklamy nie wpływają na zwykłe odpowiedzi ChatGPT.
 
-Profil to porządek w danych, a nie przepustka do poleceń. Najpierw sprawdź, czy ChatGPT w ogóle widzi Twój sklep: [ChatGPT nie widzi mojego sklepu?](/blog/chatgpt-nie-widzi-sklepu).
+Profil to porządek w danych, a nie przepustka do poleceń. Co jeszcze musi mieć sklep na Shoperze, opisujemy w artykule [Czy ChatGPT poleci Twój sklep na Shoperze?](/blog/sklep-shoper-w-chatgpt). Najpierw sprawdź, czy ChatGPT w ogóle widzi Twój sklep: [ChatGPT nie widzi mojego sklepu?](/blog/chatgpt-nie-widzi-sklepu).
 
 ---
 

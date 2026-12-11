@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2026-12-10
+> Generated: 2026-12-11
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -1092,7 +1092,7 @@ Masz sklep na WooCommerce i chcesz, żeby ChatGPT go polecał? Zacznij od tej li
 
 ---
 
-Większość poradników o WooCommerce i ChatGPT jest po angielsku. Wiele z nich zaczyna od instalowania dodatków.
+Większość poradników o WooCommerce i ChatGPT jest po angielsku. Wiele z nich zaczyna od instalowania dodatków. Masz sklep na Shoperze? Zobacz [Czy ChatGPT poleci Twój sklep na Shoperze?](/blog/sklep-shoper-w-chatgpt).
 
 Ten artykuł zaczyna od pytania, które warto zadać najpierw: czy ChatGPT w ogóle widzi Twój sklep.
 
@@ -1156,7 +1156,7 @@ Dla polskiego sklepu ważniejsze dziś są więc punkty 1–5. Czy i kiedy zgła
 | Dostęp dla robota OpenAI | – | tak |
 | Cena widoczna od razu w kodzie | – | tak |
 
-Najpierw sprawdź, czy ChatGPT w ogóle widzi Twój sklep. Test opisujemy w artykule [ChatGPT nie widzi mojego sklepu?](/bl
+Najpierw spra
 
 ---
 
