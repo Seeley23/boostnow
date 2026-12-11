@@ -1,5 +1,12 @@
 # Changelog SEO / GEO
 
+## 2026-12-11: wpis 2 (po południu): sklep na PrestaShop w ChatGPT
+- Nowy wpis /blog/sklep-prestashop-w-chatgpt (Airtable recsVHteMjKSXL8rh), fraza „sklep prestashop w chatgpt”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
+- SERP 11.12: top 10 to moduły (czat, opisy, tłumaczenia); kąt: moduł w sklepie ≠ polecenie w ChatGPT. Brak nazw modułów.
+- prestashop.com poza listą sieci: żadnych twierdzeń o funkcjach PrestaShop; fakty z OpenAI/Google otwartych 11.12.
+- Linki do wpisu: /blog/sklep-woocommerce-w-chatgpt, /blog/sklep-shoper-w-chatgpt (airtable-replace), llms.txt.
+- Do zgłoszenia w GSC: /blog/sklep-prestashop-w-chatgpt.
+
 ## 2026-12-11: wpis 1 (rano): sklep na Shoperze w ChatGPT
 - Nowy wpis /blog/sklep-shoper-w-chatgpt (Airtable rectHOkTtE9wkIF1a), fraza „sklep shoper w chatgpt”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
 - shoper.pl zablokowany w sieci sesji: twierdzenia o funkcjach Shopera usunięte (notatka w reviews), fakty tylko z OpenAI/Google.
