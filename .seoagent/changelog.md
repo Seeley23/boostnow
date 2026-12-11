@@ -1,5 +1,11 @@
 # Changelog SEO / GEO
 
+## 2026-12-11: wpis 1 (rano): sklep na Shoperze w ChatGPT
+- Nowy wpis /blog/sklep-shoper-w-chatgpt (Airtable rectHOkTtE9wkIF1a), fraza „sklep shoper w chatgpt”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
+- shoper.pl zablokowany w sieci sesji: twierdzenia o funkcjach Shopera usunięte (notatka w reviews), fakty tylko z OpenAI/Google.
+- Linki do wpisu: /blog/sklep-woocommerce-w-chatgpt, /blog/jak-dodac-sklep-do-chatgpt (airtable-replace), llms.txt.
+- Do zgłoszenia w GSC: /blog/sklep-shoper-w-chatgpt.
+
 ## 2026-12-10: wpis 2 (po południu): jak dodać sklep do ChatGPT
 - Nowy wpis /blog/jak-dodac-sklep-do-chatgpt (Airtable recNZHUj2dNhjLJ2H), frazy „jak dodać sklep do chatgpt”, „jak dodać produkty do chatgpt”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
 - SERP 10.12: 5 polskich instrukcji „jak dodać firmę do ChatGPT” od połowy listopada – temat już nie błękitny; kąt sklepu (produkty, statystyki, czego profil nie da).
