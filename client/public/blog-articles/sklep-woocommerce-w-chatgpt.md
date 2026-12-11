@@ -17,7 +17,7 @@ Masz sklep na WooCommerce i chcesz, żeby ChatGPT go polecał? Zacznij od tej li
 
 ---
 
-Większość poradników o WooCommerce i ChatGPT jest po angielsku. Wiele z nich zaczyna od instalowania dodatków. Masz sklep na Shoperze? Zobacz [Czy ChatGPT poleci Twój sklep na Shoperze?](/blog/sklep-shoper-w-chatgpt).
+Większość poradników o WooCommerce i ChatGPT jest po angielsku. Wiele z nich zaczyna od instalowania dodatków. Masz sklep na Shoperze? Zobacz [Czy ChatGPT poleci Twój sklep na Shoperze?](/blog/sklep-shoper-w-chatgpt). Sklep na PrestaShop? Zobacz [Czy ChatGPT poleci Twój sklep na PrestaShop?](/blog/sklep-prestashop-w-chatgpt).
 
 Ten artykuł zaczyna od pytania, które warto zadać najpierw: czy ChatGPT w ogóle widzi Twój sklep.
 

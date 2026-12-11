@@ -1323,7 +1323,7 @@
     "meta_description": "Sklep na WooCommerce nie jest automatycznie połączony z ChatGPT. Sprawdź 5 rzeczy, żeby AI znalazło i polecało Twój sklep.",
     "semantic_anchors": "sklep woocommerce w chatgpt",
     "target_industry": "General",
-    "word_count": 997,
+    "word_count": 1008,
     "slug": "sklep-woocommerce-w-chatgpt",
     "date": "2026-12-09",
     "schemaJson": {
@@ -6062,12 +6062,99 @@
   },
   {
     "id": 68,
+    "title": "Sklep na PrestaShop w ChatGPT: moduł nie wystarczy, liczy się 5 warunków",
+    "seoTitle": "Czy ChatGPT poleci Twój sklep na PrestaShop? 5 warunków",
+    "meta_description": "Moduł z czatem w PrestaShop nie sprawi, że AI poleci Twój sklep. Sprawdź 5 warunków, które to robią, i co zrobisz sam.",
+    "semantic_anchors": "sklep prestashop w chatgpt",
+    "target_industry": "General",
+    "word_count": 979,
+    "slug": "sklep-prestashop-w-chatgpt",
+    "date": "2026-12-11",
+    "schemaJson": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Sklep na PrestaShop w ChatGPT: moduł nie wystarczy, liczy się 5 warunków",
+          "description": "Moduł z czatem w PrestaShop nie sprawi, że AI poleci Twój sklep. Sprawdź 5 warunków, które to robią, i co zrobisz sam.",
+          "inLanguage": "pl-PL",
+          "datePublished": "2026-12-11",
+          "dateModified": "2026-12-11",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/sklep-prestashop-w-chatgpt"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka",
+            "url": "https://boostnow.pl/mateusz-nowotka"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "BoostNow",
+            "url": "https://boostnow.pl",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://boostnow.pl/images/logo.svg"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Czy sklep na PrestaShop może pojawić się w ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak. ChatGPT czyta strony sklepów w internecie. Warunkiem jest, żeby sklep nie blokował robota OpenAI."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy PrestaShop ma gotowe połączenie z ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Według strony OpenAI dla sprzedawców gotową integrację mają sklepy z Shopify i Etsy. Sklep na PrestaShop takiej nie ma."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy muszę kupić moduł ChatGPT do PrestaShop?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie, żeby ChatGPT mógł znaleźć sklep. Moduły z czatem albo opisami działają w sklepie, a nie w ChatGPT."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy klienci z Polski mogą kupić w ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Według OpenAI zakupy w ChatGPT są obecnie dostępne dla użytkowników w USA."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Jak dodać sklep na PrestaShop do ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Przejmij profil sklepu w panelu Business Hub w ChatGPT. Od 19 listopada 2026 mogą to zrobić także sklepy spoza USA."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 69,
     "title": "Sklep na Shoperze w ChatGPT: 5 rzeczy, żeby AI polecało Twoje produkty",
     "seoTitle": "Czy ChatGPT poleci Twój sklep na Shoperze? 5 warunków",
     "meta_description": "Shoper nie ma gotowego połączenia z ChatGPT, ale Twój sklep i tak może tam trafić. Sprawdź 5 warunków i co zrobisz sam.",
     "semantic_anchors": "sklep shoper w chatgpt",
     "target_industry": "General",
-    "word_count": 845,
+    "word_count": 851,
     "slug": "sklep-shoper-w-chatgpt",
     "date": "2026-12-11",
     "schemaJson": {
@@ -6148,7 +6235,7 @@
     }
   },
   {
-    "id": 69,
+    "id": 70,
     "title": "Pozycjonowanie Katowice: cena od 800 zł, Google i ChatGPT [2026]",
     "seoTitle": "Pozycjonowanie Katowice: od 800 zł | BoostNow",
     "meta_description": "Ile kosztuje pozycjonowanie w Katowicach? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
@@ -6230,7 +6317,7 @@
     }
   },
   {
-    "id": 70,
+    "id": 71,
     "title": "Marketing dla Małych Firm Olsztynek — Strategia 2026 dla Historycznej Gminy",
     "seoTitle": "Marketing dla Małych Firm Olsztynek — Strategia 2026",
     "meta_description": "Marketing dla małych firm Olsztynek 2026 — strategia dla gminy historycznej i bramy autostrady A7. Pakiety od 900 PLN. BoostNow.",
@@ -6312,7 +6399,7 @@
     }
   },
   {
-    "id": 71,
+    "id": 72,
     "title": "Agencja Marketingowa Blisko Jaroty Olsztyn — Hiperlokalna Strategia [2026]",
     "seoTitle": "Agencja Marketingowa Blisko Jaroty Olsztyn 2026",
     "meta_description": "Agencja marketingowa blisko Jaroty Olsztyn 2026 — hiperlokalna strategia dla firm z największej dzielnicy Olsztyna. Pakiety od 1 200 PLN. BoostNow.",
@@ -6394,7 +6481,7 @@
     }
   },
   {
-    "id": 72,
+    "id": 73,
     "title": "Jak pojawić się w Google AI Overviews? 6 kroków, żeby AI polecało Twój sklep",
     "seoTitle": "Jak pojawić się w Google AI Overviews? 6 kroków | BoostNow",
     "meta_description": "Chcesz, żeby Google AI polecało Twój sklep nad wynikami? 6 kroków, test w 5 minut i przykład sklepu, który to osiągnął.",
@@ -6481,7 +6568,7 @@
     }
   },
   {
-    "id": 73,
+    "id": 74,
     "title": "AEO Co To Jest — Answer Engine Optimization Wyjaśnione",
     "seoTitle": "AEO Co To Jest — Answer Engine Optimization 2026",
     "meta_description": "AEO co to jest? Optymalizacja pod Google AI Overview i Featured Snippet. Case Caruma — cytowania obok KPMG i Komisji Europejskiej w 90 dni.",
@@ -6583,7 +6670,7 @@
     }
   },
   {
-    "id": 74,
+    "id": 75,
     "title": "Gabinet w ChatGPT: jak dentysta, fizjoterapeuta i psycholog trafiają do poleceń AI",
     "seoTitle": "Gabinet w ChatGPT: jak AI poleca dentystę i fizjo | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój gabinet? Co podać na stronie, jak pisać o zdrowiu (YMYL) i jak sprawdzić polecenia AI.",

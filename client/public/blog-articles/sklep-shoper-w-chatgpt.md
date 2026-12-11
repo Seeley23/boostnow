@@ -127,4 +127,5 @@ Sprawdzimy Twój sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, co blo
 *Powiązane:*
 *[Jak dodać sklep do ChatGPT →](/blog/jak-dodac-sklep-do-chatgpt)*
 *[Sklep na WooCommerce w ChatGPT →](/blog/sklep-woocommerce-w-chatgpt)*
+*[Sklep na PrestaShop w ChatGPT →](/blog/sklep-prestashop-w-chatgpt)*
 *[ChatGPT nie widzi mojego sklepu? →](/blog/chatgpt-nie-widzi-sklepu)*
