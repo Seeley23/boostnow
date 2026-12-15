@@ -1,5 +1,11 @@
 # Changelog SEO / GEO
 
+## 2026-12-15: zaległy wpis z 12.12: sklep na IdoSell w ChatGPT
+- Nowy wpis /blog/sklep-idosell-w-chatgpt (Airtable receUTKwdx5Z48lR6), fraza „sklep idosell w chatgpt”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
+- Kąt: Agentic Checkout w IdoSell to czat w sklepie, nie zakupy w ChatGPT. Fakty IdoSell z idosell.com i pomoc.idosell.com (hosty dodane do środowiska 15.12). Twierdzenie prasowe o UCP pominięte.
+- Linki do wpisu: /blog/sklep-woocommerce-w-chatgpt, /blog/sklep-shoper-w-chatgpt, /blog/sklep-prestashop-w-chatgpt (airtable-replace), llms.txt.
+- Do zgłoszenia w GSC: /blog/sklep-idosell-w-chatgpt.
+
 ## 2026-12-11: wpis 2 (po południu): sklep na PrestaShop w ChatGPT
 - Nowy wpis /blog/sklep-prestashop-w-chatgpt (Airtable recsVHteMjKSXL8rh), fraza „sklep prestashop w chatgpt”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
 - SERP 11.12: top 10 to moduły (czat, opisy, tłumaczenia); kąt: moduł w sklepie ≠ polecenie w ChatGPT. Brak nazw modułów.
