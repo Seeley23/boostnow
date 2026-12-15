@@ -70,6 +70,7 @@ Dla właścicieli sklepów internetowych: jak sprawić, żeby ChatGPT, Gemini, P
 
 - [ChatGPT nie widzi mojego sklepu: przyczyny i naprawa](https://boostnow.pl/blog/chatgpt-nie-widzi-sklepu)
 - [Sklep specjalistyczny w ChatGPT](https://boostnow.pl/blog/sklep-specjalistyczny-w-chatgpt)
+- [Sklep odzieżowy w ChatGPT: czy klient kupi swój rozmiar?](https://boostnow.pl/blog/sklep-odziezowy-w-chatgpt): przymierzanie ubrań w ChatGPT, tabela rozmiarów, zwroty i test w 10 minut
 - [SEO dla sklepu internetowego](https://boostnow.pl/blog/seo-dla-sklepu-internetowego)
 - [AI Overviews w Search Console: jak sprawdzić kliknięcia](https://boostnow.pl/blog/search-console-raport-ai)
 - [Ile kosztuje pozycjonowanie sklepu w ChatGPT i AI](https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie-w-chatgpt)

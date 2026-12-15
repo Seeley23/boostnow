@@ -32,7 +32,11 @@ Klient może też wgrać zdjęcie ubrania i zapytać, jak będzie na nim leżeć
 
 OpenAI przypomina klientowi, żeby przed zakupem sprawdził wymiary, opis produktu i zasady zwrotu u sprzedawcy. To są informacje z Twojego sklepu.
 
-Na stronie OpenAI nie znaleźliśmy listy krajów, w których przymierzanie działa. Nie obiecujemy więc, że widzi je każdy klient w Polsce.
+Według mediów klient może też wgrać zrzut ekranu ubrania z innego sklepu. Zdjęcie klienta ChatGPT zapisuje na kolejne przymiarki, a klient zmieni je lub usunie w ustawieniach. Według OpenAI produkty można też zapisać na później w Ulubionych.
+
+**Gdzie to działa?**
+
+TechRepublic i Digital Trends piszą o starcie na całym świecie od 1 października 2026. Tabletowo uruchomiło funkcję w Polsce w planie Pro, a w darmowym mimo prób się nie udało. OpenAI nie podaje listy krajów. Nie obiecujemy więc, że widzi ją każdy klient w Polsce.
 
 ---
 
@@ -68,6 +72,8 @@ Klienci pytają ChatGPT o sytuację, nie o hasło. Przykład: „sukienka na wes
 
 Opis powinien mówić: z czego jest ubranie, na jaką okazję, jak leży i na jaki wzrost. Zasady opisujemy w artykule [Opisy produktów pod ChatGPT](/blog/opisy-produktow-pod-chatgpt).
 
+Zdjęcie produktu niech pokazuje całe ubranie z przodu, bez napisów. Według mediów klient może wgrać je do przymiarki jako zrzut ekranu.
+
 ### 4. Aktualna cena i dostępność rozmiarów
 
 Brak rozmiaru w sklepie, który ChatGPT pokazuje jako dostępny, to zawiedziony klient. OpenAI radzi klientowi potwierdzić rozmiar i kolor u sprzedawcy.
@@ -76,7 +82,7 @@ Co robić, gdy ChatGPT pokazuje złą cenę, opisujemy w artykule [ChatGPT pokaz
 
 ### 5. Dostęp dla robota OpenAI i profil marki
 
-Strony, które blokują robota OAI-SearchBot, nie pojawią się w odpowiedziach z wyszukiwania ChatGPT. Dotyczy to też sklepów, które zablokowały go przez przypadek.
+Strony, które blokują robota OAI-SearchBot, nie pojawią się w odpowiedziach z wyszukiwania ChatGPT. Ogólne zasady dla małych sklepów opisujemy w artykule [Sklep specjalistyczny w ChatGPT](/blog/sklep-specjalistyczny-w-chatgpt).
 
 Od 19 listopada 2026 sklepy spoza USA mogą przejąć swój profil w ChatGPT w panelu Business Hub. Instrukcja jest w artykule [Jak dodać sklep do ChatGPT](/blog/jak-dodac-sklep-do-chatgpt).
 
@@ -99,7 +105,7 @@ Od 19 listopada 2026 sklepy spoza USA mogą przejąć swój profil w ChatGPT w p
 
 Otwórz ChatGPT i zadaj trzy pytania, tak jak zada je klient:
 
-1. „Gdzie kupić [Twój produkt], polski sklep, rozmiar [X]?”
+1. „Sukienka na wesele jesienią, wzrost 160, nie za krótka. Gdzie kupić w polskim sklepie?”
 2. „Jak dobrać rozmiar w marce [Twoja marka]?”
 3. „Jakie są zasady zwrotu w sklepie [Twój sklep]?”
 
@@ -121,7 +127,7 @@ Ten fragment możesz przekazać osobie, która opiekuje się sklepem.
 ## Najczęściej zadawane pytania {#faq}
 
 **Czy klient może przymierzyć moje ubrania w ChatGPT?**
-Tak, według OpenAI przy ubraniach i dodatkach jest przycisk „Try on”. Klient robi zdjęcie albo je wgrywa. Nie znaleźliśmy listy krajów, w których to działa.
+Tak, według OpenAI przy ubraniach i dodatkach jest przycisk „Try on”. Klient robi zdjęcie albo je wgrywa. OpenAI nie podaje listy krajów, a media piszą o starcie na całym świecie.
 
 **Czy przymierzanie w ChatGPT pokaże dobry rozmiar?**
 Nie. OpenAI pisze, że obraz nie gwarantuje dopasowania ani rozmiaru. Klient ma sprawdzić wymiary i zwroty u sprzedawcy.
@@ -133,7 +139,7 @@ Według OpenAI ceny pochodzą od firm zewnętrznych, a opinie i oceny nie są we
 Nie musisz, ale możesz przejąć profil sklepu w Business Hub. ChatGPT czyta też strony sklepów w internecie.
 
 **Czy marka modowa ma szansę w ChatGPT z dużymi sklepami?**
-Ma, jeśli odpowiada konkretniej niż duży sklep. W przypadku RudStudio panel boczny Przeglądu od AI w Google pokazał markę obok większych graczy.
+Ma, jeśli odpowiada konkretniej niż duży sklep: dokładna tabela rozmiarów, kroje, zwroty. Przykład z branży to RudStudio. Panel boczny Przeglądu od AI w Google pokazał go obok Carbonfact i Renoon. To firmy technologiczne dla mody, nie sklepy. Przykład dowodzi widoczności marki, nie sprzedaży ubrań.
 
 ---
 
@@ -143,6 +149,7 @@ Ma, jeśli odpowiada konkretniej niż duży sklep. W przypadku RudStudio panel b
 2. OpenAI. *Overview of OpenAI Crawlers* (sprawdzone 11 grudnia 2026). https://developers.openai.com/api/docs/bots
 3. OpenAI. *Introducing Businesses in ChatGPT* (aktualizacja 19 listopada 2026). https://openai.com/index/introducing-businesses-chatgpt/
 4. OpenAI. *Lepsze znajdowanie produktów w ChatGPT* (sprawdzone 11 grudnia 2026). https://chatgpt.com/pl-PL/merchants/
+5. Doniesienia mediów o starcie przymierzalni (źródła wtórne, sprawdzone 15 grudnia 2026): TechRepublic, Digital Trends, Tabletowo. https://www.techrepublic.com/article/news-chatgpt-virtual-try-on-shopping-favorites/ · https://www.digitaltrends.com/computing/openai-wants-you-to-try-on-clothes-inside-chatgpt-before-buying-them/ · https://www.tabletowo.pl/chatgpt-wirtualna-przymierzalnia-ubran/
 
 ---
 

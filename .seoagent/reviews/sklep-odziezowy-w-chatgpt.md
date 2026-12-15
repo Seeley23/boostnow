@@ -27,3 +27,12 @@ Skille wywołane narzędziem Skill; skille dają instrukcję, warianty ułożone
 
 ## Do zrobienia przed publikacją
 - editorial-seo-review, świeży SERP i kanibalizacja, FAQPage w Airtable, wpis w llms.txt, dopisanie do package.json lint:articles. Nic nie wdrożone.
+
+## Poprawki i przegląd (15.12.2026, wątek „Sprawdź szkic”)
+- SERP: Ahrefs bez dostępu (plan), 5 wyszukiwań w sieci: tematu nie opisuje żaden polski poradnik dla sklepu; newsy techniczne (Tabletowo, Spider's Web, Interia). Luka potwierdzona w wynikach ogólnych, bez pozycji.
+- Kanibalizacja: intencja inna niż sklep-specjalistyczny-w-chatgpt; wspólne elementy skrócone (robot OpenAI → jedno zdanie z linkiem), trzecie pytanie testowe zmienione na modowe. Link zwrotny ze specjalistycznego dodany w osobnej zmianie.
+- Fakty sprawdzone na help.openai.com (15.12): Try on, selfie, zapis zdjęcia, Favorites, „nie gwarantuje rozmiaru”. NIE potwierdzone u OpenAI: zrzut ekranu z innego sklepu i start globalny 1.10.2026 → w tekście jako „według mediów”, w źródłach oznaczone jako wtórne.
+- RudStudio: przykład doprecyzowany (obok Carbonfact i Renoon, firmy technologiczne, nie sklepy), źródło context.md.
+- Meta (skill meta-description, 15.12), wersje: A (114) „Sklep odzieżowy w ChatGPT: co klient zobaczy przed zakupem? Sprawdź 5 warunków, od tabeli rozmiarów po zwroty.” WYBRANA (fraza na początku, bez obietnicy skutku); B (115) „Klient przymierzy ubranie w ChatGPT, ale rozmiaru nie zagwarantuje. Sprawdź, co musi mieć Twój sklep odzieżowy.” odrzucona: fraza nie na początku; C (94) „Sprawdź, jak sklep odzieżowy wypada w ChatGPT: tabela rozmiarów, zwroty i test na 10 minut.” odrzucona: słabsza korzyść. Title i H1 bez zmian (wybór z 15.12).
+- Lint: bez błędów, 2 uwagi o długości akapitów. Test linków wewnętrznych (vitest) nie uruchomiony: brak zależności w środowisku; pliki docelowych wpisów istnieją w client/public/blog-articles.
+- Na żywo po wdrożeniu: do sprawdzenia (kod 200, title/H1, canonical, widok 390 px).
