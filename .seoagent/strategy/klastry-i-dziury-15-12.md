@@ -26,8 +26,18 @@ Dziury spoza planu:
 - Allegro i Ceneo a polecenia AI (gdzie AI bierze ceny i opinie, gdy sklep jest też na marketplace)
 - Merchant Center krok po kroku dla właściciela (wspierałby Gemini i ChatGPT jednocześnie)
 
-## Klaster B: marka i autorytet (dziś pusty, to jest największa dziura)
-Brak jakiegokolwiek wpisu o tym, skąd AI wie, że marka istnieje i można jej ufać.
+## Klaster B: marka i autorytet (u nas pusty, ale temat NIE jest błękitnym oceanem)
+Brak wpisu na naszym blogu. Sprawdzenie SERP 15.12.2026 (Serper PL, 9 zapytań) pokazało, że ogólne tematy są już zajęte:
+- „skąd chatgpt wie o mojej firmie”: 6 polskich poradników z sierpnia–grudnia 2026 (m.in. adplus, przyciagacz, adamweb, scyla)
+- „wzmianki o marce w ai” i „brand mentions”: po 10 polskich wyników agencji
+- „spójne dane firmy (NAP) a chatgpt”: 6 polskich wyników
+- „co chatgpt mówi o moim sklepie / jak sprawdzić”: ok. 8 polskich wyników
+- „opinie a rekomendacje AI”: jest poradnik z 9.11.2026
+Wniosek: nie piszemy czwartego z rzędu „co to są brand mentions”. Marka i autorytet budujemy inaczej:
+1. Jeden filar marki z odświeżenia istniejących wpisów (/blog/pozycjonowanie-w-ai i /blog/chatgpt-poleca-konkurencje), z własnymi danymi (GSC AI, GA4) i linkami do wpisów platformowych.
+2. Wpisy oparte na naszych danych i dowodach, których nikt nie skopiuje (odświeżenie /blog/search-console-raport-ai danymi z LinkedIn-artykułu; case study Caruma bez warunków umowy).
+3. Obecność poza blogiem: LinkedIn, rankingi „agencji GEO” (np. zestawienia branżowe, w których BoostNow nie występuje) i fora. To jest „brand” BoostNow, nie tylko klientów.
+Co już mamy w wynikach: /blog/chatgpt-poleca-produkt-u-innego-sprzedawcy był na 5. miejscu w Serper PL dla „ranking najlepszych sklepów jak trafić chatgpt poleca” (jednorazowy pomiar 15.12, do potwierdzenia w GSC).
 Tematy (do sprawdzenia SERP przed pisaniem):
 - Skąd ChatGPT wie, że Twoja firma istnieje: wzmianki, katalogi, profile (powiązane z brand mentions)
 - Jedna spójna wizytówka firmy: nazwa, adres, opis, ceny wszędzie takie same (Profil Firmy w Google, katalogi, LinkedIn)
@@ -51,3 +61,6 @@ Za dużo, za cienko. Nowych miast nie dopisujemy (reguła z planu). Zamiast tego
 ## Czego nie wiem
 - Pozycji i wyświetleń wpisów z 3–14.12 (pomiar z 14.12 nie został uruchomiony w tej sesji).
 - Czy plan 7.12–16.12 dla wpisów 1 (rano) wyszedł w całości; sprawdziłem tylko listę tytułów w `articles.json`.
+
+## Zaległości w zaplanowanych wpisach (stwierdzone 15.12)
+Powiadomienia zaplanowanych zadań z 12.12 (rano i po południu), 13.12 (rano i po południu), 14.12 (rano i po południu), pomiaru z 14.12 i rundy badania z 14.12 dotarły do tej sesji dopiero 15.12 o 06:23 i nie zostały wykonane. W `articles.json` nie ma wpisów dla: IdoSell, Perplexity shopping, opinie, marka modowa, UCP Google, B2B dostawcy, widoczność sklepu w 10 minut. Nie dopisano tematów na 20–31.12 i nie usunięto zadania „wpis 2 (po południu)”.
