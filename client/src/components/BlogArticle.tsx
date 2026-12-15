@@ -47,6 +47,21 @@ function extractSteps(content: string): string[] {
   return steps.slice(0, 8);
 }
 
+/** Wyciąga tekst z cytatu "> **Krótka odpowiedź**" (bez linii "Aktualizacja"). */
+function extractShortAnswer(markdown: string): string {
+  const lines = markdown.split('\n');
+  const start = lines.findIndex((l) => /^>\s*\*\*Krótka odpowiedź\*\*\s*$/.test(l));
+  if (start === -1) return '';
+  const body: string[] = [];
+  for (const line of lines.slice(start + 1)) {
+    if (!line.startsWith('>')) break;
+    const text = line.replace(/^>\s?/, '').trim();
+    if (/^\*Aktualizacja[^*]*\*$/.test(text)) continue;
+    if (text) body.push(text);
+  }
+  return body.join(' ').replace(/\*\*|\*|\[([^\]]+)\]\([^)]*\)/g, (m, t) => t ?? '').trim();
+}
+
 const BlogArticle: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const [, setLocation] = useLocation();
@@ -213,7 +228,8 @@ const BlogArticle: React.FC = () => {
     );
   }
 
-  const leadAnswer = article.meta_description;
+  // "Szybka odpowiedź" = treść akapitu "Krótka odpowiedź" z artykułu; meta description tylko awaryjnie.
+  const leadAnswer = extractShortAnswer(article.content) || article.meta_description;
   // Same renderer as the static prerender; CMS HTML is escaped (shared/markdown.ts).
   const articleHtml = renderMarkdown(article.content);
   const lastUpdated = article.date || new Date().toISOString().split('T')[0];

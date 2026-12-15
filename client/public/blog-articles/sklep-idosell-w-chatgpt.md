@@ -146,4 +146,5 @@ Sprawdzimy Twój sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, co blo
 *Powiązane:*
 *[Sklep na Shoperze w ChatGPT →](/blog/sklep-shoper-w-chatgpt)*
 *[Sklep na PrestaShop w ChatGPT →](/blog/sklep-prestashop-w-chatgpt)*
+*[Sklep na WooCommerce w ChatGPT →](/blog/sklep-woocommerce-w-chatgpt)*
 *[Płatność w ChatGPT: czy klient zapłaci w czacie, czy w sklepie? →](/blog/chatgpt-instant-checkout)*
