@@ -79,7 +79,7 @@ Najpierw sprawdź, czy ChatGPT w ogóle widzi Twój sklep. Test opisujemy w arty
 
 ## Szczegóły dla osoby od sklepu {#technika}
 
-Ten fragment możesz przekazać osobie, która opiekuje się sklepem na Shoperze.
+Ten fragment możesz przekazać osobie, która opiekuje się sklepem na Shoperze. Masz sklep na IdoSell? Zobacz [Czy ChatGPT poleci Twój sklep na IdoSell?](/blog/sklep-idosell-w-chatgpt).
 
 - **robots.txt:** nie blokować `OAI-SearchBot`. Sprawdzić też ustawienia serwera i zabezpieczeń, które mogą odrzucać roboty.
 - **Dane produktu:** cena, waluta i dostępność od razu w kodzie strony, nie dodawane skryptem. Tak zaleca Google.
