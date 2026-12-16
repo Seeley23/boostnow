@@ -73,7 +73,7 @@ Nazwy i opisy produktów też mają znaczenie. Google dopasowuje produkty do pyt
 
 ## A przycisk „Kup” w Gemini? {#kup}
 
-Google ma też zakupy bez wychodzenia z czatu. Działają na nowym standardzie Universal Commerce Protocol (UCP).
+Google ma też zakupy bez wychodzenia z czatu. Działają na nowym standardzie Universal Commerce Protocol (UCP). Czy działają w Polsce? Sprawdź w artykule [Czy Google AI kupi w Twoim sklepie? Co UCP znaczy w Polsce](/blog/ucp-google-sklep-w-polsce).
 
 Według pomocy Merchant Center ta funkcja dotyczy produktów w USA, Kanadzie i Australii. Na razie mają ją wybrane sklepy, które zgłosiły się przez formularz. Google pisze, że sklep pozostaje wtedy sprzedawcą.
 

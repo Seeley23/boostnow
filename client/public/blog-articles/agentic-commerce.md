@@ -55,7 +55,7 @@ Co te zakupy zmieniają w sprzedaży, opisujemy w artykule [Zakupy w ChatGPT: 6 
 
 ## Jak to wygląda w Google? {#google}
 
-Google ma własny otwarty standard: Universal Commerce Protocol. Według Google obejmuje on całe zakupy, od znalezienia produktu przez zakup po obsługę po zakupie.
+Google ma własny otwarty standard: Universal Commerce Protocol. Według Google obejmuje on całe zakupy, od znalezienia produktu przez zakup po obsługę po zakupie. Czy to dotyczy sklepu w Polsce, opisujemy w artykule [Czy Google AI kupi w Twoim sklepie? Co UCP znaczy w Polsce](/blog/ucp-google-sklep-w-polsce).
 
 Google pisze, że standard współtworzyły m.in. Shopify, Etsy, Wayfair, Target i Walmart.
 
