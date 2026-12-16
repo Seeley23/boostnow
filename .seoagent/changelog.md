@@ -1,5 +1,11 @@
 # Changelog SEO / GEO
 
+## 2026-12-16: wpis 1 (rano): UCP Google w Polsce
+- Nowy wpis /blog/ucp-google-sklep-w-polsce (Airtable rec6VFD9NGHvXaqUD), fraza „ucp google”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
+- Plan z 2.12 zakładał „brak polskiej strony”; SERP 16.12 pokazał 10 polskich wyników. Kąt zmieniony: według pomocy Google UCP dotyczy USA, Kanady, Australii, Polski brak. Fakty tylko z 4 stron Google otwartych 16.12.
+- Linki do wpisu: /blog/sklep-w-gemini, /blog/agentic-commerce (airtable-replace), llms.txt.
+- Do zgłoszenia w GSC: /blog/ucp-google-sklep-w-polsce.
+
 ## 2026-12-15: zaległy wpis z 12.12: sklep na IdoSell w ChatGPT
 - Nowy wpis /blog/sklep-idosell-w-chatgpt (Airtable receUTKwdx5Z48lR6), fraza „sklep idosell w chatgpt”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
 - Kąt: Agentic Checkout w IdoSell to czat w sklepie, nie zakupy w ChatGPT. Fakty IdoSell z idosell.com i pomoc.idosell.com (hosty dodane do środowiska 15.12). Twierdzenie prasowe o UCP pominięte.

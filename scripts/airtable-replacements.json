@@ -1,6 +1,10 @@
 [
   {
-    "from": "*[Sklep na PrestaShop w ChatGPT →](/blog/sklep-prestashop-w-chatgpt)*\n*[Płatność w ChatGPT: czy klient zapłaci w czacie, czy w sklepie? →](/blog/chatgpt-instant-checkout)*",
-    "to": "*[Sklep na PrestaShop w ChatGPT →](/blog/sklep-prestashop-w-chatgpt)*\n*[Sklep na WooCommerce w ChatGPT →](/blog/sklep-woocommerce-w-chatgpt)*\n*[Płatność w ChatGPT: czy klient zapłaci w czacie, czy w sklepie? →](/blog/chatgpt-instant-checkout)*"
+    "from": "Google ma też zakupy bez wychodzenia z czatu. Działają na nowym standardzie Universal Commerce Protocol (UCP).",
+    "to": "Google ma też zakupy bez wychodzenia z czatu. Działają na nowym standardzie Universal Commerce Protocol (UCP). Czy działają w Polsce? Sprawdź w artykule [Czy Google AI kupi w Twoim sklepie? Co UCP znaczy w Polsce](/blog/ucp-google-sklep-w-polsce)."
+  },
+  {
+    "from": "Google ma własny otwarty standard: Universal Commerce Protocol. Według Google obejmuje on całe zakupy, od znalezienia produktu przez zakup po obsługę po zakupie.",
+    "to": "Google ma własny otwarty standard: Universal Commerce Protocol. Według Google obejmuje on całe zakupy, od znalezienia produktu przez zakup po obsługę po zakupie. Czy to dotyczy sklepu w Polsce, opisujemy w artykule [Czy Google AI kupi w Twoim sklepie? Co UCP znaczy w Polsce](/blog/ucp-google-sklep-w-polsce)."
   }
 ]
