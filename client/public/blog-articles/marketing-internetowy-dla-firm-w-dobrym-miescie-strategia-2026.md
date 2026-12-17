@@ -125,6 +125,8 @@ W 2026 tak. ChatGPT i Perplexity coraz częściej odpowiadają na pytania o loka
 
 BoostNow obsługuje firmy z Dobrego Miasta, Lidzbarka, Reszla, Olsztyna i całej Warmii-Mazur. Pakiety dostosowane do skali (lokalna vs regionalna) i branży.
 
+Masz już stronę albo zamawiasz nową? Zobacz [5 pytań do wykonawcy i test na 10 minut](/blog/strony-internetowe-dobre-miasto).
+
 **[ZAREZERWUJ BEZPŁATNĄ KONSULTACJĘ →](/kontakt)**
 Jedno spotkanie. Wybór strategii + plan działania. Zero zobowiązań.
 
