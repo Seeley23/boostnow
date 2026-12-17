@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2026-12-16
+> Generated: 2026-12-17
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -1018,6 +1018,95 @@ W BoostNow zaczynasz od bezpłatnego audytu. Pozycjonowanie GEO kosztuje od 800 
 Dlaczego razem? ChatGPT szuka w sieci przez zewnętrzne wyszukiwarki, a Google AI Mode korzysta z indeksu Google. Bez SEO widoczność w AI nie ma podstawy.
 
 Więcej przeczytasz w artykule [co to jest GEO](/blog/geo-co-to-jest). Ile to kosztuje w sklepie i za co nie trzeba płacić, opisujemy w artykule [Ile kosztuje pozycjonowanie
+
+---
+
+### Strony internetowe w Dobrym Mieście: 5 pytań i test, czy klient Cię znajdzie
+URL: https://boostnow.pl/blog/strony-internetowe-dobre-miasto
+Date: 2026-12-17
+
+Strona firmy z Dobrego Miasta ma jedno zadanie: klient ma ją znaleźć i zadzwonić.
+
+**Spis treści:**
+- [Po czym poznasz stronę, która przyniesie klientów?](#po-czym)
+- [Test na 10 minut: czy klient Cię znajdzie?](#test)
+- [5 pytań do wykonawcy strony](#pytania)
+- [Co zrobisz sam, a co zlecisz?](#kto)
+- [Kto jest po drugiej stronie?](#kto-jest)
+- [Najczęściej zadawane pytania](#faq)
+
+---
+
+> **Krótka odpowiedź**
+> Zanim zamówisz stronę internetową w Dobrym Mieście, sprawdź, czy klient w ogóle znajdzie Twoją firmę. Zajmie Ci to 10 minut: Google, mapa i pytanie do ChatGPT. Potem zadaj wykonawcy 5 pytań z tego tekstu. Ładny projekt to za mało, strona musi być widoczna.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Po wpisaniu „strony internetowe Dobre Miasto” znajdziesz oferty wykonawców i strony urzędowe. Mało która mówi, jak sprawdzić, czy strona przyniesie klientów.
+
+Ten tekst jest dla właściciela firmy albo sklepu. Nie musisz znać się na technice.
+
+---
+
+## Po czym poznasz stronę, która przyniesie klientów? {#po-czym}
+
+Dobra strona odpowiada na trzy pytania klienta, zanim je zada:
+
+1. Czym zajmuje się ta firma i dla kogo?
+2. Gdzie jest i jak się z nią skontaktować?
+3. Dlaczego warto jej zaufać?
+
+Gdy klient szuka firmy w Dobrym Mieście, korzysta z Google, z mapy i coraz częściej z czatu AI. Strona musi być czytelna dla wszystkich trzech.
+
+---
+
+## Test na 10 minut: czy klient Cię znajdzie? {#test}
+
+Zrób to sam, w oknie prywatnym przeglądarki.
+
+1. **Wpisz nazwę firmy w Google.** Czy Twoja strona jest pierwszym wynikiem?
+2. **Wpisz to, czego szuka klient.** Na przykład „[twoja usługa] Dobre Miasto” albo „[twój produkt] Olsztyn”. Zapisz, na którym miejscu jesteś i kto jest przed Tobą.
+3. **Sprawdź mapę Google.** Wpisz swoją branżę i „Dobre Miasto”. Czy Twoja firma jest na mapie, z godzinami i telefonem?
+4. **Zapytaj ChatGPT.** Napisz: „Poleć firmę z Dobrego Miasta, która zajmuje się [twoja usługa]”. Zapisz, czy Cię wymienia.
+5. **Otwórz stronę na telefonie.** Czy wszystko widać bez powiększania i czy da się zadzwonić jednym kliknięciem?
+
+Jeśli w kroku 2 albo 4 Cię nie ma, nowa strona sama tego nie naprawi. Potrzebna jest też praca nad widocznością.
+
+---
+
+## 5 pytań do wykonawcy strony {#pytania}
+
+Zadaj je przed podpisaniem zlecenia. Dobry wykonawca odpowie bez wahania.
+
+1. **Czy w cenie jest przygotowanie strony pod wyszukiwanie?** Chodzi o nagłówki, opisy, szybkość i dane o firmie, a nie tylko o wygląd.
+2. **Czy wpiszecie moją firmę na mapę Google i zadbacie o jej profil?** Dla lokalnego klienta to często pierwsze miejsce kontaktu.
+3. **Czy strona będzie szybko działać na telefonie?** Poproś o przykład wykonanej strony i sprawdź go sam.
+4. **Kto będzie właścicielem strony i domeny?** Domena i hosting mają być na Ciebie.
+5. **Jak sprawdzimy, że strona działa?** Ustalcie, po czym poznasz efekt: telefony, formularze, zamówienia. Nikt rozsądny nie obiecuje miejsca w Google ani polecenia w ChatGPT.
+
+---
+
+## Co zrobisz sam, a co zlecisz? {#kto}
+
+| Zadanie | Zrobisz sam | Lepiej zlecić |
+|---|---|---|
+| Test na 10 minut | tak | – |
+| Dane firmy: adres, godziny, telefon, zakres usług | tak | – |
+| Zdjęcia i opinie klientów | tak | – |
+| Przygotowanie strony pod Google i czat AI | – | tak |
+| Sprawdzenie, co blokuje widoczność | audyt wstępny | pełny audyt |
+| Stała praca nad widocznością | – | tak, od 800 zł netto miesięcznie |
+
+---
+
+## Kto jest po drugiej stronie? {#kto-jest}
+
+BoostNow ma siedzibę w Dobrym Mieście, 20 km od Olsztyna: ul. Marii Konopnickiej 11, 11-040 Dobre Miasto. Napiszesz do nas na adres kontakt@boostnow.pl.
+
+Cennika wykonania nowej strony tu nie podajemy. Zajmujemy się tym, żeby firma i sklep były widoczne w Google, w ChatGPT i w innych czatach AI. Zaczynamy od bezpłatnego audytu, potem pracujemy od 800 zł netto miesięcznie, bez długich umów.
+
+Przykład z regionu: sklep SU-2 Kiteboards z Olsztyna. W 120 dni osiągnął TOP 1 i TOP 2 w Google, a jego produkty pojawiły się w ChatGPT i Perplexity. To wynik jednego klienta, nie obietnic
 
 ---
 
@@ -2287,94 +2376,6 @@ Ruch z ChatGPT zmierzysz też w Google Analytics. Opisujemy to w artykule [Ruch 
 ---
 
 #
-
----
-
-### Local Pack i wizytówka Google: jak trafić do mapy 3 firm [2026]
-URL: https://boostnow.pl/blog/pozycjonowanie-wizytowki-google
-Date: 2026-12-01
-
-Klient wpisuje „hydraulik Olsztyn” i widzi mapę z trzema firmami. Tam trafia większość telefonów.
-
-**Spis treści:**
-- [Co to jest Local Pack w Google?](#local-pack)
-- [Jak Google wybiera firmy do Local Pack?](#czynniki)
-- [Jak trafić do Local Pack? 7 kroków](#kroki)
-- [Jak zoptymalizować wizytówkę Google pod GEO i ChatGPT?](#geo)
-- [Jakie błędy blokują wizytówkę?](#bledy)
-- [Ile trwa i ile kosztuje pozycjonowanie wizytówki?](#koszt)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **Krótka odpowiedź**
-> Local Pack to blok z mapą i trzema firmami, który Google pokazuje nad wynikami przy wyszukiwaniach lokalnych. Google wybiera firmy według trzech kryteriów: trafności, odległości i rozpoznawalności. Żeby tam trafić, potrzebujesz kompletnej wizytówki Google, właściwej kategorii, opinii i tych samych danych firmy w całej sieci. W BoostNow pozycjonowanie wizytówki jest częścią usługi od 800 zł netto miesięcznie.
-> *Aktualizacja: grudzień 2026*
-
----
-
-Klient z telefonu rzadko przewija niżej. Dzwoni do jednej z trzech firm z mapy.
-
-Twoja wizytówka może istnieć od lat i nadal nie pojawiać się w tej trójce.
-
-Co decyduje o miejscu? Google opisuje to sam. Poniżej kroki, które z tego wynikają.
-
----
-
-## Co to jest Local Pack w Google? {#local-pack}
-
-Local Pack to blok wyników z mapą i zwykle trzema firmami, który Google pokazuje przy wyszukiwaniach z intencją lokalną. Pojawia się nad zwykłymi wynikami, np. dla „mechanik Olsztyn” albo „dentysta blisko mnie”.
-
-Każda firma w Local Pack to wizytówka Google, czyli Profil Firmy w Google (dawniej Google Moja Firma). Klient widzi nazwę, ocenę, adres i przycisk „Zadzwoń”.
-
-**Bez wizytówki nie ma Cię w Local Pack.** Sama strona internetowa tu nie wystarczy.
-
----
-
-## Jak Google wybiera firmy do Local Pack? {#czynniki}
-
-Google wybiera firmy do wyników lokalnych według trzech kryteriów, które sam opisuje w pomocy Profilu Firmy.
-
-| Kryterium | Co oznacza | Na co masz wpływ |
-|---|---|---|
-| Trafność | czy wizytówka pasuje do wyszukiwania | kategoria, usługi, opis |
-| Odległość | jak daleko jest firma od szukającego | adres i obszar działania |
-| Rozpoznawalność | jak znana jest firma w sieci | opinie, wzmianki, strona, linki |
-
-Google podaje też, że liczba opinii i średnia ocena wpływają na pozycję. Pozycja strony w zwykłych wynikach również się liczy.
-
-**Odległości nie zmienisz.** Trafność i rozpoznawalność zależą od Ciebie.
-
----
-
-## Jak trafić do Local Pack? 7 kroków {#kroki}
-
-Do Local Pack trafisz przez kompletną wizytówkę, opinie i spójne dane firmy. Kolejność ma znaczenie.
-
-1. **Zweryfikuj wizytówkę.** Bez weryfikacji Google może jej nie pokazywać.
-2. **Wybierz dokładną kategorię główną.** „Kancelaria prawa spadkowego” zamiast samego „Prawnik”, jeśli taka kategoria istnieje.
-3. **Uzupełnij wszystkie pola.** Godziny, usługi, obszar działania, zdjęcia, opis firmy.
-4. **Zbieraj opinie i odpowiadaj na każdą.** Poproś klienta o opinię zaraz po usłudze.
-5. **Ujednolij dane firmy.** Ta sama nazwa, adres i telefon na stronie, w wizytówce i w katalogach.
-6. **Dodaj na stronie podstronę usługi z miastem.** Wizytówka powinna prowadzić do strony, która opisuje usługę w Twoim mieście.
-7. **Publikuj aktualności w wizytówce.** Oferty i nowości pokazują, że firma działa.
-
-**Nie wiesz, który krok blokuje Twoją wizytówkę?** Sprawdzimy to w bezpłatnym audycie. [Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)
-
----
-
-## Jak zoptymalizować wizytówkę Google pod GEO i ChatGPT? {#geo}
-
-Wizytówkę pod GEO optymalizujesz tak, żeby asystenci AI mogli z niej wziąć jasne fakty o firmie. Gemini i Tryb AI Google korzystają z danych Google, a ChatGPT szuka w sieci.
-
-Co dodać:
-- **opis z konkretami:** co robisz, dla kogo, gdzie i od jakiej ceny;
-- **usługi z nazwami, które wpisują klienci,** a nie nazwy wewnętrzne;
-- **pytania i odpowiedzi** z najczęstszymi pytaniami klientów;
-- **te same dane na stronie** w danych strukturalnych (LocalBusiness Schema).
-
-Więcej o tym, jak AI wybiera firmy: [Jak pojawić się w 
 
 ---
 
