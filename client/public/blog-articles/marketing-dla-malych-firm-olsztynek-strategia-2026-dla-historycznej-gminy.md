@@ -123,6 +123,8 @@ BoostNow obsługuje firmy z Olsztynka, Olsztyna, Dywit, Barczewa, Stawigudy i ca
 **[ZAREZERWUJ BEZPŁATNĄ KONSULTACJĘ →](/kontakt)**
 Jedno spotkanie. Audyt 4 rynków + plan. Zero zobowiązań.
 
+Firma z Biskupca lub Lidzbarka Warmińskiego? Zobacz [test na 10 minut](/blog/pozycjonowanie-biskupiec-lidzbark-warminski).
+
 ---
 
 *Powiązane artykuły:*

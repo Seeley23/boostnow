@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2026-12-17
+> Generated: 2026-12-23
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -70,6 +70,104 @@ Każdy z tych botów inaczej interpretuje strukturę llms.txt. PerplexityBot wyk
 BoostNow wdraża llms.txt jako część kompleksowej strategii GEO dla klientów B2B. Trzy udokumentowane case studies pokazują wpływ tego elementu na widoczność w AI.
 
 **Caruma (B2B RegTech / Digital Product Passport, 90 dni od zera):** llms.txt zaprojektowany pod priorytetowe encje DPP, ESPR i CSRD. Wynik:
+
+---
+
+### Pozycjonowanie w Biskupcu i Lidzbarku Warmińskim: czy klient Cię znajdzie i co zrobić samemu
+URL: https://boostnow.pl/blog/pozycjonowanie-biskupiec-lidzbark-warminski
+Date: 2026-12-23
+
+Klient z małego miasta szuka firmy w Google, na mapie i w czacie AI.
+
+**Spis treści:**
+- [Jak klient szuka firmy w Biskupcu i Lidzbarku Warmińskim?](#jak-szuka)
+- [Test na 10 minut: czy klient Cię znajdzie?](#test)
+- [Czy potrzebna jest osobna strona dla każdego miasta?](#osobne)
+- [Co zrobisz sam, a co zlecisz?](#kto)
+- [Jak pracujemy z firmami spoza Olsztyna?](#zdalnie)
+- [Najczęściej zadawane pytania](#faq)
+
+---
+
+> **Krótka odpowiedź**
+> Pozycjonowanie w Biskupcu i Lidzbarku Warmińskim zaczyna się od sprawdzenia, czy klient znajdzie Twoją firmę w Google, na mapie i w ChatGPT. Zrobisz to sam w 10 minut. Jeśli Cię tam nie ma, pomagamy zdalnie: audyt jest bezpłatny, potem pracujemy od 800 zł netto miesięcznie, bez długich umów.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Po wpisaniu „pozycjonowanie Biskupiec” albo „pozycjonowanie Lidzbark Warmiński” znajdziesz głównie oferty agencji. Rzadko która mówi, jak właściciel firmy sprawdzi sam, czy to w ogóle potrzebne.
+
+Ten tekst jest dla właściciela małej firmy albo sklepu. Nie musisz znać się na technice.
+
+---
+
+## Jak klient szuka firmy w Biskupcu i Lidzbarku Warmińskim? {#jak-szuka}
+
+Klient z małego miasta szuka zwykle tak samo jak w dużym: nazwa usługi i nazwa miasta. Na przykład „fryzjer Biskupiec” albo „mechanik Lidzbark Warmiński”.
+
+Odpowiedź dostaje z trzech miejsc:
+
+1. **Wyniki Google.** Lista stron firm i ogłoszeń.
+2. **Mapa Google.** Wizytówka z godzinami, opiniami i telefonem.
+3. **Czat AI**, na przykład ChatGPT. Klient pyta wprost: „Polecisz firmę w Biskupcu, która robi…”.
+
+Jeśli Twojej firmy nie ma w żadnym z tych miejsc, klient jej nie znajdzie, mimo że działasz na miejscu.
+
+---
+
+## Test na 10 minut: czy klient Cię znajdzie? {#test}
+
+Zrób to sam, w oknie prywatnym przeglądarki.
+
+1. **Wpisz nazwę firmy w Google.** Czy Twoja strona jest pierwszym wynikiem?
+2. **Wpisz to, czego szuka klient.** „[twoja usługa] Biskupiec” albo „[twoja usługa] Lidzbark Warmiński”. Zapisz, na którym miejscu jesteś i kto jest przed Tobą.
+3. **Sprawdź mapę Google.** Wpisz swoją branżę i nazwę miasta. Czy firma jest na mapie, z godzinami i telefonem?
+4. **Zapytaj ChatGPT.** Napisz: „Poleć firmę w Biskupcu, która zajmuje się [twoja usługa]”. Zapisz, czy Cię wymienia.
+5. **Otwórz stronę na telefonie.** Czy wszystko widać bez powiększania i czy da się zadzwonić jednym kliknięciem?
+
+Jeśli w kroku 2 albo 4 Cię nie ma, warto zająć się widocznością.
+
+---
+
+## Czy potrzebna jest osobna strona dla każdego miasta? {#osobne}
+
+Nie zawsze. Jeśli obsługujesz klientów z obu miast, często wystarczy jedna dobra strona firmy. Powinna jasno mówić, gdzie działasz i czym się zajmujesz.
+
+Osobna podstrona ma sens, gdy masz dla danego miasta inną ofertę albo osobny adres. Pisanie wielu podobnych podstron dla samego „pozycjonowania miejscowości” zwykle nic nie daje.
+
+Nie obiecujemy miejsca w Google ani polecenia w ChatGPT. Możemy pokazać, co dziś blokuje widoczność i co poprawić najpierw.
+
+---
+
+## Co zrobisz sam, a co zlecisz? {#kto}
+
+| Zadanie | Zrobisz sam | Lepiej zlecić |
+|---|---|---|
+| Test na 10 minut | tak | – |
+| Adres, godziny i telefon firmy w wizytówce Google | tak | – |
+| Prośba o opinie do zadowolonych klientów | tak | – |
+| Przygotowanie strony pod Google i czat AI | – | tak |
+| Sprawdzenie, co blokuje widoczność | audyt wstępny | pełny audyt |
+| Stała praca nad widocznością | – | tak, od 800 zł netto miesięcznie |
+
+---
+
+## Jak pracujemy z firmami spoza Olsztyna? {#zdalnie}
+
+BoostNow ma siedzibę w Dobrym Mieście: ul. Marii Konopnickiej 11, 11-040 Dobre Miasto. Firmy z całej Polski obsługujemy zdalnie, więc nie musisz jechać do biura.
+
+Zaczynamy od bezpłatnego audytu. Potem pracujemy od 800 zł netto miesięcznie, bez długich umów. Wyższa cena wynika z zakresu ustalonego po audycie.
+
+Napiszesz do nas na kontakt@boostnow.pl.
+
+Więcej o naszej pracy w regionie znajdziesz na stronie [Agencja w Olsztynie](/olsztyn).
+
+---
+
+## Najczęściej zadawane pytania {#faq}
+
+**Czy mała firma z Biskupca potrzebuje pozycjonowania?**
+Je
 
 ---
 
@@ -2264,118 +2362,6 @@ Zwykłe pozycjonowanie w Google to część tej pracy. Odpowiedzi AI często kor
 
 Część agencji sprzedaje pozycjonowanie w AI jako osobną usługę, część dolicza je do zwykłego SEO. Porównując oferty, zapytaj o trzy rzeczy:
 - co dokładnie robicie co m
-
----
-
-### Jak dodać sklep do ChatGPT? 6 kroków, produkty i statystyki w Business Hub
-URL: https://boostnow.pl/blog/jak-dodac-sklep-do-chatgpt
-Date: 2026-12-10
-
-Chcesz, żeby Twój sklep miał własny profil w ChatGPT? Zrobisz to sam w Business Hub.
-
-**Spis treści:**
-- [Czy polski sklep może dodać się do ChatGPT?](#polska)
-- [Jak dodać sklep do ChatGPT: 6 kroków](#kroki)
-- [Jak dodać produkty sklepu?](#produkty)
-- [Co zobaczysz w statystykach?](#statystyki)
-- [Czego profil nie da?](#ograniczenia)
-- [Szczegóły dla osoby od sklepu](#technika)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **Krótka odpowiedź**
-> Sklep dodasz do ChatGPT w panelu Business Hub. Wyszukujesz sklep po nazwie, potwierdzasz, że to Twój, i uzupełniasz profil. Od 19 listopada 2026 mogą to zrobić także sklepy internetowe spoza USA. Profil nie gwarantuje poleceń, ale pokazuje, ile razy ChatGPT wspomniał Twoją stronę.
-> *Aktualizacja: grudzień 2026*
-
----
-
-Większość instrukcji o Business Hub pisze o firmie w ogóle. Ta jest dla sklepu internetowego.
-
-Dowiesz się, jak przejąć profil, co zrobić z produktami i czego się nie spodziewać.
-
----
-
-## Czy polski sklep może dodać się do ChatGPT? {#polska}
-
-Tak. 19 listopada 2026 OpenAI ogłosiło, że sklepy internetowe spoza USA mogą przejąć profil w ChatGPT.
-
-Musisz być właścicielem sklepu albo mieć zgodę na jego reprezentowanie. Konto reklamowe w ChatGPT nie jest potrzebne.
-
-OpenAI nazywa to „Businesses in ChatGPT” i opisuje jako wersję testową. Zasady mogą się jeszcze zmieniać.
-
----
-
-## Jak dodać sklep do ChatGPT: 6 kroków {#kroki}
-
-### 1. Otwórz Business Hub
-
-Zaloguj się do ChatGPT w przeglądarce. W menu bocznym wybierz Centrum firm (Business Hub) albo wejdź na chatgpt.com/business-hub.
-
-### 2. Wyszukaj sklep po nazwie
-
-Wpisz nazwę sklepu. Porównaj adres strony na liście z adresem Twojego sklepu.
-
-Wybierz właściwy profil. Nie zakładaj drugiego, jeśli sklep już tam jest.
-
-### 3. Potwierdź konto
-
-Wskaż konto ChatGPT, z którego będziesz zarządzać profilem. Najlepiej firmowe, a nie prywatne konto jednej osoby.
-
-### 4. Udowodnij, że to Twój sklep
-
-ChatGPT pokaże dostępne sposoby. Według pomocy OpenAI to m.in.:
-- telefon firmowy: kod SMS albo automatyczne połączenie;
-- firmowy adres e-mail: kod na skrzynkę w domenie sklepu;
-- domena sklepu: wpis w ustawieniach domeny (szczegóły na końcu artykułu);
-- Shopify: połączenie z panelu sklepu.
-
-ChatGPT może też poprosić o dane rejestrowe firmy albo dokument tożsamości. OpenAI zastrzega, żeby takich dokumentów nie wysyłać do pomocy technicznej.
-
-### 5. Poczekaj na e-mail
-
-Decyzję dostaniesz mailem. OpenAI nie podaje stałego czasu, pisze tylko, że może się różnić.
-
-### 6. Uzupełnij profil
-
-Według pomocy OpenAI możesz uzupełnić m.in.:
-- adres strony i kategorię;
-- opis sklepu;
-- logo i zdjęcie w tle;
-- zasady dostawy i zwrotów.
-
-Opis pisz tak, jak mówisz klientowi: co sprzedajesz, dla kogo i czym się różnisz.
-
----
-
-## Jak dodać produkty sklepu? {#produkty}
-
-Produkty nie dodają się same z profilem. OpenAI podaje trzy drogi:
-- plik z produktami według specyfikacji OpenAI;
-- adres, pod którym taki plik leży na serwerze sklepu;
-- katalog Shopify, jeśli sklep działa na Shopify.
-
-Według specyfikacji OpenAI standardowe przesyłanie pliku jest na razie przygotowane pod USA (stan na 9 grudnia 2026). Dla polskiego sklepu ważniejsze dziś są dane na stronie: ceny, dostępność i opisy.
-
-Pomoc OpenAI pisze też wprost: podłączony plik nie gwarantuje, że ChatGPT poleci Twoje produkty. Więcej o samym pliku w artykule [Zgłoszenie sklepu do ChatGPT: czy warto?](/blog/chatgpt-merchants).
-
----
-
-## Co zobaczysz w statystykach? {#statystyki}
-
-Business Hub pokazuje trzy rzeczy:
-- **wzmianki**: ile razy ChatGPT odwołał się do strony Twojego sklepu (sama nazwa sklepu się nie liczy);
-- **kliknięcia** na stronę sklepu;
-- **tematy**: grupy tematów z odpowiedzi, w których pojawił się Twój sklep.
-
-Wynik sprawdzisz za ostatnie 7 albo 28 dni. Puste pole może znaczyć, że wynik jest za mały, żeby go pokazać.
-
-Ruch z ChatGPT zmierzysz też w Google Analytics. Opisujemy to w artykule [Ruch z ChatGPT w Google Analytics](/blog/ruch-z-chatgpt-w-google-analytics).
-
----
-
-#
 
 ---
 

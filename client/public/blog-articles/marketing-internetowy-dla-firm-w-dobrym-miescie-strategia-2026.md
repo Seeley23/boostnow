@@ -127,6 +127,8 @@ BoostNow obsługuje firmy z Dobrego Miasta, Lidzbarka, Reszla, Olsztyna i całej
 
 Masz już stronę albo zamawiasz nową? Zobacz [5 pytań do wykonawcy i test na 10 minut](/blog/strony-internetowe-dobre-miasto).
 
+Szukasz klientów w sąsiednich miastach? Zobacz [pozycjonowanie w Biskupcu i Lidzbarku Warmińskim](/blog/pozycjonowanie-biskupiec-lidzbark-warminski).
+
 **[ZAREZERWUJ BEZPŁATNĄ KONSULTACJĘ →](/kontakt)**
 Jedno spotkanie. Wybór strategii + plan działania. Zero zobowiązań.
 
