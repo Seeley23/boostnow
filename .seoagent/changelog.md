@@ -198,3 +198,7 @@
 ## 17.12.2026 (wpis 1 rano): strony internetowe Dobre Miasto
 - Nowy wpis /blog/strony-internetowe-dobre-miasto (Airtable recD9ZqjY5ZUpFgSS), Article + FAQPage (5), BreadcrumbList automatycznie. Temat z planu (wiersz 17.12, fraza „strony internetowe dobre miasto”, 3.12: brak strony). Dane: adres i e-mail z Footer/OrganizationSchema, dowód SU-2 z context.md; brak nowych liczb, brak ceny wykonania strony (oferta: audyt + od 800 zł netto).
 - Linki do wpisu: z /blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026 i /blog/marketing-dla-malych-firm-olsztynek-... (airtable-replace), llms.txt.
+
+## 23.12.2026 (nadrobienie wpisu 18.12): pozycjonowanie Biskupiec i Lidzbark Warmiński
+- Nowy wpis /blog/pozycjonowanie-biskupiec-lidzbark-warminski (Airtable rec1x2By5oOAIcAf6), Article + FAQPage (5), BreadcrumbList automatycznie. Wiersz planu 18.12 (frazy „pozycjonowanie biskupiec”, „pozycjonowanie lidzbark warmiński”; SERP 18.12: strony agencji, brak poradnika „sprawdź sam”). Bez liczb poza ceną od 800 zł netto, bez odległości i liczby mieszkańców (brak źródła).
+- Linki: z /blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026 i /blog/marketing-dla-malych-firm-olsztynek-... (airtable-replace), llms.txt.
