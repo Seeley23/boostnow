@@ -202,3 +202,8 @@
 ## 23.12.2026 (nadrobienie wpisu 18.12): pozycjonowanie Biskupiec i Lidzbark Warmiński
 - Nowy wpis /blog/pozycjonowanie-biskupiec-lidzbark-warminski (Airtable rec1x2By5oOAIcAf6), Article + FAQPage (5), BreadcrumbList automatycznie. Wiersz planu 18.12 (frazy „pozycjonowanie biskupiec”, „pozycjonowanie lidzbark warmiński”; SERP 18.12: strony agencji, brak poradnika „sprawdź sam”). Bez liczb poza ceną od 800 zł netto, bez odległości i liczby mieszkańców (brak źródła).
 - Linki: z /blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026 i /blog/marketing-dla-malych-firm-olsztynek-... (airtable-replace), llms.txt.
+
+## 23.12.2026 (wpis 1 rano): przygotowanie sklepu na agentów AI
+- Nowy wpis /blog/przygotowanie-sklepu-na-agentow-ai (Airtable rec9b1Q8DP4WgJSx5), Article + FAQPage (5), BreadcrumbList automatycznie. Wiersz planu 20.12 nadrobiony (frazy „przygotowanie sklepu na agentów ai”, „sklep gotowy na agentów ai”). Lista 8 punktów TAK/NIE, bez faktów o platformach i bez liczb (SERP 23.12: wiele polskich poradników, kąt: do odhaczenia w 20 minut).
+- Linki: z /blog/chatgpt-nie-widzi-sklepu i /blog/agentic-commerce (airtable-replace), llms.txt.
+- Runda researchu nadrobiona: tematy 23–31.12 w .seoagent/content-plan-30.md (PR #157).
