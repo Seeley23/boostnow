@@ -935,6 +935,109 @@ Pełna optymalizacja SEO obejmuje cztery warstwy zintegrowane operacyjnie. Brak 
 
 ---
 
+### Sklep gotowy na zakupy przez AI? Lista kontrolna na 20 minut: 8 punktów TAK/NIE
+URL: https://boostnow.pl/blog/przygotowanie-sklepu-na-agentow-ai
+Date: 2026-12-23
+
+Zanim AI poleci Twój sklep, sprawdź 8 rzeczy. Zajmie Ci to 20 minut.
+
+**Spis treści:**
+- [Po co ta lista?](#po-co)
+- [8 punktów TAK/NIE](#lista)
+- [Co robisz sam, a co zlecisz?](#kto)
+- [Test na koniec: zapytaj ChatGPT](#test)
+- [Najczęściej zadawane pytania](#faq)
+
+---
+
+> **Krótka odpowiedź**
+> Sklep gotowy na zakupy przez AI ma aktualne ceny i dostępność, opisy z parametrami, jasne zasady zwrotu i dostawy, dane firmy i brak blokad dla robotów. Sprawdzisz to sam w 20 minut, odpowiadając TAK albo NIE na 8 pytań. Każde NIE to rzecz do poprawienia przed jakąkolwiek inwestycją.
+> *Aktualizacja: grudzień 2026*
+
+---
+
+Po wpisaniu „przygotowanie sklepu na agentów AI” znajdziesz wiele ogólnych poradników. Ta lista jest krótka i do odhaczenia.
+
+Nie musisz znać się na technice. Agent AI to program, który szuka i porównuje produkty za klienta.
+
+---
+
+## Po co ta lista? {#po-co}
+
+Czat AI poleca sklepy, z których łatwo odczytać, co sprzedajesz, za ile i na jakich zasadach. Jeśli sklep jest chaotyczny, AI go pomija albo podaje nieaktualne dane.
+
+Lista nie obiecuje polecenia przez AI. Pokazuje, co możesz uporządkować od razu.
+
+---
+
+## 8 punktów TAK/NIE {#lista}
+
+Odpowiedz na każde pytanie. Każde NIE zapisz.
+
+1. **Czy ceny w sklepie są aktualne?** Cena na stronie produktu ma zgadzać się z ceną w każdym innym miejscu, gdzie ją podajesz.
+2. **Czy widać dostępność?** Klient i robot powinni widzieć, czy produkt jest na stanie.
+3. **Czy każdy produkt ma opis z parametrami?** Rozmiar, materiał, zastosowanie, do kogo pasuje. Samo hasło „najlepszy produkt” nic nie mówi.
+4. **Czy zasady zwrotu są na stronie?** Termin, koszt i sposób zwrotu, w jednym miejscu.
+5. **Czy zasady dostawy są jasne?** Cena, czas, kraje.
+6. **Czy dane firmy są pełne?** Nazwa, adres, e-mail, strona „O nas”.
+7. **Czy sklep nie blokuje robotów?** Zapytaj osobę od sklepu, czy ustawienia nie zamykają go przed robotami wyszukiwarek i czatów AI.
+8. **Czy klienci wystawiają opinie?** Opinie pomagają AI ocenić, czy sklepowi można zaufać.
+
+Wynik: ile odpowiedzi TAK? Wszystkie NIE to Twoja lista zadań.
+
+---
+
+## Co robisz sam, a co zlecisz? {#kto}
+
+| Punkt | Zrobisz sam | Lepiej zlecić |
+|---|---|---|
+| Ceny i dostępność | sprawdzisz sam | poprawki w ustawieniach sklepu |
+| Opisy z parametrami | tak, dla kilku produktów | większa liczba produktów |
+| Zasady zwrotu i dostawy | tak | – |
+| Dane firmy | tak | – |
+| Blokady dla robotów | pytanie do osoby od sklepu | sprawdzenie i poprawka |
+| Opinie klientów | prośba do klientów | – |
+| Przygotowanie sklepu pod Google i czaty AI | – | tak, od 800 zł netto miesięcznie |
+
+---
+
+## Test na koniec: zapytaj ChatGPT {#test}
+
+Wpisz w ChatGPT pytanie, które zadałby Twój klient. Na przykład: „Poleć sklep, w którym kupię [Twój produkt]”.
+
+Zapisz, czy Twój sklep się pojawia i co o nim piszą. Powtórz test za miesiąc.
+
+Szerzej o tym, czemu ChatGPT może nie widzieć sklepu, piszemy w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu).
+
+---
+
+## Najczęściej zadawane pytania {#faq}
+
+**Czy sklep musi być przygotowany na zakupy przez AI już dziś?**
+Nie musi. Uporządkowane ceny, opisy i zasady pomagają jednak klientom i wyszukiwarkom także bez AI.
+
+**Od czego zacząć przygotowanie sklepu?**
+Od ośmiu pytań z tej listy. Każde NIE popraw w kolejności: ceny, opisy, zasady zwrotu i dostawy.
+
+**Czy to gwarantuje polecenie sklepu przez ChatGPT?**
+Nie. Nikt nie może tego zagwarantować. Lista pokazuje, co możesz poprawić.
+
+**Ile kosztuje przygotowanie sklepu pod AI?**
+Zaczynamy od bezpłatnego audytu. Potem pracujemy od 800 zł netto miesięcznie, bez długich umów.
+
+**Czy ta lista dotyczy każdej platformy sklepu?**
+Tak. Punkty dotyczą treści i zasad sklepu, a nie konkretnego programu.
+
+---
+
+## Sprawdzimy, czy Google i ChatGPT widzą Twój sklep
+
+Sprawdzimy Twój sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, co blokuje polecenia i co poprawić najpierw. Audyt jest bezpłatny, potem pracujemy od 800 zł netto miesięcznie.
+
+**[Bezpłatny audyt sklepu pod
+
+---
+
 ### Agencja SEO Barczewo — Pięć Kryteriów Wyboru Wykonawcy Pozycjonowania [2026]
 URL: https://boostnow.pl/blog/agencja-seo-barczewo-pozycjonowanie
 Date: 2026-06-29
@@ -1214,6 +1317,8 @@ Date: 2026-12-08
 
 AI szuka, porównuje i kupuje za klienta. To właśnie agentic commerce.
 
+Chcesz od razu sprawdzić swój sklep? Zobacz [listę kontrolną na 20 minut](/blog/przygotowanie-sklepu-na-agentow-ai).
+
 **Spis treści:**
 - [Co to jest agentic commerce?](#co-to)
 - [Jak to wygląda w ChatGPT?](#chatgpt)
@@ -1287,10 +1392,7 @@ Częściowo. Trzeba rozdzielić dwie rzeczy:
 
 | Co | Stan w grudniu 2026 |
 |---|---|
-| Kupowanie bezpośrednio w czacie AI | na razie głównie USA, zapowiedziane kolejne kraje |
-| Polecanie produktów i sklepów przez AI | działa także w Polsce, bo AI przeszukuje internet |
-
-Polski klient ju
+| Kupowanie bezpośrednio w czacie AI | na razie głównie USA, zapowiedziane kolejne kr
 
 ---
 
@@ -2277,91 +2379,6 @@ Plik do reklam to więc co innego niż zgłoszenie sklepu do ChatGPT. O tym drug
 OpenAI pisze, że reklamy są w fazie testów. Nie ma jeszcze porównań wyników między branżami.
 
 W Europejskim Obszar
-
----
-
-### Ile kosztuje pozycjonowanie sklepu w ChatGPT i AI? Za co płacisz, a za co nie
-URL: https://boostnow.pl/blog/ile-kosztuje-pozycjonowanie-w-chatgpt
-Date: 2026-12-03
-
-Płacisz za ChatGPT Plus, a ChatGPT poleca inne sklepy? To osobne koszty.
-
-**Spis treści:**
-- [Ile kosztuje pozycjonowanie sklepu w ChatGPT?](#cena)
-- [Za co płacisz, a za co nie trzeba płacić?](#za-co)
-- [Co wchodzi w pracę nad sklepem?](#zakres)
-- [Ile kosztuje to w agencjach?](#agencje)
-- [Kiedy to się zwraca?](#zwrot)
-- [4 sygnały, że oferta jest zła](#flagi)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **Krótka odpowiedź**
-> Pozycjonowanie sklepu w ChatGPT i innych AI to stała praca nad stroną, a nie opłata dla OpenAI czy Google. W BoostNow zaczynamy od bezpłatnego audytu, a potem pracujemy od 800 zł netto miesięcznie, bez długich umów. Za samo pojawienie się w odpowiedzi ChatGPT, Gemini czy Google AI nikomu nie płacisz. Płacisz za pracę: opisy produktów, dane w Google Merchant Center, dostęp robotów AI do strony i comiesięczne sprawdzanie wyników.
-> *Aktualizacja: grudzień 2026*
-
----
-
-Klient pyta ChatGPT: „jaki ekspres do kawy do 1500 zł?”. ChatGPT wymienia trzy sklepy. Twojego nie ma.
-
-Pierwsza myśl: trzeba za to zapłacić. Tylko komu i ile?
-
-Odpowiedź jest prostsza, niż sugerują oferty. Polecenia w ChatGPT nie da się kupić. Da się za to przygotować sklep tak, żeby AI chętniej go polecało.
-
----
-
-## Ile kosztuje pozycjonowanie sklepu w ChatGPT? {#cena}
-
-Płacisz za pracę nad sklepem, a nie za miejsce w odpowiedzi AI. W BoostNow wygląda to tak:
-
-| Krok | Co dostajesz | Cena |
-|---|---|---|
-| Bezpłatny audyt | Sprawdzamy, czy Google, ChatGPT, Gemini i Perplexity polecają Twój sklep, i wskazujemy 3 najważniejsze poprawki | 0 zł |
-| Stała praca nad widocznością | Pozycjonowanie w Google i w odpowiedziach AI | od 800 zł netto miesięcznie |
-
-Dokładną cenę ustalamy po audycie. Zależy od liczby produktów, stanu strony i tego, jak mocną masz konkurencję.
-
-Pracujemy bez długich umów. Nie obiecujemy konkretnego miejsca w Google ani polecenia w ChatGPT. Nikt nie może tego uczciwie zagwarantować.
-
----
-
-## Za co płacisz, a za co nie trzeba płacić? {#za-co}
-
-Właściciele sklepów często mylą trzy różne rzeczy:
-
-| Co | Komu płacisz | Czy pomaga, żeby ChatGPT polecał sklep? |
-|---|---|---|
-| Abonament ChatGPT (np. Plus) | OpenAI | Nie. To dostęp do narzędzia dla Ciebie, nie dla Twoich klientów |
-| Reklama w ChatGPT | OpenAI | To płatne miejsce reklamowe. Działa tylko, dopóki płacisz |
-| Pozycjonowanie w AI | agencji albo własnemu zespołowi | Tak, bo poprawia to, co AI czyta o Twoim sklepie |
-
-Google pisze wprost, że do podsumowań AI w wyszukiwarce nie trzeba niczego zgłaszać ani płacić. Strona musi być w Google i móc pokazać swój opis w wynikach.
-
----
-
-## Co wchodzi w pracę nad sklepem? {#zakres}
-
-Przy sklepie praca zwykle obejmuje sześć rzeczy:
-
-1. **Dostęp robotów AI.** Sprawdzamy, czy ustawienia strony i zapora hostingu wpuszczają roboty ChatGPT, Perplexity i Google.
-2. **Opisy kategorii i produktów.** Na początku strony odpowiedź: co to jest, dla kogo, czym się różni i ile kosztuje.
-3. **Google Merchant Center.** Ceny i dostępność w Google muszą być takie same jak w sklepie.
-4. **Opis produktu w kodzie strony.** Klient go nie widzi, ale Google czyta cenę, dostępność i opinie. Musi zgadzać się z tym, co jest na stronie.
-5. **Wzmianki o sklepie.** Opinie klientów i obecność w serwisach, które czyta AI.
-6. **Comiesięczny test.** Wpisujemy pytania Twoich klientów w ChatGPT, Gemini, Perplexity i Google. Zapisujemy, kto jest polecany.
-
-Zwykłe pozycjonowanie w Google to część tej pracy. Odpowiedzi AI często korzystają ze stron, które są wysoko w Google. Więcej o tym w artykule [SEO dla sklepu internetowego](/blog/seo-dla-sklepu-internetowego).
-
----
-
-## Ile kosztuje to w agencjach? {#agencje}
-
-3 grudnia 2026 sprawdziliśmy w Google cenniki agencji pozycjonujących sklepy i strony. W tytułach cenników widać stawki „od 1 500 zł” i „od 2 900 zł” netto miesięcznie.
-
-Część agencji sprzedaje pozycjonowanie w AI jako osobną usługę, część dolicza je do zwykłego SEO. Porównując oferty, zapytaj o trzy rzeczy:
-- co dokładnie robicie co m
 
 ---
 

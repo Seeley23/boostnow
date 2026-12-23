@@ -1,5 +1,7 @@
 AI szuka, porównuje i kupuje za klienta. To właśnie agentic commerce.
 
+Chcesz od razu sprawdzić swój sklep? Zobacz [listę kontrolną na 20 minut](/blog/przygotowanie-sklepu-na-agentow-ai).
+
 **Spis treści:**
 - [Co to jest agentic commerce?](#co-to)
 - [Jak to wygląda w ChatGPT?](#chatgpt)
