@@ -207,3 +207,4 @@
 - Nowy wpis /blog/przygotowanie-sklepu-na-agentow-ai (Airtable rec9b1Q8DP4WgJSx5), Article + FAQPage (5), BreadcrumbList automatycznie. Wiersz planu 20.12 nadrobiony (frazy „przygotowanie sklepu na agentów ai”, „sklep gotowy na agentów ai”). Lista 8 punktów TAK/NIE, bez faktów o platformach i bez liczb (SERP 23.12: wiele polskich poradników, kąt: do odhaczenia w 20 minut).
 - Linki: z /blog/chatgpt-nie-widzi-sklepu i /blog/agentic-commerce (airtable-replace), llms.txt.
 - Runda researchu nadrobiona: tematy 23–31.12 w .seoagent/content-plan-30.md (PR #157).
+- 23.12: wdrożenie po resecie listy zamian (96c7660) padło na timeoucie FTP (Timeout control socket), nie na treści. Ponowione kolejnym commitem; uprawnienia tokenu nie pozwalają na rerun ani workflow_dispatch.
