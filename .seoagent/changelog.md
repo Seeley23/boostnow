@@ -215,3 +215,7 @@
 - TOP 1 (Serper): „jak pojawić się z produktami w gemini” (/blog/sklep-w-gemini), „chatgpt poleca mój produkt u innego sprzedawcy”. Zmiany raportujemy jako trend dopiero po potwierdzeniu w GSC albo w 2 kolejnych pomiarach (reguła z 8.12).
 - GSC ogółem (28 dni): 5 754 wyświetleń, 23 kliknięcia. Frazy z wyświetleniami z listy 100: 12 (m.in. „agentic commerce”: 51 wyśw., poz. 9,2).
 - Nie wykonane w tym pomiarze: agent „prawie na szczycie” (poprawki do 3 wpisów), odświeżenie 2 starych wpisów. Do zrobienia osobno.
+
+## 24.12.2026 – poprawki „prawie na szczycie” (spadki z pomiaru 23.12)
+- Frazy „chatgpt nie widzi mojego sklepu”, „jak sprawdzić czy chatgpt poleca mój sklep”: /blog/chatgpt-nie-widzi-sklepu dostał rozdzielenie ról z /blog/chatgpt-nie-widzi-mojej-strony (link na górze), zdanie o samodzielnym teście w „Bezpośredniej odpowiedzi”, link z /blog/przygotowanie-sklepu-na-agentow-ai z anchorem na sekcję #test. Zamiany przez airtable-replace.
+- Do zrobienia: przepisanie /blog/kto-robi-dobre-strony-internetowe-w-dywitach (stary format, tezy bez źródeł) w formacie z 17.12; krótka odpowiedź i link w starszym wpisie o marketingu w Dobrym Mieście.
