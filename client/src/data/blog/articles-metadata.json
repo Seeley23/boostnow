@@ -3237,7 +3237,7 @@
         {
           "@type": "Service",
           "name": "Marketing internetowy Dobre Miasto",
-          "description": "Marketing internetowy dla firm z Dobrego Miasta. Strategia lokalna (gmina) lub regionalna (Warmia). Pakiety od 900 PLN.",
+          "description": "Marketing internetowy dla firm z Dobrego Miasta. Strategia lokalna (gmina) lub regionalna (Warmia). Bezplatny audyt, potem wspolpraca od 800 zl netto miesiecznie.",
           "provider": {
             "@type": "Organization",
             "name": "BoostNow",
@@ -3263,7 +3263,7 @@
               "name": "Ile kosztuje marketing internetowy dla firmy z Dobrego Miasta?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Dla strategii lokalnej (gmina) 900-1 400 PLN miesiecznie. Dla strategii regionalnej (powiat olsztynski + Lidzbark + Reszel) 1 800-3 500 PLN."
+                "text": "Zaczynamy od bezplatnego audytu, potem wspolpraca kosztuje od 800 zl netto miesiecznie. Ostateczna cene ustalamy po audycie."
               }
             },
             {
