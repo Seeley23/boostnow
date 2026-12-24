@@ -242,3 +242,4 @@
 - /blog/perplexity-zakupy (Airtable recPXRmvqPLYIewSa). Źródło: perplexity.ai/hub/blog/shop-like-a-pro z 18.11.2024. Host www.perplexity.ai dodany do środowiska. Stan dla Polski dziś: nie sprawdzono. Linki z przygotowanie-sklepu i agentic-commerce (airtable-replace). llms.txt zaktualizowany.
 - 24.12: lista zamian wyczyszczona (linki do perplexity-zakupy).
 - 24.12: /blog/chatgpt-poleca-falszywe-sklepy (Airtable recldiklffX0fYP3C), wiersz 25.12 zrobiony z wyprzedzeniem. Literówka „podóbki” poprawiona (replace + schema bezpośrednio).
+- 24.12: lista zamian wyczyszczona (podróbki, linki do falszywe-sklepy).
