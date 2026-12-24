@@ -237,3 +237,4 @@
 - 24.12: kto-robi-dobre-strony-internetowe-w-dywitach: standard hybrydowy (airtable-replace).
 - 24.12: lista zamian wyczyszczona (hybryda DM i Dywity).
 - 24.12: Biskupiec/Lidzbark i UCP: standard hybrydowy (airtable-replace).
+- 24.12: lista zamian wyczyszczona (hybryda Biskupiec i UCP).
