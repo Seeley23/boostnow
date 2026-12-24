@@ -1012,7 +1012,7 @@ Wpisz pytanie, które zadałby Twój klient. Na przykład: „Poleć sklep, w kt
 
 Zapisz, czy Twój sklep się pojawił i co o nim napisano. Powtórz test za miesiąc, a zobaczysz, czy poprawki działają.
 
-Czemu ChatGPT może nie widzieć sklepu, opisujemy w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu#test). Zakupy w Perplexity opisujemy w artykule [Perplexity zakupy](/blog/perplexity-zakupy).
+Czemu ChatGPT może nie widzieć sklepu, opisujemy w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu#test). Zakupy w Perplexity opisujemy w artykule [Perplexity zakupy](/blog/perplexity-zakupy). O podróbkach sklepów piszemy w artykule [ChatGPT poleca fałszywe sklepy](/blog/chatgpt-poleca-falszywe-sklepy).
 
 ---
 
@@ -1025,10 +1025,7 @@ Nie musi. Uporządkowane ceny, opisy i zasady pomagają jednak klientom i wyszuk
 Od ośmiu pytań z listy. Każde NIE poprawiaj w kolejności: ceny, opisy, zasady zwrotu i dostawy.
 
 **Czy to gwarantuje polecenie sklepu przez ChatGPT?**
-Nie. Nikt nie może tego zagwarantować. Lista pokazuje, co możesz poprawić.
-
-**Ile kosztuje przygotowanie sklepu pod AI?**
-Zaczynamy od bezpłatnego audytu. 
+Nie. Nikt nie może tego zagwarantować. List
 
 ---
 
