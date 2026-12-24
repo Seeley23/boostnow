@@ -230,3 +230,4 @@
 - 24.12: lista zamian Airtable wyczyszczona po poprawce wpisu o marketingu w Dobrym Mieście (zmieniono 1 rekord).
 - 24.12: wpis marketing Dobre Miasto: usunięto stare ceny z FAQ w schema (airtable-replace).
 - 24.12: schema (Service i FAQ) wpisu marketing Dobre Miasto poprawiona bezpośrednio w Airtable (workflow zamian rusza tylko pole Content); lista zamian wyczyszczona.
+- 24.12: meta description wpisu marketing Dobre Miasto zmieniona (usunięto 'od 900 PLN'); do sprawdzenia na żywo po deployu.
