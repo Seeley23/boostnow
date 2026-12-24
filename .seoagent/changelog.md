@@ -228,3 +228,4 @@
 - 24.12: przepisano /blog/kto-robi-dobre-strony-internetowe-w-dywitach (nowy title, H1, meta, treść, schema; szablon jak Dobre Miasto). Do zrobienia: krótka odpowiedź w starszym wpisie o marketingu w Dobrym Mieście.
 - 24.12: marketing-internetowy-dla-firm-w-dobrym-miescie: ceny 900–2 200 PLN zastąpione ofertą od 800 zł po audycie, link do testu na 10 minut (airtable-replace).
 - 24.12: lista zamian Airtable wyczyszczona po poprawce wpisu o marketingu w Dobrym Mieście (zmieniono 1 rekord).
+- 24.12: wpis marketing Dobre Miasto: usunięto stare ceny z FAQ w schema (airtable-replace).
