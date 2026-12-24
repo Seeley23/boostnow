@@ -58,7 +58,7 @@ Runda badania nadrobiona 23.12 (frazy „Brak strony” z Airtable, tylko sklepy
 | Dzień | Fraza główna | Int. | Wart. | Kąt BoostNow | CTA |
 |---|---|---|---|---|---|
 | 23.12 | przygotowanie sklepu na agentów ai (+ „sklep gotowy na agentów ai”) | Z | 3 | lista kontrolna dla właściciela, bez żargonu (wiersz 20.12 nadrobiony) | /audyt-ai-dla-sklepu |
-| 24.12 | perplexity zakupy (+ „perplexity shopping”) | I→Z | 3 | co to jest, czy działa w Polsce, co zrobić (fakty tylko z oficjalnych stron Perplexity, inaczej „nie sprawdzono”) | /audyt-ai-dla-sklepu |
+| 24.12 ✓ | perplexity zakupy (+ „perplexity shopping”) | I→Z | 3 | co to jest, czy działa w Polsce, co zrobić (fakty tylko z oficjalnych stron Perplexity, inaczej „nie sprawdzono”) | /audyt-ai-dla-sklepu |
 | 25.12 | chatgpt poleca fałszywe sklepy: jak chronić swój sklep | Z | 3 | dane marki, oficjalny sklep, zgłoszenia (wiersz 19.12 nadrobiony) | /audyt-ai-dla-sklepu |
 | 26.12 | opinie klientów a polecenia chatgpt | Z | 3 | skąd AI bierze opinie, jak je zbierać zgodnie z zasadami (wiersz 14.12 nadrobiony) | /audyt-ai-dla-sklepu |
 | 27.12 | agentic checkout: co to jest i czy dotyczy sklepu w Polsce | I→Z | 2 | płatność w czacie, rola sprzedawcy; fakty z oficjalnych stron | /audyt-ai-dla-sklepu |

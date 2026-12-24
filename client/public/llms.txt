@@ -66,6 +66,7 @@ Szczegóły zawsze indywidualne — skontaktuj się po wycenę.
 
 ## Sklepy w ChatGPT i agentach zakupowych AI
 - [Sklep gotowy na zakupy przez AI? Lista kontrolna na 20 minut](https://boostnow.pl/blog/przygotowanie-sklepu-na-agentow-ai)
+- [Perplexity zakupy: czy dotyczą Twojego sklepu w Polsce?](https://boostnow.pl/blog/perplexity-zakupy)
 
 Dla właścicieli sklepów internetowych: jak sprawić, żeby ChatGPT, Gemini, Perplexity i Google AI polecały sklep i jego produkty. Start od bezpłatnego audytu sklepu: https://boostnow.pl/audyt-ai-dla-sklepu
 
