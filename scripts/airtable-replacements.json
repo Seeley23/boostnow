@@ -1,14 +1,1 @@
-[
-  {
-    "from": "Twój klient pyta ChatGPT o produkt. ChatGPT poleca sklep konkurencji.",
-    "to": "Twój klient pyta ChatGPT o produkt. ChatGPT poleca sklep konkurencji.\n\nProwadzisz firmę bez sklepu? Zobacz [ChatGPT nie widzi mojej strony?](/blog/chatgpt-nie-widzi-mojej-strony)."
-  },
-  {
-    "from": "Wtedy robot widzi pustą stronę bez nazwy, ceny i opisu.",
-    "to": "Wtedy robot widzi pustą stronę bez nazwy, ceny i opisu. Czy ChatGPT poleca Twój sklep, sprawdzisz sam: zadaj mu 3 pytania, które zadałby klient, i zapisz, czy sklep jest wymieniony."
-  },
-  {
-    "from": "Szerzej o tym, czemu ChatGPT może nie widzieć sklepu, piszemy w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu).",
-    "to": "Jak sprawdzić, czy ChatGPT poleca mój sklep, opisujemy krok po kroku w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu#test)."
-  }
-]
+[]
