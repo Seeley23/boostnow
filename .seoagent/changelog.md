@@ -229,3 +229,4 @@
 - 24.12: marketing-internetowy-dla-firm-w-dobrym-miescie: ceny 900–2 200 PLN zastąpione ofertą od 800 zł po audycie, link do testu na 10 minut (airtable-replace).
 - 24.12: lista zamian Airtable wyczyszczona po poprawce wpisu o marketingu w Dobrym Mieście (zmieniono 1 rekord).
 - 24.12: wpis marketing Dobre Miasto: usunięto stare ceny z FAQ w schema (airtable-replace).
+- 24.12: schema (Service i FAQ) wpisu marketing Dobre Miasto poprawiona bezpośrednio w Airtable (workflow zamian rusza tylko pole Content); lista zamian wyczyszczona.
