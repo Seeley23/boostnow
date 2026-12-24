@@ -2,9 +2,9 @@ Zanim AI poleci Twój sklep, sprawdź 8 rzeczy. Zajmie Ci to 20 minut.
 
 **Spis treści:**
 - [Po co ta lista?](#po-co)
-- [8 punktów TAK/NIE](#lista)
+- [Czy Twój sklep jest gotowy? 8 punktów TAK/NIE](#lista)
 - [Co robisz sam, a co zlecisz?](#kto)
-- [Test na koniec: zapytaj ChatGPT](#test)
+- [Jak sprawdzić w ChatGPT, czy poleca Twój sklep?](#test)
 - [Najczęściej zadawane pytania](#faq)
 
 ---
@@ -29,7 +29,7 @@ Lista nie obiecuje polecenia przez AI. Pokazuje, co możesz uporządkować od ra
 
 ---
 
-## 8 punktów TAK/NIE {#lista}
+## Czy Twój sklep jest gotowy? 8 punktów TAK/NIE {#lista}
 
 Odpowiedz na każde pytanie. Każde NIE zapisz.
 
@@ -43,6 +43,8 @@ Odpowiedz na każde pytanie. Każde NIE zapisz.
 8. **Czy klienci wystawiają opinie?** Opinie pomagają AI ocenić, czy sklepowi można zaufać.
 
 Wynik: ile odpowiedzi TAK? Wszystkie NIE to Twoja lista zadań.
+
+Wolisz, żebyśmy sprawdzili sklep za Ciebie? **[Bezpłatny audyt →](/audyt-ai-dla-sklepu)**
 
 ---
 
@@ -60,7 +62,7 @@ Wynik: ile odpowiedzi TAK? Wszystkie NIE to Twoja lista zadań.
 
 ---
 
-## Test na koniec: zapytaj ChatGPT {#test}
+## Jak sprawdzić w ChatGPT, czy poleca Twój sklep? {#test}
 
 Wpisz w ChatGPT pytanie, które zadałby Twój klient. Na przykład: „Poleć sklep, w którym kupię [Twój produkt]”.
 

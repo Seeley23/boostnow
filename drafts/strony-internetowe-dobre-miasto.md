@@ -46,6 +46,8 @@ Zrób to sam, w oknie prywatnym przeglądarki.
 
 Jeśli w kroku 2 albo 4 Cię nie ma, nowa strona sama tego nie naprawi. Potrzebna jest też praca nad widocznością.
 
+Wolisz, żebyśmy sprawdzili to za Ciebie? **[Napisz do nas →](/kontakt)**
+
 ---
 
 ## 5 pytań do wykonawcy strony {#pytania}
