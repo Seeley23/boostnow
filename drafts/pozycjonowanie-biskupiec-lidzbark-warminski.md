@@ -16,9 +16,9 @@ Klient z małego miasta szuka firmy w Google, na mapie i w czacie AI.
 
 ---
 
-Po wpisaniu „pozycjonowanie Biskupiec” albo „pozycjonowanie Lidzbark Warmiński” znajdziesz głównie oferty agencji. Rzadko która mówi, jak właściciel firmy sprawdzi sam, czy to w ogóle potrzebne.
+Ktoś w Biskupcu szuka dziś fryzjera, mechanika albo sklepu. Pyta Google, patrzy na mapę albo pisze do czatu AI. Wybiera firmę, którą zobaczy.
 
-Ten tekst jest dla właściciela małej firmy albo sklepu. Nie musisz znać się na technice.
+Ten test pokazuje w 10 minut, czy to Twoja. Nie wymaga wiedzy technicznej.
 
 ---
 
@@ -45,6 +45,8 @@ Zrób to sam, w oknie prywatnym przeglądarki.
 3. **Sprawdź mapę Google.** Wpisz swoją branżę i nazwę miasta. Czy firma jest na mapie, z godzinami i telefonem?
 4. **Zapytaj ChatGPT.** Napisz: „Poleć firmę w Biskupcu, która zajmuje się [twoja usługa]”. Zapisz, czy Cię wymienia.
 5. **Otwórz stronę na telefonie.** Czy wszystko widać bez powiększania i czy da się zadzwonić jednym kliknięciem?
+
+**Wynik:** policz kroki, które przeszły bez problemu. Każdy niezaliczony to rzecz do poprawienia.
 
 Jeśli w kroku 2 albo 4 Cię nie ma, warto zająć się widocznością.
 
