@@ -1,4 +1,4 @@
-Strona firmy z Dobrego Miasta ma jedno zadanie: klient ma ją znaleźć i zadzwonić.
+Piękna strona, której nikt nie znajduje, nie zarobi ani złotówki.
 
 **Spis treści:**
 - [Po czym poznasz stronę, która przyniesie klientów?](#po-czym)
@@ -16,9 +16,9 @@ Strona firmy z Dobrego Miasta ma jedno zadanie: klient ma ją znaleźć i zadzwo
 
 ---
 
-Po wpisaniu „strony internetowe Dobre Miasto” znajdziesz oferty wykonawców i strony urzędowe. Mało która mówi, jak sprawdzić, czy strona przyniesie klientów.
+Zamawiasz stronę w Dobrym Mieście. Wykonawca pokazuje projekt i wygląda świetnie. Nikt nie sprawdził, czy klient ją znajdzie.
 
-Ten tekst jest dla właściciela firmy albo sklepu. Nie musisz znać się na technice.
+Ten test to sprawdza. Zajmie 10 minut i nie wymaga wiedzy technicznej. Krok 4 pokazuje, co o Twojej firmie mówi ChatGPT.
 
 ---
 
@@ -43,6 +43,8 @@ Zrób to sam, w oknie prywatnym przeglądarki.
 3. **Sprawdź mapę Google.** Wpisz swoją branżę i „Dobre Miasto”. Czy Twoja firma jest na mapie, z godzinami i telefonem?
 4. **Zapytaj ChatGPT.** Napisz: „Poleć firmę z Dobrego Miasta, która zajmuje się [twoja usługa]”. Zapisz, czy Cię wymienia.
 5. **Otwórz stronę na telefonie.** Czy wszystko widać bez powiększania i czy da się zadzwonić jednym kliknięciem?
+
+**Wynik:** policz kroki, które przeszły bez problemu. Każdy niezaliczony to temat do rozmowy z wykonawcą.
 
 Jeśli w kroku 2 albo 4 Cię nie ma, nowa strona sama tego nie naprawi. Potrzebna jest też praca nad widocznością.
 

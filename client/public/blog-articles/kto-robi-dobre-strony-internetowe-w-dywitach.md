@@ -44,6 +44,8 @@ Zrób to sam, w oknie prywatnym przeglądarki.
 4. **Zapytaj ChatGPT.** Napisz: „Poleć firmę z Dywit, która zajmuje się [twoja usługa]”. Zapisz, czy Cię wymienia.
 5. **Otwórz stronę na telefonie.** Czy wszystko widać bez powiększania i czy da się zadzwonić jednym kliknięciem?
 
+**Wynik:** policz kroki, które przeszły bez problemu. Każdy niezaliczony to temat do rozmowy z wykonawcą.
+
 Jeśli w kroku 2 albo 4 Cię nie ma, nowa strona sama tego nie naprawi. Potrzebna jest też praca nad widocznością.
 
 Wolisz, żebyśmy sprawdzili to za Ciebie? **[Napisz do nas →](/kontakt)**
