@@ -208,3 +208,10 @@
 - Linki: z /blog/chatgpt-nie-widzi-sklepu i /blog/agentic-commerce (airtable-replace), llms.txt.
 - Runda researchu nadrobiona: tematy 23–31.12 w .seoagent/content-plan-30.md (PR #157).
 - 23.12: wdrożenie po resecie listy zamian (96c7660) padło na timeoucie FTP (Timeout control socket), nie na treści. Ponowione kolejnym commitem; uprawnienia tokenu nie pozwalają na rerun ani workflow_dispatch.
+
+## 23.12.2026 – pomiar tygodniowy 100 fraz (nadrobiony 24.12)
+- Serper (PL, ok. top 10 wyników) + GSC (sc-domain:boostnow.pl, 24.11–21.12, wymiar query); zapisane w Airtable „Frazy” (status, pozycje, wyświetlenia, wynik nr 1, historia).
+- Statusy po pomiarze: TOP 1 – 2; TOP 4-10 – 5; Poza top 10 – 79; Brak strony – 14. Poprzednio (8.12): TOP 2-3 – 2; TOP 4-10 – 2; Poza top 10 – 81; Brak strony – 15.
+- TOP 1 (Serper): „jak pojawić się z produktami w gemini” (/blog/sklep-w-gemini), „chatgpt poleca mój produkt u innego sprzedawcy”. Zmiany raportujemy jako trend dopiero po potwierdzeniu w GSC albo w 2 kolejnych pomiarach (reguła z 8.12).
+- GSC ogółem (28 dni): 5 754 wyświetleń, 23 kliknięcia. Frazy z wyświetleniami z listy 100: 12 (m.in. „agentic commerce”: 51 wyśw., poz. 9,2).
+- Nie wykonane w tym pomiarze: agent „prawie na szczycie” (poprawki do 3 wpisów), odświeżenie 2 starych wpisów. Do zrobienia osobno.
