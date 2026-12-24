@@ -1012,7 +1012,7 @@ Wpisz pytanie, które zadałby Twój klient. Na przykład: „Poleć sklep, w kt
 
 Zapisz, czy Twój sklep się pojawił i co o nim napisano. Powtórz test za miesiąc, a zobaczysz, czy poprawki działają.
 
-Czemu ChatGPT może nie widzieć sklepu, opisujemy w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu#test). Zakupy w Perplexity opisujemy w artykule [Perplexity zakupy](/blog/perplexity-zakupy). O podróbkach sklepów piszemy w artykule [ChatGPT poleca fałszywe sklepy](/blog/chatgpt-poleca-falszywe-sklepy).
+Czemu ChatGPT może nie widzieć sklepu, opisujemy w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu#test). Zakupy w Perplexity opisujemy w artykule [Perplexity zakupy](/blog/perplexity-zakupy). O podróbkach sklepów piszemy w artykule [ChatGPT poleca fałszywe sklepy](/blog/chatgpt-poleca-falszywe-sklepy). O opiniach klientów piszemy w artykule [Opinie klientów a polecenia ChatGPT](/blog/opinie-klientow-a-polecenia-chatgpt).
 
 ---
 
@@ -1022,10 +1022,7 @@ Czemu ChatGPT może nie widzieć sklepu, opisujemy w artykule [ChatGPT nie widzi
 Nie musi. Uporządkowane ceny, opisy i zasady pomagają jednak klientom i wyszukiwarkom także bez AI.
 
 **Od czego zacząć przygotowanie sklepu?**
-Od ośmiu pytań z listy. Każde NIE poprawiaj w kolejności: ceny, opisy, zasady zwrotu i dostawy.
-
-**Czy to gwarantuje polecenie sklepu przez ChatGPT?**
-Nie. Nikt nie może tego zagwarantować. List
+Od ośmiu pytań z listy. Każde NIE poprawiaj w kolejności: ceny, opisy, za
 
 ---
 
@@ -1075,6 +1072,113 @@ Wniosek: profesjonalna agencja SEO **nie jest opcją luksusową** dla firmy z Ba
 W okolicach Barczewa i Olsztyna działa kilkadziesiąt agencji oferujących SEO. Pięć kryteriów oddziela poważną agencję od „przepakowanego freelancera".
 
 **Kryterium 1: znajomość hiperlokalnej specyfiki rynku warmińskiego.** Strategia dla firmy z Barczewa to **inna dyscyplina niż SEO dla Olsztyna**. Hiperlokalne frazy mają zerową konkurencję (TOP 1 w 2-4 tygodnie), ale niski volume — musi być łączona ze strategią multi-l
+
+---
+
+### Opinie klientów a polecenia ChatGPT: co wiadomo i 5 kroków dla sklepu
+URL: https://boostnow.pl/blog/opinie-klientow-a-polecenia-chatgpt
+Date: 2026-12-24
+
+Dwa sklepy sprzedają to samo. Jeden ma opinie klientów, drugi nie.
+
+**Spis treści**
+- [Czy opinie klientów wpływają na polecenia ChatGPT?](#wplyw)
+- [Jak zbierać opinie uczciwie?](#zbieranie)
+- [Co sprawdzisz w 5 minut?](#test)
+- [Co zrobisz sam, a co zlecisz?](#kto)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródło](#zrodlo)
+
+---
+
+> **Krótka odpowiedź**
+> OpenAI pisze, że w ChatGPT produkty są porównywane obok siebie z ceną, opiniami i cechami. Nie podaje, skąd dokładnie bierze opinie ani jak je waży. Nikt więc nie zagwarantuje, że opinie podniosą Twój sklep w ChatGPT. Opinie klientów pomagają jednak ludziom i wyszukiwarkom, więc zbieraj je uczciwie: proś każdego klienta, nie kupuj i nie pisz opinii samemu.
+> *Aktualizacja: 26 grudnia 2026*
+
+---
+
+Klient porównuje produkty w czacie AI. Widzi cenę, cechy i opinie. Sklep bez opinii wygląda przy konkurencji jak sklep bez historii.
+
+Co dokładnie czyta ChatGPT, tego OpenAI nie opisuje. Wiemy jednak, co możesz zrobić już dziś.
+
+---
+
+## Czy opinie klientów wpływają na polecenia ChatGPT? {#wplyw}
+
+OpenAI pisze w komunikacie z 24 marca 2026, że produkty są pokazywane obok siebie z kluczowymi szczegółami, takimi jak cena, opinie i cechy.
+
+Nie podaje, z jakich serwisów pochodzą opinie ani jak wpływają na kolejność. Nie możemy więc obiecać efektu.
+
+Pewne jest jedno: opinie są jedną z informacji, które czyta klient w czacie AI.
+
+---
+
+## Jak zbierać opinie uczciwie? {#zbieranie}
+
+Zrób 5 kroków.
+
+1. **Proś każdego klienta, nie tylko zadowolonych.** Wiadomość po dostawie wystarczy.
+2. **Ułatw opinię.** Jeden link, dwa kliknięcia.
+3. **Odpowiadaj na opinie.** Na dobre krótkim podziękowaniem, na złe rzeczowo.
+4. **Nie kupuj i nie pisz opinii samemu.** To nieuczciwe wobec klientów i ryzykowne dla marki.
+5. **Pokaż opinie na stronie sklepu.** Tam, gdzie klient decyduje o zakupie.
+
+**Wynik:** po miesiącu policz, ile opinii przybyło. Każda nowa to informacja o sklepie, którą czyta klient.
+
+---
+
+## Co sprawdzisz w 5 minut? {#test}
+
+1. **Wpisz nazwę sklepu w Google z dopiskiem „opinie”.** Co pojawia się na pierwszych wynikach?
+2. **Zapytaj ChatGPT:** „Czy sklep [nazwa] jest wiarygodny?” Zapisz odpowiedź.
+3. **Sprawdź stronę produktu.** Czy opinie są widoczne bez klikania?
+
+Wolisz, żebyśmy sprawdzili to za Ciebie? **[Bezpłatny audyt →](/audyt-ai-dla-sklepu)**
+
+---
+
+## Co zrobisz sam, a co zlecisz? {#kto}
+
+| Zadanie | Zrobisz sam | Lepiej zlecić |
+|---|---|---|
+| Prośba o opinię po dostawie | tak | – |
+| Odpowiedzi na opinie | tak | – |
+| Pokazanie opinii na stronie | tak, jeśli sklep to umożliwia | zmiana w sklepie |
+| Test w Google i ChatGPT | tak | – |
+| Stała praca nad widocznością w Google i czatach AI | – | od 800 zł netto miesięcznie |
+
+---
+
+## Najczęściej zadawane pytania {#faq}
+
+**Czy opinie klientów wpływają na polecenia ChatGPT?**
+OpenAI pisze, że produkty są pokazywane z opiniami, ale nie podaje, jak wpływają na kolejność. Nikt nie może obiecać efektu.
+
+**Skąd ChatGPT bierze opinie o sklepie?**
+OpenAI w cytowanym komunikacie tego nie opisuje. Nie sprawdzaliśmy innych oficjalnych stron na ten temat.
+
+**Czy mogę kupić opinie dla sklepu?**
+Nie rób tego. Kupowanie i pisanie opinii samemu jest nieuczciwe wobec klientów i ryzykowne dla marki.
+
+**Jak prosić klientów o opinię?**
+Wyślij wiadomość po dostawie z jednym linkiem. Proś wszystkich klientów, nie tylko zadowolonych.
+
+**Ile kosztuje praca nad widocznością sklepu w czatach AI?**
+Zaczynamy od bezpłatnego audytu. Potem pracujemy od 800 zł netto miesięcznie, bez długich umów.
+
+---
+
+## Źródło {#zrodlo}
+
+1. OpenAI (24 marca 2026). *Powering Product Discovery in ChatGPT.* https://openai.com/index/powering-product-discovery-in-chatgpt/ (otwarte 24 grudnia 2026).
+
+---
+
+## Sprawdzimy, co klient widzi o Twoim sklepie
+
+Sprawdzimy sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, jakie opinie i dane widzi klient oraz co poprawić najpierw. Audyt jest bezpłatny, potem pracujemy od 800 zł netto miesięcznie.
+
+**[Bezpłatny audyt sklepu pod ChatGPT i AI →
 
 ---
 
@@ -2282,98 +2386,6 @@ Poniższy przykład jest wymyślony, żeby pokazać zasadę.
 Wersja „po” mówi, czym jest produkt, dla kogo jest i czym się wyróżnia. Wersja „przed” łamie kilka zasad Google naraz.
 
 Jeśli piszesz o czasie trzymania ciepła, podawaj tylko wartość sprawdzoną 
-
----
-
-### Reklama w ChatGPT czy polecenie w odpowiedzi: co wybrać dla sklepu?
-URL: https://boostnow.pl/blog/chatgpt-ads-czy-pozycjonowanie
-Date: 2026-12-08
-
-Reklama w ChatGPT czy polecenie w samej odpowiedzi? To dwie różne rzeczy.
-
-**Spis treści:**
-- [Czym jest reklama w ChatGPT?](#reklama)
-- [Czym jest pozycjonowanie w ChatGPT?](#pozycjonowanie)
-- [Porównanie: reklama czy pozycjonowanie](#porownanie)
-- [Reklamy z pliku produktowego](#plik)
-- [Co wybrać dla sklepu?](#wybor)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **Krótka odpowiedź**
-> Reklama w ChatGPT to płatne, oznaczone miejsce pod odpowiedzią czatu. Według OpenAI reklamy nie wpływają na to, co ChatGPT odpowiada i kogo poleca. Pozycjonowanie w ChatGPT to praca nad tym, żeby sam ChatGPT wybierał Twój sklep w odpowiedzi. Reklama działa, dopóki płacisz, a pozycjonowanie buduje obecność, która zostaje. Polskie firmy mogą już zakładać konto reklamowe samodzielnie.
-> *Aktualizacja: grudzień 2026*
-
----
-
-Właściciel sklepu widzi dziś dwie oferty. Jedna mówi: kup reklamę w ChatGPT. Druga: zadbaj, żeby ChatGPT sam Cię polecał.
-
-Obie dotyczą ChatGPT, ale działają zupełnie inaczej. Ten artykuł zestawia je na podstawie stron pomocy OpenAI.
-
----
-
-## Czym jest reklama w ChatGPT? {#reklama}
-
-OpenAI opisuje reklamy tak: to płatne miejsca, wyraźnie oznaczone i pokazywane osobno od odpowiedzi ChatGPT. Pojawiają się pod odpowiedzią czatu.
-
-Według OpenAI reklamy mogą zobaczyć użytkownicy darmowego planu Free i planu Go. Użytkownicy planów Plus, Pro i biznesowych reklam nie widzą. Nie widzą ich też osoby poniżej 18 lat.
-
-Najważniejsze zdanie z pomocy OpenAI: reklamy nie wpływają na odpowiedzi ChatGPT. Reklamodawca nie może zmienić ani ustawić kolejności tego, co ChatGPT odpowiada.
-
-Którą reklamę pokazać, system wybiera według rozmowy, strony docelowej, treści reklamy i wskazówek od reklamodawcy. OpenAI zaznacza, że te wskazówki to nie dokładne słowa kluczowe i nie gwarantują wyświetlenia.
-
----
-
-## Czym jest pozycjonowanie w ChatGPT? {#pozycjonowanie}
-
-Pozycjonowanie w ChatGPT to praca nad tym, żeby ChatGPT sam wybierał Twój sklep w odpowiedzi. Tego miejsca nie da się kupić.
-
-OpenAI pisze, że wyniki zakupowe w ChatGPT nie są reklamami. ChatGPT bierze pod uwagę dane o produktach, opinie i treści z innych stron.
-
-Co dokładnie decyduje o poleceniu, opisujemy w artykule [ChatGPT poleca konkurencję?](/blog/chatgpt-poleca-konkurencje).
-
----
-
-## Porównanie: reklama czy pozycjonowanie {#porownanie}
-
-| | Reklama w ChatGPT | Pozycjonowanie w ChatGPT |
-|---|---|---|
-| Gdzie się pokazuje | pod odpowiedzią, z oznaczeniem reklamy | w samej odpowiedzi ChatGPT |
-| Kto to widzi | użytkownicy planów Free i Go | wszyscy użytkownicy |
-| Za co płacisz | za wyświetlenia albo kliknięcia | za pracę nad sklepem |
-| Jak długo działa | dopóki płacisz | efekt zostaje, ale trzeba go pilnować |
-| Wpływ na odpowiedź | według OpenAI żaden | to jest cel tej pracy |
-
-OpenAI pisze też, że w kampanii nastawionej na sprzedaż nadal płacisz za kliknięcia albo wyświetlenia, a nie za sprzedaż.
-
----
-
-## Reklamy z pliku produktowego {#plik}
-
-Sklep może wgrać do panelu reklamowego plik z listą produktów. Reklama pokazuje wtedy kartę produktu ze zdjęciem, nazwą, oceną i ceną.
-
-OpenAI pisze, że reklamy z pliku produktowego należą do najlepiej działających w programie. Jest jednak ważne zastrzeżenie.
-
-Produkty z tego pliku są w czasie testów używane tylko w reklamach. Nie pojawiają się w zwykłych odpowiedziach ChatGPT.
-
-Plik do reklam to więc co innego niż zgłoszenie sklepu do ChatGPT. O tym drugim piszemy w artykule [ChatGPT Merchants: czy warto zgłosić sklep?](/blog/chatgpt-merchants).
-
----
-
-## Co wybrać dla sklepu? {#wybor}
-
-| Twoja sytuacja | Co ma sens |
-|---|---|
-| ChatGPT w ogóle nie zna Twojego sklepu | najpierw pozycjonowanie: dane, opisy, opinie |
-| Masz sezonową promocję i budżet na test | reklama jako krótki test |
-| Twoi klienci to głównie firmy | pamiętaj, że plany biznesowe nie widzą reklam |
-| Chcesz efektu, który zostaje | pozycjonowanie |
-
-OpenAI pisze, że reklamy są w fazie testów. Nie ma jeszcze porównań wyników między branżami.
-
-W Europejskim Obszar
 
 ---
 

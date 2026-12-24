@@ -151,3 +151,5 @@ Sprawdzimy Twój sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, przy j
 *[ChatGPT nie widzi mojego sklepu? →](/blog/chatgpt-nie-widzi-sklepu)*
 *[Perplexity zakupy: czy dotyczą Twojego sklepu w Polsce? →](/blog/perplexity-zakupy)*
 *[ChatGPT poleca fałszywe sklepy? →](/blog/chatgpt-poleca-falszywe-sklepy)*
+*[Opinie klientów a polecenia ChatGPT →](/blog/opinie-klientow-a-polecenia-chatgpt)*
+*[Płatność w czacie AI (agentic checkout) →](/blog/agentic-checkout)*
