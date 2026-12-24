@@ -127,6 +127,8 @@ Zrób to sam, w oknie prywatnym przeglądarki.
 
 Jeśli w kroku 2 albo 4 Cię nie ma, warto zająć się widocznością.
 
+Wolisz, żebyśmy sprawdzili to za Ciebie? **[Napisz do nas →](/kontakt)**
+
 ---
 
 ## Czy potrzebna jest osobna strona dla każdego miasta? {#osobne}
@@ -164,10 +166,7 @@ Więcej o naszej pracy w regionie znajdziesz na stronie [Agencja w Olsztynie](/o
 
 ---
 
-## Najczęściej zadawane pytania {#faq}
-
-**Czy mała firma z Biskupca potrzebuje pozycjonowania?**
-Je
+## Najczęściej zadawane p
 
 ---
 
@@ -514,7 +513,7 @@ Google podaje wymagania dla sklepów, które chcą dołączyć. Większość z n
 
 Jeśli prowadzisz sklep na platformie, Google radzi zapytać jej dostawcę o plany wobec UCP.
 
-Porządek w danych pomaga też bez UCP. Opisujemy to w artykule [Produkty sklepu w Gemini](/blog/sklep-w-gemini).
+Porządek w danych pomaga też bez UCP. Wolisz, żebyśmy sprawdzili dane sklepu za Ciebie? [Bezpłatny audyt →](/audyt-ai-dla-sklepu). Opisujemy to w artykule [Produkty sklepu w Gemini](/blog/sklep-w-gemini).
 
 ---
 
@@ -534,7 +533,7 @@ Porządek w danych pomaga też bez UCP. Opisujemy to w artykule [Produkty sklepu
 
 Ten fragment możesz przekazać osobie, która opiekuje się sklepem. Dotyczy rynków, w których Google udostępnia UCP.
 
-- **Produkty:** atrybut `native_commerce(checkout_eligibility)` jest typu logicznego i domyślnie ma wartość FALSE. Tylko produkty z włączonym atrybutem pokazują pr
+- **Produkty:** atrybut `native_commerce(checkout_eligibility)` jest t
 
 ---
 
@@ -943,9 +942,9 @@ Zanim AI poleci Twój sklep, sprawdź 8 rzeczy. Zajmie Ci to 20 minut.
 
 **Spis treści:**
 - [Po co ta lista?](#po-co)
-- [8 punktów TAK/NIE](#lista)
+- [Czy Twój sklep jest gotowy? 8 punktów TAK/NIE](#lista)
 - [Co robisz sam, a co zlecisz?](#kto)
-- [Test na koniec: zapytaj ChatGPT](#test)
+- [Jak sprawdzić w ChatGPT, czy poleca Twój sklep?](#test)
 - [Najczęściej zadawane pytania](#faq)
 
 ---
@@ -970,7 +969,7 @@ Lista nie obiecuje polecenia przez AI. Pokazuje, co możesz uporządkować od ra
 
 ---
 
-## 8 punktów TAK/NIE {#lista}
+## Czy Twój sklep jest gotowy? 8 punktów TAK/NIE {#lista}
 
 Odpowiedz na każde pytanie. Każde NIE zapisz.
 
@@ -984,6 +983,8 @@ Odpowiedz na każde pytanie. Każde NIE zapisz.
 8. **Czy klienci wystawiają opinie?** Opinie pomagają AI ocenić, czy sklepowi można zaufać.
 
 Wynik: ile odpowiedzi TAK? Wszystkie NIE to Twoja lista zadań.
+
+Wolisz, żebyśmy sprawdzili sklep za Ciebie? **[Bezpłatny audyt →](/audyt-ai-dla-sklepu)**
 
 ---
 
@@ -1001,7 +1002,7 @@ Wynik: ile odpowiedzi TAK? Wszystkie NIE to Twoja lista zadań.
 
 ---
 
-## Test na koniec: zapytaj ChatGPT {#test}
+## Jak sprawdzić w ChatGPT, czy poleca Twój sklep? {#test}
 
 Wpisz w ChatGPT pytanie, które zadałby Twój klient. Na przykład: „Poleć sklep, w którym kupię [Twój produkt]”.
 
@@ -1032,9 +1033,7 @@ Tak. Punkty dotyczą treści i zasad sklepu, a nie konkretnego programu.
 
 ## Sprawdzimy, czy Google i ChatGPT widzą Twój sklep
 
-Sprawdzimy Twój sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, co blokuje polecenia i co poprawić najpierw. Audyt jest bezpłatny, potem pracujemy od 800 zł netto miesięcznie.
-
-**[Bezpłatny audy
+Sprawdzimy Twój sklep w
 
 ---
 
@@ -1274,6 +1273,8 @@ Zrób to sam, w oknie prywatnym przeglądarki.
 
 Jeśli w kroku 2 albo 4 Cię nie ma, nowa strona sama tego nie naprawi. Potrzebna jest też praca nad widocznością.
 
+Wolisz, żebyśmy sprawdzili to za Ciebie? **[Napisz do nas →](/kontakt)**
+
 ---
 
 ## 5 pytań do wykonawcy strony {#pytania}
@@ -1307,7 +1308,7 @@ BoostNow ma siedzibę w Dobrym Mieście, 20 km od Olsztyna: ul. Marii Konopnicki
 
 Cennika wykonania nowej strony tu nie podajemy. Zajmujemy się tym, żeby firma i sklep były widoczne w Google, w ChatGPT i w innych czatach AI. Zaczynamy od bezpłatnego audytu, potem pracujemy od 800 zł netto miesięcznie, bez długich umów.
 
-Przykład z regionu: sklep SU-2 Kiteboards z Olsztyna. W 120 dni osiągnął TOP 1 i TOP 2 w Google, a jego produkty pojawiły się w ChatGPT i Perplexity. To wynik jednego klienta, nie obietnic
+Przykład z regionu: sklep SU-2 Kiteboards z Olsztyna. W 120 dni osiągnął TOP 1 i TOP 2 w Google, a jego produkty p
 
 ---
 
