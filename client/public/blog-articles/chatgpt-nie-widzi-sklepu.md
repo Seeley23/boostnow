@@ -1,5 +1,7 @@
 Twój klient pyta ChatGPT o produkt. ChatGPT poleca sklep konkurencji.
 
+Prowadzisz firmę bez sklepu? Zobacz [ChatGPT nie widzi mojej strony?](/blog/chatgpt-nie-widzi-mojej-strony).
+
 **W tym artykule:**
 - [Dlaczego ChatGPT nie widzi mojego sklepu?](#dlaczego)
 - [Jak ChatGPT wybiera sklepy, które poleca?](#jak-wybiera)
@@ -12,7 +14,7 @@ Twój klient pyta ChatGPT o produkt. ChatGPT poleca sklep konkurencji.
 ---
 
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> ChatGPT nie widzi sklepu, gdy jego robot nie wchodzi na stronę. Druga możliwość: robot wchodzi, ale nie znajduje danych produktu. Robot wyszukiwarki ChatGPT nazywa się OAI-SearchBot. Blokada w pliku robots.txt lub w zaporze zatrzymuje go przed sklepem. Częsta przyczyna to treść, która ładuje się tylko przez JavaScript. Wtedy robot widzi pustą stronę bez nazwy, ceny i opisu.
+> ChatGPT nie widzi sklepu, gdy jego robot nie wchodzi na stronę. Druga możliwość: robot wchodzi, ale nie znajduje danych produktu. Robot wyszukiwarki ChatGPT nazywa się OAI-SearchBot. Blokada w pliku robots.txt lub w zaporze zatrzymuje go przed sklepem. Częsta przyczyna to treść, która ładuje się tylko przez JavaScript. Wtedy robot widzi pustą stronę bez nazwy, ceny i opisu. Czy ChatGPT poleca Twój sklep, sprawdzisz sam: zadaj mu 3 pytania, które zadałby klient, i zapisz, czy sklep jest wymieniony.
 > *Zaktualizowano: listopad 2026*
 
 ---

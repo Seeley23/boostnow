@@ -66,7 +66,7 @@ Wpisz w ChatGPT pytanie, które zadałby Twój klient. Na przykład: „Poleć s
 
 Zapisz, czy Twój sklep się pojawia i co o nim piszą. Powtórz test za miesiąc.
 
-Szerzej o tym, czemu ChatGPT może nie widzieć sklepu, piszemy w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu).
+Jak sprawdzić, czy ChatGPT poleca mój sklep, opisujemy krok po kroku w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu#test).
 
 ---
 
