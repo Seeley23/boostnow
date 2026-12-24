@@ -95,9 +95,9 @@ Klient z małego miasta szuka firmy w Google, na mapie i w czacie AI.
 
 ---
 
-Po wpisaniu „pozycjonowanie Biskupiec” albo „pozycjonowanie Lidzbark Warmiński” znajdziesz głównie oferty agencji. Rzadko która mówi, jak właściciel firmy sprawdzi sam, czy to w ogóle potrzebne.
+Ktoś w Biskupcu szuka dziś fryzjera, mechanika albo sklepu. Pyta Google, patrzy na mapę albo pisze do czatu AI. Wybiera firmę, którą zobaczy.
 
-Ten tekst jest dla właściciela małej firmy albo sklepu. Nie musisz znać się na technice.
+Ten test pokazuje w 10 minut, czy to Twoja. Nie wymaga wiedzy technicznej.
 
 ---
 
@@ -128,6 +128,8 @@ Zrób to sam, w oknie prywatnym przeglądarki.
 **Wynik:** policz kroki, które przeszły bez problemu. Każdy niezaliczony to temat do rozmowy z wykonawcą.
 
 **Wynik:** policz kroki, które przeszły bez problemu. Każdy niezaliczony to temat do rozmowy z wykonawcą.
+
+**Wynik:** policz kroki, które przeszły bez problemu. Każdy niezaliczony to rzecz do poprawienia.
 
 Jeśli w kroku 2 albo 4 Cię nie ma, warto zająć się widocznością.
 
@@ -162,7 +164,7 @@ Nie obiecujemy miejsca w Google ani polecenia w ChatGPT. Możemy pokazać, co dz
 
 BoostNow ma siedzibę w Dobrym Mieście: ul. Marii Konopnickiej 11, 11-040 Dobre Miasto. Firmy z całej Polski obsługujemy zdalnie, więc nie musisz jechać do biura.
 
-Zaczynamy od bezpłatnego audytu. Potem pracujemy od 800 zł netto miesięcznie, bez długich umów. 
+Zaczynamy od bezpłatnego audytu. Potem pracujemy od 800 zł netto
 
 ---
 
@@ -464,9 +466,9 @@ Google uczy czat AI kupować w sklepach. Polski na liście krajów nie ma.
 
 ---
 
-Po wpisaniu „UCP Google” znajdziesz wiele artykułów o rewolucji w zakupach. Mało który mówi, czy dotyczy ona sklepu w Polsce.
+Czytasz o rewolucji w zakupach przez AI. Pytanie jest proste: czy dotyczy Twojego sklepu w Polsce?
 
-Ten tekst opiera się na tym, co pisze sam Google, według stron sprawdzonych 16 grudnia 2026.
+Odpowiadamy na podstawie tego, co pisze sam Google, według stron sprawdzonych 16 grudnia 2026. Jedna z odpowiedzi może Cię zdziwić: na końcu pokazujemy, co zrobić już dziś.
 
 ---
 
@@ -529,7 +531,7 @@ Porządek w danych pomaga też bez UCP. Wolisz, żebyśmy sprawdzili dane sklepu
 
 Ten fragment możesz przekazać osobie, która opiekuje się sklepem. Dotyczy rynków, w których Google udostępnia UCP.
 
-- **Produkty:** atrybut `native_commerce(checkout_eligibility)` jest t
+- **Produkty:** a
 
 ---
 
