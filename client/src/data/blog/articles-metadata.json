@@ -4418,54 +4418,41 @@
   },
   {
     "id": 50,
-    "title": "Kto Robi Dobre Strony Internetowe w Dywitach? Przewodnik Wyboru Wykonawcy [2026]",
-    "seoTitle": "Kto Robi Dobre Strony Internetowe w Dywitach? 2026",
-    "meta_description": "Kto robi dobre strony internetowe w Dywitach? Przewodnik wyboru wykonawcy 2026. Pięć kryteriów + case studies BoostNow.",
+    "title": "Strony internetowe w Dywitach: kto je robi, 5 pytań i test, czy klient Cię znajdzie",
+    "seoTitle": "Kto robi strony internetowe w Dywitach? 5 pytań do wykonawcy",
+    "meta_description": "Zamawiasz stronę internetową w Dywitach? Zadaj wykonawcy 5 pytań i sprawdź w 10 minut, czy klient znajdzie firmę w Google i ChatGPT.",
     "semantic_anchors": "kto robi dobre strony internetowe w dywitach",
     "target_industry": "General",
-    "word_count": 1814,
+    "word_count": 865,
     "slug": "kto-robi-dobre-strony-internetowe-w-dywitach",
-    "date": "2026-06-29",
+    "date": "2026-12-24",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Kto Robi Dobre Strony Internetowe w Dywitach? Przewodnik Wyboru 2026",
-          "description": "Pięć kryteriów wyboru wykonawcy strony www w Dywitach. Case studies BoostNow z konkretnymi liczbami.",
-          "datePublished": "2026-06-29",
-          "dateModified": "2026-06-29",
+          "headline": "Strony internetowe w Dywitach: kto je robi, 5 pytań i test, czy klient Cię znajdzie",
+          "description": "Zamawiasz stronę internetową w Dywitach? Zadaj wykonawcy 5 pytań i sprawdź w 10 minut, czy klient znajdzie firmę w Google i ChatGPT.",
           "inLanguage": "pl-PL",
+          "datePublished": "2026-06-29",
+          "dateModified": "2026-12-24",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/kto-robi-dobre-strony-internetowe-w-dywitach"
+          },
           "author": {
             "@type": "Person",
             "name": "Mateusz Nowotka",
-            "jobTitle": "CEO",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "BoostNow",
-              "url": "https://boostnow.pl"
-            },
-            "url": "https://www.linkedin.com/in/mateusz-nowotka/",
-            "sameAs": [
-              "https://www.linkedin.com/in/mateusz-nowotka/",
-              "https://boostnow.pl"
-            ],
-            "knowsAbout": [
-              "strony internetowe Dywity",
-              "projektowanie stron www",
-              "agencja web dev Olsztyn",
-              "wybór wykonawcy strony",
-              "Local SEO Warmia"
-            ]
+            "url": "https://boostnow.pl/mateusz-nowotka"
           },
           "publisher": {
             "@type": "Organization",
             "name": "BoostNow",
-            "url": "https://boostnow.pl"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://boostnow.pl/blog/kto-robi-dobre-strony-internetowe-w-dywitach"
+            "url": "https://boostnow.pl",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://boostnow.pl/images/logo.svg"
+            }
           }
         },
         {
@@ -4473,42 +4460,42 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Kto robi najlepsze strony internetowe w Dywitach?",
+              "name": "Czy potrzebuję nowej strony, jeśli firma z Dywit już ją ma?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Najlepsze strony projektuja wykonawcy spelniajacy 5 kryteriow: znajomosc multi-location strategy, wdrozenie SEO + GEO od dnia 1, udokumentowane case studies, brak dlugich umow, pelny dostep do Google Search Console + GA4."
+                "text": "Niekoniecznie. Zrób najpierw test na 10 minut. Czasem wystarczy poprawić istniejącą stronę i profil firmy w Google."
               }
             },
             {
               "@type": "Question",
-              "name": "Ile kosztuje dobra strona internetowa w Dywitach?",
+              "name": "Co sprawdzić, zanim wybiorę wykonawcę strony?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Dla malej firmy uslugowej 4 500-12 000 PLN za pelna strone z SEO + GEO od dnia 1. Dla agroturystyki 9 000-18 000 PLN. Strony za 2 000 PLN wymagaja przebudowy po roku."
+                "text": "Zadaj 5 pytań z tego tekstu: o widoczność w Google, mapę, telefon, własność domeny i sposób pomiaru efektu."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy moge zatrudnic freelancera z Dywit zamiast agencji?",
+              "name": "Czy ChatGPT poleci moją firmę z Dywit?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Freelancer moze wykonac sam projekt graficzny i kod, ale rzadko spelnia kryterium multi-location i GEO. Strona od freelancera czesto wymaga przeprojektowania po roku."
+                "text": "Tego nikt nie może zagwarantować. Możesz sprawdzić, czy Cię dziś wymienia, zadając mu pytanie jak w kroku 4 testu."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy BoostNow obsluguje rowniez okoliczne miejscowosci?",
+              "name": "Ile kosztuje praca nad widocznością firmy w Google i ChatGPT?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak. Obslugujemy firmy z Dywit, Sprecowa, Bukwaldu, Brusow, Gradek, Fraczek oraz sasiednich gmin Jonkowo, Gietrzwald, Olsztyn."
+                "text": "Zaczynamy od bezpłatnego audytu. Potem współpraca kosztuje od 800 zł netto miesięcznie. Wyższa cena wynika z zakresu ustalonego po audycie."
               }
             },
             {
               "@type": "Question",
-              "name": "Czy potrzebuje strony jesli mam profil Google Business?",
+              "name": "Czy BoostNow obsługuje firmy z Dywit?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "GBP obsluguje czesc widocznosci lokalnej. Strona internetowa obsluguje SEO organiczne i GEO (cytowania w ChatGPT, Perplexity). Razem buduja pelna widocznosc."
+                "text": "Tak. Klientów z całej Polski, także z Dywit, obsługujemy zdalnie."
               }
             }
           ]
