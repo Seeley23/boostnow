@@ -48,6 +48,8 @@ Zrób to sam, w oknie prywatnym przeglądarki.
 
 **Wynik:** policz kroki, które przeszły bez problemu. Każdy niezaliczony to temat do rozmowy z wykonawcą.
 
+**Wynik:** policz kroki, które przeszły bez problemu. Każdy niezaliczony to temat do rozmowy z wykonawcą.
+
 Jeśli w kroku 2 albo 4 Cię nie ma, warto zająć się widocznością.
 
 Wolisz, żebyśmy sprawdzili to za Ciebie? **[Napisz do nas →](/kontakt)**
