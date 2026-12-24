@@ -225,3 +225,4 @@
 - przygotowanie-sklepu-na-agentow-ai: dwa nagłówki H2 jako pytania („Czy Twój sklep jest gotowy? 8 punktów TAK/NIE”, „Jak sprawdzić w ChatGPT, czy poleca Twój sklep?”).
 - Audyt: schemat autora na stronach ma już Person z sameAs (LinkedIn) i knowsAbout z shared/author.ts, więc brak sameAs w inline Article w Airtable nie jest problemem na żywo.
 - Do zrobienia: przepisanie /blog/kto-robi-dobre-strony-internetowe-w-dywitach; krótka odpowiedź i link w starszym wpisie o marketingu w Dobrym Mieście.
+- 24.12: przepisano /blog/kto-robi-dobre-strony-internetowe-w-dywitach (nowy title, H1, meta, treść, schema; szablon jak Dobre Miasto). Do zrobienia: krótka odpowiedź w starszym wpisie o marketingu w Dobrym Mieście.
