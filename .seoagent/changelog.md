@@ -235,3 +235,4 @@
 - 24.12: lista zamian wyczyszczona (anchor #test w przygotowanie-sklepu).
 - 24.12: strony-internetowe-dobre-miasto przerobiony na standard hybrydowy (nowy hak, scena, wynik testu; airtable-replace).
 - 24.12: kto-robi-dobre-strony-internetowe-w-dywitach: standard hybrydowy (airtable-replace).
+- 24.12: lista zamian wyczyszczona (hybryda DM i Dywity).
