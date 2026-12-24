@@ -11,7 +11,7 @@ Dobre Miasto to 10 000 mieszkańców i 700 lat historii. Marketing większości 
 ---
 
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Marketing internetowy dla firm w Dobrym Mieście to **strategia widoczności online dla firm z miasta i gminy Dobre Miasto** — ok. 10 000 mieszkańców, miasto w powiecie olsztyńskim, **30 km na północ od Olsztyna**. Dobre Miasto wyróżnia się **siedmioma stuleciami historii** — zabytkowa Kolegiata Najświętszego Zbawiciela z XIV wieku, klasztor kanoników, ratusz — oraz położeniem na trasie krajowej DK51 między Olsztynem a Lidzbarkiem Warmińskim. To **gmina o bardziej stabilnym, lokalnym charakterze niż Olsztynek czy Stawiguda** — z mniejszym ruchem turystycznym, ale **silnym lokalnym rynkiem powtarzalnych klientów**. Marketing internetowy dla firm z Dobrego Miasta to przede wszystkim **pełna dominacja lokalnego rynku gminy plus rozszerzenie na okoliczne miejscowości** (Smolajny, Knopin, Cerkiewnik, Mawry, Praslity). Pakiety w BoostNow: **900–2 200 PLN miesięcznie**.
+> Marketing internetowy dla firm w Dobrym Mieście to **strategia widoczności online dla firm z miasta i gminy Dobre Miasto** — ok. 10 000 mieszkańców, miasto w powiecie olsztyńskim, **30 km na północ od Olsztyna**. Dobre Miasto wyróżnia się **siedmioma stuleciami historii** — zabytkowa Kolegiata Najświętszego Zbawiciela z XIV wieku, klasztor kanoników, ratusz — oraz położeniem na trasie krajowej DK51 między Olsztynem a Lidzbarkiem Warmińskim. To **gmina o bardziej stabilnym, lokalnym charakterze niż Olsztynek czy Stawiguda** — z mniejszym ruchem turystycznym, ale **silnym lokalnym rynkiem powtarzalnych klientów**. Marketing internetowy dla firm z Dobrego Miasta to przede wszystkim **pełna dominacja lokalnego rynku gminy plus rozszerzenie na okoliczne miejscowości** (Smolajny, Knopin, Cerkiewnik, Mawry, Praslity). Zaczynamy od bezpłatnego audytu, potem współpraca od 800 zł netto miesięcznie, bez długich umów. Zamawiasz stronę? Zrób najpierw [test na 10 minut](/blog/strony-internetowe-dobre-miasto).
 > *Zaktualizowano: czerwiec 2026*
 
 ---
@@ -42,7 +42,7 @@ Firmy z Dobrego Miasta mogą wybrać jedną z dwóch strategii — lub połączy
 |---|---|---|
 | **Zasięg geograficzny** | Dobre Miasto + okoliczne wsie (Smolajny, Knopin, Cerkiewnik) | Powiat olsztyński + Lidzbark + Reszel + Bisztynek |
 | **Liczba podstron lokalnych** | 3-5 | 8-15 |
-| **Budżet miesięczny** | 900-1 400 PLN | 1 800-3 500 PLN |
+| **Budżet miesięczny** | od 800 zł netto, zakres po audycie | ustalany po audycie |
 | **Czas do efektów** | 2-4 tygodnie (lokalne frazy) | 4-8 miesięcy |
 | **Typ firmy** | Usługi codzienne, gastronomia, małe sklepy | Firmy usługowe z dojazdem, sklepy specjalistyczne, agroturystyka, kancelarie |
 
@@ -86,14 +86,14 @@ Wiele firm z Dobrego Miasta osiągnęło stabilny lokalny rynek i pyta o **skalo
 
 **Obszar 4: GEO dla zapytań regionalnych.** Optymalizacja pod „polecasz [usługę] na Warmii", „dobre [branża] w okolicy Olsztyna". W tym kanale firmy regionalne mają ogromne okno okazji — większość konkurencji jeszcze nie istnieje w AI search.
 
-**Realne efekty skalowania regionalnego:** 6-12 miesięcy do widoczności w okolicznych powiatach, 12-18 miesięcy do pełnego pokrycia regionu. Budżet 1 800-3 500 PLN/mies. **Firma, która to wdroży, ma 3-5-krotnie większy zasięg klientów w 18 miesięcy** — bez konieczności otwierania filii.
+**Realne efekty skalowania regionalnego:** 6-12 miesięcy do widoczności w okolicznych powiatach, 12-18 miesięcy do pełnego pokrycia regionu. Budżet ustalamy po bezpłatnym audycie. **Firma, która to wdroży, ma 3-5-krotnie większy zasięg klientów w 18 miesięcy** — bez konieczności otwierania filii.
 
 ---
 
 ## Najczęściej zadawane pytania {#faq}
 
 **Ile kosztuje marketing internetowy dla firmy z Dobrego Miasta?**
-Dla strategii lokalnej (gmina): **900-1 400 PLN miesięcznie**. Dla strategii regionalnej (powiat olsztyński + Lidzbark + Reszel): 1 800-3 500 PLN. Różnica wynika z liczby podstron, contentu i zakresu link buildingu. → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
+Zaczynamy od bezpłatnego audytu, potem współpraca kosztuje od 800 zł netto miesięcznie. Ostateczną cenę ustalamy po audycie: zależy od liczby podstron, treści i zakresu link buildingu, a więc od tego, czy działasz lokalnie (gmina), czy regionalnie (powiat olsztyński + Lidzbark + Reszel). → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
 
 **Jak długo trwa pozycjonowanie firmy z Dobrego Miasta?**
 Dla strategii lokalnej: **2-4 tygodnie do TOP 1 dla fraz „usługa Dobre Miasto"** dzięki niemal zerowej konkurencji. Dla strategii regionalnej: 4-8 miesięcy do widoczności we wszystkich docelowych miejscowościach, 12-18 miesięcy do pełnej dominacji regionu. → [Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)
