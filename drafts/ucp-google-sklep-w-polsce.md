@@ -63,7 +63,7 @@ Google podaje wymagania dla sklepów, które chcą dołączyć. Większość z n
 
 Jeśli prowadzisz sklep na platformie, Google radzi zapytać jej dostawcę o plany wobec UCP.
 
-Porządek w danych pomaga też bez UCP. Opisujemy to w artykule [Produkty sklepu w Gemini](/blog/sklep-w-gemini).
+Porządek w danych pomaga też bez UCP. Wolisz, żebyśmy sprawdzili dane sklepu za Ciebie? [Bezpłatny audyt →](/audyt-ai-dla-sklepu). Opisujemy to w artykule [Produkty sklepu w Gemini](/blog/sklep-w-gemini).
 
 ---
 

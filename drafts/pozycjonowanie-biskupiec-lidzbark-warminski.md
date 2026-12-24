@@ -48,6 +48,8 @@ Zrób to sam, w oknie prywatnym przeglądarki.
 
 Jeśli w kroku 2 albo 4 Cię nie ma, warto zająć się widocznością.
 
+Wolisz, żebyśmy sprawdzili to za Ciebie? **[Napisz do nas →](/kontakt)**
+
 ---
 
 ## Czy potrzebna jest osobna strona dla każdego miasta? {#osobne}

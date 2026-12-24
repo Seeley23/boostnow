@@ -219,3 +219,9 @@
 ## 24.12.2026 – poprawki „prawie na szczycie” (spadki z pomiaru 23.12)
 - Frazy „chatgpt nie widzi mojego sklepu”, „jak sprawdzić czy chatgpt poleca mój sklep”: /blog/chatgpt-nie-widzi-sklepu dostał rozdzielenie ról z /blog/chatgpt-nie-widzi-mojej-strony (link na górze), zdanie o samodzielnym teście w „Bezpośredniej odpowiedzi”, link z /blog/przygotowanie-sklepu-na-agentow-ai z anchorem na sekcję #test. Zamiany przez airtable-replace.
 - Do zrobienia: przepisanie /blog/kto-robi-dobre-strony-internetowe-w-dywitach (stary format, tezy bez źródeł) w formacie z 17.12; krótka odpowiedź i link w starszym wpisie o marketingu w Dobrym Mieście.
+
+## 24.12.2026 – poprawki po audycie (skill seo-geo-aeo-master)
+- CTA w środku wpisów: strony-internetowe-dobre-miasto, pozycjonowanie-biskupiec-lidzbark-warminski, przygotowanie-sklepu-na-agentow-ai, ucp-google-sklep-w-polsce (airtable-replace).
+- przygotowanie-sklepu-na-agentow-ai: dwa nagłówki H2 jako pytania („Czy Twój sklep jest gotowy? 8 punktów TAK/NIE”, „Jak sprawdzić w ChatGPT, czy poleca Twój sklep?”).
+- Audyt: schemat autora na stronach ma już Person z sameAs (LinkedIn) i knowsAbout z shared/author.ts, więc brak sameAs w inline Article w Airtable nie jest problemem na żywo.
+- Do zrobienia: przepisanie /blog/kto-robi-dobre-strony-internetowe-w-dywitach; krótka odpowiedź i link w starszym wpisie o marketingu w Dobrym Mieście.
