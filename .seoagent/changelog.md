@@ -253,3 +253,4 @@
 - 25.12: lista zamian wyczyszczona (produkty-w-chatgpt).
 - 25.12: /blog/pozycjonowanie-jonkowo (Airtable recqWrbmyRZKE20se), wzór Biskupiec/Lidzbark; SERP: agencje i serwisy gminne. Linki z Biskupiec i Dobre Miasto.
 - 25.12: lista zamian wyczyszczona (pozycjonowanie-jonkowo).
+- 25.12: llms.txt: dodano pozycjonowanie-jonkowo; Frazy 'pozycjonowanie jonkowo' zaktualizowane (Docelowy URL).
