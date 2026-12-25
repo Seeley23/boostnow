@@ -247,3 +247,4 @@
 - 24.12: lista zamian wyczyszczona (opinie, agentic-checkout).
 ## 25.12.2026 – wpis 1 (rano)
 - Wiersz 25.12 (fałszywe sklepy) był już zrobiony 24.12, więc napisano następny z planu: /blog/jak-google-ai-wybiera-produkty (Airtable recvFr67sYgU5ld5q), źródło Google 11.01.2026. Linki z przygotowanie i agentic-commerce (airtable-replace).
+- 25.12: dodatkowy wpis o intencji komercyjnej /blog/audyt-sklepu-pod-ai (Airtable reczv0SK0HcyBxwj9) na podstawie SERP „audyt sklepu pod ai” i kopii /audyt-ai-dla-sklepu. Linki z przygotowanie i agentic-commerce.
