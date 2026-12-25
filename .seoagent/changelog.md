@@ -251,3 +251,4 @@
 - 25.12: lista zamian wyczyszczona (audyt-sklepu-pod-ai, Google).
 - 25.12: /blog/produkty-w-chatgpt (Airtable recUwHMHtCgn6IH5F), źródła: chatgpt.com/merchants (25.12) i OpenAI 24.03.2026; test jednego produktu. Linki z przygotowanie i agentic-commerce.
 - 25.12: lista zamian wyczyszczona (produkty-w-chatgpt).
+- 25.12: /blog/pozycjonowanie-jonkowo (Airtable recqWrbmyRZKE20se), wzór Biskupiec/Lidzbark; SERP: agencje i serwisy gminne. Linki z Biskupiec i Dobre Miasto.

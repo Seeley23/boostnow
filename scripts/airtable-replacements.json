@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "from": "Napiszesz do nas na kontakt@boostnow.pl.\n\nWięcej o naszej pracy w regionie znajdziesz na stronie [Agencja w Olsztynie](/olsztyn).",
+  "to": "Napiszesz do nas na kontakt@boostnow.pl.\n\nWięcej o naszej pracy w regionie znajdziesz na stronie [Agencja w Olsztynie](/olsztyn). Firma z Jonkowa? Zobacz [test na 10 minut](/blog/pozycjonowanie-jonkowo)."
+ },
+ {
+  "from": "Przykład z regionu: sklep SU-2 Kiteboards z Olsztyna.",
+  "to": "Firma z Jonkowa? Zobacz [test dla firm z Jonkowa](/blog/pozycjonowanie-jonkowo).\n\nPrzykład z regionu: sklep SU-2 Kiteboards z Olsztyna."
+ }
+]
