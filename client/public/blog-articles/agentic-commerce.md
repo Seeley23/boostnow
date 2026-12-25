@@ -153,3 +153,4 @@ Sprawdzimy Twój sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, przy j
 *[ChatGPT poleca fałszywe sklepy? →](/blog/chatgpt-poleca-falszywe-sklepy)*
 *[Opinie klientów a polecenia ChatGPT →](/blog/opinie-klientow-a-polecenia-chatgpt)*
 *[Płatność w czacie AI (agentic checkout) →](/blog/agentic-checkout)*
+*[Jak Google AI wybiera produkty →](/blog/jak-google-ai-wybiera-produkty)*
