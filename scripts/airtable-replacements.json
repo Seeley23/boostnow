@@ -1,10 +1,1 @@
-[
- {
-  "from": "O wyborze produktów przez Google AI piszemy w artykule [Jak Google AI wybiera produkty](/blog/jak-google-ai-wybiera-produkty).",
-  "to": "O wyborze produktów przez Google AI piszemy w artykule [Jak Google AI wybiera produkty](/blog/jak-google-ai-wybiera-produkty). Co sprawdza bezpłatny audyt sklepu, opisujemy w artykule [Audyt sklepu pod AI](/blog/audyt-sklepu-pod-ai)."
- },
- {
-  "from": "*[Płatność w czacie AI (agentic checkout) →](/blog/agentic-checkout)*\n*[Jak Google AI wybiera produkty →](/blog/jak-google-ai-wybiera-produkty)*",
-  "to": "*[Płatność w czacie AI (agentic checkout) →](/blog/agentic-checkout)*\n*[Jak Google AI wybiera produkty →](/blog/jak-google-ai-wybiera-produkty)*\n*[Audyt sklepu pod AI →](/blog/audyt-sklepu-pod-ai)*"
- }
-]
+[]
