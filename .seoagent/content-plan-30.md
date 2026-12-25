@@ -62,7 +62,7 @@ Runda badania nadrobiona 23.12 (frazy „Brak strony” z Airtable, tylko sklepy
 | 25.12 ✓ | chatgpt poleca fałszywe sklepy: jak chronić swój sklep | Z | 3 | dane marki, oficjalny sklep, zgłoszenia (wiersz 19.12 nadrobiony) | /audyt-ai-dla-sklepu |
 | 26.12 ✓ | opinie klientów a polecenia chatgpt | Z | 3 | skąd AI bierze opinie, jak je zbierać zgodnie z zasadami (wiersz 14.12 nadrobiony) | /audyt-ai-dla-sklepu |
 | 27.12 ✓ | agentic checkout: co to jest i czy dotyczy sklepu w Polsce | I→Z | 2 | płatność w czacie, rola sprzedawcy; fakty z oficjalnych stron | /audyt-ai-dla-sklepu |
-| 28.12 | jak google ai wybiera produkty | I→Z | 3 | co Google pokazuje w czacie AI, jak przygotować dane (Merchant Center) | /audyt-ai-dla-sklepu |
+| 28.12 ✓ (25.12) | jak google ai wybiera produkty | I→Z | 3 | co Google pokazuje w czacie AI, jak przygotować dane (Merchant Center) | /audyt-ai-dla-sklepu |
 | 29.12 | produkty w chatgpt: jak pojawić się z produktem sklepu | Z | 3 | test 5 pytań, co poprawić najpierw | /audyt-ai-dla-sklepu |
 | 30.12 | pozycjonowanie jonkowo (wiersz 22.12 nadrobiony) | Z | 2 | wzór jak 18.12: lokalne firmy i sklepy | /olsztyn |
 | 31.12 | zakupy przez ai: co się zmieniło w grudniu 2026 (przegląd miesiąca; wiersz 1.01 przeniesiony) | I | 3 | tylko oficjalne źródła | /audyt-ai-dla-sklepu |

@@ -245,3 +245,5 @@
 - 24.12: lista zamian wyczyszczona (podróbki, linki do falszywe-sklepy).
 - 24.12: /blog/opinie-klientow-a-polecenia-chatgpt (recA8lglhx0elLoD3) i /blog/agentic-checkout (recMUo1Hx5NTI9Fcm); źródła: OpenAI 24.03.2026, Google 11.01.2026. Linki z przygotowanie i agentic-commerce.
 - 24.12: lista zamian wyczyszczona (opinie, agentic-checkout).
+## 25.12.2026 – wpis 1 (rano)
+- Wiersz 25.12 (fałszywe sklepy) był już zrobiony 24.12, więc napisano następny z planu: /blog/jak-google-ai-wybiera-produkty (Airtable recvFr67sYgU5ld5q), źródło Google 11.01.2026. Linki z przygotowanie i agentic-commerce (airtable-replace).
