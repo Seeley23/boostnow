@@ -249,3 +249,4 @@
 - Wiersz 25.12 (fałszywe sklepy) był już zrobiony 24.12, więc napisano następny z planu: /blog/jak-google-ai-wybiera-produkty (Airtable recvFr67sYgU5ld5q), źródło Google 11.01.2026. Linki z przygotowanie i agentic-commerce (airtable-replace).
 - 25.12: dodatkowy wpis o intencji komercyjnej /blog/audyt-sklepu-pod-ai (Airtable reczv0SK0HcyBxwj9) na podstawie SERP „audyt sklepu pod ai” i kopii /audyt-ai-dla-sklepu. Linki z przygotowanie i agentic-commerce.
 - 25.12: lista zamian wyczyszczona (audyt-sklepu-pod-ai, Google).
+- 25.12: /blog/produkty-w-chatgpt (Airtable recUwHMHtCgn6IH5F), źródła: chatgpt.com/merchants (25.12) i OpenAI 24.03.2026; test jednego produktu. Linki z przygotowanie i agentic-commerce.
