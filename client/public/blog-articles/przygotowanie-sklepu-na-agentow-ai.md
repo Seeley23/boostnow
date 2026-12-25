@@ -74,7 +74,7 @@ Wpisz pytanie, które zadałby Twój klient. Na przykład: „Poleć sklep, w kt
 
 Zapisz, czy Twój sklep się pojawił i co o nim napisano. Powtórz test za miesiąc, a zobaczysz, czy poprawki działają.
 
-Czemu ChatGPT może nie widzieć sklepu, opisujemy w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu#test). Zakupy w Perplexity opisujemy w artykule [Perplexity zakupy](/blog/perplexity-zakupy). O podróbkach sklepów piszemy w artykule [ChatGPT poleca fałszywe sklepy](/blog/chatgpt-poleca-falszywe-sklepy). O opiniach klientów piszemy w artykule [Opinie klientów a polecenia ChatGPT](/blog/opinie-klientow-a-polecenia-chatgpt). O wyborze produktów przez Google AI piszemy w artykule [Jak Google AI wybiera produkty](/blog/jak-google-ai-wybiera-produkty). Co sprawdza bezpłatny audyt sklepu, opisujemy w artykule [Audyt sklepu pod AI](/blog/audyt-sklepu-pod-ai).
+Czemu ChatGPT może nie widzieć sklepu, opisujemy w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu#test). Zakupy w Perplexity opisujemy w artykule [Perplexity zakupy](/blog/perplexity-zakupy). O podróbkach sklepów piszemy w artykule [ChatGPT poleca fałszywe sklepy](/blog/chatgpt-poleca-falszywe-sklepy). O opiniach klientów piszemy w artykule [Opinie klientów a polecenia ChatGPT](/blog/opinie-klientow-a-polecenia-chatgpt). O wyborze produktów przez Google AI piszemy w artykule [Jak Google AI wybiera produkty](/blog/jak-google-ai-wybiera-produkty). Co sprawdza bezpłatny audyt sklepu, opisujemy w artykule [Audyt sklepu pod AI](/blog/audyt-sklepu-pod-ai). Jak sprawdzić jeden produkt w ChatGPT, piszemy w artykule [Produkty w ChatGPT](/blog/produkty-w-chatgpt).
 
 ---
 
