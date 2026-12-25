@@ -1,10 +1,1 @@
-[
- {
-  "from": "Co sprawdza bezpłatny audyt sklepu, opisujemy w artykule [Audyt sklepu pod AI](/blog/audyt-sklepu-pod-ai).",
-  "to": "Co sprawdza bezpłatny audyt sklepu, opisujemy w artykule [Audyt sklepu pod AI](/blog/audyt-sklepu-pod-ai). Jak sprawdzić jeden produkt w ChatGPT, piszemy w artykule [Produkty w ChatGPT](/blog/produkty-w-chatgpt)."
- },
- {
-  "from": "*[Jak Google AI wybiera produkty →](/blog/jak-google-ai-wybiera-produkty)*\n*[Audyt sklepu pod AI →](/blog/audyt-sklepu-pod-ai)*",
-  "to": "*[Jak Google AI wybiera produkty →](/blog/jak-google-ai-wybiera-produkty)*\n*[Audyt sklepu pod AI →](/blog/audyt-sklepu-pod-ai)*\n*[Produkty w ChatGPT →](/blog/produkty-w-chatgpt)*"
- }
-]
+[]
