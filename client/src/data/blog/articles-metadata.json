@@ -1002,7 +1002,7 @@
     "meta_description": "Czy klient kupi przez czat AI w Twoim sklepie? Sprawdź 8 punktów w 20 minut i zobacz, co poprawisz sam, a co zlecisz.",
     "semantic_anchors": "przygotowanie sklepu na agentow ai",
     "target_industry": "General",
-    "word_count": 772,
+    "word_count": 784,
     "slug": "przygotowanie-sklepu-na-agentow-ai",
     "date": "2026-12-23",
     "schemaJson": {
@@ -1570,7 +1570,7 @@
     "meta_description": "Agentic commerce po polsku: AI szuka, porównuje i kupuje za klienta. Zobacz, co to zmienia dla sklepu i 5 rzeczy do zrobienia.",
     "semantic_anchors": "agentic commerce",
     "target_industry": "General",
-    "word_count": 1213,
+    "word_count": 1218,
     "slug": "agentic-commerce",
     "date": "2026-12-08",
     "schemaJson": {
@@ -7615,6 +7615,93 @@
   },
   {
     "id": 86,
+    "title": "Audyt sklepu pod AI: co sprawdzamy, co dostajesz i jak go zamówić",
+    "seoTitle": "Audyt sklepu pod AI: co sprawdzamy i co dostajesz za darmo",
+    "meta_description": "Audyt sklepu pod AI: co sprawdzamy w 4 obszarach i co dostajesz. Bezpłatnie, 3 priorytety, bez gwarancji polecenia.",
+    "semantic_anchors": "audyt sklepu pod ai",
+    "target_industry": "General",
+    "word_count": 566,
+    "slug": "audyt-sklepu-pod-ai",
+    "date": "2026-12-25",
+    "schemaJson": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Audyt sklepu pod AI: co sprawdzamy, co dostajesz i jak go zamówić",
+          "description": "Audyt sklepu pod AI: co sprawdzamy w 4 obszarach i co dostajesz. Bezpłatnie, 3 priorytety, bez gwarancji polecenia.",
+          "inLanguage": "pl-PL",
+          "datePublished": "2026-12-25",
+          "dateModified": "2026-12-25",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/audyt-sklepu-pod-ai"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka",
+            "url": "https://boostnow.pl/mateusz-nowotka"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "BoostNow",
+            "url": "https://boostnow.pl",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://boostnow.pl/images/logo.svg"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Co sprawdza audyt sklepu pod AI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cztery obszary: czy AI rozumie produkty, czy może porównać ofertę, czy sklep budzi zaufanie i co poprawić najpierw."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy audyt jest płatny?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Audyt BoostNow jest bezpłatny."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Co dostanę po audycie?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Analizę sklepu z najważniejszymi problemami i trzema priorytetami działań."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy audyt gwarantuje polecenie sklepu przez ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Nikt nie może tego zagwarantować. Audyt pokazuje, co poprawić."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ile kosztuje praca po audycie?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Po audycie możemy pracować nad widocznością sklepu od 800 zł netto miesięcznie, bez długich umów."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 87,
     "title": "Gabinet w ChatGPT: jak dentysta, fizjoterapeuta i psycholog trafiają do poleceń AI",
     "seoTitle": "Gabinet w ChatGPT: jak AI poleca dentystę i fizjo | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój gabinet? Co podać na stronie, jak pisać o zdrowiu (YMYL) i jak sprawdzić polecenia AI.",
