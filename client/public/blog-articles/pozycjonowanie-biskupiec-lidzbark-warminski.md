@@ -89,7 +89,7 @@ Zaczynamy od bezpłatnego audytu. Potem pracujemy od 800 zł netto miesięcznie,
 
 Napiszesz do nas na kontakt@boostnow.pl.
 
-Więcej o naszej pracy w regionie znajdziesz na stronie [Agencja w Olsztynie](/olsztyn).
+Więcej o naszej pracy w regionie znajdziesz na stronie [Agencja w Olsztynie](/olsztyn). Firma z Jonkowa? Zobacz [test na 10 minut](/blog/pozycjonowanie-jonkowo).
 
 ---
 

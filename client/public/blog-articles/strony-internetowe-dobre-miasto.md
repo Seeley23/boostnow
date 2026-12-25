@@ -85,6 +85,8 @@ BoostNow ma siedzibę w Dobrym Mieście, 20 km od Olsztyna: ul. Marii Konopnicki
 
 Cennika wykonania nowej strony tu nie podajemy. Zajmujemy się tym, żeby firma i sklep były widoczne w Google, w ChatGPT i w innych czatach AI. Zaczynamy od bezpłatnego audytu, potem pracujemy od 800 zł netto miesięcznie, bez długich umów.
 
+Firma z Jonkowa? Zobacz [test dla firm z Jonkowa](/blog/pozycjonowanie-jonkowo).
+
 Przykład z regionu: sklep SU-2 Kiteboards z Olsztyna. W 120 dni osiągnął TOP 1 i TOP 2 w Google, a jego produkty pojawiły się w ChatGPT i Perplexity. To wynik jednego klienta, nie obietnica: miejsca w Google ani polecenia w ChatGPT nie gwarantujemy.
 
 ---
