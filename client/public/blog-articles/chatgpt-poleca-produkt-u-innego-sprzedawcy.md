@@ -124,6 +124,7 @@ Zapytaj ChatGPT w tymczasowym czacie, gdzie kupić Twój produkt, podając jego 
 
 1. OpenAI Help Center. *Shopping with ChatGPT Search* (sprawdzone 5 grudnia 2026). https://help.openai.com/en/articles/11128490-improved-shopping-results-from-chatgpt-search
 2. OpenAI. *Introducing Businesses in ChatGPT* (10 listopada 2026, aktualizacja 19 listopada 2026). https://openai.com/index/introducing-businesses-chatgpt/
+3. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (liczby z notatki z odczytu z 28 grudnia 2026).
 3. OpenAI. *Lepsze znajdowanie produktów w ChatGPT* (strona dla sprzedawców, sprawdzona 5 grudnia 2026). https://chatgpt.com/pl-PL/merchants/
 
 ---

@@ -117,6 +117,7 @@ Nie. OpenAI pisze, że katalogi sklepów z Shopify i Etsy są już podłączone 
 
 1. OpenAI. *Lepsze znajdowanie produktów w ChatGPT* (strona dla sprzedawców i formularz, sprawdzone 6 grudnia 2026). https://chatgpt.com/pl-PL/merchants/
 2. OpenAI. *Introducing Businesses in ChatGPT* (10 listopada 2026, aktualizacja 19 listopada 2026). https://openai.com/index/introducing-businesses-chatgpt/
+3. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (liczby z notatki z odczytu z 28 grudnia 2026).
 
 ---
 
