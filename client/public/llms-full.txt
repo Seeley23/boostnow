@@ -1415,6 +1415,7 @@ Chcesz od razu sprawdzić swój sklep? Zobacz [listę kontrolną na 20 minut](/b
 - [Jak to wygląda w ChatGPT?](#chatgpt)
 - [Jak to wygląda w Google?](#google)
 - [Czy agentic commerce działa już w Polsce?](#polska)
+- [Co mówią dane o ruchu z AI?](#dane)
 - [Co to zmienia dla Twojego sklepu?](#zmiany)
 - [Co zrobić już teraz?](#co-zrobic)
 - [Najczęściej zadawane pytania](#faq)
@@ -1471,19 +1472,13 @@ Google pisze, że standard współtworzyły m.in. Shopify, Etsy, Wayfair, Target
 
 Dzięki niemu klient może kupić produkt bezpośrednio w czacie AI w Google (Google AI Mode) i w aplikacji Gemini. Sklep pozostaje sprzedawcą i zachowuje kontakt z klientem.
 
-Ta funkcja działa na razie u wybranych sprzedawców w USA. Google zapowiada rozszerzenie na kolejne kraje.
+Ta funkcja działa na razie u wybranych sprzedawców w USA. Według Google z 10 grudnia 2026 płatność przez UCP trafia też do reklam na YouTube w USA, a Shopify rozszerza ją na wszystkich kwalifikujących się sprzedawców w USA, Kanadzie i Australii. Polska nie jest tam wymieniona.
 
 Google dodał też nowe pola danych w Merchant Center. Według Google pomagają one sklepom być znalezionym, gdy klient rozmawia z AI o zakupach.
 
 ---
 
-## Czy agentic commerce działa już w Polsce? {#polska}
-
-Częściowo. Trzeba rozdzielić dwie rzeczy:
-
-| Co | Stan w grudniu 2026 |
-|---|---|
-| Kupowanie bezpośrednio w czacie AI | na razie głównie USA, zapowiedziane kolejne kr
+## Czy agent
 
 ---
 

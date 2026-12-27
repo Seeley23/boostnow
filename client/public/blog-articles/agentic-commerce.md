@@ -7,6 +7,7 @@ Chcesz od razu sprawdzić swój sklep? Zobacz [listę kontrolną na 20 minut](/b
 - [Jak to wygląda w ChatGPT?](#chatgpt)
 - [Jak to wygląda w Google?](#google)
 - [Czy agentic commerce działa już w Polsce?](#polska)
+- [Co mówią dane o ruchu z AI?](#dane)
 - [Co to zmienia dla Twojego sklepu?](#zmiany)
 - [Co zrobić już teraz?](#co-zrobic)
 - [Najczęściej zadawane pytania](#faq)
@@ -63,7 +64,7 @@ Google pisze, że standard współtworzyły m.in. Shopify, Etsy, Wayfair, Target
 
 Dzięki niemu klient może kupić produkt bezpośrednio w czacie AI w Google (Google AI Mode) i w aplikacji Gemini. Sklep pozostaje sprzedawcą i zachowuje kontakt z klientem.
 
-Ta funkcja działa na razie u wybranych sprzedawców w USA. Google zapowiada rozszerzenie na kolejne kraje.
+Ta funkcja działa na razie u wybranych sprzedawców w USA. Według Google z 10 grudnia 2026 płatność przez UCP trafia też do reklam na YouTube w USA, a Shopify rozszerza ją na wszystkich kwalifikujących się sprzedawców w USA, Kanadzie i Australii. Polska nie jest tam wymieniona.
 
 Google dodał też nowe pola danych w Merchant Center. Według Google pomagają one sklepom być znalezionym, gdy klient rozmawia z AI o zakupach.
 
@@ -83,6 +84,14 @@ Polski klient już dziś pyta ChatGPT czy Gemini, co kupić. Agent nie kupi jesz
 To jest moment, w którym warto się przygotować. Kiedy zakupy w czacie wejdą do Polski, AI będzie już wiedziało, które sklepy ma dobrze opisane.
 
 ---
+
+## Co mówią dane o ruchu z AI? {#dane}
+
+SE Ranking policzył na 101 574 stronach, że AI dawało 1,18% wizyt w listopadzie 2026, wobec 0,32% rok wcześniej. Z tego ruchu 95,66% pochodziło z ChatGPT, a z Gemini 3,29%.
+
+Z narzędzi AI skorzystało w pierwszej połowie grudnia 2026 ponad 16 mln polskich internautów (Mediapanel). Z ChatGPT korzystało średnio blisko 3,7 mln osób dziennie, a z narzędzi AI marki Google 2,4 mln.
+
+To dane o skali, a nie o sprzedaży sklepów. Nie wiemy, jaka część tego ruchu kończy się zakupem.
 
 ## Co to zmienia dla Twojego sklepu? {#zmiany}
 
@@ -134,6 +143,9 @@ W BoostNow zaczynamy od bezpłatnego audytu, a potem pracujemy od 800 zł netto 
 3. OpenAI. *Powering Product Discovery in ChatGPT.* https://openai.com/index/powering-product-discovery-in-chatgpt/
 4. OpenAI. *Zakupy w ChatGPT: Natychmiastowy Zakup i Agentowy Protokół Handlowy.* https://openai.com/pl-PL/index/buy-it-in-chatgpt/
 5. OpenAI. *Power product discovery in ChatGPT* (strona dla sprzedawców, sprawdzona 3 grudnia 2026). https://chatgpt.com/merchants/
+6. Google (10 grudnia 2026). *UCP checkout expands across Google and more platforms.* https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/ (otwarte 26 grudnia 2026).
+7. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (otwarte 28 grudnia 2026).
+8. Mediapanel, Gemius (grudzień 2026). *Co piąty internauta w Polsce korzysta z narzędzi AI.* https://gemius.com/pl/news/mediapanel-co-piaty-internauta-w-polsce-korzysta-z-narzedzi-ai-przecietnego-dnia/ (otwarte 28 grudnia 2026).
 
 ---
 

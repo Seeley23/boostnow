@@ -7,6 +7,7 @@ Prowadzisz firmę bez sklepu? Zobacz [ChatGPT nie widzi mojej strony?](/blog/cha
 - [Jak ChatGPT wybiera sklepy, które poleca?](#jak-wybiera)
 - [Jak sprawdzić w 10 minut, czy ChatGPT poleca mój sklep?](#test)
 - [Która przyczyna dotyczy mojego sklepu?](#przyczyny)
+- [Ile ruchu daje ChatGPT sklepom?](#skala)
 - [Co zrobić, gdy ChatGPT poleca konkurencję?](#co-zrobic)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
@@ -15,7 +16,7 @@ Prowadzisz firmę bez sklepu? Zobacz [ChatGPT nie widzi mojej strony?](/blog/cha
 
 > **BEZPOŚREDNIA ODPOWIEDŹ**
 > ChatGPT nie widzi sklepu, gdy jego robot nie wchodzi na stronę. Druga możliwość: robot wchodzi, ale nie znajduje danych produktu. Robot wyszukiwarki ChatGPT nazywa się OAI-SearchBot. Blokada w pliku robots.txt lub w zaporze zatrzymuje go przed sklepem. Częsta przyczyna to treść, która ładuje się tylko przez JavaScript. Wtedy robot widzi pustą stronę bez nazwy, ceny i opisu. Czy ChatGPT poleca Twój sklep, sprawdzisz sam: zadaj mu 3 pytania, które zadałby klient, i zapisz, czy sklep jest wymieniony.
-> *Zaktualizowano: listopad 2026*
+> *Zaktualizowano: 28 grudnia 2026*
 
 ---
 
@@ -72,6 +73,16 @@ Przyczyna braku sklepu w ChatGPT wynika z objawu w teście. Tabela łączy sześ
 
 Najczęściej działa kolejność: najpierw dostęp robota, potem dane produktu, na końcu wzmianki.
 
+## Ile ruchu daje ChatGPT sklepom? {#skala}
+
+SE Ranking policzył na 101 574 stronach, że AI dawało 1,18% wizyt w listopadzie 2026. Rok wcześniej było to 0,32%. Z tego ruchu 95,66% pochodziło z ChatGPT.
+
+Wizyty z AI trwały o 67,7% dłużej niż wizyty z wyszukiwarki. SE Ranking zaznacza, że wpływ ChatGPT na zakup bywa niewidoczny w analityce: klient może poznać sklep w ChatGPT, a kupić po wyszukaniu w Google.
+
+Według Mediapanel z narzędzi AI skorzystało w pierwszej połowie grudnia 2026 ponad 16 mln polskich internautów. Z ChatGPT korzystało średnio blisko 3,7 mln osób dziennie.
+
+To nie dowodzi, że ruch z ChatGPT zamieni się w sprzedaż Twojego sklepu. Pokazuje skalę, przy której warto mieć sprawny dostęp robota.
+
 ## Co zrobić, gdy ChatGPT poleca konkurencję? {#co-zrobic}
 
 ChatGPT poleca konkurencję, gdy konkurencja ma lepsze dane albo więcej wzmianek. Naprawa ma trzy kroki.
@@ -111,6 +122,8 @@ Nie. OpenAI wybiera wyniki zakupowe niezależnie od reklam. Reklamy w ChatGPT s�
 4. ChatGPT (2026). *Lepsze znajdowanie produktów w ChatGPT* (program dla sprzedawców). https://chatgpt.com/pl-PL/merchants/
 5. Delante (2026). *Zmiany w ChatGPT powodują spadek ruchu z AI rejestrowanego przez GA4.* https://delante.pl/zmiany-w-chatgpt-powoduja-spadek-ruchu-z-ai-rejestrowanego-przez-ga4/
 6. Google Search Central. *Dane strukturalne produktu (Product).* https://developers.google.com/search/docs/appearance/structured-data/product
+7. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (otwarte 28 grudnia 2026).
+8. Mediapanel, Gemius (grudzień 2026). *Co piąty internauta w Polsce korzysta z narzędzi AI.* https://gemius.com/pl/news/mediapanel-co-piaty-internauta-w-polsce-korzysta-z-narzedzi-ai-przecietnego-dnia/ (otwarte 28 grudnia 2026).
 
 ---
 
