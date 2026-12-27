@@ -261,3 +261,4 @@
 ## 28.12.2026
 - Odświeżono /blog/jak-pojawic-sie-w-chatgpt (Airtable rec2WmSoutj6Fxm34) na zweryfikowanych badaniach; nowa zasada w CLAUDE.md „Dane z badań w każdym wpisie”. Hosty dodane do środowiska: ahrefs.com, seranking.com, gemius.com, bezlaga.pl (403 dla botów), arlek.pl, uokik.gov.pl, www.perplexity.ai.
 - 28.12: chatgpt-nie-widzi-sklepu i agentic-commerce: dodane dane z badań (SE Ranking, Mediapanel) i aktualizacja o ogłoszenie Google z 10.12 (airtable-replace). Do dalszej przeróbki wg zasady „dane z badań”: agenci-zakupowi-ai, sklep-w-gemini, seo-pod-ai-overviews.
+- 28.12: lista zamian wyczyszczona (dane z badań).
