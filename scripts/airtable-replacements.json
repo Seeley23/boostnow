@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "from": "- [Co zrobić, gdy ChatGPT poleca konkurencję?](#co-zrobic)",
+  "to": "- [Ile ruchu daje ChatGPT sklepom?](#skala)\n- [Co zrobić, gdy ChatGPT poleca konkurencję?](#co-zrobic)"
+ },
+ {
+  "from": "## Co zrobić, gdy ChatGPT poleca konkurencję? {#co-zrobic}",
+  "to": "## Ile ruchu daje ChatGPT sklepom? {#skala}\n\nSE Ranking policzył na 101 574 stronach, że AI dawało 1,18% wizyt w listopadzie 2026. Rok wcześniej było to 0,32%. Z tego ruchu 95,66% pochodziło z ChatGPT.\n\nWizyty z AI trwały o 67,7% dłużej niż wizyty z wyszukiwarki. SE Ranking zaznacza, że wpływ ChatGPT na zakup bywa niewidoczny w analityce: klient może poznać sklep w ChatGPT, a kupić po wyszukaniu w Google.\n\nWedług Mediapanel z narzędzi AI skorzystało w pierwszej połowie grudnia 2026 ponad 16 mln polskich internautów. Z ChatGPT korzystało średnio blisko 3,7 mln osób dziennie.\n\nTo nie dowodzi, że ruch z ChatGPT zamieni się w sprzedaż Twojego sklepu. Pokazuje skalę, przy której warto mieć sprawny dostęp robota.\n\n## Co zrobić, gdy ChatGPT poleca konkurencję? {#co-zrobic}"
+ },
+ {
+  "from": "6. Google Search Central. *Dane strukturalne produktu (Product).* https://developers.google.com/search/docs/appearance/structured-data/product",
+  "to": "6. Google Search Central. *Dane strukturalne produktu (Product).* https://developers.google.com/search/docs/appearance/structured-data/product\n7. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (otwarte 28 grudnia 2026).\n8. Mediapanel, Gemius (grudzień 2026). *Co piąty internauta w Polsce korzysta z narzędzi AI.* https://gemius.com/pl/news/mediapanel-co-piaty-internauta-w-polsce-korzysta-z-narzedzi-ai-przecietnego-dnia/ (otwarte 28 grudnia 2026)."
+ },
+ {
+  "from": "*Zaktualizowano: listopad 2026*",
+  "to": "*Zaktualizowano: 28 grudnia 2026*"
+ },
+ {
+  "from": "- [Co to zmienia dla Twojego sklepu?](#zmiany)",
+  "to": "- [Co mówią dane o ruchu z AI?](#dane)\n- [Co to zmienia dla Twojego sklepu?](#zmiany)"
+ },
+ {
+  "from": "## Co to zmienia dla Twojego sklepu? {#zmiany}",
+  "to": "## Co mówią dane o ruchu z AI? {#dane}\n\nSE Ranking policzył na 101 574 stronach, że AI dawało 1,18% wizyt w listopadzie 2026, wobec 0,32% rok wcześniej. Z tego ruchu 95,66% pochodziło z ChatGPT, a z Gemini 3,29%.\n\nZ narzędzi AI skorzystało w pierwszej połowie grudnia 2026 ponad 16 mln polskich internautów (Mediapanel). Z ChatGPT korzystało średnio blisko 3,7 mln osób dziennie, a z narzędzi AI marki Google 2,4 mln.\n\nTo dane o skali, a nie o sprzedaży sklepów. Nie wiemy, jaka część tego ruchu kończy się zakupem.\n\n## Co to zmienia dla Twojego sklepu? {#zmiany}"
+ },
+ {
+  "from": "Ta funkcja działa na razie u wybranych sprzedawców w USA. Google zapowiada rozszerzenie na kolejne kraje.",
+  "to": "Ta funkcja działa na razie u wybranych sprzedawców w USA. Według Google z 10 grudnia 2026 płatność przez UCP trafia też do reklam na YouTube w USA, a Shopify rozszerza ją na wszystkich kwalifikujących się sprzedawców w USA, Kanadzie i Australii. Polska nie jest tam wymieniona."
+ },
+ {
+  "from": "5. OpenAI. *Power product discovery in ChatGPT* (strona dla sprzedawców, sprawdzona 3 grudnia 2026). https://chatgpt.com/merchants/",
+  "to": "5. OpenAI. *Power product discovery in ChatGPT* (strona dla sprzedawców, sprawdzona 3 grudnia 2026). https://chatgpt.com/merchants/\n6. Google (10 grudnia 2026). *UCP checkout expands across Google and more platforms.* https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/ (otwarte 26 grudnia 2026).\n7. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (otwarte 28 grudnia 2026).\n8. Mediapanel, Gemius (grudzień 2026). *Co piąty internauta w Polsce korzysta z narzędzi AI.* https://gemius.com/pl/news/mediapanel-co-piaty-internauta-w-polsce-korzysta-z-narzedzi-ai-przecietnego-dnia/ (otwarte 28 grudnia 2026)."
+ }
+]
