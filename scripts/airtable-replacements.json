@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "from": "Jak sprawdzić jeden produkt w ChatGPT, piszemy w artykule [Produkty w ChatGPT](/blog/produkty-w-chatgpt).",
+  "to": "Jak sprawdzić jeden produkt w ChatGPT, piszemy w artykule [Produkty w ChatGPT](/blog/produkty-w-chatgpt). Co zmieniło się w zakupach przez AI w grudniu, opisujemy w artykule [Zakupy przez AI w grudniu 2026](/blog/zakupy-przez-ai-grudzien-2026)."
+ },
+ {
+  "from": "*[Produkty w ChatGPT →](/blog/produkty-w-chatgpt)*",
+  "to": "*[Produkty w ChatGPT →](/blog/produkty-w-chatgpt)*\n*[Zakupy przez AI w grudniu 2026 →](/blog/zakupy-przez-ai-grudzien-2026)*"
+ }
+]
