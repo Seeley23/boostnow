@@ -1570,7 +1570,7 @@
     "meta_description": "Agentic commerce po polsku: AI szuka, porównuje i kupuje za klienta. Zobacz, co to zmienia dla sklepu i 5 rzeczy do zrobienia.",
     "semantic_anchors": "agentic commerce",
     "target_industry": "General",
-    "word_count": 1413,
+    "word_count": 1421,
     "slug": "agentic-commerce",
     "date": "2026-12-08",
     "schemaJson": {
@@ -6561,7 +6561,7 @@
     "target_industry": "General",
     "word_count": 842,
     "slug": "ruch-z-chatgpt-w-google-analytics",
-    "date": "2026-12-06",
+    "date": "2026-12-27",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -6571,7 +6571,7 @@
           "description": "Jak sprawdzić ruch z ChatGPT w Google Analytics 4? Kanał „Asystent AI” krok po kroku i czego nie pokazuje. Instrukcja dla sklepu.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-06",
-          "dateModified": "2026-12-06",
+          "dateModified": "2026-12-27",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://boostnow.pl/blog/ruch-z-chatgpt-w-google-analytics"
