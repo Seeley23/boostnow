@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "from": "- [Jak czytać wynik?](#wynik)\n",
+  "to": "- [Jak czytać wynik?](#wynik)\n- [Ile ruchu z AI to norma?](#norma)\n"
+ },
+ {
+  "from": "Te sprawdzisz w Google Search Console.\n> *Aktualizacja: grudzień 2026*",
+  "to": "Te sprawdzisz w Google Search Console.\n> *Aktualizacja: 27 grudnia 2026*"
+ },
+ {
+  "from": "Porównuj zawsze te same okresy, na przykład miesiąc do miesiąca. Pojedynczy dzień nic nie mówi.",
+  "to": "Porównuj zawsze te same okresy, na przykład miesiąc do miesiąca. Pojedynczy dzień nic nie mówi.\n\n---\n\n## Ile ruchu z AI to norma? {#norma}\n\nSE Ranking zbadał 101 574 strony z podłączoną analityką. Dane obejmują okres od stycznia 2025 do listopada 2026.\n\nW listopadzie 2026 AI dawało średnio 1,18% wizyt, czyli około jednej na 85. Rok wcześniej było to 0,32%. ChatGPT dawał 95,66% wizyt z AI.\n\n**Wynik:** około 1% wizyt z kanału „Asystent AI” to typowy poziom.\n\nPamiętaj o ograniczeniach. To średnia ze świata, nie z Polski, a wizyty to jeszcze nie sprzedaż. Czy warto za to płacić, opisujemy w artykule [Czy agentic commerce się opłaca?](/blog/agentic-commerce-czy-warto)"
+ },
+ {
+  "from": "2. OpenAI. *Introducing Businesses in ChatGPT* (10 listopada 2026, aktualizacja 19 listopada 2026). https://openai.com/index/introducing-businesses-chatgpt/",
+  "to": "2. OpenAI. *Introducing Businesses in ChatGPT* (10 listopada 2026, aktualizacja 19 listopada 2026). https://openai.com/index/introducing-businesses-chatgpt/\n3. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (liczby z notatki z odczytu z 28 grudnia 2026)."
+ }
+]
