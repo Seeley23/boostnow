@@ -145,3 +145,4 @@ Sprawdzimy Twój sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, przy j
 *[Agenci zakupowi AI: czy polecają Twój sklep? →](/blog/agenci-zakupowi-ai)*
 *[Ile kosztuje pozycjonowanie w ChatGPT →](/blog/ile-kosztuje-pozycjonowanie-w-chatgpt)*
 *[ChatGPT nie widzi mojego sklepu? →](/blog/chatgpt-nie-widzi-sklepu)*
+*[Czy agentic commerce się opłaca małemu sklepowi? →](/blog/agentic-commerce-czy-warto)*
