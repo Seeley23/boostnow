@@ -170,15 +170,17 @@ Zaczynamy od bezpłatnego audytu. Potem pracujemy od 800 zł netto
 
 ### Jak pojawić się w ChatGPT? Test w 10 minut i 6 kroków dla firmy
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt
-Date: 2026-12-01
+Date: 2026-12-28
 
 Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 
-**Spis treści:**
+**Spis treści**
 - [Jak ChatGPT wybiera firmy, które poleca?](#jak-wybiera)
+- [Czym różnią się firmy, które poleca AI?](#roznice)
 - [Test: czy ChatGPT poleca Twoją firmę (10 minut)](#test)
 - [6 kroków, żeby pojawić się w ChatGPT](#kroki)
-- [Ile to trwa i jak mierzyć efekt?](#pomiar)
+- [Za co nie płacić?](#nie-placic)
+- [Ile klientów to da i jak mierzyć efekt?](#pomiar)
 - [Jak pojawić się w ChatGPT w Twojej branży?](#branze)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
@@ -186,8 +188,8 @@ Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 ---
 
 > **Krótka odpowiedź**
-> Żeby pojawić się w ChatGPT, firma potrzebuje trzech rzeczy. Po pierwsze: strony, którą robot OpenAI może przeczytać. Po drugie: jasnego opisu oferty w treści strony. Po trzecie: wzmianek o firmie w innych serwisach. ChatGPT szuka w sieci przez zewnętrzne wyszukiwarki, więc widoczność w Google i Bing też się liczy.
-> *Aktualizacja: grudzień 2026*
+> Miejsca w odpowiedzi ChatGPT nie da się kupić ani zagwarantować. OpenAI pisze, że układa wyniki według wielu czynników. W badaniu 324 odpowiedzi polecone firmy miały ponad dwa razy więcej opinii w Google niż pozostałe firmy z czołówki Map. Zacznij od wizytówki Google i opinii, potem sprawdź, czy serwer wpuszcza roboty OpenAI.
+> *Aktualizacja: 28 grudnia 2026*
 
 ---
 
@@ -195,24 +197,36 @@ Klient nie przegląda już 10 linków. Pyta ChatGPT: „Polecasz firmę od [usł
 
 ChatGPT odpowiada dwiema, trzema nazwami. Jeśli Twojej nie ma, klient o Tobie nie usłyszy.
 
-Co decyduje, czyje nazwy padną? Trzy rzeczy, które sprawdzisz sam.
-
-I jedna przeszkoda, której nie widać w żadnym panelu. Znaleźliśmy ją na własnej stronie.
+Co decyduje, czyje nazwy padną? Kilka rzeczy, które sprawdzisz sam. I jedna przeszkoda, której nie widać w żadnym panelu. Znaleźliśmy ją na własnej stronie.
 
 ---
 
 ## Jak ChatGPT wybiera firmy, które poleca? {#jak-wybiera}
 
-ChatGPT poleca firmy, o których znajduje w sieci jasne i zgodne informacje. Gdy pytanie dotyczy aktualnej oferty, ChatGPT szuka w internecie.
+OpenAI pisze, że ChatGPT układa wyniki wyszukiwania według wielu czynników, a miejsce nie jest gwarantowane. Sprawdza m.in., jak dobrze strona pasuje do pytania i jak jest aktualna.
 
-OpenAI podaje, że do szukania używa zewnętrznych dostawców wyszukiwania. Strony czyta też własny robot OpenAI: OAI-SearchBot.
+Czasem ChatGPT wysyła zapytania do innych wyszukiwarek i używa przybliżonej lokalizacji użytkownika z adresu IP.
 
-Z tego wynikają trzy warunki:
-- robot musi mieć dostęp do Twojej strony;
-- strona musi jasno mówić, co robisz, dla kogo i gdzie;
-- inne serwisy muszą potwierdzać, że firma istnieje i działa dobrze.
+Żeby strona mogła trafić do wyników, OpenAI wymienia dwa warunki:
+- robot OAI-SearchBot może wejść na stronę;
+- hosting lub sieć dostarczania treści (CDN) wpuszcza ruch z adresów IP robota OpenAI.
 
-OpenAI pisze wprost: każda publiczna strona może pojawić się w wyszukiwaniu ChatGPT. Nie kupisz miejsca na liście. Decyduje to, co ChatGPT znajdzie i zrozumie.
+---
+
+## Czym różnią się firmy, które poleca AI? {#roznice}
+
+W listopadzie 2026 polska agencja zadała ChatGPT, trybowi AI Google i Perplexity 54 pytania o firmy z 9 branż w 6 dużych miastach. Zebrała 324 odpowiedzi w jeden dzień.
+
+| Co zmierzono | Wynik |
+|---|---|
+| Typowa firma polecona przez ChatGPT | 232 opinie w Google |
+| Typowa pozostała firma z czołówki Map | 102 opinie |
+| Polecone firmy w pierwszej dwudziestce Map | 59% |
+| Firmy, które powtórzyły się przy drugim pytaniu | 53% |
+
+Czytaj te liczby ostrożnie. To próba z jednego dnia, nie całej Polski, a mniejszych miast nie sprawdzono. Pokazuje, co występuje razem, a nie co jest przyczyną.
+
+Kierunek jest jednak jasny: liczy się to samo, co od lat pomaga w lokalnym Google.
 
 ---
 
@@ -225,42 +239,30 @@ Ten test pokazuje, czy ChatGPT poleca Cię klientom, którzy jeszcze Cię nie zn
 3. Opisz potrzebę klienta, np. „Polecasz firmę od [usługa] w [miasto]? Podaj 3 nazwy”.
 4. Zadaj 5 takich pytań dla 5 głównych usług.
 5. Zapisz, kogo ChatGPT poleca i czy jesteś na liście.
-6. Powtórz każde pytanie 2–3 razy. Odpowiedzi ChatGPT się zmieniają.
+6. Powtórz każde pytanie 2–3 razy. Odpowiedzi się zmieniają.
 7. Zrób zrzuty ekranu z datą. Za miesiąc porównasz wynik.
 
-Ten sam test zrób w Gemini, Perplexity i w Trybie AI Google. Każde narzędzie korzysta z innych źródeł.
+Ten sam test zrób w Gemini, Perplexity i w trybie AI Google. Każde narzędzie korzysta z innych źródeł.
 
-Nie ma Cię na liście? Poniższe kroki pokazują, od czego zacząć.
+**Wynik:** nie ma Cię na liście? Poniższe kroki pokazują, od czego zacząć.
 
 ---
 
 ## 6 kroków, żeby pojawić się w ChatGPT {#kroki}
 
-### 1. Wpuść roboty OpenAI na stronę
+### 1. Sprawdź swoje miejsce w Mapach Google
 
-Robot OAI-SearchBot musi mieć wstęp na Twoją stronę. Sprawdź plik `twojadomena.pl/robots.txt`. Nie może blokować tego robota.
+Wpisz w Mapach hasło z nazwą miasta, tak jak klient. Zobacz, na którym miejscu jest Twoja firma.
 
-Robot GPTBot to inna sprawa. Zbiera dane do uczenia modeli. Jego blokada nie usuwa strony z wyszukiwania ChatGPT.
+Lista zależy od tego, gdzie stoisz. Poproś kogoś z innej części miasta o zrzut ekranu z tym samym hasłem. Uzupełnij wizytówkę: kategorię, usługi, godziny, zdjęcia i link do strony.
 
-**Tu zaczyna się pułapka.** Plik robots.txt może wszystko dopuszczać, a serwer i tak odrzuca roboty. Hosting ustawia taką blokadę bez Twojej wiedzy.
+### 2. Zbieraj prawdziwe opinie
 
-Sprawdziliśmy to na sobie. 24 listopada 2026 serwer boostnow.pl odrzucał roboty GPTBot, PerplexityBot i ClaudeBot (kod 403). Plik robots.txt je dopuszczał.
+Proś o opinię w Google każdego klienta po wykonanej usłudze i wyślij bezpośredni link. Odpowiadaj na opinie.
 
-### 2. Opisz firmę w treści strony
+Nie kupuj opinii. 5 listopada 2026 UOKiK nałożył ponad 220 tys. zł kar na dwóch sprzedawców fałszywych opinii. Decyzje są nieprawomocne.
 
-ChatGPT musi przeczytać na stronie, kim jesteś. Na stronie głównej i w zakładce „O nas” napisz jeden akapit: co robisz, dla kogo i gdzie.
-
-Dodaj orientacyjne ceny i obszar działania. Ten tekst musi być w kodzie HTML, a nie tylko w skryptach JavaScript. Sprawdzisz to skrótem Ctrl+U w przeglądarce.
-
-### 3. Bądź widoczny w wyszukiwarkach
-
-ChatGPT korzysta z wyników zewnętrznych wyszukiwarek. Strona spoza indeksu ma małą szansę na polecenie.
-
-Dodaj stronę do Google Search Console i do Bing Webmaster Tools. W obu wyślij mapę strony (`sitemap.xml`).
-
-### 4. Przejmij profil firmy w ChatGPT
-
-OpenAI uruchomiło Centrum dla firm. Przejmiesz w nim profil firmy w ChatGPT i uzupełnisz informacje o firmie i produktach. Zo
+### 3. Napisz w
 
 ---
 

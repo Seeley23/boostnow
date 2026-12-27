@@ -196,9 +196,9 @@
     "meta_description": "Jak pojawić się w ChatGPT? Wpuść robota OAI-SearchBot, opisz ofertę i zdobądź wzmianki. Zrób test w 10 minut i poznaj 6 kroków dla firmy.",
     "semantic_anchors": "jak pojawić się w chatgpt",
     "target_industry": "General",
-    "word_count": 1253,
+    "word_count": 1572,
     "slug": "jak-pojawic-sie-w-chatgpt",
-    "date": "2026-12-01",
+    "date": "2026-12-28",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -208,7 +208,7 @@
           "description": "Jak pojawić się w ChatGPT? Wpuść robota OAI-SearchBot, opisz ofertę i zdobądź wzmianki. Zrób test w 10 minut i poznaj 6 kroków dla firmy.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-06-02",
-          "dateModified": "2026-12-01",
+          "dateModified": "2026-12-28",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt"
@@ -254,7 +254,7 @@
               "name": "Jak pojawić się w ChatGPT?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Wpuść robota OAI-SearchBot na stronę, opisz ofertę w treści strony i zadbaj o wzmianki w innych serwisach. Dodaj stronę do Google Search Console i Bing Webmaster Tools. Sprawdź też, czy możesz przejąć profil firmy w Centrum dla firm ChatGPT."
+                "text": "Sprawdź miejsce firmy w Mapach Google, zbieraj prawdziwe opinie i napisz na stronie, co i gdzie robisz. Wpuść robota OAI-SearchBot i sprawdź, czy hosting wpuszcza ruch OpenAI. Przejmij też profil firmy w Business Hub, jeśli działa dla Twojej firmy."
               }
             },
             {
@@ -262,7 +262,7 @@
               "name": "Czy można zapłacić, żeby ChatGPT polecał moją firmę?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nie ma płatnego wpisu, który gwarantuje polecenie. Reklamy w ChatGPT są osobne i oznaczone. O poleceniu decydują informacje, które ChatGPT znajdzie w sieci."
+                "text": "Nie. OpenAI pisze, że miejsce w wynikach nie jest gwarantowane. Poleceniami rządzą informacje, które ChatGPT znajdzie w sieci."
               }
             },
             {
@@ -275,18 +275,18 @@
             },
             {
               "@type": "Question",
-              "name": "Ile czasu trwa pojawienie się w ChatGPT?",
+              "name": "Czy plik llms.txt pomaga w ChatGPT?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nie ma stałego terminu. Zależy to od dostępu robotów, treści strony i wzmianek o firmie. Mierz efekt co miesiąc tym samym testem z pytaniami klientów."
+                "text": "Nie ma na to dowodów. Ahrefs sprawdził 137 tys. domen: 97% plików llms.txt nie dostało w maju 2026 żadnego żądania."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak być cytowanym przez ChatGPT?",
+              "name": "Ile klientów daje ChatGPT?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "ChatGPT cytuje strony, które jasno odpowiadają na pytanie i podają źródła. Pisz krótkie odpowiedzi na pytania klientów, dodawaj liczby ze źródłem i podpisuj teksty imieniem autora. Robot OAI-SearchBot musi mieć dostęp do strony."
+                "text": "Według SE Ranking AI dawało 1,18% wizyt na stronach w listopadzie 2026, a 95,66% tego ruchu pochodziło z ChatGPT. Wynik zależy od branży i miasta."
               }
             },
             {
