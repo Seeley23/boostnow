@@ -65,7 +65,7 @@ Runda badania nadrobiona 23.12 (frazy „Brak strony” z Airtable, tylko sklepy
 | 28.12 ✓ (25.12) | jak google ai wybiera produkty | I→Z | 3 | co Google pokazuje w czacie AI, jak przygotować dane (Merchant Center) | /audyt-ai-dla-sklepu |
 | 29.12 ✓ (25.12) | produkty w chatgpt: jak pojawić się z produktem sklepu | Z | 3 | test 5 pytań, co poprawić najpierw | /audyt-ai-dla-sklepu |
 | 30.12 ✓ (25.12) | pozycjonowanie jonkowo (wiersz 22.12 nadrobiony) | Z | 2 | wzór jak 18.12: lokalne firmy i sklepy | /olsztyn |
-| 31.12 | zakupy przez ai: co się zmieniło w grudniu 2026 (przegląd miesiąca; wiersz 1.01 przeniesiony) | I | 3 | tylko oficjalne źródła | /audyt-ai-dla-sklepu |
+| 31.12 ✓ (27.12) | zakupy przez ai: co się zmieniło w grudniu 2026 (przegląd miesiąca; wiersz 1.01 przeniesiony) | I | 3 | tylko oficjalne źródła | /audyt-ai-dla-sklepu |
 
 Pominięte z tej puli: „ai kupuje za klienta”, „zakupy przez ai” (kanibalizacja z /blog/agentic-commerce), „universal commerce protocol” (opublikowane 16.12).
 
