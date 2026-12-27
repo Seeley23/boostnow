@@ -156,3 +156,4 @@ Sprawdzimy Twój sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, przy j
 *[Jak Google AI wybiera produkty →](/blog/jak-google-ai-wybiera-produkty)*
 *[Audyt sklepu pod AI →](/blog/audyt-sklepu-pod-ai)*
 *[Produkty w ChatGPT →](/blog/produkty-w-chatgpt)*
+*[Zakupy przez AI w grudniu 2026 →](/blog/zakupy-przez-ai-grudzien-2026)*
