@@ -11,5 +11,11 @@
 - Czytelność: skill `artykul-ux`: hak do 15 słów z luką informacyjną, scena 2 zdań (nie opowieść), otwarta pętla (bez nieźródłowych twierdzeń), akapity 1–3 zdania, zdania do 20 słów, proste słowa, zero lania wody, wynik/krok do zrobienia, mobile first, skanowalność (hak, nagłówki, pogrubienia).
 - Wzorzec: `drafts/przygotowanie-sklepu-na-agentow-ai.md`.
 
+## Dane z badań w każdym wpisie (polecenie właściciela, 28.12.2026)
+- Wpis opieraj na badaniach i danych z otwartych źródeł, a nie na samych radach. Przytaczaj je w treści: kto zbadał, kiedy, wielkość próby, wynik i ograniczenia (korelacja to nie przyczyna). To zwiększa szanse na cytowanie przez AI i wysoką pozycję w Google (hipoteza, nie gwarancja).
+- Liczbę wolno podać tylko po otwarciu źródła pierwotnego w sesji. Jeśli źródło jest niedostępne albo jest tylko cytowane w cudzym tekście, pomijamy wątek (nie dopisujemy „nie sprawdzono”, chyba że to pytanie czytelnika).
+- W treści nie piszemy o konkurencji ani o tym, że zrobiliśmy wpis w odpowiedzi na cudzy artykuł. Autorów badań, które są agencjami, opisujemy neutralnie („polska agencja”, „raport z listopada 2026”).
+- Przy odświeżaniu wpisu sprawdź, czy liczby nie są nieaktualne (np. udział ruchu z AI).
+
 ## Pozostałe zasady
 - Pełne zasady treści, faktów i publikacji: `.seoagent/context.md` i `.seoagent/content-plan-30.md`.
