@@ -5,6 +5,7 @@ Ilu klientów przysłał Ci ChatGPT? Google Analytics pokaże to w minutę.
 - [Jak to sprawdzić krok po kroku?](#kroki)
 - [Czego ten kanał nie pokazuje?](#czego-nie)
 - [Jak czytać wynik?](#wynik)
+- [Ile ruchu z AI to norma?](#norma)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
@@ -12,7 +13,7 @@ Ilu klientów przysłał Ci ChatGPT? Google Analytics pokaże to w minutę.
 
 > **Krótka odpowiedź**
 > Google Analytics 4 ma osobny kanał „Asystent AI”. Trafiają do niego wizyty ze źródeł takich jak ChatGPT, Gemini, Copilot, Deepseek czy Grok. Znajdziesz go w raporcie pozyskiwania ruchu, w domyślnej grupie kanałów. Kanał nie obejmuje kliknięć z przeglądów od AI i Trybu AI w Google. Te sprawdzisz w Google Search Console.
-> *Aktualizacja: grudzień 2026*
+> *Aktualizacja: 27 grudnia 2026*
 
 ---
 
@@ -66,6 +67,18 @@ Porównuj zawsze te same okresy, na przykład miesiąc do miesiąca. Pojedynczy 
 
 ---
 
+## Ile ruchu z AI to norma? {#norma}
+
+SE Ranking zbadał 101 574 strony z podłączoną analityką. Dane obejmują okres od stycznia 2025 do listopada 2026.
+
+W listopadzie 2026 AI dawało średnio 1,18% wizyt, czyli około jednej na 85. Rok wcześniej było to 0,32%. ChatGPT dawał 95,66% wizyt z AI.
+
+**Wynik:** około 1% wizyt z kanału „Asystent AI” to typowy poziom.
+
+Pamiętaj o ograniczeniach. To średnia ze świata, nie z Polski, a wizyty to jeszcze nie sprzedaż. Czy warto za to płacić, opisujemy w artykule [Czy agentic commerce się opłaca?](/blog/agentic-commerce-czy-warto)
+
+---
+
 ## Najczęściej zadawane pytania {#faq}
 
 **Jak sprawdzić ruch z ChatGPT w Google Analytics?**
@@ -89,6 +102,7 @@ Sprawdź, czy ChatGPT w ogóle poleca Twój sklep. Zadaj mu pytania, które zada
 
 1. Pomoc Google Analytics. *Domyślna grupa kanałów* (sprawdzone 6 grudnia 2026). https://support.google.com/analytics/answer/9756891?hl=pl
 2. OpenAI. *Introducing Businesses in ChatGPT* (10 listopada 2026, aktualizacja 19 listopada 2026). https://openai.com/index/introducing-businesses-chatgpt/
+3. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (liczby z notatki z odczytu z 28 grudnia 2026).
 
 ---
 

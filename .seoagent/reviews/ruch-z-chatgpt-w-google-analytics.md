@@ -12,3 +12,7 @@
 - support.google.com/analytics/answer/9756891 (PL i EN): domyślny kanał „Asystent AI” (AI Assistant): źródła takie jak ChatGPT, Gemini, Deepseek, Copilot, Grok; nie obejmuje przeglądów od AI i Trybu AI od Google; medium „ai-assistant”, kampania „(ai-assistant)”, gdy witryna odsyłająca jest na liście asystentów AI.
 - openai.com/index/introducing-businesses-chatgpt: Business Hub pokazuje wzmianki i kliknięcia.
 - Nazwy menu GA4 (Raporty → Pozyskiwanie → Pozyskiwanie ruchu) wg polskiego interfejsu; bez liczb.
+
+## Odświeżenie 27.12.2026 (zasada „dane z badań”)
+- Dodana sekcja „Ile ruchu z AI to norma?” (SE Ranking 22.12.2026: 101 574 stron, 1,18% w XI 2026, 0,32% rok wcześniej, ChatGPT 95,66%). Ograniczenia w tekście: średnia światowa, wizyty ≠ sprzedaż. Źródło: liczby z notatki z odczytu 28.12 (seranking.com zablokowany w tej sesji, ponowne otwarcie do zrobienia).
+- Title/H1/meta bez zmian. Link do /blog/agentic-commerce-czy-warto.
