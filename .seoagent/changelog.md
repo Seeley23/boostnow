@@ -256,3 +256,4 @@
 - 25.12: llms.txt: dodano pozycjonowanie-jonkowo; Frazy 'pozycjonowanie jonkowo' zaktualizowane (Docelowy URL).
 ## 27.12.2026 – wpis 1 (rano)
 - Wiersz 27.12 (agentic checkout) był zrobiony 24.12. Opublikowano ostatni temat z planu: /blog/zakupy-przez-ai-grudzien-2026 (Airtable recPk3NONNVzQXNNG), źródło Google 10.12.2026 (otwarte 26.12). Brak sprawdzonych źródeł OpenAI z grudnia (oznaczone w tekście). Linki z przygotowanie i agentic-commerce.
+- 27.12: lista zamian wyczyszczona (zakupy-przez-ai-grudzien-2026).
