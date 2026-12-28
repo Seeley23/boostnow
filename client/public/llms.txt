@@ -78,6 +78,7 @@ Szczegóły zawsze indywidualne — skontaktuj się po wycenę.
 - [Konfiguracja Google Merchant Center: 7 kroków, żeby produkty trafiły do Google i Gemini](https://boostnow.pl/blog/google-merchant-center-konfiguracja): wg pomocy Google: bezpłatne informacje o produktach, wymagane dane, typowe błędy, co zrobić samemu
 - [IdoSell i Google Merchant Center: konfiguracja w 6 krokach](https://boostnow.pl/blog/idosell-google-merchant-center): wg pomocy IdoSell i Google: plik produktowy, dlaczego towar nie trafia do Google, ceny promocyjne, opinie
 - [Odrzucone produkty w Merchant Center: 6 przyczyn i jak je naprawić](https://boostnow.pl/blog/odrzucone-produkty-merchant-center): wg pomocy Google: odrzucenie czy ostrzeżenie, niezgodna cena i dostępność, GTIN, zdjęcia, 4 kroki naprawy
+- [Ile sprzedaży daje ChatGPT sklepowi? Liczby z badań i jak policzyć u siebie](https://boostnow.pl/blog/ile-sprzedazy-daje-chatgpt): Similarweb, SE Ranking, Salesforce, Allegro: wizyty, wpływ i miejsce zakupu, pomiar w GA4
 - [Zakupy przez AI w grudniu 2026: co zmieniło się dla sklepu](https://boostnow.pl/blog/zakupy-przez-ai-grudzien-2026)
 - [Audyt sklepu pod AI: co sprawdzamy i co dostajesz za darmo](https://boostnow.pl/blog/audyt-sklepu-pod-ai)
 
