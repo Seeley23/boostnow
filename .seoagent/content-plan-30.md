@@ -69,6 +69,14 @@ Runda badania nadrobiona 23.12 (frazy „Brak strony” z Airtable, tylko sklepy
 
 Pominięte z tej puli: „ai kupuje za klienta”, „zakupy przez ai” (kanibalizacja z /blog/agentic-commerce), „universal commerce protocol” (opublikowane 16.12).
 
+Pomiar tygodniowy 28.12 (frazy „Brak strony” + wnioski z badania słów 27.12). Nowe wiersze, tylko z otwartych źródeł (katalog: `.seoagent/research/zrodla-agentic-commerce.md`):
+| Dzień | Fraza główna | Int. | Wart. | Kąt BoostNow | CTA |
+|---|---|---|---|---|---|
+| 29.12 | ile sprzedaży daje chatgpt | I→Z | 3 | dane: SE Ranking (1,18%), Similarweb (0,4% wizyt do sklepów, 23% konwersji AI+Google), Allegro/Minds&Roses; uczciwie: brak danych polskich sklepów | /audyt-ai-dla-sklepu |
+| 30.12 | agenci ai w e-commerce (+ „agenci ai a sklepy internetowe”) | I→Z | 3 | agent po stronie sklepu i po stronie klienta; Salesforce (dane dostawcy, USA/świat), Allegro; co z tego dla małego sklepu | /audyt-ai-dla-sklepu |
+| 31.12 | shoper google merchant center | Z | 3 | wzór wpisu o IdoSell; WYMAGA zgody na host shoper.pl (pytanie do właściciela 28.12); alternatywa bez zgody: „odrzucone produkty w Merchant Center: 6 przyczyn” z pomocy Google | /audyt-ai-dla-sklepu |
+
+
 
 Dodane z pomiaru 8.12 (frazy „Brak strony”, TOP 1 to słaba lub nietrafiona strona):
 | Dzień | Fraza główna | Int. | Wart. | Dowód popytu | TOP 1 Google 8.12 | Kąt BoostNow | CTA |
