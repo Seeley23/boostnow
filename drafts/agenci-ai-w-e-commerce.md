@@ -19,7 +19,7 @@ Agent AI może stać po obu stronach lady: u klienta i w Twoim sklepie.
 
 Wyobraź sobie dwa czaty w jeden wieczór. W pierwszym klient prosi ChatGPT o buty do biegania. W drugim pyta asystenta na stronie sklepu o rozmiar.
 
-To dwa różne agenci i dwa różne zadania dla Ciebie.
+To dwa różne rodzaje agentów i dwa różne zadania dla Ciebie.
 
 ---
 
