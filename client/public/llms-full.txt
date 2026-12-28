@@ -1105,6 +1105,102 @@ Wolisz, żebyśmy sprawdzili to za Ciebie? **[Bezpłatny audyt →](/audyt-ai-dl
 
 ---
 
+### Brak GTIN w Merchant Center: jak nie stracić produktów
+URL: https://boostnow.pl/blog/brak-gtin-w-merchant-center
+Date: 2026-12-28
+
+Pusty kod GTIN potrafi zablokować produkt. Nie zawsze, a naprawa bywa prosta.
+
+**Spis treści**
+- [Czym jest GTIN i po co Google go chce?](#co)
+- [Czy zawsze trzeba podać GTIN?](#kiedy)
+- [Co zrobić, gdy produkt nie ma GTIN?](#kroki)
+- [Czego nie robić?](#bledy)
+- [Czego nie wiemy?](#nie)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla)
+
+---
+
+> **Krótka odpowiedź**
+> GTIN to numer spod kodu kreskowego produktu. Według pomocy Google produkty wysłane bez niego lub z błędnym mogą mieć ograniczoną widoczność. Nie każdy produkt ma jednak GTIN, na przykład własna marka sklepu: wtedy podaj markę i numer producenta (MPN). Jeśli numer istnieje, poproś o niego producenta. Nigdy go nie wymyślaj.
+> *Aktualizacja: 28 grudnia 2026*
+
+---
+
+Wyobraź sobie sklep z 300 produktami. Po wgraniu feedu w Merchant Center część z nich ma ostrzeżenie o braku identyfikatora.
+
+Co wpisać w pustą kolumnę? Odpowiedź zależy od produktu.
+
+---
+
+## Czym jest GTIN i po co Google go chce? {#co}
+
+GTIN to unikalny, międzynarodowy numer produktu. Znajdziesz go przy kodzie kreskowym na opakowaniu. W Europie to zwykle 13 cyfr (EAN).
+
+Google wyjaśnia, że produkty bez unikalnego identyfikatora trudno zaklasyfikować. Mogą też nie kwalifikować się do części programów Google Shopping.
+
+**Wynik:** GTIN pomaga Google rozpoznać, jaki to produkt. Bez niego Twoja oferta ma mniejsze szanse na pełną widoczność.
+
+---
+
+## Czy zawsze trzeba podać GTIN? {#kiedy}
+
+Nie. Google pisze wprost, że część produktów nie ma numeru GTIN, więc nie trzeba go wysyłać. Dotyczy to na przykład produktów pod własną marką sklepu.
+
+| Sytuacja | Co zrobić |
+|---|---|
+| Producent nadał GTIN | Podaj GTIN (najlepiej razem z MPN) |
+| Własna marka sklepu, brak GTIN | Podaj markę i MPN |
+| Wyrób na zamówienie, rękodzieło | Oznacz, że produkt nie ma identyfikatora (`identifier_exists`: `no`) |
+
+**Wynik:** brak GTIN to błąd tylko wtedy, gdy produkt ma numer od producenta, a Ty go nie podałeś.
+
+---
+
+## Co zrobić, gdy produkt nie ma GTIN? {#kroki}
+
+1. **Sprawdź opakowanie.** Numer jest przy kodzie kreskowym. Każdy wariant (rozmiar, kolor) ma własny GTIN.
+2. **Zapytaj producenta lub hurtownię.** Google radzi poprosić producenta o numer. Jeśli dostajesz go od osoby trzeciej, sprawdź, czy jest wiarygodny.
+3. **Uzupełnij markę i MPN.** Dla produktów bez GTIN to podstawa.
+4. **Oznacz produkty bez identyfikatorów.** Wartość `no` ustaw tylko wtedy, gdy masz pewność, że produkt nie ma żadnego identyfikatora. W przeciwnym razie Google pokaże ostrzeżenie.
+
+Jak zestawić całą konfigurację, opisujemy w artykule [Konfiguracja Google Merchant Center](/blog/google-merchant-center-konfiguracja). Inne przyczyny odrzuceń znajdziesz w tekście [Odrzucone produkty w Merchant Center](/blog/odrzucone-produkty-merchant-center).
+
+Wolisz, żebyśmy sprawdzili feed za Ciebie? **[Bezpłatny audyt →](/audyt-ai-dla-sklepu)** Potem pracujemy od 800 zł netto miesięcznie, bez długich umów.
+
+---
+
+## Czego nie robić? {#bledy}
+
+- **Nie wymyślaj numeru.** Google: „Nie zgaduj ani nie wymyślaj wartości”. Jeśli nie masz pewności, nie wysyłaj numeru.
+- **Nie ustawiaj `no` na produktach z GTIN.** Takie produkty dostaną ostrzeżenie.
+- **Nie dawaj jednego numeru różnym produktom.** Każdy produkt i wariant ma własny GTIN.
+- **Nie pomijaj numeru, gdy producent go nadał.** Produkt może zostać odrzucony.
+
+**Wynik:** uczciwe puste pole jest lepsze niż zmyślony numer.
+
+---
+
+## Czego nie wiemy? {#nie}
+
+- O ile dokładnie brak GTIN obniża widoczność. Google mówi o „ograniczonej widoczności”, ale nie podaje liczb.
+- Jak to wpływa na polecenia w czatach AI. Nie znaleźliśmy otwartych danych na ten temat.
+
+Nikt nie może zagwarantować, że po uzupełnieniu GTIN produkt będzie wyżej.
+
+---
+
+## Najczęściej zadawane pytania {#faq}
+
+**Co to jest GTIN?**
+To unikalny, międzynarodowy numer produktu, zwykle widoczny przy kodzie kreskowym. W Europie ma najczęściej 13 cyfr (EAN).
+
+**Czy mogę wystawić produkty w Merchant Center bez GTIN?**
+Tak, jeśli produkt nie ma numeru nadanego 
+
+---
+
 ### Agencja SEO Barczewo — Pięć Kryteriów Wyboru Wykonawcy Pozycjonowania [2026]
 URL: https://boostnow.pl/blog/agencja-seo-barczewo-pozycjonowanie
 Date: 2026-06-29
@@ -2286,101 +2382,6 @@ Poradniki, np. „jak dobrać rozmiar deski”, przyciągają klientów, którzy
 
 Zadaj agencji cztery pytania:
 1. **„Pokażcie wyniki ze sklepów.”** Pop
-
----
-
-### ChatGPT poleca Twój produkt u innego sprzedawcy? Co może zrobić producent
-URL: https://boostnow.pl/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy
-Date: 2026-12-05
-
-ChatGPT poleca Twój produkt, ale link prowadzi do innego sklepu?
-
-**Spis treści:**
-- [Dlaczego ChatGPT odsyła do innego sprzedawcy?](#dlaczego)
-- [Sprawdź to w 10 minut](#test)
-- [Co może zrobić producent albo marka?](#kroki)
-- [Business Hub: firma w ChatGPT](#business-hub)
-- [Czy to zawsze problem?](#czy-problem)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **Krótka odpowiedź**
-> ChatGPT wybiera sklep na podstawie danych o produkcie i sprzedawcach. Według OpenAI liczą się dostępność, cena, jakość i to, czy sklep jest producentem albo głównym sprzedawcą. Jeśli Twój sklep nie pokazuje tego jasno, link trafi do kogoś innego. Od 19 listopada 2026 sklepy spoza USA mogą też przejąć swoją firmę w ChatGPT i dodać tam listę produktów z cenami.
-> *Aktualizacja: grudzień 2026*
-
----
-
-Klient pyta ChatGPT o produkt Twojej marki. ChatGPT go poleca, ale przycisk „kup” prowadzi do innego sklepu.
-
-Sprzedaż może i tak się odbyć. Tyle że marżę, dane klienta i kontakt z nim dostaje ktoś inny.
-
-Ten problem dotyczy głównie producentów i marek, które sprzedają we własnym sklepie i u innych sprzedawców.
-
----
-
-## Dlaczego ChatGPT odsyła do innego sprzedawcy? {#dlaczego}
-
-OpenAI opisuje to na stronie pomocy o zakupach w ChatGPT. Gdy klient wybierze produkt, ChatGPT może pokazać listę sklepów, które go sprzedają.
-
-Tę listę ChatGPT tworzy z danych o produktach i sprzedawcach. Dane pochodzą od firm zewnętrznych albo od samych sklepów.
-
-Kolejność sklepów zależy według OpenAI od czterech rzeczy:
-- dostępności produktu;
-- ceny;
-- jakości;
-- tego, czy sklep jest producentem albo głównym sprzedawcą.
-
-OpenAI pisze też, że ChatGPT stara się wyróżnić najniższą znaną mu cenę. Taki sklep może dostać oznaczenie „Best price”.
-
-Wniosek: jeśli sprzedawca ma niższą cenę albo lepsze dane, może wygrać nawet z producentem.
-
----
-
-## Sprawdź to w 10 minut {#test}
-
-1. Otwórz ChatGPT w trybie tymczasowego czatu.
-2. Zapytaj o swój najważniejszy produkt po nazwie: „gdzie kupić [nazwa produktu]?”.
-3. Zapisz, który sklep ChatGPT pokazuje jako pierwszy i czy jest na liście Twój sklep.
-4. Otwórz źródła pod odpowiedzią i sprawdź, skąd ChatGPT wziął cenę i opis.
-5. Zapytaj: „kto jest producentem [nazwa produktu]?”. Sprawdź, czy ChatGPT wskazuje Twoją markę i Twoją stronę.
-
-Powtórz test dla 3–5 produktów. Jeśli wszędzie wygrywa ten sam sprzedawca, porównaj jego dane ze swoimi.
-
----
-
-## Co może zrobić producent albo marka? {#kroki}
-
-### 1. Pokaż jasno, że to Ty jesteś producentem
-
-Na stronie produktu i na stronie „o marce” napisz wprost, że to Twój produkt i oficjalny sklep marki. Używaj tej samej nazwy marki i produktu co sprzedawcy.
-
-### 2. Dbaj o dostępność i cenę
-
-OpenAI wymienia dostępność i cenę wśród kryteriów kolejności sklepów. Produkt niedostępny w Twoim sklepie, a dostępny u sprzedawcy, przegra.
-
-### 3. Daj klientowi powód, żeby kupić u Ciebie
-
-Pokaż na stronie produktu to, czego nie ma u sprzedawców: pełny wybór wariantów, serwis, gwarancję producenta, doradztwo. Agent AI porównuje oferty i potrzebuje konkretów.
-
-### 4. Uporządkuj dane u swoich sprzedawców
-
-Sprzedawcy często kopiują Twoje opisy i zdjęcia. Dobrze, jeśli nazwa produktu i najważniejsze dane są wszędzie takie same.
-
-Jak porównać się z innym sklepem krok po kroku, opisujemy w artykule [ChatGPT poleca konkurencję?](/blog/chatgpt-poleca-konkurencje).
-
----
-
-## Business Hub: firma w ChatGPT {#business-hub}
-
-10 listopada 2026 OpenAI ogłosiło usługę „Businesses in ChatGPT”. Firma może w niej przejąć swój profil w ChatGPT przez panel Business Hub. Jak to zrobić, opisujemy w artykule [Jak dodać sklep do ChatGPT](/blog/jak-dodac-sklep-do-chatgpt).
-
-Po weryfikacji firma może uzupełnić najważniejsze dane i dodać listę produktów z cenami i dostępnością. OpenAI pisze, że ma to pomóc ludziom znaleźć najbardziej aktualne informacje.
-
-19 listopada 2026 OpenAI dodało ważną zmianę. Sklepy internetowe spoza USA też mogą już przejąć swoją firmę w ChatGPT.
-
-Business Hub pokazuje też, ile razy ChatGPT wspomniał f
 
 ---
 
