@@ -18,3 +18,6 @@
 - Dowody z context.md: SU-2 (TOP 1–2 w 120 dni, 4 razy w jednej odpowiedzi, TOP 1 w panelu bocznym na 4 frazach, ChatGPT i Perplexity), 60–90 dni, blokada 403 z 2.12.
 - Język: słownik z context.md; „Przegląd od AI” 1 raz jako nazwa Google; brak nazw konkurentów.
 - Title (58 znaków), meta (119 znaków), H1 przez 3 skille. CTA: /audyt-ai-dla-sklepu i /pozycjonowanie-geo#formularz.
+
+## Odświeżenie 28.12.2026 (zasada „dane z badań”)
+- Dodana sekcja z danymi z otwartych źródeł (28.12): Ahrefs 4.02.2026 (300 000 słów kluczowych, GSC, XII 2025, desktop; spadek kliknięć 58% na poz. 1, szacunek wobec prognozy; brak informacji o Polsce) + Gemius/Mediapanel 1–15.12.2026. Ograniczenia w tekście. Title/H1/meta bez zmian; data aktualizacji 28.12.2026.

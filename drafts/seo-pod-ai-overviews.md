@@ -7,6 +7,7 @@ Klient czyta odpowiedź AI w Google, zanim zobaczy Twój sklep.
 - [Przykład: sklep z Olsztyna w odpowiedziach AI](#przyklad)
 - [Jak sprawdzić w 5 minut, czy AI Cię poleca?](#test)
 - [Czego nie robić?](#bledy)
+- [Co mówią badania o kliknięciach?](#badania)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
@@ -14,7 +15,7 @@ Klient czyta odpowiedź AI w Google, zanim zobaczy Twój sklep.
 
 > **Krótka odpowiedź**
 > Google AI Overviews to podsumowanie AI nad wynikami Google, z linkami do kilku stron. Żeby AI poleciło Twój sklep, Google musi znać Twoją stronę i móc pokazać jej opis w wynikach. Google nie wymaga nic więcej: zgłoszenia, opłaty ani specjalnych plików. Wygrywają strony, które jasno odpowiadają na pytanie klienta i mają aktualne dane w Google Merchant Center i wizytówce firmy.
-> *Aktualizacja: grudzień 2026*
+> *Aktualizacja: 28 grudnia 2026*
 
 ---
 
@@ -126,6 +127,30 @@ Podsumowania AI zwykle pojawiają się po 60–90 dniach od zmian na stronie. Ty
 
 ---
 
+## Co mówią badania o kliknięciach? {#badania}
+
+Ahrefs sprawdził to na danych z Google Search Console i opublikował wyniki 4 lutego 2026. Próba to 300 000 słów kluczowych: po 150 000 z podsumowaniem AI i bez niego. Dane dotyczą grudnia 2025 i komputerów.
+
+Strona z pierwszego miejsca dostawała przy podsumowaniu AI 1,6 kliknięcia na 100 wyświetleń. Ahrefs szacuje, że bez podsumowania byłoby to 3,7. To około 58% mniej kliknięć.
+
+| Miejsce w wynikach | Szacowany spadek kliknięć |
+|---|---|
+| 1 | 58% |
+| 2 | 51% |
+| 3 | 46% |
+| 5 | 33% |
+| 10 | 19% |
+
+**Wynik:** gdy nad wynikami jest odpowiedź AI, miejsce w wynikach daje mniej kliknięć. Naszym zdaniem warto więc być też w samej odpowiedzi.
+
+Pamiętaj o ograniczeniach.
+
+To szacunek, nie pomiar: Ahrefs porównał rzeczywiste dane z prognozą. Badanie dotyczy komputerów, a strona nie podaje, czy obejmuje Polskę. Nie mierzy też, czy cytowanie w podsumowaniu zwiększa kliknięcia.
+
+W Polsce narzędzi AI marki Google używało przeciętnego dnia 2,4 mln internautów (Mediapanel i Gemius, 1–15 grudnia 2026).
+
+---
+
 ## Najczęściej zadawane pytania {#faq}
 
 **Jak pojawić się w Google AI Overviews?**
@@ -150,6 +175,8 @@ Nie. AI Overviews to podsumowanie nad zwykłymi wynikami. Google AI Mode to osob
 1. Google Search Central. *AI features and your website.* https://developers.google.com/search/docs/appearance/ai-features
 2. Google Search Central. *Optimizing your website for generative AI features on Google Search.* https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
 3. Google Search Central Blog. *Deeper insights into your Search generative AI and property group performance in Search Console*, 1 grudnia 2026. https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
+4. Ahrefs (4 lutego 2026). *Update: AI Overviews Reduce Clicks by 58%.* https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/ (otwarte 28 grudnia 2026).
+5. Mediapanel, Gemius (grudzień 2026). *Co piąty internauta w Polsce korzysta z narzędzi AI.* https://gemius.com/pl/news/mediapanel-co-piaty-internauta-w-polsce-korzysta-z-narzedzi-ai-przecietnego-dnia/ (otwarte 28 grudnia 2026).
 
 ---
 
