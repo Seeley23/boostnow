@@ -102,3 +102,4 @@ Sprawdzimy sklep w Google, ChatGPT, Gemini i Perplexity. Pokażemy, jakich danyc
 *[Produkty sklepu w Gemini →](/blog/sklep-w-gemini)*
 *[Czy Google AI kupi w Twoim sklepie? →](/blog/ucp-google-sklep-w-polsce)*
 *[Sklep gotowy na zakupy przez AI →](/blog/przygotowanie-sklepu-na-agentow-ai)*
+*[Konfiguracja Google Merchant Center →](/blog/google-merchant-center-konfiguracja)*
