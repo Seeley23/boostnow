@@ -136,3 +136,4 @@ Sprawdzimy sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, co poprawić
 *[Produkty w ChatGPT →](/blog/produkty-w-chatgpt)*
 *[UCP Google w Polsce →](/blog/ucp-google-sklep-w-polsce)*
 *[Agentic commerce w WooCommerce →](/blog/agentic-commerce-woocommerce)*
+*[Czy Polacy kupują przez AI? →](/blog/czy-polacy-kupuja-przez-ai)*
