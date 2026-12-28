@@ -117,6 +117,23 @@ export const GEO_INCLUDED = {
   ],
 };
 
+export const GEO_FIT = {
+  h2: "Dla jakich firm GEO ma sens i jak mierzymy efekt?",
+  fit: [
+    "GEO ma sens, gdy klienci porównują oferty przed zakupem: w sklepach, usługach i firmach B2B.",
+    "GEO ma mniejszy sens, gdy firma nie ma jeszcze podstaw w Google: wizytówki, opisów usług i opinii. Wtedy zaczynamy od SEO.",
+  ],
+  measureLead: "Efekt sprawdzamy w czterech miejscach co miesiąc:",
+  measure: [
+    "odpowiedzi ChatGPT, Gemini i Perplexity na stałe pytania klientów, zapisane z datą;",
+    "ruch z narzędzi AI w Google Analytics (GA4);",
+    "wyświetlenia i kliknięcia w Google Search Console;",
+    "zapytania o ofertę z formularza.",
+  ],
+  limit:
+    "Nie obiecujemy miejsca w ChatGPT. Odpowiedzi AI się zmieniają, więc jeden zrzut ekranu niczego nie przesądza.",
+};
+
 export const GEO_PROOF = {
   h2: "Jakie wyniki dało GEO naszym klientom?",
   caseLink: { href: "/blog/case-study-caruma", label: "Pełne case study Carumy z danymi z Search Console →" },
@@ -189,6 +206,10 @@ export const GEO_FAQ = [
   {
     q: "Czy gwarantujecie, że ChatGPT poleci moją firmę?",
     a: "Nie. Nikt nie kontroluje odpowiedzi ChatGPT. Poprawiamy to, od czego zależy polecenie: dostęp robotów, treść strony i wzmianki o firmie. Efekt mierzymy co miesiąc.",
+  },
+  {
+    q: "Jak sprawdzić samemu, czy ChatGPT poleca moją firmę?",
+    a: "Zadaj ChatGPT pytanie klienta, np. „[usługa] w [miasto], kogo polecasz?”. Zapisz odpowiedź z datą i powtórz test za tydzień. Jeden wynik niczego nie dowodzi, bo odpowiedzi się zmieniają.",
   },
   {
     q: "Kiedy zobaczę efekty?",

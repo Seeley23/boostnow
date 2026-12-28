@@ -18,6 +18,7 @@ import {
   GEO_FORM,
   GEO_FORM_ID,
   GEO_HERO,
+  GEO_FIT,
   GEO_INCLUDED,
   GEO_NAMES,
   GEO_PRICE,
@@ -300,6 +301,20 @@ export default function GeoServicePage() {
               ))}
             </dl>
             <p className={`mt-6 ${ui.body}`}>{GEO_NAMES.outro}</p>
+          </div>
+        </section>
+
+        <section className={ui.section} aria-labelledby="geo-fit">
+          <div className={ui.container}>
+            <h2 id="geo-fit" className={ui.h2}>{GEO_FIT.h2}</h2>
+            <div className="mt-5 space-y-4">
+              {GEO_FIT.fit.map((t) => <p key={t} className={ui.body}>{t}</p>)}
+              <p className={ui.body}>{GEO_FIT.measureLead}</p>
+              <ul className="list-disc space-y-1 pl-6 text-[#3a3e48]">
+                {GEO_FIT.measure.map((m) => <li key={m}>{m}</li>)}
+              </ul>
+              <p className={ui.body}>{GEO_FIT.limit}</p>
+            </div>
           </div>
         </section>
 
