@@ -27,3 +27,6 @@
 - Skróty wyjaśnione: Merchant Center (panel Google), Shopping Graph (dane zakupowe Google), UCP (standard zakupów w czacie).
 - Linki wewnętrzne: 5 istniejących wpisów, żaden w blog-redirects.json.
 - Lint OK. Na żywo: po wdrożeniu.
+
+## Odświeżenie 28.12.2026 (zasada „dane z badań”)
+- Dodana sekcja z danymi z otwartych źródeł (28.12): SE Ranking 22.12.2026 (101 574 stron, 1,18%, Gemini 3,29% wizyt z AI, ChatGPT 95,66%) + Gemius/Mediapanel 1–15.12.2026. Ograniczenia w tekście. Title/H1/meta bez zmian; data aktualizacji 28.12.2026.
