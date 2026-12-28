@@ -154,3 +154,4 @@ Sprawdzimy Twój sklep w Gemini, ChatGPT, Perplexity i Google. Pokażemy, co blo
 *[Jak pojawić się w Google AI Mode? →](/blog/jak-pojawic-sie-w-google-ai-mode)*
 *[Agentic commerce: AI kupuje za klienta →](/blog/agentic-commerce)*
 *[Opisy produktów pod ChatGPT →](/blog/opisy-produktow-pod-chatgpt)*
+*[Konfiguracja Google Merchant Center →](/blog/google-merchant-center-konfiguracja)*

@@ -270,3 +270,4 @@
 - 28.12.2026: dane z badań dodane do wpisów seo-pod-ai-overviews (Ahrefs, Gemius), sklep-w-gemini i agenci-zakupowi-ai (SE Ranking, Gemius). Korekta nazwy: Gemini 0,04% = nasze wyliczenie, oznaczone w tekście.
 - 28.12.2026: katalog źródeł agentic commerce (.seoagent/research/zrodla-agentic-commerce.md): 12 otwartych (SE Ranking, Gemius, Allegro/Minds&Roses, Similarweb, Salesforce, Ahrefs x2, Arlek, WooCommerce, Google, OpenAI, UOKiK); McKinsey i Adobe nie otwierają się, Visa i BCG 403. Dodane hosty: Adobe, Salesforce, McKinsey, Similarweb, Visa, BCG, Allegro media.
 - 28.12.2026: wpis /blog/czy-polacy-kupuja-przez-ai (rec recxZ6i0CjOelmgYA), dane: Allegro/Minds&Roses, Similarweb, Gemius, SE Ranking; linki z agentic-commerce-czy-warto i agenci-zakupowi-ai.
+- 28.12.2026: wpis /blog/google-merchant-center-konfiguracja (rec recUTJomuwS6lIo3k), źródła: pomoc Google Merchant Center (PL), WooCommerce; linki z sklep-w-gemini i jak-google-ai-wybiera-produkty.
