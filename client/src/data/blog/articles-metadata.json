@@ -4289,7 +4289,7 @@
     "meta_description": "Agenci zakupowi AI wybierają sklepy za klienta. Czy wybierają Twój? Zrób test w 10 minut i popraw 5 rzeczy.",
     "semantic_anchors": "agenci zakupowi ai",
     "target_industry": "General",
-    "word_count": 1402,
+    "word_count": 1408,
     "slug": "agenci-zakupowi-ai",
     "date": "2026-12-03",
     "schemaJson": {
@@ -5685,7 +5685,7 @@
     "meta_description": "Dowiedz się, czy agentic commerce się opłaca. Dane z badań o ruchu z AI, sytuacja w Polsce i 3 tanie kroki dla Twojego sklepu.",
     "semantic_anchors": "agentic commerce czy warto",
     "target_industry": "General",
-    "word_count": 887,
+    "word_count": 893,
     "slug": "agentic-commerce-czy-warto",
     "date": "2026-12-27",
     "schemaJson": {
@@ -8050,6 +8050,93 @@
   },
   {
     "id": 91,
+    "title": "Czy Polacy kupują przez AI? Dane z badań i 4 kroki dla sklepu",
+    "seoTitle": "Czy Polacy kupują przez AI? Liczby i 4 kroki dla sklepu",
+    "meta_description": "Gdzie Polacy kończą zakup po poradzie AI? 53% na platformach handlowych, 13% w czacie. Dane z badań i 4 kroki dla sklepu.",
+    "semantic_anchors": "czy polacy kupują przez ai",
+    "target_industry": "General",
+    "word_count": 1057,
+    "slug": "czy-polacy-kupuja-przez-ai",
+    "date": "2026-12-28",
+    "schemaJson": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Czy Polacy kupują przez AI? Dane z badań i 4 kroki dla sklepu",
+          "description": "Gdzie Polacy kończą zakup po poradzie AI? 53% na platformach handlowych, 13% w czacie. Dane z badań i 4 kroki dla sklepu.",
+          "inLanguage": "pl-PL",
+          "datePublished": "2026-12-28",
+          "dateModified": "2026-12-28",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/czy-polacy-kupuja-przez-ai"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka",
+            "url": "https://boostnow.pl/mateusz-nowotka"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "BoostNow",
+            "url": "https://boostnow.pl",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://boostnow.pl/images/logo.svg"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Czy Polacy kupują przez AI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "33% e-kupujących korzystało z AI przy zakupach (Customer Journey 2026, kwiecień 2026). Zakup w samym czacie lub aplikacji AI kończy 13% z nich. Większość wybiera platformy handlowe."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ilu Polaków używa AI przy zakupach?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Według badania „Customer Journey 2026” 33% e-kupujących, w pokoleniu Z 47%. Odsetek zależy od próby i od tego, jak zadano pytanie."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do czego Polacy używają AI w zakupach?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Najczęściej do porównania produktów (40%), rekomendacji (39%) i szybszego zebrania informacji (37%)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy AI przysyła klientów do sklepów internetowych?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Niewiele. Według Similarweb AI wysyła 0,4% wizyt do sklepów, choć ta liczba szybko rośnie. Ścieżki łączące AI i wyszukiwarkę kończą się zakupem częściej niż same AI."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ile kosztuje przygotowanie sklepu na zakupy z AI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Zaczynamy od bezpłatnego audytu. Potem pracujemy od 800 zł netto miesięcznie, bez długich umów."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 92,
     "title": "Audyt sklepu pod AI: co sprawdzamy, co dostajesz i jak go zamówić",
     "seoTitle": "Audyt sklepu pod AI: co sprawdzamy i co dostajesz za darmo",
     "meta_description": "Audyt sklepu pod AI: co sprawdzamy w 4 obszarach i co dostajesz. Bezpłatnie, 3 priorytety, bez gwarancji polecenia.",
@@ -8136,7 +8223,7 @@
     }
   },
   {
-    "id": 92,
+    "id": 93,
     "title": "Gabinet w ChatGPT: jak dentysta, fizjoterapeuta i psycholog trafiają do poleceń AI",
     "seoTitle": "Gabinet w ChatGPT: jak AI poleca dentystę i fizjo | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój gabinet? Co podać na stronie, jak pisać o zdrowiu (YMYL) i jak sprawdzić polecenia AI.",
