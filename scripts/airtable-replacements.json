@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "from": "*[Jak pojawić się w Google AI Overviews →](/blog/seo-pod-ai-overviews)*\n*[Czy Polacy kupują przez AI? →](/blog/czy-polacy-kupuja-przez-ai)*",
+    "to": "*[Jak pojawić się w Google AI Overviews →](/blog/seo-pod-ai-overviews)*\n*[Czy Polacy kupują przez AI? →](/blog/czy-polacy-kupuja-przez-ai)*\n*[Agenci AI w e-commerce: 2 rodzaje →](/blog/agenci-ai-w-e-commerce)*"
+  },
+  {
+    "from": "*[Czy agentic commerce się opłaca małemu sklepowi? →](/blog/agentic-commerce-czy-warto)*\n*[Ruch z ChatGPT w Google Analytics →](/blog/ruch-z-chatgpt-w-google-analytics)*",
+    "to": "*[Czy agentic commerce się opłaca małemu sklepowi? →](/blog/agentic-commerce-czy-warto)*\n*[Ruch z ChatGPT w Google Analytics →](/blog/ruch-z-chatgpt-w-google-analytics)*\n*[Agenci AI w e-commerce: 2 rodzaje →](/blog/agenci-ai-w-e-commerce)*"
+  }
+]
