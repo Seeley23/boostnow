@@ -16,5 +16,7 @@
 - Meta WYBRANA (129): „Brak GTIN w Merchant Center nie zawsze blokuje produkt. Zobacz, co wpisać zamiast kodu i czego nie robić. 4 kroki, źródła Google.”
 - Test właściciela: tak (skutek: utrata produktów, bez angielskiej nazwy na początku poza nazwą narzędzia w frazie).
 
+- Korekta po audycie 28.12 (skille seo-powerful-title, meta-description): title i H1 „Brak GTIN w Merchant Center? Co wpisać zamiast kodu” (52; zamiast C: odpowiada na pytanie właściciela, bez straszenia utratą). Meta WYBRANA (118): „Brak GTIN (kodu EAN) w Merchant Center nie zawsze blokuje produkt. Zobacz, co wpisać zamiast kodu i czego nie robić.” (wyjaśnia GTIN=EAN).
+
 ## Przegląd redakcyjny
 - Brak gwarancji, konkurentów, telefonu. FAQ (5) = FAQPage. Lint OK. 390 px: niesprawdzone.
