@@ -74,6 +74,7 @@ Szczegóły zawsze indywidualne — skontaktuj się po wycenę.
 - [Produkty w ChatGPT: czy klient zobaczy Twój produkt? 5 pytań](https://boostnow.pl/blog/produkty-w-chatgpt)
 - [Czy agentic commerce się opłaca małemu sklepowi? Liczby i 3 tanie kroki](https://boostnow.pl/blog/agentic-commerce-czy-warto): udział AI w ruchu wg SE Ranking (XI 2026), stan w Polsce, 3 tanie kroki bez dużych wydatków
 - [Agentic commerce w WooCommerce: czy AI kupi w Twoim sklepie?](https://boostnow.pl/blog/agentic-commerce-woocommerce): statusy z oficjalnej strony WooCommerce (działa, beta, wkrótce), czy dotyczy Polski, 4 kroki
+- [Czy Polacy kupują przez AI? Dane z badań i 4 kroki dla sklepu](https://boostnow.pl/blog/czy-polacy-kupuja-przez-ai): badanie Customer Journey 2026 (33% używa AI, gdzie kończą zakup), Similarweb, Gemius, SE Ranking
 - [Zakupy przez AI w grudniu 2026: co zmieniło się dla sklepu](https://boostnow.pl/blog/zakupy-przez-ai-grudzien-2026)
 - [Audyt sklepu pod AI: co sprawdzamy i co dostajesz za darmo](https://boostnow.pl/blog/audyt-sklepu-pod-ai)
 
