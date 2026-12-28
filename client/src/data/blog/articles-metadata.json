@@ -1002,9 +1002,9 @@
     "meta_description": "Czy klient kupi przez czat AI w Twoim sklepie? Sprawdź 8 punktów w 20 minut i zobacz, co poprawisz sam, a co zlecisz.",
     "semantic_anchors": "przygotowanie sklepu na agentow ai",
     "target_industry": "General",
-    "word_count": 822,
+    "word_count": 2281,
     "slug": "przygotowanie-sklepu-na-agentow-ai",
-    "date": "2026-12-23",
+    "date": "2026-12-28",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -1014,7 +1014,7 @@
           "description": "Czy klient kupi przez czat AI w Twoim sklepie? Sprawdź 8 punktów w 20 minut i zobacz, co poprawisz sam, a co zlecisz.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-23",
-          "dateModified": "2026-12-23",
+          "dateModified": "2026-12-28",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://boostnow.pl/blog/przygotowanie-sklepu-na-agentow-ai"
@@ -1039,10 +1039,10 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Czy sklep musi być przygotowany na zakupy przez AI już dziś?",
+              "name": "Czy sklep musi być gotowy na zakupy przez AI już dziś?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nie musi. Uporządkowane ceny, opisy i zasady pomagają jednak klientom i wyszukiwarkom także bez AI."
+                "text": "Nie musi. W otwartych dokumentach OpenAI i Google nie ma Polski wśród krajów z zakupem w czacie. Uporządkowane ceny, opisy i zasady pomagają jednak klientom i wyszukiwarkom także bez AI."
               }
             },
             {
@@ -1050,7 +1050,23 @@
               "name": "Od czego zacząć przygotowanie sklepu?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Od ośmiu pytań z tej listy. Każde NIE popraw w kolejności: ceny, opisy, zasady zwrotu i dostawy."
+                "text": "Od ośmiu pytań z listy. Każde NIE poprawiaj w kolejności: ceny, opisy, zasady zwrotu i dostawy. Potem porównaj 10 najlepiej sprzedających się produktów na stronie, w koszyku i na liście produktów."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy blokada GPTBot wyrzuci mój sklep z ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Według OpenAI GPTBot służy do trenowania modeli, a OAI-SearchBot do wyszukiwania. Każdy ustawia się osobno."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy muszę wdrażać ACP albo UCP?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie dziś. Protokoły wdraża zwykle platforma sklepu lub operator płatności. Obserwuj komunikaty swojej platformy."
               }
             },
             {
@@ -1071,10 +1087,10 @@
             },
             {
               "@type": "Question",
-              "name": "Czy ta lista dotyczy każdej platformy sklepu?",
+              "name": "Czy lista dotyczy każdej platformy sklepu?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tak. Punkty dotyczą treści i zasad sklepu, a nie konkretnego programu."
+                "text": "Tak. Punkty 1–8 dotyczą treści i zasad sklepu, a nie konkretnego programu."
               }
             }
           ]
@@ -1084,9 +1100,9 @@
   },
   {
     "id": 13,
-    "title": "Marketing dla agentów AI: jak zostać wybranym przez agenta",
-    "seoTitle": "Marketing dla agentów AI: jak zostać wybranym przez agenta",
-    "meta_description": "Sprawdź, co to marketing dla agentów AI i jak zostać wybranym przez agenta klienta: 4 kroki, dane z dokumentacji OpenAI i Anthropic.",
+    "title": "Marketing dla agentów AI: 4 kroki dla małej firmy",
+    "seoTitle": "Marketing dla agentów AI: 4 kroki dla małej firmy",
+    "meta_description": "Marketing dla agentów AI: 4 kroki, dzięki którym agent klienta zrozumie Twoją ofertę. Dane z dokumentacji OpenAI i Anthropic.",
     "semantic_anchors": "marketing dla agentów ai",
     "target_industry": "General",
     "word_count": 1072,
@@ -1097,8 +1113,8 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Marketing dla agentów AI: jak zostać wybranym przez agenta",
-          "description": "Sprawdź, co to marketing dla agentów AI i jak zostać wybranym przez agenta klienta: 4 kroki, dane z dokumentacji OpenAI i Anthropic.",
+          "headline": "Marketing dla agentów AI: 4 kroki dla małej firmy",
+          "description": "Marketing dla agentów AI: 4 kroki, dzięki którym agent klienta zrozumie Twoją ofertę. Dane z dokumentacji OpenAI i Anthropic.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-28",
           "dateModified": "2026-12-28",
@@ -1171,9 +1187,9 @@
   },
   {
     "id": 14,
-    "title": "Brak GTIN w Merchant Center: jak nie stracić produktów",
-    "seoTitle": "Brak GTIN w Merchant Center: jak nie stracić produktów",
-    "meta_description": "Brak GTIN w Merchant Center nie zawsze blokuje produkt. Zobacz, co wpisać zamiast kodu i czego nie robić. 4 kroki, źródła Google.",
+    "title": "Brak GTIN w Merchant Center? Co wpisać zamiast kodu",
+    "seoTitle": "Brak GTIN w Merchant Center? Co wpisać zamiast kodu",
+    "meta_description": "Brak GTIN (kodu EAN) w Merchant Center nie zawsze blokuje produkt. Zobacz, co wpisać zamiast kodu i czego nie robić.",
     "semantic_anchors": "brak gtin w merchant center",
     "target_industry": "General",
     "word_count": 763,
@@ -1184,8 +1200,8 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Brak GTIN w Merchant Center: jak nie stracić produktów",
-          "description": "Brak GTIN w Merchant Center nie zawsze blokuje produkt. Zobacz, co wpisać zamiast kodu i czego nie robić. 4 kroki, źródła Google.",
+          "headline": "Brak GTIN w Merchant Center? Co wpisać zamiast kodu",
+          "description": "Brak GTIN (kodu EAN) w Merchant Center nie zawsze blokuje produkt. Zobacz, co wpisać zamiast kodu i czego nie robić.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-28",
           "dateModified": "2026-12-28",
@@ -2967,7 +2983,7 @@
     "meta_description": "Sprawdź, ile kosztuje pozycjonowanie w ChatGPT: audyt 0 zł, praca od 800 zł netto/mies. I za co nie musisz płacić OpenAI.",
     "semantic_anchors": "ile kosztuje pozycjonowanie w chatgpt",
     "target_industry": "General",
-    "word_count": 1190,
+    "word_count": 1257,
     "slug": "ile-kosztuje-pozycjonowanie-w-chatgpt",
     "date": "2026-12-03",
     "schemaJson": {
@@ -3136,8 +3152,8 @@
   },
   {
     "id": 36,
-    "title": "Odrzucone produkty w Merchant Center: 6 przyczyn i jak je naprawić",
-    "seoTitle": "Odrzucone produkty w Merchant Center: 6 przyczyn i naprawa",
+    "title": "Odrzucone produkty w Merchant Center: przyczyny i jak je naprawić",
+    "seoTitle": "Odrzucone produkty w Merchant Center: jak je naprawić",
     "meta_description": "Odrzucone produkty w Merchant Center: 6 przyczyn z pomocy Google i 4 kroki naprawy. Sprawdź, czego nie robić, by nie zawiesić konta.",
     "semantic_anchors": "odrzucone produkty merchant center",
     "target_industry": "General",
@@ -3149,7 +3165,7 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Odrzucone produkty w Merchant Center: 6 przyczyn i jak je naprawić",
+          "headline": "Odrzucone produkty w Merchant Center: przyczyny i jak je naprawić",
           "description": "Odrzucone produkty w Merchant Center: 6 przyczyn z pomocy Google i 4 kroki naprawy. Sprawdź, czego nie robić, by nie zawiesić konta.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-28",
@@ -4208,7 +4224,7 @@
     "id": 48,
     "title": "Agenci AI w e-commerce: 2 rodzaje i co zrobić w małym sklepie",
     "seoTitle": "Agenci AI w e-commerce: 2 rodzaje i co zrobić w sklepie",
-    "meta_description": "Sprawdź, jak agenci AI zmieniają e-commerce: 2 rodzaje agentów, dane z badań i 4 kroki dla małego sklepu bez dużych wydatków.",
+    "meta_description": "Agenci AI w e-commerce: agent klienta kontra agent sklepu. Poznaj 2 rodzaje, dane z badań i 4 kroki dla małego sklepu.",
     "semantic_anchors": "agenci ai w e-commerce",
     "target_industry": "General",
     "word_count": 1008,
@@ -4220,7 +4236,7 @@
         {
           "@type": "Article",
           "headline": "Agenci AI w e-commerce: 2 rodzaje i co zrobić w małym sklepie",
-          "description": "Sprawdź, jak agenci AI zmieniają e-commerce: 2 rodzaje agentów, dane z badań i 4 kroki dla małego sklepu bez dużych wydatków.",
+          "description": "Agenci AI w e-commerce: agent klienta kontra agent sklepu. Poznaj 2 rodzaje, dane z badań i 4 kroki dla małego sklepu.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-28",
           "dateModified": "2026-12-28",
@@ -5206,8 +5222,8 @@
   },
   {
     "id": 59,
-    "title": "Ile sprzedaży daje ChatGPT sklepowi? Liczby z badań i jak policzyć u siebie",
-    "seoTitle": "Ile sprzedaży daje ChatGPT sklepowi? Liczby i jak policzyć",
+    "title": "Ile sprzedaży daje ChatGPT? Dane z badań i jak policzyć u siebie",
+    "seoTitle": "Ile sprzedaży daje ChatGPT? Dane z badań dla sklepu",
     "meta_description": "Sprawdź, ile sprzedaży daje ChatGPT: dane Similarweb, Salesforce, SE Ranking i Allegro oraz 3 kroki pomiaru w Twoim sklepie.",
     "semantic_anchors": "ile sprzedaży daje chatgpt",
     "target_industry": "General",
@@ -5219,7 +5235,7 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Ile sprzedaży daje ChatGPT sklepowi? Liczby z badań i jak policzyć u siebie",
+          "headline": "Ile sprzedaży daje ChatGPT? Dane z badań i jak policzyć u siebie",
           "description": "Sprawdź, ile sprzedaży daje ChatGPT: dane Similarweb, Salesforce, SE Ranking i Allegro oraz 3 kroki pomiaru w Twoim sklepie.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-28",
