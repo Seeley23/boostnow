@@ -109,3 +109,4 @@ Sprawdzimy sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, co blokuje p
 *[ChatGPT nie widzi mojego sklepu →](/blog/chatgpt-nie-widzi-sklepu)*
 *[Agentic commerce: gdy AI kupuje za klienta →](/blog/agentic-commerce)*
 *[Opisy produktów pod ChatGPT →](/blog/opisy-produktow-pod-chatgpt)*
+*[Marketing dla agentów AI: jak zostać wybranym →](/blog/marketing-dla-agentow-ai)*

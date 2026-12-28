@@ -131,3 +131,4 @@ Sprawdzimy sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, co poprawić
 *[Agenci zakupowi AI: czy polecają Twój sklep? →](/blog/agenci-zakupowi-ai)*
 *[Czy Polacy kupują przez AI? →](/blog/czy-polacy-kupuja-przez-ai)*
 *[Ile sprzedaży daje ChatGPT? →](/blog/ile-sprzedazy-daje-chatgpt)*
+*[Marketing dla agentów AI: jak zostać wybranym →](/blog/marketing-dla-agentow-ai)*

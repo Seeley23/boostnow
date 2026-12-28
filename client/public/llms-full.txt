@@ -1019,6 +1019,92 @@ Czemu ChatGPT może nie widzieć sklepu, opisujemy w artykule [ChatGPT nie widzi
 
 ---
 
+### Marketing dla agentów AI: jak zostać wybranym przez agenta
+URL: https://boostnow.pl/blog/marketing-dla-agentow-ai
+Date: 2026-12-28
+
+Twoim następnym klientem może być program, który porównuje oferty za człowieka.
+
+**Spis treści**
+- [Czym jest marketing dla agentów AI?](#co)
+- [Jak agent wybiera, kogo polecić?](#wybor)
+- [Co mówią dane?](#dane)
+- [Co zrobić w małej firmie?](#kroki)
+- [Kiedy warto zrobić własną wtyczkę?](#wtyczka)
+- [Czego nie wiemy?](#nie)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla)
+
+---
+
+> **Krótka odpowiedź**
+> Marketing dla agentów AI to dbanie o to, by program wysłany przez klienta znalazł Twoją ofertę i ją zrozumiał. Z dokumentacji OpenAI i Anthropic wynika, że agent wybiera narzędzie po jego nazwie i opisie. Mały sklep lub firma usługowa nie musi pisać wtyczek. Wystarczy uporządkować dane, opisy i opinie. Salesforce podaje, że 1 na 5 kupujących zaczęło zakupy w narzędziu AI, ale to dane dostawcy i bez Polski z nazwy.
+> *Aktualizacja: 28 grudnia 2026*
+
+---
+
+Wyobraź sobie klienta, który pisze do asystenta: „Znajdź mi trzy sprawdzone firmy i porównaj ceny”. Asystent czyta strony i wraca z krótką listą.
+
+Czy Twoja firma jest na tej liście? To zależy od tego, co agent znajdzie i zrozumie.
+
+---
+
+## Czym jest marketing dla agentów AI? {#co}
+
+To dbanie o to, by agent AI mógł znaleźć, przeczytać i opisać Twoją ofertę. Agent to program, który działa za klienta: szuka, porównuje i podpowiada.
+
+Są dwa poziomy tej pracy:
+
+| Poziom | Co to znaczy | Kto tego potrzebuje |
+|---|---|---|
+| Czytelna oferta | Dane, opisy, opinie i strona zrozumiałe dla agenta | każdy sklep i firma |
+| Własne narzędzie dla agenta | Wtyczka lub serwer MCP, z którego agent korzysta wprost | firmy z oprogramowaniem lub usługą online |
+
+**Wynik:** zacznij od pierwszego poziomu. Drugi to dodatek dla nielicznych.
+
+---
+
+## Jak agent wybiera, kogo polecić? {#wybor}
+
+Dokumentacja OpenAI mówi to wprost. ChatGPT i Codex decydują, kiedy wywołać narzędzie, „na podstawie metadanych”, które podał twórca. To nazwa i opis narzędzia.
+
+Anthropic opisuje podobną zasadę. Claude ładuje na starcie tylko nazwę i opis każdej umiejętności (Skill). Po opisie decyduje, czy jej użyć.
+
+Przy narzędziach podłączonych przez MCP Claude wywołuje narzędzie, gdy prośba klienta pasuje do jego opisu. Pytania o wiedzę ogólną zostawia bez narzędzia.
+
+Wniosek dla Ciebie: **jasny opis tego, co robisz i dla kogo, wygrywa z ogólnikami.** To dotyczy też opisów na Twojej stronie.
+
+**Wynik:** agent poleca to, co potrafi opisać jednym, konkretnym zdaniem.
+
+---
+
+## Co mówią dane? {#dane}
+
+Salesforce opisuje Cyber Week 2026 (24–30 listopada) na danych z 18 rynków. Według firmy 1 na 5 kupujących zaczęło zakupy w narzędziu AI. Do tego 31% wypróbowało osobistego agenta.
+
+Pamiętaj o ograniczeniach. To dane dostawcy rozwiązań AI dla sklepów. Polska nie jest tam wymieniona z nazwy.
+
+Polskie dane pochodzą z raportu „Customer Journey 2026”. Zrobiła go agencja badawcza Minds&Roses na zlecenie Allegro w kwietniu 2026, na próbie 2000 osób. Według niego 33% e-kupujących używało AI przy zakupach, ale tylko 13% kończy zakup w czacie lub aplikacji AI.
+
+Badanie jest deklaratywne.
+
+**Wynik:** klienci zaczynają szukać w AI, ale zakup w Polsce częściej kończy się na stronie sprzedawcy lub platformy.
+
+---
+
+## Co zrobić w małej firmie? {#kroki}
+
+1. **Opisz ofertę jednym zdaniem.** Co sprzedajesz, dla kogo i gdzie działasz. Wpisz to na stronie głównej i w opisach usług.
+2. **Uporządkuj dane.** Cena, dostępność, godziny i adres mają zgadzać się wszędzie. Szczegóły dla sklepu masz w artykule [Jak przygotować sklep na agentów AI](/blog/przygotowanie-sklepu-na-agentow-ai).
+3. **Zadbaj o prawdziwe opinie.** Zobacz, [jak opinie klientów wpływają na polecenia ChatGPT](/blog/opinie-klientow-a-polecenia-chatgpt).
+4. **Mierz.** Sprawdź, czy ruch z AI rośnie, według instrukcji [Ruch z ChatGPT w Google Analytics](/blog/ruch-z-chatgpt-w-google-analytics).
+
+Więcej o dwóch rodzajach agentów znajdziesz w artykule [Agenci AI w e-commerce](/blog/agenci-ai-w-e-commerce).
+
+Wolisz, żebyśmy sprawdzili to za Ciebie? **[Bezpłatny audyt →](/audyt-ai-dla-
+
+---
+
 ### Agencja SEO Barczewo — Pięć Kryteriów Wyboru Wykonawcy Pozycjonowania [2026]
 URL: https://boostnow.pl/blog/agencja-seo-barczewo-pozycjonowanie
 Date: 2026-06-29
@@ -2295,85 +2381,6 @@ Po weryfikacji firma może uzupełnić najważniejsze dane i dodać listę produ
 19 listopada 2026 OpenAI dodało ważną zmianę. Sklepy internetowe spoza USA też mogą już przejąć swoją firmę w ChatGPT.
 
 Business Hub pokazuje też, ile razy ChatGPT wspomniał f
-
----
-
-### Opisy produktów pod ChatGPT: jak pisać, żeby AI polecało Twój sklep
-URL: https://boostnow.pl/blog/opisy-produktow-pod-chatgpt
-Date: 2026-12-08
-
-ChatGPT może skrócić opis Twojego produktu. Zadbaj, żeby zostało w nim to, co ważne.
-
-**Spis treści:**
-- [Skąd ChatGPT bierze opis produktu?](#skad)
-- [Co ChatGPT robi z Twoim opisem?](#co-robi)
-- [Jak pisać opis produktu pod AI: 7 zasad](#zasady)
-- [Przykład: opis przed i po](#przyklad)
-- [Czego nie wpisywać do opisu?](#czego-nie)
-- [Najczęściej zadawane pytania](#faq)
-- [Źródła](#zrodla)
-
----
-
-> **Krótka odpowiedź**
-> Opis produktu pod ChatGPT zaczyna się od najważniejszych faktów: czym jest produkt, dla kogo i czym się różni. ChatGPT bierze opisy z danych o produktach od sklepów i firm zewnętrznych. Według OpenAI może je sam uprościć. Dlatego kluczowe cechy muszą być na początku i takie same w sklepie, w Google Merchant Center i w innych plikach.
-> *Aktualizacja: grudzień 2026*
-
----
-
-Większość poradników o opisach pod AI podsuwa gotowe polecenia dla ChatGPT. Uczą, jak pisać opisy z pomocą AI.
-
-Ten artykuł mówi o czymś innym. Jak napisać opis, który ChatGPT dobrze zrozumie i pokaże klientowi.
-
----
-
-## Skąd ChatGPT bierze opis produktu? {#skad}
-
-OpenAI wymienia wśród źródeł uporządkowane dane od sklepów i firm zewnętrznych. Podaje przykłady: cenę i opis produktu.
-
-Listę sprzedawców ChatGPT buduje z danych od firm zewnętrznych albo bezpośrednio od sklepów. Sklepy z platformy Shopify trafiają tam przez katalog Shopify.
-
-Wniosek dla sklepu: opis żyje nie tylko na stronie produktu. Krąży też w plikach produktowych, porównywarkach i katalogach.
-
----
-
-## Co ChatGPT robi z Twoim opisem? {#co-robi}
-
-OpenAI pisze, że ChatGPT może tworzyć uproszczone nazwy i opisy produktów. Powód: sklepy opisują ten sam produkt na różne sposoby.
-
-ChatGPT dodaje też własne etykiety, na przykład „budżetowy”. OpenAI zaznacza, że to nie są sprawdzone ani gwarantowane informacje.
-
-Sprzedawców przy produkcie ChatGPT układa między innymi według dostępności, ceny, jakości i tego, czy sklep jest producentem. Opis ma więc wpływ na to, jak produkt zostanie streszczony. O kolejności sklepów decydują też inne dane.
-
----
-
-## Jak pisać opis produktu pod AI: 7 zasad {#zasady}
-
-1. **Najważniejsze na początku.** Google radzi wpisać kluczowe informacje w pierwszych 160–500 znakach opisu. To samo pomaga przy skracaniu przez ChatGPT.
-2. **Konkretne cechy zamiast przymiotników.** Wymiary, materiał, skład, pojemność, wersje. „Wysoka jakość” niczego nie mówi.
-3. **Dla kogo jest produkt.** Napisz wprost, do czego służy i komu się przyda. Klient pyta ChatGPT właśnie tak: „co kupić do…”.
-4. **Nazwa jasna od pierwszych słów.** Google podaje, że użytkownicy widzą zwykle tylko pierwsze 70 znaków tytułu. Marka, model i główna cecha idą na start.
-5. **Te same dane wszędzie.** Opis i tytuł mają się zgadzać ze stroną produktu i z plikiem produktowym. Tak wymaga Google Merchant Center. To samo dotyczy ceny, zobacz [ChatGPT pokazuje złą cenę produktu?](/blog/chatgpt-zla-cena-produktu).
-6. **Osobny opis dla każdego produktu.** Bez opisu produkt w Merchant Center dostaje ostrzeżenie. Google pisze, że jego skuteczność może być wtedy ograniczona.
-7. **Pytania klientów w treści strony.** Rozmiar, zwroty, pielęgnacja, zgodność. Te informacje lepiej dać na stronę produktu, a nie do opisu w pliku.
-
-Opinie też się liczą. OpenAI pisze, że ChatGPT streszcza opinie z publicznych stron. Więcej o tym w artykule [Zakupy w ChatGPT: 6 zmian dla Twojego sklepu](/blog/zakupy-w-chatgpt).
-
----
-
-## Przykład: opis przed i po {#przyklad}
-
-Poniższy przykład jest wymyślony, żeby pokazać zasadę.
-
-**Przed:**
-„Najlepszy kubek na rynku!!! SUPER PROMOCJA, darmowa dostawa. Lepszy niż inne kubki, sprawdź nasz sklep!”
-
-**Po:**
-„Kubek termiczny 450 ml ze stali nierdzewnej, trzyma ciepło napoju do 6 godzin. Dla osób, które piją kawę w drodze: szczelna pokrywka, mieści się w uchwycie samochodowym. Kolory: czarny, zielony, beżowy.”
-
-Wersja „po” mówi, czym jest produkt, dla kogo jest i czym się wyróżnia. Wersja „przed” łamie kilka zasad Google naraz.
-
-Jeśli piszesz o czasie trzymania ciepła, podawaj tylko wartość sprawdzoną 
 
 ---
 
