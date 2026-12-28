@@ -4376,7 +4376,7 @@
     "meta_description": "Skonfiguruj Google Merchant Center w 7 krokach: bezpłatne informacje o produktach w Google i Gemini. Błędy, które blokują produkty.",
     "semantic_anchors": "google merchant center konfiguracja",
     "target_industry": "General",
-    "word_count": 1161,
+    "word_count": 1167,
     "slug": "google-merchant-center-konfiguracja",
     "date": "2026-12-28",
     "schemaJson": {
@@ -5482,7 +5482,7 @@
     "meta_description": "Czat AI w IdoSell nie wprowadzi sklepu do ChatGPT. Sprawdź różnicę, 5 warunków poleceń AI i co zrobisz sam.",
     "semantic_anchors": "sklep idosell w chatgpt",
     "target_industry": "General",
-    "word_count": 1071,
+    "word_count": 1077,
     "slug": "sklep-idosell-w-chatgpt",
     "date": "2026-12-15",
     "schemaJson": {
@@ -5767,6 +5767,93 @@
   },
   {
     "id": 65,
+    "title": "IdoSell i Google Merchant Center: konfiguracja w 6 krokach, żeby towary trafiły do Google",
+    "seoTitle": "IdoSell i Google Merchant Center: konfiguracja w 6 krokach",
+    "meta_description": "Jak połączyć sklep IdoSell z Google Merchant Center? 6 kroków i błędy, przez które towar nie trafia do Google.",
+    "semantic_anchors": "idosell google merchant center",
+    "target_industry": "General",
+    "word_count": 1156,
+    "slug": "idosell-google-merchant-center",
+    "date": "2026-12-28",
+    "schemaJson": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "IdoSell i Google Merchant Center: konfiguracja w 6 krokach, żeby towary trafiły do Google",
+          "description": "Jak połączyć sklep IdoSell z Google Merchant Center? 6 kroków i błędy, przez które towar nie trafia do Google.",
+          "inLanguage": "pl-PL",
+          "datePublished": "2026-12-28",
+          "dateModified": "2026-12-28",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/idosell-google-merchant-center"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka",
+            "url": "https://boostnow.pl/mateusz-nowotka"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "BoostNow",
+            "url": "https://boostnow.pl",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://boostnow.pl/images/logo.svg"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Jak połączyć IdoSell z Google Merchant Center?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Wygeneruj plik w panelu: MARKETING > Produkty i reklamy w Google > Feed produktowy dla Google Shopping. Gdy plik będzie gotowy, wklej jego adres w Merchant Center."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Dlaczego mój towar nie trafia do pliku dla Google?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Towar musi być widoczny w sklepie i mieć włączone „Udostępniaj poza sklepem”. Sprawdź też, czy co najmniej jeden towar jest udostępniony dla tego pliku."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Dlaczego Google nie może pobrać mojego pliku po 30 dniach?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Według pomocy IdoSell po 30 dniach plik jest ograniczany do pobierania przez Google. Użyj przycisku „Resetuj” w ustawieniach pliku."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy IdoSell wysyła opinie do Google?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak, ma moduły opinii konsumenckich i ocen produktów. Wymagają konta Merchant Center z aktywnym plikiem produktowym i odpowiedniej liczby opinii."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ile kosztuje wdrożenie?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Zaczynamy od bezpłatnego audytu. Potem pracujemy od 800 zł netto miesięcznie, bez długich umów."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 66,
     "title": "Czy agentic commerce się opłaca małemu sklepowi? Liczby i 3 tanie kroki",
     "seoTitle": "Czy agentic commerce się opłaca? Liczby dla małego sklepu",
     "meta_description": "Dowiedz się, czy agentic commerce się opłaca. Dane z badań o ruchu z AI, sytuacja w Polsce i 3 tanie kroki dla Twojego sklepu.",
@@ -5853,7 +5940,7 @@
     }
   },
   {
-    "id": 66,
+    "id": 67,
     "title": "Agentic commerce w WooCommerce: czy AI kupi w Twoim sklepie i co zrobić dziś",
     "seoTitle": "WooCommerce i agentic commerce: co działa dziś, co wkrótce",
     "meta_description": "Agentic commerce w WooCommerce: czy AI kupi w Twoim sklepie? Co już działa, co jest wkrótce i 4 kroki na dziś.",
@@ -5940,7 +6027,7 @@
     }
   },
   {
-    "id": 67,
+    "id": 68,
     "title": "Marka modowa i sklep odzieżowy w ChatGPT: czy klient kupi swój rozmiar?",
     "seoTitle": "Sklep odzieżowy w ChatGPT: czy klient kupi swój rozmiar?",
     "meta_description": "Sklep odzieżowy w ChatGPT: co klient zobaczy przed zakupem? Sprawdź 5 warunków, od tabeli rozmiarów po zwroty.",
@@ -6027,7 +6114,7 @@
     }
   },
   {
-    "id": 68,
+    "id": 69,
     "title": "Pozycjonowanie Kraków: cena od 800 zł, Google i ChatGPT [2026]",
     "seoTitle": "Pozycjonowanie Kraków: od 800 zł | BoostNow",
     "meta_description": "Ile kosztuje pozycjonowanie w Krakowie? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
@@ -6109,7 +6196,7 @@
     }
   },
   {
-    "id": 69,
+    "id": 70,
     "title": "SEO dla Firm Barczewo — Strategia Pozycjonowania Małych Firm [2026]",
     "seoTitle": "SEO dla Firm Barczewo — Pozycjonowanie 2026",
     "meta_description": "SEO dla firm Barczewo 2026 — strategia dla małych firm z gminy warmińsko-mazurskiej. Zerowa konkurencja, TOP 1 w 2-4 tygodnie. BoostNow.",
@@ -6191,7 +6278,7 @@
     }
   },
   {
-    "id": 70,
+    "id": 71,
     "title": "SEO Co To Jest — Szybka Odpowiedź + Praktyczna Mapa Dyscypliny [2026]",
     "seoTitle": "SEO Co To Jest — Szybka Odpowiedź + Mapa 2026",
     "meta_description": "SEO co to jest 2026 — szybka odpowiedź + praktyczna mapa. Case Caruma: cytowania w AI Overview obok KPMG w 90 dni. BoostNow.",
@@ -6292,7 +6379,7 @@
     }
   },
   {
-    "id": 71,
+    "id": 72,
     "title": "SEO Agency for International Markets — Poland-Based, Global Clients [2026]",
     "seoTitle": "SEO Agency — International SEO for Polish B2B 2026",
     "meta_description": "SEO agency for international markets 2026 — Poland-based, global clients (Caruma, SU-2 Kiteboards). Documented AI Overview citations. BoostNow.",
@@ -6378,7 +6465,7 @@
     }
   },
   {
-    "id": 72,
+    "id": 73,
     "title": "Marketing Internetowy Dywity — Strategia dla Firm Satelitarnych Olsztyna [2026]",
     "seoTitle": "Marketing Internetowy Dywity — Strategia 2026",
     "meta_description": "Marketing internetowy Dywity 2026 — strategia dla firm satelitarnych Olsztyna. Zerowa konkurencja lokalna, szybki TOP 1. BoostNow.",
@@ -6464,7 +6551,7 @@
     }
   },
   {
-    "id": 73,
+    "id": 74,
     "title": "ChatGPT poleca fałszywe sklepy? Jak chronić swój sklep i klientów",
     "seoTitle": "ChatGPT poleca fałszywe sklepy? Jak chronić swój sklep",
     "meta_description": "Fałszywy sklep podszywa się pod Twój? Sprawdź w 5 minut, co widzi klient w ChatGPT, i zrób 5 kroków ochrony.",
@@ -6551,7 +6638,7 @@
     }
   },
   {
-    "id": 74,
+    "id": 75,
     "title": "Pozycjonowanie Lokalne dla Sklepów w Stawigudzie — Stacjonarne i e-Commerce [2026]",
     "seoTitle": "Pozycjonowanie Lokalne Sklepów Stawiguda 2026",
     "meta_description": "Pozycjonowanie lokalne sklepów Stawiguda 2026 — sklepy stacjonarne i e-Commerce z gminy. Pakiety od 1 200 PLN. BoostNow.",
@@ -6633,7 +6720,7 @@
     }
   },
   {
-    "id": 75,
+    "id": 76,
     "title": "Kancelaria i biuro rachunkowe w ChatGPT: jak trafić do poleceń AI",
     "seoTitle": "Kancelaria i biuro rachunkowe w ChatGPT | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twoją kancelarię albo biuro rachunkowe? Specjalizacje, ludzie z uprawnieniami, ceny i YMYL.",
@@ -6727,7 +6814,7 @@
     }
   },
   {
-    "id": 76,
+    "id": 77,
     "title": "Ruch z ChatGPT w Google Analytics: jak sprawdzić, ilu klientów przysłało AI",
     "seoTitle": "Ruch z ChatGPT w Google Analytics: jak go znaleźć | BoostNow",
     "meta_description": "Jak sprawdzić ruch z ChatGPT w Google Analytics 4? Kanał „Asystent AI” krok po kroku i czego nie pokazuje. Instrukcja dla sklepu.",
@@ -6814,7 +6901,7 @@
     }
   },
   {
-    "id": 77,
+    "id": 78,
     "title": "Pozycjonowanie Google — Jak Działa Algorytm i Co Decyduje o Pozycji [2026]",
     "seoTitle": "Pozycjonowanie Google — Sygnały Rankingowe 2026",
     "meta_description": "Pozycjonowanie Google — jak działa algorytm i co decyduje o pozycji w 2026. 200+ sygnałów rankingowych. Case Caruma: TOP 1-2 w 90 dni. BoostNow.",
@@ -6916,7 +7003,7 @@
     }
   },
   {
-    "id": 78,
+    "id": 79,
     "title": "Płatność w ChatGPT: czy klient zapłaci w czacie, czy w Twoim sklepie?",
     "seoTitle": "Płatność w ChatGPT: klient zapłaci w czacie czy w sklepie?",
     "meta_description": "W Polsce nie da się zapłacić w ChatGPT. Klient znajduje tam produkt, ale płaci w Twoim sklepie. Sprawdź, co to znaczy dla sprzedaży.",
@@ -7003,7 +7090,7 @@
     }
   },
   {
-    "id": 79,
+    "id": 80,
     "title": "Agencja Reklamowa Stawiguda — Meta Ads, Google Ads, Social Media, Branding [2026]",
     "seoTitle": "Agencja Reklamowa Stawiguda — Meta + Google Ads 2026",
     "meta_description": "Agencja reklamowa Stawiguda 2026 — Meta Ads, Google Ads, social media, branding dla firm z gminy. Pakiety od 1 500 PLN. BoostNow.",
@@ -7085,7 +7172,7 @@
     }
   },
   {
-    "id": 80,
+    "id": 81,
     "title": "Projektowanie Stron WWW Stawiguda — Strony dla Firm Lokalnych [2026]",
     "seoTitle": "Projektowanie Stron WWW Stawiguda — Pakiety 2026",
     "meta_description": "Projektowanie stron www Stawiguda 2026 — strona dla firmy z gminy z SEO od dnia 1. Pakiety od 4 500 PLN. BoostNow.",
@@ -7167,7 +7254,7 @@
     }
   },
   {
-    "id": 81,
+    "id": 82,
     "title": "Pozycjonowanie Jonkowo: czy klient znajdzie Twoją firmę? Test na 10 minut",
     "seoTitle": "Pozycjonowanie Jonkowo: czy klient znajdzie Twoją firmę?",
     "meta_description": "Pozycjonowanie Jonkowo: sprawdź w 10 minut, czy klient znajdzie firmę w Google, na mapie i w ChatGPT. Audyt bezpłatny.",
@@ -7254,7 +7341,7 @@
     }
   },
   {
-    "id": 82,
+    "id": 83,
     "title": "Tworzenie Stron Internetowych Olsztyn — Strony z SEO + GEO od Dnia 1 [2026]",
     "seoTitle": "Tworzenie Stron Internetowych Olsztyn 2026",
     "meta_description": "Tworzenie stron internetowych Olsztyn 2026 — strony z SEO + GEO od dnia 1 dla firm miejskich. Pakiety od 6 500 PLN. BoostNow.",
@@ -7336,7 +7423,7 @@
     }
   },
   {
-    "id": 83,
+    "id": 84,
     "title": "Pozycjonowanie w AI: Co Musi Wiedzieć Twoja Firma w 2026",
     "seoTitle": "Pozycjonowanie w AI — Czy ChatGPT Zna Twoją Firmę?",
     "meta_description": "Pozycjonowanie w AI — case Caruma: 151k wyświetleń w 90 dni, cytowania w Google AI Overview obok KPMG. Sprawdź widoczność Twojej firmy z BoostNow.",
@@ -7440,7 +7527,7 @@
     }
   },
   {
-    "id": 84,
+    "id": 85,
     "title": "Sklep na PrestaShop w ChatGPT: moduł nie wystarczy, liczy się 5 warunków",
     "seoTitle": "Czy ChatGPT poleci Twój sklep na PrestaShop? 5 warunków",
     "meta_description": "Moduł z czatem w PrestaShop nie sprawi, że AI poleci Twój sklep. Sprawdź 5 warunków, które to robią, i co zrobisz sam.",
@@ -7527,7 +7614,7 @@
     }
   },
   {
-    "id": 85,
+    "id": 86,
     "title": "Sklep na Shoperze w ChatGPT: 5 rzeczy, żeby AI polecało Twoje produkty",
     "seoTitle": "Czy ChatGPT poleci Twój sklep na Shoperze? 5 warunków",
     "meta_description": "Shoper nie ma gotowego połączenia z ChatGPT, ale Twój sklep i tak może tam trafić. Sprawdź 5 warunków i co zrobisz sam.",
@@ -7614,7 +7701,7 @@
     }
   },
   {
-    "id": 86,
+    "id": 87,
     "title": "Pozycjonowanie Katowice: cena od 800 zł, Google i ChatGPT [2026]",
     "seoTitle": "Pozycjonowanie Katowice: od 800 zł | BoostNow",
     "meta_description": "Ile kosztuje pozycjonowanie w Katowicach? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
@@ -7696,7 +7783,7 @@
     }
   },
   {
-    "id": 87,
+    "id": 88,
     "title": "Marketing dla Małych Firm Olsztynek — Strategia 2026 dla Historycznej Gminy",
     "seoTitle": "Marketing dla Małych Firm Olsztynek — Strategia 2026",
     "meta_description": "Marketing dla małych firm Olsztynek 2026 — strategia dla gminy historycznej i bramy autostrady A7. Pakiety od 900 PLN. BoostNow.",
@@ -7778,7 +7865,7 @@
     }
   },
   {
-    "id": 88,
+    "id": 89,
     "title": "Jak Google AI wybiera produkty: co może zrobić Twój sklep i co ustawić dziś",
     "seoTitle": "Jak Google AI wybiera produkty: co może zrobić Twój sklep",
     "meta_description": "Jak Google AI wybiera produkty: fakty z Google z 11.01.2026 i 4 kroki w Merchant Center dla polskiego sklepu.",
@@ -7865,7 +7952,7 @@
     }
   },
   {
-    "id": 89,
+    "id": 90,
     "title": "Agencja Marketingowa Blisko Jaroty Olsztyn — Hiperlokalna Strategia [2026]",
     "seoTitle": "Agencja Marketingowa Blisko Jaroty Olsztyn 2026",
     "meta_description": "Agencja marketingowa blisko Jaroty Olsztyn 2026 — hiperlokalna strategia dla firm z największej dzielnicy Olsztyna. Pakiety od 1 200 PLN. BoostNow.",
@@ -7947,7 +8034,7 @@
     }
   },
   {
-    "id": 90,
+    "id": 91,
     "title": "Jak pojawić się w Google AI Overviews? 6 kroków, żeby AI polecało Twój sklep",
     "seoTitle": "Jak pojawić się w Google AI Overviews? 6 kroków | BoostNow",
     "meta_description": "Chcesz, żeby Google AI polecało Twój sklep nad wynikami? 6 kroków, test w 5 minut i przykład sklepu, który to osiągnął.",
@@ -8034,7 +8121,7 @@
     }
   },
   {
-    "id": 91,
+    "id": 92,
     "title": "AEO Co To Jest — Answer Engine Optimization Wyjaśnione",
     "seoTitle": "AEO Co To Jest — Answer Engine Optimization 2026",
     "meta_description": "AEO co to jest? Optymalizacja pod Google AI Overview i Featured Snippet. Case Caruma — cytowania obok KPMG i Komisji Europejskiej w 90 dni.",
@@ -8136,7 +8223,7 @@
     }
   },
   {
-    "id": 92,
+    "id": 93,
     "title": "Czy Polacy kupują przez AI? Dane z badań i 4 kroki dla sklepu",
     "seoTitle": "Czy Polacy kupują przez AI? Liczby i 4 kroki dla sklepu",
     "meta_description": "Gdzie Polacy kończą zakup po poradzie AI? 53% na platformach handlowych, 13% w czacie. Dane z badań i 4 kroki dla sklepu.",
@@ -8223,7 +8310,7 @@
     }
   },
   {
-    "id": 93,
+    "id": 94,
     "title": "Audyt sklepu pod AI: co sprawdzamy, co dostajesz i jak go zamówić",
     "seoTitle": "Audyt sklepu pod AI: co sprawdzamy i co dostajesz za darmo",
     "meta_description": "Audyt sklepu pod AI: co sprawdzamy w 4 obszarach i co dostajesz. Bezpłatnie, 3 priorytety, bez gwarancji polecenia.",
@@ -8310,7 +8397,7 @@
     }
   },
   {
-    "id": 94,
+    "id": 95,
     "title": "Gabinet w ChatGPT: jak dentysta, fizjoterapeuta i psycholog trafiają do poleceń AI",
     "seoTitle": "Gabinet w ChatGPT: jak AI poleca dentystę i fizjo | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój gabinet? Co podać na stronie, jak pisać o zdrowiu (YMYL) i jak sprawdzić polecenia AI.",

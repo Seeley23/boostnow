@@ -179,3 +179,4 @@ Sprawdzimy sklep w Google, Gemini, ChatGPT i Perplexity. Pokażemy, co poprawić
 *[Sklep w Gemini →](/blog/sklep-w-gemini)*
 *[Jak Google AI wybiera produkty →](/blog/jak-google-ai-wybiera-produkty)*
 *[Agentic commerce w WooCommerce →](/blog/agentic-commerce-woocommerce)*
+*[IdoSell i Google Merchant Center →](/blog/idosell-google-merchant-center)*
