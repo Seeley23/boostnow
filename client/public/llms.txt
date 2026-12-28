@@ -80,6 +80,7 @@ Szczegóły zawsze indywidualne — skontaktuj się po wycenę.
 - [Odrzucone produkty w Merchant Center: 6 przyczyn i jak je naprawić](https://boostnow.pl/blog/odrzucone-produkty-merchant-center): wg pomocy Google: odrzucenie czy ostrzeżenie, niezgodna cena i dostępność, GTIN, zdjęcia, 4 kroki naprawy
 - [Ile sprzedaży daje ChatGPT sklepowi? Liczby z badań i jak policzyć u siebie](https://boostnow.pl/blog/ile-sprzedazy-daje-chatgpt): Similarweb, SE Ranking, Salesforce, Allegro: wizyty, wpływ i miejsce zakupu, pomiar w GA4
 - [Agenci AI w e-commerce: 2 rodzaje i co zrobić w małym sklepie](https://boostnow.pl/blog/agenci-ai-w-e-commerce): agent klienta i agent sklepu; dane Salesforce (z zastrzeżeniami), Allegro, zakupy w czacie tylko USA; 4 kroki
+- [Marketing dla agentów AI: jak zostać wybranym przez agenta](https://boostnow.pl/blog/marketing-dla-agentow-ai): jak agent wybiera narzędzie (nazwa i opis), co robi mała firma, kiedy wtyczka/MCP; dane Salesforce, Allegro, dokumentacja OpenAI i Anthropic
 - [Zakupy przez AI w grudniu 2026: co zmieniło się dla sklepu](https://boostnow.pl/blog/zakupy-przez-ai-grudzien-2026)
 - [Audyt sklepu pod AI: co sprawdzamy i co dostajesz za darmo](https://boostnow.pl/blog/audyt-sklepu-pod-ai)
 
