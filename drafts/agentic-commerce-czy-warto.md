@@ -57,7 +57,9 @@ Zakupy wprost w czacie to inna sprawa. Strona OpenAI dla sprzedawców podaje, ż
 
 ## Czy klienci z AI są lepsi? {#jakosc}
 
-SE Ranking podaje, że wizyty z AI trwały o 67,7% dłużej niż pozostałe. To dobry sygnał, ale nie dowód sprzedaży.
+SE Ranking podaje, że wizyty z AI trwały o 67,7% dłużej (9 min 19 s wobec 5 min 33 s w wyszukiwarce). Dane pochodzą ze stycznia–kwietnia 2025.
+
+To dobry sygnał, ale nie dowód sprzedaży.
 
 Dłuższa wizyta może znaczyć zainteresowanie. Może też znaczyć, że klient dłużej szukał informacji.
 
@@ -133,3 +135,4 @@ Sprawdzimy sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, co poprawić
 *[Agentic commerce: co to jest? →](/blog/agentic-commerce)*
 *[Produkty w ChatGPT →](/blog/produkty-w-chatgpt)*
 *[UCP Google w Polsce →](/blog/ucp-google-sklep-w-polsce)*
+*[Agentic commerce w WooCommerce →](/blog/agentic-commerce-woocommerce)*

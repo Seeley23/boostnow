@@ -266,3 +266,4 @@
 ## 27.12.2026
 - Nowy wpis /blog/agentic-commerce-czy-warto (rec recg9FmkmIIzn34eA): luka PL w SERP „agentic commerce czy warto”. Badanie: .seoagent/research/agentic-commerce-slowa-2712.md. Wpis GA4 już istniał (6.12), nie dublowany.
 - Link przychodzący do /blog/agentic-commerce-czy-warto z /blog/agentic-commerce; dateModified GA4 w schema; fraza w Frazy (rec6KSybFPyYqTOUs).
+- 28.12.2026: wpis /blog/agentic-commerce-woocommerce (rec rech8e2HcVheF3cRV); korekta w agentic-commerce-czy-warto (67,7% = dane I-IV 2025) i link; host woocommerce.com dodany (zgoda wlasciciela); literowka „placzacy” w rekordzie poprawiona zamiana.
