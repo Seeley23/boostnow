@@ -151,3 +151,4 @@ Sprawdzimy sklep w Google, Gemini, ChatGPT i Perplexity. Pokażemy, co poprawić
 *[Konfiguracja Google Merchant Center →](/blog/google-merchant-center-konfiguracja)*
 *[IdoSell i Google Merchant Center →](/blog/idosell-google-merchant-center)*
 *[Sklep w Gemini →](/blog/sklep-w-gemini)*
+*[Brak GTIN w Merchant Center: jak nie stracić produktów →](/blog/brak-gtin-w-merchant-center)*
