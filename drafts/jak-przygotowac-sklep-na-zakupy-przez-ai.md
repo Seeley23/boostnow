@@ -130,7 +130,7 @@ Tak, jeśli klient i robot znajdą w sklepie zwroty, dostawę, dane firmy i opin
 
 Lista produktów nie opisze zwrotów, dostawy, danych firmy i opinii. Dopisz je na stronie. Sprawdza je też człowiek przed zakupem.
 
-Nie kupuj opinii. UOKiK w komunikacie z 5 listopada 2026 podał, że kary za fałszywe opinie przekroczyły łącznie 220 tys. zł (decyzje nieprawomocne). O zbieraniu opinii zgodnie z zasadami: [opinie klientów a polecenia ChatGPT](/blog/opinie-klientow-a-polecenia-chatgpt).
+Nie kupuj opinii. O zbieraniu ich zgodnie z zasadami: [opinie klientów a polecenia ChatGPT](/blog/opinie-klientow-a-polecenia-chatgpt).
 
 ---
 

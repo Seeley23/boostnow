@@ -25,7 +25,7 @@
 | Dane strukturalne + feed = większa kwalifikowalność | developers.google.com/search/docs/.../product |
 | SE Ranking 1,18%, 101 574 stron | seranking.com/blog/ai-traffic-research-study/ |
 | Allegro/Minds&Roses 33%, 53/19/13% | media.allegro.pl/478795-… |
-| UOKiK >220 tys. zł | NIE otwarto w tej sesji; liczba przeniesiona z katalogu .seoagent/research/zrodla-agentic-commerce.md (poz. 12). Do ponownego otwarcia przed publikacją albo usunąć zdanie. Brak pozycji w liście źródeł wpisu. |
+| UOKiK (kary za opinie) | zdanie usunięte ze szkicu: źródło nieotwarte w tej sesji |
 
 ## Czego nie udało się zweryfikować
 - ap2-protocol.org, platform.openai.com, agenticcommerce.dev: hosty niedozwolone w sesji. Opis AP2 ogranicza się do zdań z posta Google; ACP nie ma własnej strony specyfikacji w źródłach.
