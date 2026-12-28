@@ -129,3 +129,4 @@ Sprawdzimy sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, co poprawić
 *[Czy Polacy kupują przez AI? →](/blog/czy-polacy-kupuja-przez-ai)*
 *[Czy agentic commerce się opłaca małemu sklepowi? →](/blog/agentic-commerce-czy-warto)*
 *[Ruch z ChatGPT w Google Analytics →](/blog/ruch-z-chatgpt-w-google-analytics)*
+*[Agenci AI w e-commerce: 2 rodzaje →](/blog/agenci-ai-w-e-commerce)*

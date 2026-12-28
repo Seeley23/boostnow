@@ -178,3 +178,4 @@ Sprawdzimy Twój sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, przy j
 *[Ile kosztuje pozycjonowanie w ChatGPT →](/blog/ile-kosztuje-pozycjonowanie-w-chatgpt)*
 *[Jak pojawić się w Google AI Overviews →](/blog/seo-pod-ai-overviews)*
 *[Czy Polacy kupują przez AI? →](/blog/czy-polacy-kupuja-przez-ai)*
+*[Agenci AI w e-commerce: 2 rodzaje →](/blog/agenci-ai-w-e-commerce)*
