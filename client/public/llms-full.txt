@@ -369,6 +369,7 @@ Chcesz, żeby Gemini pokazywało produkty Twojego sklepu? Zacznij od Google Merc
 - [4 kroki, żeby Twoje produkty trafiły do Gemini](#kroki)
 - [A przycisk „Kup” w Gemini?](#kup)
 - [Test: co Gemini mówi o Twoich produktach](#test)
+- [Ile ruchu daje Gemini?](#skala)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
@@ -376,7 +377,7 @@ Chcesz, żeby Gemini pokazywało produkty Twojego sklepu? Zacznij od Google Merc
 
 > **Krótka odpowiedź**
 > Zakupy w Gemini nie działają jeszcze w Polsce: Polski nie ma na liście krajów w pomocy Google. Możesz się jednak przygotować już dziś. Gemini korzysta z danych zakupowych Google. Darmowe informacje o produktach z Google Merchant Center mogą pojawiać się w Gemini. Kluczowe są więc: konto w Merchant Center, włączone darmowe informacje o produktach i zgodne dane w sklepie.
-> *Aktualizacja: grudzień 2026*
+> *Aktualizacja: 28 grudnia 2026*
 
 ---
 
@@ -440,7 +441,7 @@ Google ma też zakupy bez wychodzenia z czatu. Działają na nowym standardzie U
 
 Według pomocy Merchant Center ta funkcja dotyczy produktów w USA, Kanadzie i Australii. Na razie mają ją wybrane sklepy, które zgłosiły się przez formularz. Google pisze, że sklep pozostaje wtedy sprzedawcą.
 
-Dla polskiego sklepu to temat na później. Szerzej opisujemy go w artykule [Agen
+Dla polskiego sklepu to temat na później. 
 
 ---
 

@@ -7,6 +7,7 @@ Klient nie przegląda już 20 sklepów. Prosi AI, żeby zrobiło to za niego.
 - [Test w 10 minut: czy AI poleca Twój sklep?](#test)
 - [5 rzeczy, które zwiększają szansę na polecenie](#kroki)
 - [Czy trzeba zgłosić sklep do ChatGPT?](#zgloszenie)
+- [Ile to dziś znaczy dla sklepu?](#skala)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
@@ -14,7 +15,7 @@ Klient nie przegląda już 20 sklepów. Prosi AI, żeby zrobiło to za niego.
 
 > **Krótka odpowiedź**
 > Agent zakupowy AI to asystent, który w imieniu klienta szuka produktów, porównuje oferty i wskazuje, gdzie kupić. W ChatGPT działa już asystent zakupowy, który przeszukuje internet i tworzy dla klienta przewodnik z produktami. Twój sklep zostanie polecony tylko wtedy, gdy AI może przeczytać jego stronę i znajdzie na niej jasne dane: co to za produkt, dla kogo, ile kosztuje i czy jest dostępny. Sprawdzisz to sam w 10 minut.
-> *Aktualizacja: grudzień 2026*
+> *Aktualizacja: 28 grudnia 2026*
 
 ---
 
@@ -116,6 +117,26 @@ Ile kosztuje praca nad tym, żeby AI polecało sklep, opisujemy w artykule [Ile 
 
 ---
 
+## Ile to dziś znaczy dla sklepu? {#skala}
+
+SE Ranking zbadał 101 574 strony na danych z Google Analytics. Udział AI w wizytach rósł tak:
+
+| Miesiąc | Udział AI w wizytach |
+|---|---|
+| styczeń 2025 | 0,11% |
+| listopad 2025 | 0,32% |
+| listopad 2026 | 1,18% (około 1 na 85) |
+
+W Polsce z narzędzi AI korzystało w dniach 1–15 grudnia 2026 ponad 16 mln internautów (54,8%). Przeciętnego dnia było to 5,9 mln osób, a ChatGPT miał blisko 3,7 mln dziennie. Pomiar to Mediapanel i Gemius.
+
+**Wynik:** AI używa dużo osób, ale do sklepów przychodzi z niego jeszcze niewiele wizyt. Ten udział rośnie.
+
+Pamiętaj o ograniczeniach.
+
+SE Ranking to średnia ze świata z podłączoną analityką, nie polskie sklepy. Wizyty to nie sprzedaż. Czy to się opłaca małemu sklepowi, opisujemy w artykule [Czy agentic commerce się opłaca?](/blog/agentic-commerce-czy-warto).
+
+---
+
 ## Najczęściej zadawane pytania {#faq}
 
 **Co to są agenci zakupowi AI?**
@@ -139,6 +160,8 @@ Zadaj w tymczasowym czacie ChatGPT 5 pytań, które zadałby Twój klient, bez n
 
 1. OpenAI. *Przedstawiamy asystenta zakupowego w ChatGPT.* https://openai.com/pl-PL/index/chatgpt-shopping-research/
 2. OpenAI. *Power product discovery in ChatGPT* (strona dla sprzedawców, sprawdzona 3 grudnia 2026). https://chatgpt.com/merchants/
+3. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (otwarte 28 grudnia 2026).
+4. Mediapanel, Gemius (grudzień 2026). *Co piąty internauta w Polsce korzysta z narzędzi AI.* https://gemius.com/pl/news/mediapanel-co-piaty-internauta-w-polsce-korzysta-z-narzedzi-ai-przecietnego-dnia/ (otwarte 28 grudnia 2026).
 
 ---
 

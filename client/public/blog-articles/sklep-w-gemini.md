@@ -6,6 +6,7 @@ Chcesz, żeby Gemini pokazywało produkty Twojego sklepu? Zacznij od Google Merc
 - [4 kroki, żeby Twoje produkty trafiły do Gemini](#kroki)
 - [A przycisk „Kup” w Gemini?](#kup)
 - [Test: co Gemini mówi o Twoich produktach](#test)
+- [Ile ruchu daje Gemini?](#skala)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
@@ -13,7 +14,7 @@ Chcesz, żeby Gemini pokazywało produkty Twojego sklepu? Zacznij od Google Merc
 
 > **Krótka odpowiedź**
 > Zakupy w Gemini nie działają jeszcze w Polsce: Polski nie ma na liście krajów w pomocy Google. Możesz się jednak przygotować już dziś. Gemini korzysta z danych zakupowych Google. Darmowe informacje o produktach z Google Merchant Center mogą pojawiać się w Gemini. Kluczowe są więc: konto w Merchant Center, włączone darmowe informacje o produktach i zgodne dane w sklepie.
-> *Aktualizacja: grudzień 2026*
+> *Aktualizacja: 28 grudnia 2026*
 
 ---
 
@@ -97,6 +98,20 @@ Ruch z Gemini zmierzysz w Google Analytics 4, w kanale „Asystent AI”. Instru
 
 ---
 
+## Ile ruchu daje Gemini? {#skala}
+
+SE Ranking zbadał 101 574 strony na danych z Google Analytics, do listopada 2026. Gemini dawało 3,29% wizyt z AI, a ChatGPT 95,66%. Całe AI dawało 1,18% wszystkich wizyt.
+
+Z tych liczb wychodzi, że Gemini to około 0,04% wszystkich wizyt. To nasze wyliczenie, nie wynik z badania.
+
+W Polsce użytkowników jest więcej. Mediapanel i Gemius mierzyli to w dniach 1–15 grudnia 2026. Narzędzi AI marki Google używało przeciętnego dnia 2,4 mln internautów, ChatGPT blisko 3,7 mln.
+
+**Wynik:** Gemini ma w Polsce wielu użytkowników, ale ruchu do sklepów daje dziś niewiele.
+
+Pamiętaj o różnicy. Gemius liczy osoby, SE Ranking liczy wizyty na stronach. Badanie SE Ranking to średnia ze świata, nie z Polski.
+
+---
+
 ## Najczęściej zadawane pytania {#faq}
 
 **Czy zakupy w Gemini działają w Polsce?**
@@ -122,6 +137,8 @@ Na razie nie w Polsce. Zakupy w czacie działają dla wybranych sklepów w USA, 
 2. Google Merchant Center Help. *Free listings for products* (sprawdzone 10 grudnia 2026). https://support.google.com/merchants/answer/13889434?hl=en
 3. Google Merchant Center Help. *About the Universal Commerce Protocol (UCP) and UCP-powered checkout feature on Google* (sprawdzone 10 grudnia 2026). https://support.google.com/merchants/answer/16837055?hl=en
 4. Google. *4 ways Google's Shopping Graph helps you find what you want* (7 lutego 2023). https://blog.google/products-and-platforms/products/shopping/shopping-graph-explained/
+5. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (otwarte 28 grudnia 2026).
+6. Mediapanel, Gemius (grudzień 2026). *Co piąty internauta w Polsce korzysta z narzędzi AI.* https://gemius.com/pl/news/mediapanel-co-piaty-internauta-w-polsce-korzysta-z-narzedzi-ai-przecietnego-dnia/ (otwarte 28 grudnia 2026).
 
 ---
 
