@@ -268,3 +268,4 @@
 - Link przychodzący do /blog/agentic-commerce-czy-warto z /blog/agentic-commerce; dateModified GA4 w schema; fraza w Frazy (rec6KSybFPyYqTOUs).
 - 28.12.2026: wpis /blog/agentic-commerce-woocommerce (rec rech8e2HcVheF3cRV); korekta w agentic-commerce-czy-warto (67,7% = dane I-IV 2025) i link; host woocommerce.com dodany (zgoda wlasciciela); literowka „placzacy” w rekordzie poprawiona zamiana.
 - 28.12.2026: dane z badań dodane do wpisów seo-pod-ai-overviews (Ahrefs, Gemius), sklep-w-gemini i agenci-zakupowi-ai (SE Ranking, Gemius). Korekta nazwy: Gemini 0,04% = nasze wyliczenie, oznaczone w tekście.
+- 28.12.2026: katalog źródeł agentic commerce (.seoagent/research/zrodla-agentic-commerce.md): 12 otwartych (SE Ranking, Gemius, Allegro/Minds&Roses, Similarweb, Salesforce, Ahrefs x2, Arlek, WooCommerce, Google, OpenAI, UOKiK); McKinsey i Adobe nie otwierają się, Visa i BCG 403. Dodane hosty: Adobe, Salesforce, McKinsey, Similarweb, Visa, BCG, Allegro media.
