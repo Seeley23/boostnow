@@ -14,7 +14,7 @@ Płacisz za ChatGPT Plus, a ChatGPT poleca inne sklepy? To osobne koszty.
 
 > **Krótka odpowiedź**
 > Pozycjonowanie sklepu w ChatGPT i innych AI to stała praca nad stroną, a nie opłata dla OpenAI czy Google. W BoostNow zaczynamy od bezpłatnego audytu, a potem pracujemy od 800 zł netto miesięcznie, bez długich umów. Za samo pojawienie się w odpowiedzi ChatGPT, Gemini czy Google AI nikomu nie płacisz. Płacisz za pracę: opisy produktów, dane w Google Merchant Center, dostęp robotów AI do strony i comiesięczne sprawdzanie wyników.
-> *Aktualizacja: grudzień 2026*
+> *Aktualizacja: 28 grudnia 2026*
 
 ---
 
@@ -94,6 +94,8 @@ Pomnóż te trzy liczby. Wynik porównaj z miesięcznym kosztem pracy. Jeśli za
 
 Zmierz punkt startowy przed rozpoczęciem pracy. Wtedy po kilku miesiącach zobaczysz różnicę, a nie tylko obietnice.
 
+Skalę swojego ruchu możesz porównać z rynkiem. Według SE Ranking (22 grudnia 2026) AI dawało 1,18% wizyt na 101 574 stronach w listopadzie 2026. To dane z analityki tej firmy, bez wyników sprzedaży i bez podziału na Polskę. Więcej w artykule [Ile sprzedaży daje ChatGPT sklepowi?](/blog/ile-sprzedazy-daje-chatgpt).
+
 **Przykład z naszej pracy.** Firma B2B Caruma w 90 dni miała 151 tys. wyświetleń w Google i 50 wizyt z Gemini i Perplexity. Sklep SU-2 Kiteboards pojawił się 4 razy w jednej odpowiedzi AI Google po 120 dniach pracy.
 
 Kliknięcia z AI w Google sprawdzisz w Search Console. Opisujemy to w artykule [Czy Google AI przysyła Ci klientów?](/blog/search-console-raport-ai).
@@ -133,6 +135,7 @@ U naszych klientów pierwsze pojawienia w podsumowaniach AI Google przychodzą z
 1. Google Search Central. *AI features and your website.* https://developers.google.com/search/docs/appearance/ai-features
 2. Google Search Central. *Optimizing your website for generative AI features on Google Search.* https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
 3. Wyniki Google dla fraz „ile kosztuje pozycjonowanie sklepu internetowego” i „ile kosztuje pozycjonowanie w ai”, sprawdzone 3 grudnia 2026.
+4. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (otwarte 28 grudnia 2026).
 
 ---
 
