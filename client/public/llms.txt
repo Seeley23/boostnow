@@ -77,6 +77,7 @@ Szczegóły zawsze indywidualne — skontaktuj się po wycenę.
 - [Czy Polacy kupują przez AI? Dane z badań i 4 kroki dla sklepu](https://boostnow.pl/blog/czy-polacy-kupuja-przez-ai): badanie Customer Journey 2026 (33% używa AI, gdzie kończą zakup), Similarweb, Gemius, SE Ranking
 - [Konfiguracja Google Merchant Center: 7 kroków, żeby produkty trafiły do Google i Gemini](https://boostnow.pl/blog/google-merchant-center-konfiguracja): wg pomocy Google: bezpłatne informacje o produktach, wymagane dane, typowe błędy, co zrobić samemu
 - [IdoSell i Google Merchant Center: konfiguracja w 6 krokach](https://boostnow.pl/blog/idosell-google-merchant-center): wg pomocy IdoSell i Google: plik produktowy, dlaczego towar nie trafia do Google, ceny promocyjne, opinie
+- [Odrzucone produkty w Merchant Center: 6 przyczyn i jak je naprawić](https://boostnow.pl/blog/odrzucone-produkty-merchant-center): wg pomocy Google: odrzucenie czy ostrzeżenie, niezgodna cena i dostępność, GTIN, zdjęcia, 4 kroki naprawy
 - [Zakupy przez AI w grudniu 2026: co zmieniło się dla sklepu](https://boostnow.pl/blog/zakupy-przez-ai-grudzien-2026)
 - [Audyt sklepu pod AI: co sprawdzamy i co dostajesz za darmo](https://boostnow.pl/blog/audyt-sklepu-pod-ai)
 

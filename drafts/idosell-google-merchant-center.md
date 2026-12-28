@@ -176,3 +176,4 @@ Sprawdzimy sklep w Google, Gemini, ChatGPT i Perplexity. Pokażemy, co poprawić
 *[Konfiguracja Google Merchant Center →](/blog/google-merchant-center-konfiguracja)*
 *[Sklep IdoSell w ChatGPT →](/blog/sklep-idosell-w-chatgpt)*
 *[Sklep w Gemini →](/blog/sklep-w-gemini)*
+*[Odrzucone produkty w Merchant Center →](/blog/odrzucone-produkty-merchant-center)*
