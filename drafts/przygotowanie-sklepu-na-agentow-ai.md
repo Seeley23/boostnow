@@ -58,8 +58,6 @@ Z tych danych wynika jedno. AI doradza już dziś, ale klient w Polsce zwykle ko
 
 ---
 
----
-
 ## Czy Twój sklep jest gotowy? 8 pytań TAK/NIE {#lista}
 
 Zapisuj każde NIE. Na końcu policzysz wynik.
@@ -76,8 +74,6 @@ Zapisuj każde NIE. Na końcu policzysz wynik.
 **Wynik:** policz TAK. Każde NIE to zadanie. Zacznij od cen i opisów, bo tu zysk jest najszybszy.
 
 Wolisz, żebyśmy sprawdzili sklep za Ciebie? **[Bezpłatny audyt →](/audyt-ai-dla-sklepu)**
-
----
 
 ---
 
@@ -102,8 +98,6 @@ Jak założyć konto i listę, opisujemy w artykule [Merchant Center: konfigurac
 
 ---
 
----
-
 ## Czy opis produktu jest zapisany w kodzie strony? {#kod}
 
 Tak, warto go mieć, bo Google łączy dane ze strony i z listy produktów. Opis produktu w kodzie strony (dane strukturalne, schema Product) to ukryty dla klienta zapis nazwy, ceny i dostępności.
@@ -113,8 +107,6 @@ Google pisze w dokumentacji danych produktu, że dane strukturalne razem z list�
 Wynik dla sklepu: gdy cena w kodzie i na liście się różnią, Google musi wybierać. Nie wiemy, jak wybierze. Dlatego daj mu jedną wersję.
 
 Wiele platform sklepowych dodaje taki zapis automatycznie. Zapytaj osobę od sklepu, czy jest włączony i czy cena w nim jest aktualna.
-
----
 
 ---
 
@@ -144,8 +136,6 @@ Objawy blokady opisujemy w tekście [ChatGPT nie widzi mojego sklepu](/blog/chat
 
 ---
 
----
-
 ## Czym są protokoły ACP, UCP i AP2 i czy trzeba je wdrażać? {#protokoly}
 
 Protokół to wspólny język, w którym agent AI rozmawia ze sklepem. Dla polskiego sklepu to dziś warstwa na przyszłość, nie zadanie na ten tydzień.
@@ -161,8 +151,6 @@ Jedna zmiana jest ważna dla sklepów. 24 marca 2026 OpenAI napisało, że pierw
 Sklepy mogą teraz używać własnego koszyka. Listy produktów trafiają do ChatGPT przez ACP, na przykład przez Stripe albo Salesforce. Dane sklepów Shopify trafiają tam automatycznie.
 
 Co z tego wynika dla Ciebie: protokoły wdraża zwykle platforma sklepu albo operator płatności, a nie Ty. W UCP sprzedawca zostaje zarejestrowanym sprzedawcą i trzyma dane klientów. Szczegóły: [UCP w Polsce](/blog/ucp-google-sklep-w-polsce) i [płatność w czacie AI](/blog/agentic-checkout).
-
----
 
 ---
 
@@ -185,8 +173,6 @@ Większość punktów załatwisz sam w jedno popołudnie.
 
 ---
 
----
-
 ## Jak sprawdzić w ChatGPT, czy poleca Twój sklep? {#test}
 
 Wpisz pytanie, które zadałby Twój klient. Na przykład: „Poleć sklep, w którym kupię [Twój produkt]”.
@@ -194,8 +180,6 @@ Wpisz pytanie, które zadałby Twój klient. Na przykład: „Poleć sklep, w kt
 Zapisz, czy Twój sklep się pojawił i co o nim napisano. Powtórz test za miesiąc, a zobaczysz, czy poprawki działają.
 
 Czemu ChatGPT może nie widzieć sklepu, opisujemy w artykule [ChatGPT nie widzi mojego sklepu](/blog/chatgpt-nie-widzi-sklepu#test). Zakupy w Perplexity opisujemy w artykule [Perplexity zakupy](/blog/perplexity-zakupy). O podróbkach sklepów piszemy w artykule [ChatGPT poleca fałszywe sklepy](/blog/chatgpt-poleca-falszywe-sklepy). O opiniach klientów piszemy w artykule [Opinie klientów a polecenia ChatGPT](/blog/opinie-klientow-a-polecenia-chatgpt). O wyborze produktów przez Google AI piszemy w artykule [Jak Google AI wybiera produkty](/blog/jak-google-ai-wybiera-produkty). Co sprawdza bezpłatny audyt sklepu, opisujemy w artykule [Audyt sklepu pod AI](/blog/audyt-sklepu-pod-ai). Jak sprawdzić jeden produkt w ChatGPT, piszemy w artykule [Produkty w ChatGPT](/blog/produkty-w-chatgpt). Co zmieniło się w zakupach przez AI w grudniu, opisujemy w artykule [Zakupy przez AI w grudniu 2026](/blog/zakupy-przez-ai-grudzien-2026).
-
----
 
 ---
 
@@ -208,8 +192,6 @@ Nie wiemy trzech rzeczy i nie będziemy udawać, że jest inaczej.
 - **Jak dokładnie agent wybiera sklep.** Platformy nie publikują reguł rankingu. Kolejność warstw wynika z wymagań ich dokumentacji, nie z gwarancji polecenia.
 
 Dlatego nie obiecujemy miejsca w odpowiedziach AI. Obiecujemy porządek w danych, który pomaga także w zwykłym Google.
-
----
 
 ---
 
