@@ -181,3 +181,4 @@ Sprawdzimy sklep w Google, Gemini, ChatGPT i Perplexity. Pokażemy, co poprawić
 *[Agentic commerce w WooCommerce →](/blog/agentic-commerce-woocommerce)*
 *[IdoSell i Google Merchant Center →](/blog/idosell-google-merchant-center)*
 *[Odrzucone produkty w Merchant Center →](/blog/odrzucone-produkty-merchant-center)*
+*[Brak GTIN w Merchant Center: jak nie stracić produktów →](/blog/brak-gtin-w-merchant-center)*
