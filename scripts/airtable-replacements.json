@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "from": "polskie sklepy traczą przez",
+  "to": "polskie sklepy tracą przez"
+ },
+ {
+  "from": "z powodu nispójności między",
+  "to": "z powodu niespójności między"
+ },
+ {
+  "from": "*[Agentic commerce w WooCommerce →](/blog/agentic-commerce-woocommerce)*\n*[IdoSell i Google Merchant Center →](/blog/idosell-google-merchant-center)*",
+  "to": "*[Agentic commerce w WooCommerce →](/blog/agentic-commerce-woocommerce)*\n*[IdoSell i Google Merchant Center →](/blog/idosell-google-merchant-center)*\n*[Odrzucone produkty w Merchant Center →](/blog/odrzucone-produkty-merchant-center)*"
+ },
+ {
+  "from": "*[Sklep IdoSell w ChatGPT →](/blog/sklep-idosell-w-chatgpt)*\n*[Sklep w Gemini →](/blog/sklep-w-gemini)*",
+  "to": "*[Sklep IdoSell w ChatGPT →](/blog/sklep-idosell-w-chatgpt)*\n*[Sklep w Gemini →](/blog/sklep-w-gemini)*\n*[Odrzucone produkty w Merchant Center →](/blog/odrzucone-produkty-merchant-center)*"
+ }
+]
