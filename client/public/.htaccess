@@ -56,8 +56,13 @@ ErrorDocument 404 /spa.html
 RewriteCond %{REQUEST_URI} !^/blog/jak-zwiekszac-konwersje-ecommerce/?$
 RewriteRule ^blog/.+ - [R=404,L]
 
-# Pozostałe trasy React/Wouter: goła powłoka SPA (bez canonical i bez treści strony głównej).
+# Jedyna trasa React bez prerenderu: panel CRM (wymaga logowania). Dostaje gołą powłokę SPA.
+RewriteCond %{REQUEST_URI} ^/admin/crm/?$
 RewriteRule ^ /spa.html [L]
+
+# Każdy inny nieistniejący adres to 404, nie 200 z tytułem strony głównej (soft 404).
+# Dotyczy też brakujących plików (np. obrazków). Treść błędu: ErrorDocument 404 wyżej.
+RewriteRule ^ - [R=404,L]
 
 # Cache przeglądarki (Lighthouse: uses-long-cache-ttl, 4.12.2026).
 # Pliki JS/CSS z Vite mają hash w nazwie (np. index-B1VSvJOG.js): nowa wersja = nowa nazwa,

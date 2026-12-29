@@ -28,6 +28,7 @@ import { GEO_ARTICLE_CTA } from "../shared/geoService";
 import { AUTHOR, credentialLabel } from "../shared/author";
 import { localArticleLink } from "../shared/olsztynPage";
 import { getMetaForPath } from "../server/page-meta";
+import { DEFAULT_OG_IMAGE } from "../shared/ogImage";
 
 const ROOT = process.cwd();
 const OUT = path.join(ROOT, "dist/public");
@@ -230,6 +231,14 @@ function render(route: string): string | null {
     `<meta property="og:title" content="${esc(meta.title)}" />`,
     `<meta property="og:description" content="${esc(meta.description)}" />`,
     `<meta property="og:url" content="${BASE}${route}" />`,
+    `<meta property="og:type" content="${route.startsWith("/blog/") ? "article" : "website"}" data-rh="true" />`,
+    `<meta property="og:image" content="${DEFAULT_OG_IMAGE}" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:title" content="${esc(meta.title)}" />`,
+    `<meta name="twitter:description" content="${esc(meta.description)}" />`,
+    `<meta name="twitter:image" content="${DEFAULT_OG_IMAGE}" />`,
     ...(meta.articleDates
       ? [
           `<meta property="article:published_time" content="${esc(meta.articleDates.published)}" />`,
@@ -245,7 +254,8 @@ function render(route: string): string | null {
   return shell
     .replace(/<title>[\s\S]*?<\/title>\s*/i, "")
     .replace(/<meta\s+name="description"[^>]*>\s*/gi, "")
-    .replace(/<meta\s+property="og:(title|description|url)"[^>]*>\s*/gi, "")
+    .replace(/<meta\s+property="og:(title|description|url|type|image|image:width|image:height)"[^>]*>\s*/gi, "")
+    .replace(/<meta\s+name="twitter:[a-z:]+"[^>]*>\s*/gi, "")
     .replace("</head>", `  ${head}\n  </head>`)
     // data-prerender: styled by index.css and kept on screen by main.tsx until
     // React has rendered the page, so visitors never see unstyled text.
