@@ -18,6 +18,10 @@ describe("Smarthost static deployment contract", () => {
     // index.html is the prerendered homepage, so it must not be the fallback.
     expect(htaccess).toContain("RewriteRule ^(.+?)/?$ /$1/index.html [L]");
     expect(htaccess).toContain("RewriteRule ^ /spa.html [L]");
+    // Unknown URLs are a real 404; only the login-only CRM route gets the bare shell.
+    expect(htaccess).toContain("RewriteCond %{REQUEST_URI} ^/admin/crm/?$");
+    const rules = htaccess.split("\n").filter((l) => l.startsWith("RewriteRule "));
+    expect(rules[rules.length - 1]).toBe("RewriteRule ^ - [R=404,L]");
     expect(htaccess).toContain("RewriteRule ^$ /index.html [L]");
     expect(htaccess).not.toContain("manus");
   });

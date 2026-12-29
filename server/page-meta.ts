@@ -5,8 +5,11 @@ import path from "path";
 import { FAQ as AUDIT_FAQ, SEO as AUDIT_SEO } from "../client/src/components/audit/auditCopy";
 import { GEO_AGENCY, GEO_FAQ, GEO_FORM_ID, GEO_SEO } from "../shared/geoService";
 import { OLSZTYN_FAQ, OLSZTYN_SEO } from "../shared/olsztynPage";
+import { DEFAULT_OG_IMAGE } from "../shared/ogImage";
 
 const BASE = "https://boostnow.pl";
+
+const DEFAULT_IMAGE_OBJECT = { "@type": "ImageObject", url: DEFAULT_OG_IMAGE, width: 1200, height: 630 };
 
 export interface PageMeta {
   title: string;
@@ -76,6 +79,8 @@ function normalizeBlogPosting(node: any, dates: { publishedIso: string; modified
       datePublished: dates.publishedIso,
       dateModified: dates.modifiedIso,
       author: node.author?.["@type"] === "Person" ? node.author : AUTHOR_PERSON,
+      // Google recommends an image for Article; Airtable's Schema JSON has none.
+      image: node.image || DEFAULT_IMAGE_OBJECT,
     };
   }
   return node;
@@ -329,6 +334,25 @@ function withServiceSchema(
   m.schema = [serviceSchema(name, m.description || name, routePath)];
 }
 
+/** Adds JSON-LD to a page whose title and description come from the CMS (does not replace existing schema). */
+function addSchema(map: Record<string, PageMeta>, routePath: string, nodes: any[]): void {
+  const m = map[routePath];
+  if (!m) return;
+  m.schema = [...(m.schema || []), ...nodes];
+}
+
+function breadcrumb(routePath: string, name: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": BASE + routePath + "#breadcrumb",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "BoostNow", item: BASE + "/" },
+      { "@type": "ListItem", position: 2, name: name, item: BASE + routePath },
+    ],
+  };
+}
+
 // ── Meta map builder ──────────────────────────────────────────────────────────────────
 
 function buildMetaMap(): Record<string, PageMeta> {
@@ -381,6 +405,7 @@ function buildMetaMap(): Record<string, PageMeta> {
           datePublished: dates.publishedIso,
           dateModified: dates.modifiedIso,
           mainEntityOfPage: { "@type": "WebPage", "@id": BASE + routePath },
+          image: DEFAULT_IMAGE_OBJECT,
           author: AUTHOR_PERSON,
           publisher: { "@type": "Organization", name: "BoostNow", url: BASE },
         },
@@ -492,6 +517,70 @@ function buildMetaMap(): Record<string, PageMeta> {
   withServiceSchema(merged, "/aio", "AIO – AI Optimization dla e-commerce");
   withServiceSchema(merged, "/aio-ecommerce", "AIO dla e-commerce");
   withServiceSchema(merged, "/olsztyn", "Agencja SEO i GEO Olsztyn");
+
+  // Author, contact, about and blog index pages: a page type instead of the bare WebSite from the shell.
+  const orgRef = { "@id": BASE + "/#organization" };
+  addSchema(merged, "/mateusz-nowotka", [
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "@id": BASE + "/mateusz-nowotka#profilepage",
+      url: BASE + "/mateusz-nowotka",
+      name: merged["/mateusz-nowotka"]?.title,
+      inLanguage: "pl-PL",
+      mainEntity: AUTHOR_PERSON,
+    },
+    breadcrumb("/mateusz-nowotka", "Mateusz Nowotka"),
+  ]);
+  addSchema(merged, "/kontakt", [
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "@id": BASE + "/kontakt#contactpage",
+      url: BASE + "/kontakt",
+      name: merged["/kontakt"]?.title,
+      inLanguage: "pl-PL",
+      about: orgRef,
+      mainEntity: orgRef,
+    },
+    breadcrumb("/kontakt", "Kontakt"),
+  ]);
+  addSchema(merged, "/o-nas", [
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "@id": BASE + "/o-nas#aboutpage",
+      url: BASE + "/o-nas",
+      name: merged["/o-nas"]?.title,
+      inLanguage: "pl-PL",
+      about: orgRef,
+    },
+    breadcrumb("/o-nas", "O nas"),
+  ]);
+  addSchema(merged, "/blog", [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": BASE + "/blog#collection",
+      url: BASE + "/blog",
+      name: merged["/blog"]?.title,
+      inLanguage: "pl-PL",
+      isPartOf: { "@type": "WebSite", name: "BoostNow", url: BASE },
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: articles.filter((a: any) => a.slug).length,
+        itemListElement: articles
+          .filter((a: any) => a.slug)
+          .map((a: any, i: number) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            url: BASE + "/blog/" + a.slug,
+            name: a.title || a.slug,
+          })),
+      },
+    },
+    breadcrumb("/blog", "Blog"),
+  ]);
   return merged;
 }
 
