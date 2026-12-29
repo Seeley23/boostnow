@@ -25,7 +25,7 @@ import {
   GEO_SEO,
   GEO_STEPS,
 } from "@shared/geoService";
-import { CHART_AI, CHART_AIO_CTR, CHART_REVIEWS, PROOF_AUDIT } from "@shared/serviceBlocks";
+import { CHART_AI, CHART_AIO_CTR, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, PROOF_AUDIT } from "@shared/serviceBlocks";
 import { DataChart, FormSection, GuideCards, PackageCards, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -235,6 +235,10 @@ export default function GeoServicePage() {
         <DataChart id="geo-chart2" chart={CHART_REVIEWS} tone="white" />
 
         <DataChart id="geo-chart3" chart={CHART_AIO_CTR} tone="paper" />
+
+        <DataChart id="geo-chart4" chart={CHART_MENTIONS} tone="white" />
+
+        <DataChart id="geo-chart5" chart={CHART_TOP10} tone="paper" />
 
         <section className={`${ui.section} bg-white`} aria-labelledby="geo-agency">
           <div className={ui.container}>

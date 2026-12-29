@@ -226,3 +226,35 @@ export const CHART_AIO_CTR: ChartData = {
   caveat:
     "Hasła bez Przeglądu od AI też straciły kliknięcia, więc nie cały spadek wynika z AI. Ahrefs podaje „o 58% mniej” jako szacunek modelowy, a nie pomiar bezpośredni, i pisze, że to korelacja. Dane Ahrefs, firmy sprzedającej narzędzia SEO.",
 };
+
+/** Ahrefs, analysis of 75 000 brands (26.05.2025), opened 29.12.2026. Spearman correlations with brand mentions in AI Overviews. */
+export const CHART_MENTIONS: ChartData = {
+  h2: "Co idzie w parze z cytowaniem marki w Przeglądzie od AI? Dane Ahrefs",
+  intro: "Narzędzie Ahrefs zbadało 75 000 marek. Najmocniej z wzmiankami w Przeglądzie od AI szły wzmianki o marce w całej sieci, a nie liczba linków. Im dłuższy słupek, tym silniejszy związek (skala 0–1).",
+  nowLabel: "współczynnik korelacji",
+  unit: "",
+  max: 1,
+  rows: [
+    { label: "Wzmianki o marce w sieci (z linkiem i bez)", now: 0.664 },
+    { label: "Kotwice linków z nazwą marki", now: 0.527 },
+    { label: "Wyszukiwania nazwy marki", now: 0.392 },
+    { label: "Domain Rating (siła domeny)", now: 0.326 },
+    { label: "Liczba linków do strony (backlinki)", now: 0.218 },
+  ],
+  source:
+    "Źródło: Ahrefs, „An Analysis of AI Overview Brand Visibility Factors (75K Brands Studied)”, 26.05.2025; korelacja Spearmana, marki z DR powyżej 40 i hasłem głównym o co najmniej 800 wyszukaniach miesięcznie.",
+  caveat:
+    "To korelacja, nie przyczyna: autorzy zaznaczają, że wszystkie związki są od umiarkowanych do słabych i że na widoczność w AI składa się wiele sygnałów. Dane dotyczą Przeglądu od AI w Google i marek globalnych, nie polskich firm lokalnych. Ahrefs sprzedaje narzędzia SEO.",
+};
+
+/** Ahrefs, "How to rank in AI Overviews" (20.01.2026): 76% of 1.9 M citations also rank in the top 10. */
+export const CHART_TOP10: ChartData = {
+  h2: "Czy Przegląd od AI cytuje strony z pierwszej dziesiątki Google?",
+  intro: "Zwykle tak. Dlatego pozycjonowanie w AI opiera się na zwykłym SEO, a nie je zastępuje.",
+  nowLabel: "udział cytowań",
+  rows: [{ label: "Cytowania w Przeglądzie od AI, które są też w top 10 wyników Google", now: 76 }],
+  source:
+    "Źródło: Ahrefs, „How to Rank in AI Overviews” (20.01.2026), analiza 1,9 mln cytowań; mediana pozycji w wynikach organicznych: 2.",
+  caveat:
+    "Strona Ahrefs nie opisuje szczegółowo metody tej analizy i zaznacza, że Przeglądy od AI są niedeterministyczne, a cytowane adresy zmieniają się przy odświeżeniu. Dane globalne, nie polskie.",
+};

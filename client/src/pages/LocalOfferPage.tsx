@@ -5,7 +5,7 @@ import { PAPER, ui } from "@/components/audit/auditUi";
 import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
 import type { LocalOffer } from "@shared/localOfferPages";
-import { CHART_AI, CHART_REVIEWS, CHART_WEBSITE, PROOF_AUDIT, PROOF_STRONY } from "@shared/serviceBlocks";
+import { CHART_AI, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, PROOF_AUDIT, PROOF_STRONY } from "@shared/serviceBlocks";
 import { DataChart, FormSection, GuideCards, PackageCards, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 const linkCls = `underline underline-offset-2 ${ui.focus}`;
@@ -76,6 +76,13 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
         <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
 
         {p.id === "ai-olsztyn" && <DataChart id="dm-chart2" chart={CHART_REVIEWS} tone="white" />}
+
+        {p.id === "strony-olsztyn" && (
+          <>
+            <DataChart id="dm-chart3" chart={CHART_MENTIONS} tone="paper" />
+            <DataChart id="dm-chart4" chart={CHART_TOP10} tone="white" />
+          </>
+        )}
 
         <section className={`${ui.section} ${p.id === "ai-olsztyn" ? "" : "bg-white"}`} aria-labelledby="dm-market">
           <div className={ui.container}>
