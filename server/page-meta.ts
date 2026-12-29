@@ -1,5 +1,6 @@
 import fs from "fs";
 import { authorPersonSchema } from "../shared/author";
+import { resolveArticleDates } from "../shared/articleDates";
 import path from "path";
 import { FAQ as AUDIT_FAQ, SEO as AUDIT_SEO } from "../client/src/components/audit/auditCopy";
 import { GEO_AGENCY, GEO_FAQ, GEO_FORM_ID, GEO_SEO } from "../shared/geoService";
@@ -13,6 +14,8 @@ export interface PageMeta {
   canonical: string;
   /** JSON-LD schema objects (e.g. Article + FAQPage) for non-JS crawlers. */
   schema?: any[];
+  /** Blog posts only: ISO 8601 with time and zone, for meta article:*_time. */
+  articleDates?: { published: string; modified: string };
 }
 
 // ── Runtime file loaders ──────────────────────────────────────────────────────────────────────
@@ -55,6 +58,27 @@ function withAuthor(node: any): any {
   const out: any = {};
   for (const [k, v] of Object.entries(node)) out[k] = withAuthor(v);
   return out;
+}
+
+/**
+ * Blog post JSON-LD: BlogPosting (narrower than Article), full ISO dates with time zone
+ * that match the date shown under the title, and a Person author. Airtable's Schema JSON
+ * often carries day-only dates; here they are replaced by the resolved ones.
+ */
+function normalizeBlogPosting(node: any, dates: { publishedIso: string; modifiedIso: string }): any {
+  if (Array.isArray(node)) return node.map((n) => normalizeBlogPosting(n, dates));
+  if (!node || typeof node !== "object") return node;
+  if (node["@graph"]) return { ...node, "@graph": normalizeBlogPosting(node["@graph"], dates) };
+  if (node["@type"] === "Article" || node["@type"] === "BlogPosting") {
+    return {
+      ...node,
+      "@type": "BlogPosting",
+      datePublished: dates.publishedIso,
+      dateModified: dates.modifiedIso,
+      author: node.author?.["@type"] === "Person" ? node.author : AUTHOR_PERSON,
+    };
+  }
+  return node;
 }
 
 const FOUNDER = authorPersonSchema();
@@ -340,7 +364,9 @@ function buildMetaMap(): Record<string, PageMeta> {
           ? [a.schemaJson] // keep @graph wrapper intact as one script
           : [a.schemaJson];
     }
+    const dates = resolveArticleDates(a);
     if (schema) schema = schema.map(withAuthor);
+    if (schema && dates) schema = schema.map((n) => normalizeBlogPosting(n, dates));
     // BreadcrumbList in the server HTML (the React one exists only after JS runs).
     // Skip if the Airtable schema already carries one.
     if (!JSON.stringify(schema || []).includes('"BreadcrumbList"')) {
@@ -362,6 +388,7 @@ function buildMetaMap(): Record<string, PageMeta> {
       description: a.meta_description || "",
       canonical: BASE + routePath,
       schema,
+      ...(dates ? { articleDates: { published: dates.publishedIso, modified: dates.modifiedIso } } : {}),
     };
   });
 

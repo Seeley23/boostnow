@@ -92,6 +92,13 @@ function injectPageMeta(html: string, reqPath: string): string {
     `<link rel="canonical" href="${meta.canonical}" />`,
   ];
 
+  if (meta.articleDates) {
+    lines.push(
+      `<meta property="article:published_time" content="${meta.articleDates.published}" />`,
+      `<meta property="article:modified_time" content="${meta.articleDates.modified}" />`
+    );
+  }
+
   // Inject JSON-LD schema (Article + FAQPage) so non-JS AI crawlers
   // (GPTBot, PerplexityBot, ClaudeBot, …) see structured data without
   // executing the React app.
