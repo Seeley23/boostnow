@@ -15,7 +15,7 @@ import AuditWhyNow from "@/components/audit/AuditWhyNow";
 import AuditLeadForm from "@/components/audit/AuditLeadForm";
 import AuditFinalCta from "@/components/audit/AuditFinalCta";
 import AuditAnswers from "@/components/audit/AuditAnswers";
-import { BOOKING_URL, CREDIBILITY, FAQ, SEO, SUCCESS } from "@/components/audit/auditCopy";
+import { BOOKING_URL, CREDIBILITY, FAQ, METHOD, SEO, SUCCESS } from "@/components/audit/auditCopy";
 import { getAttribution, getLandingVariant, sourceKey, trackAudit } from "@/components/audit/auditTracking";
 import { PAPER, ui } from "@/components/audit/auditUi";
 
@@ -31,6 +31,49 @@ function Header() {
         </Link>
       </div>
     </header>
+  );
+}
+
+function Method() {
+  return (
+    <section className={`${ui.section} bg-white`} aria-labelledby="audit-method">
+      <div className={ui.container}>
+        <h2 id="audit-method" className={ui.h2}>
+          {METHOD.h2}
+        </h2>
+        <p className={`mt-5 ${ui.body}`}>{METHOD.intro}</p>
+        <div className="mt-6 overflow-x-auto">
+          <table className="w-full text-left text-[#3a3e48]">
+            <thead>
+              <tr className="border-b border-[#dcd8cf]">
+                {METHOD.columns.map((c) => (
+                  <th key={c} className="py-2 pr-4 font-semibold">
+                    {c}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {METHOD.rows.map((r) => (
+                <tr key={r[0]} className="border-b border-[#dcd8cf]">
+                  {r.map((cell) => (
+                    <td key={cell} className="py-2 pr-4">
+                      {cell}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className={`mt-4 ${ui.muted}`}>{METHOD.limits}</p>
+        <p className="mt-4">
+          <Link href={METHOD.linkHref} className={`font-semibold underline underline-offset-2 ${ui.focus}`}>
+            {METHOD.linkLabel}
+          </Link>
+        </p>
+      </div>
+    </section>
   );
 }
 
@@ -180,6 +223,7 @@ export default function AiCommerceAuditPage() {
               }}
             />
             <AuditAnswers />
+            <Method />
             <Credibility />
             <Faq />
             <AuditFinalCta onCtaClick={onFinalCta} />

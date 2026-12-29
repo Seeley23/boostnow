@@ -114,6 +114,23 @@ export const FORM = {
   error: "Nie udało się wysłać zgłoszenia. Sprawdź dane i spróbuj ponownie.",
 };
 
+export const METHOD = {
+  h2: "Jak audytujemy: tak, jak zbadaliśmy 1000 sklepów",
+  intro:
+    "Audyt sprawdza te same rzeczy, które mierzyliśmy 29 grudnia 2026 na losowej próbie 1000 polskich sklepów (z 5 850 zebranych domen). Zmierzyliśmy 568 z nich.",
+  columns: ["Co sprawdzamy", "Wynik w badaniu"],
+  rows: [
+    ["Czy sklep blokuje roboty AI w pliku robots.txt", "17,6% z 465 sklepów z plikiem"],
+    ["Czy serwer odrzuca roboty AI kodem", "21,5% z 568 sklepów"],
+    ["Czy karta produktu ma opis produktu w kodzie (JSON-LD)", "53,0% z 202 kart"],
+    ["Czy karta ma komplet danych z kodem GTIN", "21,8% z 202 kart"],
+  ],
+  limits:
+    "Wyniki dotyczą próby z jednego dnia, nie całego rynku. Opis pochodzi z raportu liczbowego autora badania. Platform sklepowych nie oceniamy: próby po 27 kart na platformę są za małe.",
+  linkLabel: "Pełne wyniki badania 1000 sklepów",
+  linkHref: "/blog/czy-chatgpt-widzi-polskie-sklepy-badanie",
+};
+
 export const CREDIBILITY = {
   h2: "Dlaczego robimy ten audyt?",
   body: "Analizujemy sklepy internetowe pod kątem nowych sposobów wyszukiwania i wyboru produktów. Chcemy pokazać właścicielom sklepów, co warto uporządkować, zanim konkurencja zacznie budować przewagę w kanałach AI.",

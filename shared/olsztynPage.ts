@@ -41,6 +41,33 @@ export const OLSZTYN_MEASURE = {
   ],
 };
 
+/** Badanie 5 (29.12.2026): strony firm z Olsztyna i powiatu. Liczby z raportu liczbowego autora badania. */
+export const OLSZTYN_RESEARCH = {
+  h2: "Co mają strony firm z Olsztyna i okolic? Badanie z 29 grudnia 2026",
+  intro:
+    "Sprawdziliśmy 464 strony firm z Olsztyna i powiatu (adresy z OpenStreetMap, stan z 29.12.2026). Odpowiedziało 328 stron (70,7%) i tylko od nich liczymy poniższe odsetki. Nie podajemy nazw firm.",
+  columns: ["Cecha strony", "Ma", "Nie ma"],
+  rows: [
+    ["Cena na stronie", "129 (39,3%)", "199 (60,7%)"],
+    ["Przycisk „zadzwoń” (tel:)", "160 (48,8%)", "168 (51,2%)"],
+    ["Zapis online", "25 (7,6%)", "303 (92,4%)"],
+    ["Dane firmy w kodzie strony (JSON-LD)", "140 (42,7%)", "188 (57,3%)"],
+    ["Wersja mobilna", "311 (94,8%)", "17 (5,2%)"],
+  ],
+  note: "Mianownik każdego wiersza to 328 stron.",
+  answer:
+    "W tej próbie 60,7% stron firm z Olsztyna i powiatu nie pokazuje ceny, a 92,4% nie ma zapisu online. Dla klienta (i dla AI) strona bez ceny odpowiada na mniej pytań.",
+  limitsH3: "Czego to badanie nie mówi",
+  limits: [
+    "Próba to 464 adresy z OpenStreetMap, nie wszystkie firmy regionu. 94 strony nie odpowiedziały, a 42 zwróciły inny kod (m.in. 403 i 405).",
+    "Wynik robi automat. Zgodność z ręcznym sprawdzeniem w przeglądarce mierzyliśmy kappą Cohena. Dla ceny wyszła 0,70–0,82, dla przycisku „zadzwoń” 0,81–0,96, dla zapisu online 0,48–1,00 (najniżej 0,48 i 0,54 w dwóch próbach kontrolnych). Odsetek „bez zapisu online” jest więc mniej pewny niż pozostałe.",
+    "Trzy pierwsze próby kontrolne służyły też do poprawiania reguł, więc ich zgodność jest zawyżona. Czysta próba (34 strony) jest za mała na stabilną kappę.",
+    "W dwóch próbach kontrolnych weryfikator otwierał tylko stronę główną, a automat także podstronę z cennikiem. Dla ceny w pełni porównywalna jest próba „kontrolna 3” (kappa 0,82).",
+    "Brak ceny na stronie nie znaczy, że firma nie podaje cen. Może podawać je telefonicznie albo w innym kanale.",
+    "Jedna data pomiaru. Surowych plików nie publikujemy, a opis pochodzi z raportu liczbowego autora badania.",
+  ],
+};
+
 export const OLSZTYN_CASE = {
   h2: "Sklep z Olsztyna na TOP 1 w Google: SU-2 Kiteboards",
   intro: "SU-2 Kiteboards to sklep ze sprzętem do kitesurfingu z Olsztyna. Konkuruje z markami, które mają dekady historii.",
