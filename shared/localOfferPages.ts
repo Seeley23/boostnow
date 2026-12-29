@@ -19,7 +19,7 @@ export interface LocalOffer {
   form: { h2: string; body: string };
   faq: { q: string; a: string }[];
   links: { href: string; label: string }[];
-  offer: { name: string; minPrice?: number };
+  offer: { name: string; minPrice?: number; oneTime?: boolean };
 }
 
 const MARKET_TABLE = {
@@ -41,7 +41,7 @@ export const STRONY_OLSZTYN: LocalOffer = {
   path: "/strony-internetowe-olsztyn",
   seo: {
     title: "Strony internetowe Olsztyn widoczne w Google i ChatGPT",
-    description: "Sprawdź, jak zamówić stronę firmową w Olsztynie, którą znajdą klienci w Google, Mapach i ChatGPT. Wycena po bezpłatnej rozmowie.",
+    description: "Strony internetowe w Olsztynie od 1000 zł: gotowe pod Google, Mapy i ChatGPT. Umów bezpłatną rozmowę.",
     canonical: "https://boostnow.pl/strony-internetowe-olsztyn",
   },
   schemaName: "Strony internetowe dla firm z Olsztyna",
@@ -50,11 +50,11 @@ export const STRONY_OLSZTYN: LocalOffer = {
     eyebrow: "Strony internetowe · Olsztyn",
     h1: "Strona firmowa w Olsztynie, którą klienci znajdą w Google i ChatGPT",
     lead: "Klient szuka Twojej usługi w Olsztynie. Trafia na stronę, która mówi, co robisz, ile to kosztuje i jak się z Tobą skontaktować, albo na stronę konkurenta.",
-    price: "Wycena po bezpłatnej rozmowie, bez ukrytych kosztów.",
+    price: "Strona firmowa od 1000 zł. Start: bezpłatna rozmowa.",
     cta: "Umów bezpłatną rozmowę",
   },
   answer:
-    "BoostNow tworzy strony internetowe dla firm z Olsztyna i okolic od początku przygotowane pod Google, Mapy Google i odpowiedzi ChatGPT: z krótką odpowiedzią na pytania klientów, cennikiem, danymi firmy i opiniami. Wycenę podajemy po bezpłatnej rozmowie, bo cena zależy od liczby podstron i funkcji. Nikt nie może zagwarantować miejsca w Google, dlatego sama strona to dobry start, a pozycjonowanie to osobna decyzja.",
+    "BoostNow tworzy strony internetowe dla firm z Olsztyna i okolic od początku przygotowane pod Google, Mapy Google i odpowiedzi ChatGPT: z krótką odpowiedzią na pytania klientów, cennikiem, danymi firmy i opiniami. Strona kosztuje od 1000 zł, a dokładną cenę podajemy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. Nikt nie może zagwarantować miejsca w Google, dlatego sama strona to dobry start, a pozycjonowanie to osobna decyzja.",
   services: {
     h2: "Co dostajesz w stronie firmowej z Olsztyna?",
     items: [
@@ -76,9 +76,9 @@ export const STRONY_OLSZTYN: LocalOffer = {
   },
   price: {
     h2: "Ile kosztuje strona internetowa w Olsztynie?",
-    start: "Wycena po bezpłatnej rozmowie",
-    monthly: "cena zależy od zakresu",
-    body: "Cena zależy od liczby podstron, sklepu lub rezerwacji online i od tego, czy potrzebujesz tekstów. Po rozmowie dostajesz wycenę z zakresem prac. W regionie publiczne cenniki stron wizytówkowych zaczynają się zwykle od około 900 do 1500 zł, a sklepy od około 4000 zł (8 publicznych cenników, 29.12.2026, ceny ofertowe i różny zakres, więc to tylko orientacja).",
+    start: "Strona firmowa",
+    monthly: "od 1000 zł",
+    body: "Ostateczna cena zależy od liczby podstron, sklepu lub rezerwacji online i od tego, czy potrzebujesz tekstów. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac. Dla porównania: w 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres, więc tylko orientacja.",
     more: { href: "/blog/ile-kosztuje-pozycjonowanie", label: "Ile kosztuje pozycjonowanie: porównanie cenników →" },
   },
   steps: {
@@ -95,7 +95,7 @@ export const STRONY_OLSZTYN: LocalOffer = {
     body: "Podaj adres obecnej strony lub nazwę firmy. Odezwiemy się w ciągu 24 godzin.",
   },
   faq: [
-    { q: "Ile kosztuje strona internetowa w Olsztynie?", a: "Cenę ustalamy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. W 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres." },
+    { q: "Ile kosztuje strona internetowa w Olsztynie?", a: "Strony firmowe w BoostNow kosztują od 1000 zł. Dokładną cenę ustalamy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. W 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres." },
     { q: "Czy strona od BoostNow będzie widoczna w Google?", a: "Przygotowujemy ją pod Google, Mapy i AI, ale nikt nie może zagwarantować miejsca w wynikach. Widoczność w czasie to osobna usługa, czyli pozycjonowanie." },
     { q: "Czy pracujecie z firmami spoza Olsztyna?", a: "Tak. Siedziba BoostNow jest w Dobrym Mieście, 20 km od Olsztyna, a firmy z innych miast obsługujemy zdalnie." },
     { q: "Czy potrzebuję strony, skoro mam profil w mediach społecznościowych?", a: "Własną stronę ma 70,7% firm w Polsce, a z mediów społecznościowych korzysta 48,6% (GUS, 2026). Strona to jedyne miejsce, nad którym masz pełną kontrolę, i z niej korzystają Google oraz asystenci AI." },
@@ -105,7 +105,7 @@ export const STRONY_OLSZTYN: LocalOffer = {
     { href: "/pozycjonowanie-w-ai-olsztyn", label: "Pozycjonowanie w AI w Olsztynie" },
     { href: "/dobre-miasto", label: "SEO w Dobrym Mieście" },
   ],
-  offer: { name: "Strona internetowa dla firmy z Olsztyna" },
+  offer: { name: "Strona internetowa dla firmy z Olsztyna", minPrice: 1000, oneTime: true },
 };
 
 export const AI_OLSZTYN: LocalOffer = {

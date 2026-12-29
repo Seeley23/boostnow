@@ -18,13 +18,17 @@ Fraza główna: strony internetowe olsztyn. Intencja: komercyjna.
 
 ## Meta description
 
-Wybrana (128 znaków): Sprawdź, jak zamówić stronę firmową w Olsztynie, którą znajdą klienci w Google, Mapach i ChatGPT. Wycena po bezpłatnej rozmowie.
+Po podaniu ceny przez GM (od 1000 zł, bez doprecyzowania netto/brutto) meta przepisana przez skill `meta-description`.
 
-Alternatywy: brak, wybrano jedyny wariant zgodny z regułami (USP + CTA bez kwoty, bo cenę usługi strony GM jeszcze nie potwierdził)
+- Wariant A (101 znaków): Strony internetowe w Olsztynie od 1000 zł: gotowe pod Google, Mapy i ChatGPT. Umów bezpłatną rozmowę.
+- Wariant B (103): Strona firmowa w Olsztynie od 1000 zł, którą znajdą klienci w Google i ChatGPT. Umów bezpłatną rozmowę.
+- Wariant C (91): Sprawdź, ile kosztuje strona dla firmy z Olsztyna: od 1000 zł, gotowa pod Google i ChatGPT.
+
+**Wybrana: A** (fraza "strony internetowe" na początku, cena i CTA, bez obietnicy wyniku).
 
 ## Dane i źródła
 
-Wszystkie liczby z raportu `/mnt/project-files/boostnow/badanie-rynku-lokalnego-olsztyn-dobre-miasto-2026-12-29.md` (GUS REGON 31.12.2025 i II kw. 2026, GUS Społeczeństwo informacyjne 2026, otwarte 29.12.2026). Brak nazw konkurentów i brak własnych słabych liczb (decyzja GM). Ceny z regionu tylko zbiorczo, jako orientacja, z zastrzeżeniem.
+Wszystkie liczby z raportu `/mnt/project-files/boostnow/badanie-rynku-lokalnego-olsztyn-dobre-miasto-2026-12-29.md` (GUS REGON 31.12.2025 i II kw. 2026, GUS Społeczeństwo informacyjne 2026, otwarte 29.12.2026). Brak nazw konkurentów i brak własnych słabych liczb (decyzja GM). Cena "od 1000 zł" podana przez GM 29.12.2026 (netto/brutto niedoprecyzowane, więc bez dopisku). Ceny z regionu tylko zbiorczo, jako orientacja, z zastrzeżeniem.
 
 ## Do zrobienia przed publikacją
 
