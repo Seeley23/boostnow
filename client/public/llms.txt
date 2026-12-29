@@ -65,6 +65,7 @@ Szczegóły zawsze indywidualne — skontaktuj się po wycenę.
 - [Słownik marketingowy](https://boostnow.pl/glossary)
 
 ## Sklepy w ChatGPT i agentach zakupowych AI
+- [Sklep w ChatGPT: kogo pokaże klientowi? Test 60 odpowiedzi](https://boostnow.pl/blog/kogo-chatgpt-pokazuje-klientowi-sklepu): własny test BoostNow z 28–29.12.2026 (3 serie po 20 pytań): kto jest pierwszym sklepem, czy lista się zmienia, czy pierwszy jest najtańszy; ograniczenia próby
 - [Sklep gotowy na zakupy przez AI? Lista kontrolna na 20 minut](https://boostnow.pl/blog/przygotowanie-sklepu-na-agentow-ai)
 - [Perplexity zakupy: czy dotyczą Twojego sklepu w Polsce?](https://boostnow.pl/blog/perplexity-zakupy)
 - [ChatGPT poleca fałszywe sklepy? Jak chronić swój sklep](https://boostnow.pl/blog/chatgpt-poleca-falszywe-sklepy)
