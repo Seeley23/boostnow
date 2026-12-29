@@ -5,6 +5,8 @@ import { PAPER, ui } from "@/components/audit/auditUi";
 import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
 import type { LocalOffer } from "@shared/localOfferPages";
+import { CHART_AI, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, PROOF_AUDIT, PROOF_STRONY } from "@shared/serviceBlocks";
+import { DataChart, FormSection, GuideCards, PackageCards, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 const linkCls = `underline underline-offset-2 ${ui.focus}`;
 
@@ -21,20 +23,11 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
         <meta property="og:url" content={p.seo.canonical} />
       </Helmet>
 
-      <header className="px-4 sm:px-6 pt-5">
-        <div className={`${ui.wide} flex items-center justify-between`}>
-          <Link href="/" className={`inline-flex rounded ${ui.focus}`} aria-label="BoostNow, strona główna">
-            <span className="font-heading text-xl font-bold tracking-tight text-[#14161c]">
-              Boost<span className="bg-[#c7ff4e] px-0.5">Now</span>
-            </span>
-          </Link>
-          <nav className="flex gap-4 text-sm font-semibold">
-            <Link href="/olsztyn" className={linkCls}>Olsztyn</Link>
-            <Link href="/pozycjonowanie-geo" className={linkCls}>Pozycjonowanie GEO</Link>
-            <Link href="/blog" className={linkCls}>Blog</Link>
-          </nav>
-        </div>
-      </header>
+      <ServiceHeader cta="Bezpłatny audyt" links={[
+        { href: "/olsztyn", label: "Olsztyn" },
+        { href: "/pozycjonowanie-geo", label: "Pozycjonowanie GEO" },
+        { href: "/blog", label: "Blog" },
+      ]} />
 
       <main>
         <section className="px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20">
@@ -51,6 +44,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
               <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{p.hero.cta}</a>
             </div>
           </div>
+          <ProofStrip items={p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
         </section>
 
         <section className={`${ui.section} bg-white`} aria-labelledby="dm-answer">
@@ -77,7 +71,20 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           </div>
         </section>
 
-        <section className={`${ui.section} bg-white`} aria-labelledby="dm-market">
+        {p.id === "ai-olsztyn" && <SampleAudit id="dm-sample" onlyCity tone="white" />}
+
+        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
+
+        {p.id === "ai-olsztyn" && <DataChart id="dm-chart2" chart={CHART_REVIEWS} tone="white" />}
+
+        {p.id === "strony-olsztyn" && (
+          <>
+            <DataChart id="dm-chart3" chart={CHART_MENTIONS} tone="paper" />
+            <DataChart id="dm-chart4" chart={CHART_TOP10} tone="white" />
+          </>
+        )}
+
+        <section className={`${ui.section} ${p.id === "ai-olsztyn" ? "" : "bg-white"}`} aria-labelledby="dm-market">
           <div className={ui.container}>
             <h2 id="dm-market" className={ui.h2}>{p.market.h2}</h2>
             <p className={`mt-5 ${ui.body}`}>{p.market.intro}</p>
@@ -102,21 +109,12 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           </div>
         </section>
 
-        <section className={`${ui.section}`} aria-labelledby="dm-price">
-          <div className={ui.container}>
-            <h2 id="dm-price" className={ui.h2}>{p.price.h2}</h2>
-            <div className="mt-6 rounded-xl border-2 border-[#0b1020] bg-white p-6">
-              <p className="text-lg font-semibold">{p.price.start}</p>
-              <p className="mt-1 font-heading text-3xl font-bold">
-                <mark className="bg-[#c7ff4e] px-1 text-[#14161c]">{p.price.monthly}</mark>
-              </p>
-              <p className={`mt-4 ${ui.body}`}>{p.price.body}</p>
-            </div>
-            <p className="mt-6">
-              <Link href={p.price.more.href} className={linkCls}>{p.price.more.label}</Link>
-            </p>
-          </div>
-        </section>
+        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "ai-olsztyn" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"}>
+          <p className={ui.body}>{p.price.body}</p>
+          <p className="mt-4">
+            <Link href={p.price.more.href} className={linkCls}>{p.price.more.label}</Link>
+          </p>
+        </PackageCards>
 
         <section className={`${ui.section} bg-white`} aria-labelledby="dm-area">
           <div className={ui.container}>
@@ -138,13 +136,9 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           </div>
         </section>
 
-        <section id={GEO_FORM_ID} className={`${ui.section} bg-white scroll-mt-4`} aria-labelledby="dm-form">
-          <div className="mx-auto w-full max-w-xl">
-            <h2 id="dm-form" className={ui.h2}>{p.form.h2}</h2>
-            <p className={`mt-4 ${ui.body}`}>{p.form.body}</p>
-            <GeoForm location={p.id} />
-          </div>
-        </section>
+        <FormSection id="dm-form" h2={p.form.h2} body={p.form.body} tone="white">
+          <GeoForm location={p.id} />
+        </FormSection>
 
         <section className={`${ui.section}`} aria-labelledby="dm-faq">
           <div className={ui.container}>
@@ -162,6 +156,8 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
             </div>
           </div>
         </section>
+
+        <GuideCards id="dm-guides" tone="white" />
       </main>
 
       <footer className="px-4 sm:px-6 py-8">
