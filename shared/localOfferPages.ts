@@ -65,12 +65,12 @@ export const STRONY_OLSZTYN: LocalOffer = {
     h2: "Co sprawia, że klient wychodzi ze strony firmy z Olsztyna?",
     intro: "Sprawdziliśmy 464 strony firm z Olsztyna i powiatu (29.12.2026). Odpowiedziało 328 stron i tylko od nich liczymy odsetki. W tej próbie:",
     items: [
-      { title: "60,7% stron nie pokazuje ceny", body: "Klient, który nie widzi ceny, nie wie, czy w ogóle go na Ciebie stać. Zamiast pytać, często wraca do wyników i otwiera następną stronę." },
+      { title: "60,7% stron nie pokazuje ceny", body: "Klient, który nie widzi ceny, musi zadzwonić albo napisać, żeby dowiedzieć się podstaw. Strona z ceną odpowiada na to pytanie od razu." },
       { title: "51,2% nie ma przycisku „zadzwoń”", body: "Na telefonie klient musi przepisywać numer. Przycisk dzwoni jednym dotknięciem." },
       { title: "92,4% nie ma zapisu online", body: "Klient, który szuka po godzinach, nie ma jak się umówić. Ten wynik jest mniej pewny niż pozostałe (opis w badaniu)." },
       { title: "57,3% nie ma danych firmy w kodzie strony", body: "Z tych danych korzystają Google i asystenci AI, kiedy mają powiedzieć, czym zajmuje się firma." },
     ],
-    note: "To jedna próba z jednego dnia, adresy z OpenStreetMap, wynik robi automat. Brak ceny na stronie nie znaczy, że firma jej nie podaje: może robić to przez telefon. To, że klient „wraca do wyników”, jest naszym opisem zachowania, nie wynikiem badania.",
+    note: "To jedna próba z jednego dnia, adresy z OpenStreetMap, wynik robi automat. Brak ceny na stronie nie znaczy, że firma jej nie podaje: może robić to przez telefon.",
     more: { href: "/olsztyn", label: "Pełne badanie, metoda i ograniczenia →" },
     bridge: "Każdą z tych luk zamykamy w stronie od BoostNow.",
   },
@@ -164,7 +164,7 @@ export const AI_OLSZTYN: LocalOffer = {
     h1: "Klient pyta ChatGPT o firmę z Olsztyna. Wymieni Ciebie czy konkurenta?",
     lead: "Klient pyta ChatGPT o dobrego fachowca w Olsztynie i dostaje kilka nazw. Jeśli Twojej nie ma wśród nich, nie zadzwoni, bo nie wie, że istniejesz. Sprawdzimy to za darmo.",
     price: "Start: bezpłatny audyt. Potem od 800 zł netto miesięcznie.",
-    cta: "Sprawdź, kogo ChatGPT poleca (audyt 0 zł)",
+    cta: "Sprawdź, kogo ChatGPT poleca (0 zł)",
   },
   answer:
     "Pozycjonowanie w AI (GEO) to praca nad tym, żeby ChatGPT, Gemini i Perplexity wymieniały Twoją firmę, gdy klient z Olsztyna pyta o usługę. BoostNow zaczyna od bezpłatnego audytu, potem pozycjonowanie w Google, Mapach i AI kosztuje od 800 zł netto miesięcznie. Nikt nie może zagwarantować polecenia w ChatGPT, dlatego co miesiąc pokazujemy, czy i gdzie AI wymienia Twoją firmę.",

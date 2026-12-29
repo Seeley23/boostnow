@@ -23,7 +23,7 @@ export const DOBRE_MIASTO_HERO = {
   h1: "Pozycjonowanie firm z Dobrego Miasta: niech klient znajdzie Ciebie, nie konkurenta",
   lead: "Klient szuka fachowca z Dobrego Miasta w Google, w Mapach albo pyta ChatGPT. Dostaje kilka nazw i dzwoni pod jedną z nich. Czy Twoja firma jest wśród nich?",
   price: "Start: bezpłatny audyt. Potem od 800 zł netto miesięcznie.",
-  cta: "Sprawdź, co widzi mój klient (audyt 0 zł)",
+  cta: "Sprawdź, co widzi mój klient (0 zł)",
 };
 
 export const DOBRE_MIASTO_ANSWER =
@@ -36,7 +36,7 @@ export const DOBRE_MIASTO_PAIN: PainBlock = {
     { title: "Nie ma Cię tam, gdzie klient patrzy", body: "Klient wpisuje w Google lub w Mapy usługę i „Dobre Miasto”. Jeśli wizytówka jest niekompletna, a strona nie mówi, co robisz i za ile, wybierze firmę, którą widzi." },
     { title: "Klient pyta AI, a Ty nie wiesz, co odpowiada", body: "Z narzędzi AI korzystało w 2026 roku 39,8% osób w Polsce, ale używało ich tylko 17,8% firm (GUS, dane dla kraju). Klienci są więc dalej niż większość firm, które chcą do nich dotrzeć." },
     { title: "Nie masz czasu na marketing", body: "W województwie 96,9% firm zatrudnia do 9 osób (GUS, 30.06.2026). Zwykle nie ma kto zajmować się wizytówką, opiniami i treścią strony." },
-    { title: "Nie wiesz, co dziś widzi klient", body: "Mało kto sprawdza, co Google, Mapy i ChatGPT pokazują o jego firmie. Bez tego nie wiadomo, co poprawić najpierw." },
+    { title: "Nie wiesz, co dziś widzi klient", body: "Łatwo nie zajrzeć, co Google, Mapy i ChatGPT pokazują o Twojej firmie. Bez tego nie wiadomo, co poprawić najpierw." },
   ],
   note: "Dane GUS dotyczą całego kraju lub województwa, nie samego Dobrego Miasta. Nie mówią, ile osób szuka dziś lokalnych usług w AI.",
   bridge: "Zaczynamy od tego ostatniego punktu: sprawdzamy, co widzi Twój klient. To bezpłatne.",
