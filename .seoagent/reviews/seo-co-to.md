@@ -29,14 +29,9 @@ Fraza: „seo co to”, artykuł informacyjny.
 - Dodane pytania FAQ: „Jak sprawdzić, czy moja strona ma SEO?”, „Czy SEO to to samo co pozycjonowanie?”.
 - Usunięte samolinki do `/blog/seo` i `/blog/co-to-jest-seo`. Lint (`scripts/article-lint.mjs`): 0 błędów, zostały uwagi o długich zdaniach w starych sekcjach.
 
-## Do weryfikacji przed publikacją (liczby bez otwartego źródła w tej sesji)
-Wpis `seo-co-to` zawiera je od wersji z lipca i **nie zostały zmienione w tej zmianie**:
-- „42% użytkowników polskiego internetu poniżej 35. roku życia używa…” (podobna liczba została usunięta z innego wpisu jako niesprawdzona),
-- „klasyczne SEO obsługuje 60% zapytań, GEO + AEO 40%”,
-- „oferty SEO za 300-500 zł to w 95% oszustwo”, „ChatGPT 700M+ użytkowników tygodniowo”,
-- widełki cen w tabeli kosztów (jeśli to dane własne BoostNow, wpisać źródło „cennik BoostNow”),
-- „Caruma od zera w 90 dni”: w innym wpisie ustalono, że przed wdrożeniem miała 1 209 wyświetleń, więc „+12 455%” trzeba uzgodnić z `.seoagent/context.md`.
-Zasada: bez źródła pierwotnego liczbę usuwamy.
+## Liczby usunięte ze szkicu 29.12 (brak źródła pierwotnego otwartego w sesji)
+„42% użytkowników poniżej 35 lat używa AI search” (Statista), podział 60/40 klasyczne SEO do GEO (3 miejsca), „40% zapytań”, „95% ofert to oszustwo” (2 miejsca), „ChatGPT 700M+ użytkowników”, źródło Statista z listy. Zostały sformułowania bez liczb.
+Zostają do decyzji: widełki cen w tabeli kosztów (dane własne? wpisać „cennik BoostNow”) oraz „Caruma +12 455% / 151 795 wyświetleń”: w innym wpisie ustalono, że przed wdrożeniem Caruma miała 1 209 wyświetleń, więc trzeba uzgodnić ujęcie z `.seoagent/context.md`. Źródła Ahrefs i Search Engine Land z listy: sprawdzić, czy jeszcze coś potwierdzają.
 
 ## Następny krok
 Po akceptacji: wgrać treść i metadane do rekordu `seo-co-to` w Airtable (z `drafts/seo-co-to.md`), z aktualizacją `dateModified`, następnie sync. Rekordy `seo` i `co-to-jest-seo` zarchiwizować.

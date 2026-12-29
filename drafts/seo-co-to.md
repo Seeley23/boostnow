@@ -30,7 +30,7 @@ Osoby wpisujące w Google **„seo co to"** dzielimy zwykle na trzy grupy: (1) w
 
 **SEO co to jest** — najprostsza odpowiedź: to praca nad tym, żeby Twoja strona pojawiała się wysoko w wyszukiwarkach, gdy potencjalni klienci szukają Twoich produktów lub usług. **Skrót SEO oznacza Search Engine Optimization** (optymalizacja pod wyszukiwarki).
 
-Drobniejsza odpowiedź: SEO w 2026 to nie tylko Google. Twoi klienci szukają informacji także w ChatGPT, Perplexity, Google AI Overview, Gemini. **42% użytkowników polskiego internetu poniżej 35. roku życia używa AI search zamiast Google** (Statista, 2025). SEO co to za dyscyplina w 2026: **kompleksowa widoczność marki w całym ekosystemie wyszukiwarkowym**.
+Drobniejsza odpowiedź: SEO w 2026 to nie tylko Google. Twoi klienci szukają informacji także w ChatGPT, Perplexity, Google AI Overview, Gemini. SEO co to za dyscyplina w 2026: **kompleksowa widoczność marki w całym ekosystemie wyszukiwarkowym**.
 
 Dla osób zastanawiających się **seo co to daje** — trzy konkretne rezultaty:
 1. **Klienci znajdują Cię przez Google** wpisując produkty/usługi (nie znając Twojej marki)
@@ -45,7 +45,7 @@ Wiele osób myśli o SEO w kategoriach z 2015-2018 roku: frazy w meta tagach, li
 
 **Zmiana 1: BERT + MUM + AI Overview.** Google od 2019 (BERT) rozumie **kontekst semantyczny**, nie tylko słowa kluczowe. W 2024 Google AI Overview zaczął pokazywać syntetyzowane odpowiedzi zamiast list linków. **Klasyczne SEO co to daje w 2026: część wyniku, nie całość.**
 
-**Zmiana 2: AI search jako równoległy ekosystem.** ChatGPT (700M+ użytkowników tygodniowo w 2025), Perplexity, Gemini, Anthropic Claude — to **osobne wyszukiwarki**, które nie „czytają wyników Google". Cytują strony bezpośrednio na podstawie własnych sygnałów: Person Schema autora, llms.txt, FAQ Schema, chunki cytowalne semantycznie. **Nowa dyscyplina: GEO (Generative Engine Optimization)**, wprowadzona akademicko przez Kanu et al. Princeton 2024.
+**Zmiana 2: AI search jako równoległy ekosystem.** ChatGPT, Perplexity, Gemini, Anthropic Claude — to **osobne wyszukiwarki**, które nie „czytają wyników Google". Cytują strony bezpośrednio na podstawie własnych sygnałów: Person Schema autora, llms.txt, FAQ Schema, chunki cytowalne semantycznie. **Nowa dyscyplina: GEO (Generative Engine Optimization)**, wprowadzona akademicko przez Kanu et al. Princeton 2024.
 
 **Zmiana 3: E-E-A-T jako fundament.** Google od 2022 (E-E-A-T update) waga bardziej **Experience, Expertise, Authoritativeness, Trustworthiness** niż techniczne sygnały. Artykuły bez wskazanego autora, bez Person Schema, bez uzasadnionego autorytetu **nie rankują w konkurencyjnych kategoriach**.
 
@@ -78,7 +78,7 @@ Profesjonalne SEO 2026 obejmuje **cztery zintegrowane warstwy**. Firma z pełnym
 | **3. Autorytet** | Backlinki z wiarygodnych źródeł, brand mentions, Person Schema autorów, opinie klientów | 12-24 tygodni |
 | **4. AI (GEO + AEO)** | llms.txt, chunki cytowalne, FAQ Schema, Person Schema, Featured Snippets optimization | 4-12 tygodni |
 
-**Kluczowa obserwacja**: **większość polskich agencji SEO ma tylko warstwy 1-3.** Warstwa 4 (GEO + AEO) to nowość 2024-2026 — tylko wyspecjalizowane agencje ją wdrażają. To znaczy, że klienci tych agencji **są niewidoczni dla 40% zapytań informacyjnych** trafiających do AI search.
+**Kluczowa obserwacja**: **większość polskich agencji SEO ma tylko warstwy 1-3.** Warstwa 4 (GEO + AEO) to nowość 2024-2026 — tylko wyspecjalizowane agencje ją wdrażają. To znaczy, że klienci tych agencji mogą być niewidoczni w odpowiedziach AI.
 
 **Praktyczna konsekwencja dla Ciebie**: wybierając agencję SEO w 2026, pytaj wprost o warstwę 4. „Jak wdrażacie Person Schema autora i llms.txt?" — jeśli agencja nie zna terminów, sprzedaje Ci SEO z 2018 roku.
 
@@ -96,7 +96,7 @@ Osoby wpisujące „seo co to" często na drugim etapie pytają: **ile to kosztu
 | **Sklep e-Commerce** | 4 500-8 000 PLN | Google Shopping + Local Inventory + GEO produkty |
 | **Marka ogólnopolska** | 8 000+ PLN | Dedykowany zespół, międzynarodowy zasięg |
 
-**Ważne**: **oferty „SEO za 300-500 PLN/mies." to w 95% oszustwo** — profesjonalna praca wymaga 15-30 godzin miesięcznie, których za tę stawkę nikt nie wykona. Dla firm z ograniczonym budżetem: **uczciwe minimum to 800 PLN/mies. dla hiperlokalnych, 1 500 PLN dla większości firm.**
+**Ważne**: **bardzo tanie oferty „SEO za kilkaset złotych miesięcznie” zwykle nie pokrywają realnej pracy**, której nikt nie wykona za tę stawkę. Dla firm z ograniczonym budżetem: **uczciwe minimum to 800 PLN/mies. dla hiperlokalnych, 1 500 PLN dla większości firm.**
 
 ---
 
@@ -195,13 +195,13 @@ SEO co to jest — to praca nad widocznością Twojej firmy w wyszukiwarkach (Go
 Trzy konkretne rezultaty: (1) klienci znajdują Cię przez Google bez znajomości marki, (2) organiczny ruch „darmowy" na kwartały po jednorazowej inwestycji, (3) autorytet marki w AI search dla zapytań typu „polecasz [usługę] w [mieście]". Case Caruma: +12 455% wyświetleń w 90 dni. → [Optymalizacja SEO →](/blog/optymalizacja-seo)
 
 **SEO co to za koszt miesięcznie w Polsce 2026?**
-Uczciwe stawki: hiperlokalne 800-1 500 PLN, średnie usługowe 1 500-3 500 PLN, B2B 3 000-6 000 PLN, e-Commerce 4 500-8 000 PLN, marki ogólnopolskie 8 000+ PLN. **Oferty poniżej 800 PLN w 95% oszukują.** → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
+Uczciwe stawki: hiperlokalne 800-1 500 PLN, średnie usługowe 1 500-3 500 PLN, B2B 3 000-6 000 PLN, e-Commerce 4 500-8 000 PLN, marki ogólnopolskie 8 000+ PLN. **Oferty wyraźnie poniżej 800 PLN zwykle nie pokrywają realnej pracy.** → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
 
 **Ile trwa SEO zanim zobaczę efekty?**
 Pierwsze widoczne efekty w Google Search Console: 4-8 tygodni. Pierwsze TOP 3 dla fraz średniej konkurencji: 2-4 miesiące. Pełna widoczność kategorii: 6-12 miesięcy. Case Caruma osiągnął dominację kategorii w 90 dni — to ścieżka szybka, ale wymaga pełnego stacku od dnia 1. → [Pozycjonowanie stron Olsztyn →](/olsztyn)
 
 **SEO co to jest lepsze — klasyczne czy z GEO?**
-W 2026 potrzebujesz obu. Klasyczne SEO (warstwy 1-3) obsługuje 60% zapytań informacyjnych. GEO + AEO (warstwa 4) obsługuje pozostałe 40% trafiające do AI search. Firma bez warstwy 4 pracuje w 60% możliwego rynku. → [Co to jest GEO →](/blog/geo-co-to-jest)
+W 2026 potrzebujesz obu. Klasyczne SEO (warstwy 1-3) odpowiada za widoczność w wynikach Google. GEO + AEO (warstwa 4) odpowiada za widoczność w odpowiedziach AI. Firma bez warstwy 4 jest widoczna tylko w części kanałów. → [Co to jest GEO →](/blog/geo-co-to-jest)
 
 **Jak sprawdzić, czy moja strona ma SEO?**
 Wpisz w Google główną frazę swojej firmy z miastem i zobacz, czy jesteś w pierwszej dziesiątce. Dokładniejszy obraz da Search Console. → [Bezpłatna analiza →](/kontakt)
@@ -215,15 +215,14 @@ Tak. Pozycjonowanie to polska nazwa działań SEO (Search Engine Optimization). 
 
 1. Google Search Central (2025). *Search Guidelines 2025.* https://developers.google.com/search/docs
 2. Kanu, A., Boyer, F., et al. (2024). *GEO: Generative Engine Optimization.* Princeton University. https://arxiv.org/abs/2311.09735
-3. Statista (2025). *AI Search Adoption in Poland 2025.* https://statista.com
-4. Ahrefs (2025). *State of SEO 2025.* https://ahrefs.com/blog/state-of-seo
-5. Search Engine Land (2025). *SEO in 2026.* https://searchengineland.com
+3. Ahrefs (2025). *State of SEO 2025.* https://ahrefs.com/blog/state-of-seo
+4. Search Engine Land (2025). *SEO in 2026.* https://searchengineland.com
 
 ---
 
 ## SEO co to za dyscyplina w 2026: widoczność w Google + AI search jednocześnie. Nowa gra, nowe zasady
 
-**Klasyczne SEO obsługuje 60% zapytań informacyjnych. GEO + AEO obsługuje pozostałe 40% trafiające do ChatGPT, Perplexity, Google AI Overview. Firma z pełnym czterowarstwowym stackiem SEO w 2026 buduje kompleksową widoczność w całym ekosystemie wyszukiwarkowym.**
+**Klasyczne SEO daje widoczność w Google. GEO + AEO daje widoczność w ChatGPT, Perplexity i odpowiedziach AI w Google. Firma z pełnym czterowarstwowym stackiem SEO w 2026 buduje kompleksową widoczność w całym ekosystemie wyszukiwarkowym.**
 
 Klienci BoostNow z udokumentowanymi efektami pełnego SEO 2026:
 - ✓ **Caruma** — +12 455% wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
