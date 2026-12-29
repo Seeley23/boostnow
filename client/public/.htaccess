@@ -26,6 +26,8 @@ RewriteRule ^blog/pozycjonowanie-stron-www-dywity/?$ /blog/pozycjonowanie-stron-
 RewriteRule ^blog/marketing-internetowy-firm-dobre-miasto/?$ /blog/marketing-internetowy-dla-firm-w-dobrym-miescie-strategia-2026 [R=301,L]
 # Wpisy połączone i skrócone adresy z shared/blog-redirects.json.
 RewriteRule ^blog/generative-engine-optimization/?$ /blog/geo-co-to-jest [R=301,L]
+RewriteRule ^blog/seo/?$ /blog/seo-co-to [R=301,L]
+RewriteRule ^blog/co-to-jest-seo/?$ /blog/seo-co-to [R=301,L]
 RewriteRule ^blog/pozycjonowanie-stron-olsztyn-seo-dla-istniejacych-stron-firm-2026/?$ /olsztyn [R=301,L]
 RewriteRule ^blog/agencja-seo-olsztyn-czysty-seo-geo-aeo-dla-firm-z-warmii-2026/?$ /olsztyn [R=301,L]
 RewriteRule ^blog/agencja-seo-blisko-centrum-olsztyna-strategia-dla-firm-z-serca-miasta-2026/?$ /olsztyn [R=301,L]
