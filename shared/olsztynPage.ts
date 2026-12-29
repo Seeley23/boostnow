@@ -67,6 +67,8 @@ export const OLSZTYN_AREA = {
   body: "Olsztyn i gminy wokół: Barczewo, Dywity, Stawiguda, Olsztynek i Dobre Miasto. Firmy z innych miast obsługujemy zdalnie.",
   links: [
     { href: "/dobre-miasto", label: "Pozycjonowanie w Dobrym Mieście" },
+    { href: "/strony-internetowe-olsztyn", label: "Strony internetowe w Olsztynie" },
+    { href: "/pozycjonowanie-w-ai-olsztyn", label: "Pozycjonowanie w AI w Olsztynie" },
     { href: "/blog/seo-dla-firm-barczewo-strategia-pozycjonowania-malych-firm-2026", label: "SEO dla firm z Barczewa" },
     { href: "/blog/pozycjonowanie-stron-stawiguda-strategia-seo-dla-firm-z-gminy-2026", label: "Pozycjonowanie w Stawigudzie" },
     { href: "/blog/marketing-internetowy-dywity-strategia-dla-firm-satelitarnych-olsztyna-2026", label: "Marketing w Dywitach" },

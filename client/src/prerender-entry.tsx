@@ -22,6 +22,8 @@ import AiCommerceAuditPage from "./pages/AiCommerceAuditPage";
 import GeoServicePage from "./pages/GeoServicePage";
 import OlsztynPage from "./pages/OlsztynPage";
 import DobreMiastoPage from "./pages/DobreMiastoPage";
+import StronyOlsztynPage from "./pages/StronyOlsztynPage";
+import PozycjonowanieAiOlsztynPage from "./pages/PozycjonowanieAiOlsztynPage";
 import Home from "./pages/Home";
 
 const PAGES: Record<string, ComponentType> = {
@@ -37,6 +39,8 @@ const PAGES: Record<string, ComponentType> = {
   "/pozycjonowanie-geo": GeoServicePage,
   "/olsztyn": OlsztynPage,
   "/dobre-miasto": DobreMiastoPage,
+  "/strony-internetowe-olsztyn": StronyOlsztynPage,
+  "/pozycjonowanie-w-ai-olsztyn": PozycjonowanieAiOlsztynPage,
 };
 
 // Pages that render their own Navigation and Footer. Their static HTML is the
@@ -44,7 +48,7 @@ const PAGES: Record<string, ComponentType> = {
 // (otherwise visitors see a text-only page that React then swaps out).
 export const FULL_PAGES = new Set([
   "/", "/aio", "/mateusz-nowotka", "/calculator",
-  "/audyt-ai-dla-sklepu", "/pozycjonowanie-geo", "/olsztyn", "/dobre-miasto",
+  "/audyt-ai-dla-sklepu", "/pozycjonowanie-geo", "/olsztyn", "/dobre-miasto", "/strony-internetowe-olsztyn", "/pozycjonowanie-w-ai-olsztyn",
 ]);
 
 export function render(route: string): string | null {

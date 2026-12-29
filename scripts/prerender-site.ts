@@ -60,6 +60,8 @@ const NAV = [
   ["/aio", "AIO dla e-commerce"],
   ["/olsztyn", "SEO Olsztyn"],
   ["/dobre-miasto", "SEO Dobre Miasto"],
+  ["/strony-internetowe-olsztyn", "Strony internetowe Olsztyn"],
+  ["/pozycjonowanie-w-ai-olsztyn", "Pozycjonowanie w AI Olsztyn"],
   ["/calculator", "Oblicz straty"],
   ["/blog", "Blog"],
   ["/glossary", "Słownik"],
