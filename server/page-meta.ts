@@ -367,6 +367,25 @@ function buildMetaMap(): Record<string, PageMeta> {
     const dates = resolveArticleDates(a);
     if (schema) schema = schema.map(withAuthor);
     if (schema && dates) schema = schema.map((n) => normalizeBlogPosting(n, dates));
+    // Wpisy, których Schema JSON w Airtable nie ma węzła Article (jest FAQ albo nic):
+    // budujemy BlogPosting z danych wpisu, żeby KAŻDY wpis miał daty w danych strukturalnych.
+    if (dates && !JSON.stringify(schema || []).includes('"BlogPosting"')) {
+      schema = [
+        ...(schema || []),
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          headline: a.title || a.slug,
+          description: a.meta_description || "",
+          inLanguage: "pl-PL",
+          datePublished: dates.publishedIso,
+          dateModified: dates.modifiedIso,
+          mainEntityOfPage: { "@type": "WebPage", "@id": BASE + routePath },
+          author: AUTHOR_PERSON,
+          publisher: { "@type": "Organization", name: "BoostNow", url: BASE },
+        },
+      ];
+    }
     // BreadcrumbList in the server HTML (the React one exists only after JS runs).
     // Skip if the Airtable schema already carries one.
     if (!JSON.stringify(schema || []).includes('"BreadcrumbList"')) {
