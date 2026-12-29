@@ -530,14 +530,14 @@ function buildMetaMap(): Record<string, PageMeta> {
   const staticMeta: Record<string, PageMeta> = {
     "/": {
       title: "Agencja SEO AI: pozycjonowanie w Google i ChatGPT | BoostNow",
-      description: "Agencja SEO AI BoostNow: pozycjonowanie w Google, ChatGPT i Google AI Overviews. Case studies: Caruma 151 tys. wyświetleń w 90 dni. Bezpłatna analiza.",
+      description: "Agencja SEO AI: pozycjonowanie w Google i ChatGPT. Case Caruma: 151 tys. wyświetleń w 90 dni. Zamów bezpłatną analizę.",
       canonical: BASE + "/",
       schema: [HOME_SCHEMA],
     },
     "/aio": {
       title: "AIO – AI Optimization dla E-commerce | BoostNow",
       description:
-        "Zwiększ sprzedaż w sklepie internetowym dzięki AI Optimization. BoostNow pomaga e-commerce zdominować wyszukiwarki AI: ChatGPT, Perplexity, Gemini. Darmowy audyt.",
+        "AIO dla sklepu: dane produktów i treści, dzięki którym ChatGPT, Gemini i Perplexity polecają Twój sklep. Zacznij od darmowego audytu.",
       canonical: BASE + "/aio",
     },
     "/audyt-ai-dla-sklepu": {
@@ -576,18 +576,18 @@ function buildMetaMap(): Record<string, PageMeta> {
     "/mateusz-nowotka": {
       title: "Mateusz Nowotka – Ekspert GEO & SEO | BoostNow",
       description:
-        "Mateusz Nowotka – założyciel i CEO BoostNow. Ponad 4 lata w marketingu, od 3 lat SEO i GEO: pozycjonowanie firm w Google i w ChatGPT. Certyfikaty Google i PARP.",
+        "Mateusz Nowotka, założyciel BoostNow: 3 lata SEO i GEO, pozycjonowanie firm w Google i ChatGPT. Certyfikaty Google i PARP.",
       canonical: BASE + "/mateusz-nowotka",
     },
     "/glossary": {
       title: "Słownik AI i SEO | BoostNow",
       description:
-        "Kompletny słownik pojęć z zakresu GEO, SEO, AI i marketingu cyfrowego.",
+        "Słownik pojęć GEO, SEO i AI: sprawdź, co znaczą AEO, schema, Tryb AI i inne terminy, które słyszysz od agencji.",
       canonical: BASE + "/glossary",
     },
     "/regulamin": {
       title: "Regulamin | BoostNow",
-      description: "Regulamin świadczenia usług agencji BoostNow.",
+      description: "Regulamin świadczenia usług agencji BoostNow: warunki współpracy i zamawiania usług. Aktualna wersja.",
       canonical: BASE + "/regulamin",
     },
     "/polityka-prywatnosci": {
@@ -599,7 +599,7 @@ function buildMetaMap(): Record<string, PageMeta> {
     "/polityka-cookies": {
       title: "Polityka Cookies | BoostNow",
       description:
-        "Polityka plików cookies serwisu boostnow.pl.",
+        "Polityka plików cookies serwisu boostnow.pl: jakich cookies używamy i jak zarządzać zgodą w przeglądarce.",
       canonical: BASE + "/polityka-cookies",
     },
     "/blog/jak-zwiekszac-konwersje-ecommerce": {

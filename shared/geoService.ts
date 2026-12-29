@@ -16,7 +16,7 @@ export const GEO_ARTICLE_CTA = {
 export const GEO_SEO = {
   title: "Agencja GEO: pozycjonowanie w ChatGPT od 800 zł | BoostNow",
   description:
-    "Agencja GEO i AEO BoostNow: pozycjonowanie w ChatGPT, Gemini, Perplexity i Google AI. Start od bezpłatnego audytu, potem od 800 zł netto/mies.",
+    "Agencja GEO i AEO: pozycjonowanie w ChatGPT, Gemini, Perplexity i Google AI. Zacznij od bezpłatnego audytu, potem od 800 zł netto/mies.",
   canonical: `https://boostnow.pl${GEO_PATH}`,
   datePublished: "2026-11-27",
   dateModified: "2026-12-01",

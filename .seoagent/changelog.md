@@ -283,3 +283,6 @@
 
 ## 28.12.2026 (GM: scalic)
 - /blog/przygotowanie-sklepu-na-agentow-ai (Airtable rec9b1Q8DP4WgJSx5): scalono szkic o agentach zakupowych AI (status Polski, lista produktow, roboty OpenAI, ACP/UCP/AP2, zrodla). Content i Schema (FAQPage 7, dateModified 28.12) zapisane w Airtable; komentarz BRAK (autor) pominiety w wersji w Airtable i zostaje w drafcie. Status rekordu bez zmian (Draft). PR #230.
+
+## 29.12.2026 (GM: audyt meta)
+- Audyt wszystkich 114 meta (raport: projekt, plik audyt-meta-2026-12-29.md). Podmieniono meta w 54 miejscach: strona główna, usługi (/aio, /audyt-ai-dla-sklepu, /pozycjonowanie-geo, /olsztyn, /mateusz-nowotka, /blog, /glossary, regulamin, cookies) i 44 wpisy blogowe (articles.json, articles-metadata.json). Usunięto obietnice „TOP 1 w 2-4 tygodnie”, ceny pakietów w PLN i zbędne „KPMG”; obowiązuje „od 800 zł netto/mies.”. Meta w Airtable (pole meta_description) nie zmieniono, trzeba zsynchronizować.
