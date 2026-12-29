@@ -116,7 +116,8 @@ describe("audit landing page", () => {
     const check = [ANSWERS.check.intro, ...ANSWERS.check.steps, ANSWERS.check.outro].join(" ");
     const why = [...ANSWERS.why.paragraphs, ANSWERS.why.linkLead, ANSWERS.why.linkText].join(" ");
     const method = ANSWERS.method.paragraphs.join(" ");
-    for (const [name, text] of Object.entries({ check, why, method })) {
+    const limits = ANSWERS.limits.paragraphs.join(" ");
+    for (const [name, text] of Object.entries({ check, why, method, limits })) {
       const n = words(text);
       expect(n, name).toBeGreaterThanOrEqual(130);
       expect(n, name).toBeLessThanOrEqual(170);

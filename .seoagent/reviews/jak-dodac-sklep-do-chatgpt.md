@@ -23,3 +23,8 @@
 - Bloker poprawiony: „agent firmy” bez wyjaśnienia → „własny asystent, który odpowiada w imieniu sklepu (OpenAI nazywa go agentem firmy)”. „Centrum firm (Business Hub)” zgodnie z polską pomocą.
 - Rada „konto firmowe, nie prywatne” i „opis jak do klienta” to nasze rekomendacje, nie cytat OpenAI.
 - Brak liczb bez źródła; cena 800 zł netto; brak konkurentów; CTA /audyt-ai-dla-sklepu; lint OK.
+
+## Odświeżenie 28.12.2026 (analiza konkurencji)
+- Dodano sekcję „Czy ChatGPT poleca najtańszy sklep?” z danymi niezależnego testu 100 pytań (23.12.2026, ChatGPT bez logowania): 42/75 kart z tańszą ofertą niżej, 33/75 najniższa cena pierwsza, 52/83 duża platforma pierwsza, 5/10 powtórek z innym wynikiem; GA4 6 sklepów 19.08–17.11.2026: 0,15% sesji i 0,26% zakupów z ChatGPT.
+- Źródło otwarte w sesji 28.12.2026 (strona i metoda przeczytane w całości). Opisane neutralnie, bez nazwy i linku (zasada: nie piszemy o konkurencji). Ograniczenia w treści: jedna osoba, bez logowania, 6 sklepów, korelacja.
+- Tytuł, H1 i meta bez zmian (skille tytułu nie były potrzebne). Airtable (Articles 2, rec NZHUj2dNhjLJ2H): Content, Schema JSON (2 nowe FAQ, dateModified 2026-12-28).

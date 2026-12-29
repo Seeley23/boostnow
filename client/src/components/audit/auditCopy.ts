@@ -144,6 +144,14 @@ export const FAQ = [
     a: "Tak. Audyt obejmuje sklepy na każdej platformie, także na Shopify i IdoSell. Sprawdzamy publiczną stronę sklepu, więc platforma nie ogranicza analizy. W wynikach wskazujemy, gdzie na Twojej platformie wprowadzić poprawki.",
   },
   {
+    q: "Czy odpowiedzi ChatGPT są stałe, więc wystarczy jeden test?",
+    a: "Nie. W niezależnym teście z 23 grudnia 2026 (100 pytań zakupowych, ChatGPT bez logowania) 10 pytań powtórzono tego samego wieczoru. W 5 z 10 odpowiedź raz zawierała karty produktów, a raz nie. To mała próba, więc traktuj ją jako sygnał, nie regułę. Dlatego zalecamy kilka powtórzeń w różne dni.",
+  },
+  {
+    q: "Ile sprzedaży daje dziś ChatGPT?",
+    a: "Na razie niewiele. W tym samym teście autorka podaje, że w sześciu sklepach jej klientów GA4 przypisało ChatGPT łącznie 0,26% zakupów. To dane z sześciu sklepów, więc nie opisują całego rynku. Najpierw sprawdź swoje dane w GA4, a dopiero potem planuj wydatki.",
+  },
+  {
     q: "Czy muszę dać dostęp do panelu sklepu?",
     a: "Nie. Audyt robimy na podstawie publicznej strony sklepu i odpowiedzi narzędzi AI. Wystarczy adres sklepu.",
   },
@@ -213,6 +221,9 @@ export const ANSWERS = {
       "Zapisz, które sklepy są polecane i czy jest wśród nich Twój. Zrób zrzuty ekranu z datą.",
       "Powtórz test za 2–4 tygodnie. Odpowiedzi AI zmieniają się, więc jeden wynik to za mało.",
     ],
+    promptLabel: "Gotowe pytanie do wklejenia w ChatGPT (podmień nawiasy):",
+    prompt:
+      "Szukam [produkt] do [kwota] zł z dostawą do [miasto]. Wskaż 3 sklepy, podaj cenę, czas dostawy i powiedz, dlaczego je polecasz.",
     outro:
       "Taki test pokazuje, czy AI poleca Twój sklep. Nie pokazuje, dlaczego go pomija. Audyt BoostNow szuka przyczyn i wskazuje, co poprawić najpierw, żeby zwiększyć szansę na polecenie.",
   },
@@ -237,6 +248,15 @@ export const ANSWERS = {
       "Robimy go na podstawie publicznej strony sklepu. Nie potrzebujemy dostępu do panelu. Sprawdzamy cztery obszary: dostęp robotów AI, dane produktów, informacje zakupowe i sygnały zaufania. Zadajemy też narzędziom AI pytania, które zadają Twoi klienci, i zapisujemy, kogo polecają. Sprawdzamy też dane strukturalne produktów, czyli zapis ceny i dostępności w kodzie strony.",
       "Wynik to krótka analiza z najważniejszym problemem i trzema priorytetami. Audyt nie gwarantuje, że AI zacznie polecać sklep. Pokazuje, co dziś może to blokować.",
       "Przykład z naszej strony: 24 listopada 2026 serwer boostnow.pl odrzucał roboty GPTBot, PerplexityBot i ClaudeBot (kod 403), choć plik robots.txt je dopuszczał. Takiej blokady nie widać w panelu sklepu. Dlatego sprawdzamy ją w każdym audycie.",
+    ],
+  },
+  limits: {
+    h2: "Czego nie obiecujemy i dla jakich sklepów audyt ma sens?",
+    paragraphs: [
+      "Nie ma gwarancji miejsca w ChatGPT ani w Google. Nikt nie kontroluje tego, co model poleci danego dnia. Dostajesz listę przyczyn i kolejność poprawek, a nie obietnicę wyniku.",
+      "Efekty mierzymy w trzech miejscach. Pierwsze to odpowiedzi AI na pytania Twoich klientów, zapisane z datą. Drugie to wejścia na sklep z narzędzi AI w GA4. Trzecie to zapytania o ofertę.",
+      "Audyt ma sens, gdy sprzedajesz produkty, które klienci porównują po cenie, dostawie i opiniach. Ma mniejszy sens, gdy sklep ma kilka produktów i prawie nie ma ruchu. Wtedy najpierw warto zadbać o podstawy w Google.",
+      "Po audycie dostajesz trzy priorytety i ocenę, ile pracy wymaga każdy z nich. Sam decydujesz, czy wdrażasz je u siebie, czy z nami. Pozycjonowanie (SEO i GEO) kosztuje od 800 zł netto miesięcznie, bez długich umów.",
     ],
   },
 };

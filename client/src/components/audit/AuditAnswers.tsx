@@ -8,7 +8,7 @@ import { ui } from "./auditUi";
  * "how do I check / why does AI skip my shop" questions.
  */
 export default function AuditAnswers() {
-  const { check, why, method } = ANSWERS;
+  const { check, why, method, limits } = ANSWERS;
   return (
     <section className={ui.section} aria-label="Jak sprawdzić widoczność sklepu w AI">
       <div className={`${ui.container} space-y-14`}>
@@ -24,6 +24,10 @@ export default function AuditAnswers() {
               </li>
             ))}
           </ol>
+          <p className={`mt-5 ${ui.body}`}>{check.promptLabel}</p>
+          <blockquote className="mt-3 rounded border-l-4 border-[#c7ff4e] bg-white p-4 text-[#14161c]">
+            {check.prompt}
+          </blockquote>
           <p className={`mt-5 ${ui.body}`}>{check.outro}</p>
         </article>
 
@@ -53,6 +57,19 @@ export default function AuditAnswers() {
           </h2>
           <div className="mt-5 space-y-4">
             {method.paragraphs.map((p) => (
+              <p key={p} className={ui.body}>
+                {p}
+              </p>
+            ))}
+          </div>
+        </article>
+
+        <article aria-labelledby="audit-answer-limits">
+          <h2 id="audit-answer-limits" className={ui.h2}>
+            {limits.h2}
+          </h2>
+          <div className="mt-5 space-y-4">
+            {limits.paragraphs.map((p) => (
               <p key={p} className={ui.body}>
                 {p}
               </p>
