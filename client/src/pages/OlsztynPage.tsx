@@ -16,6 +16,7 @@ import {
   OLSZTYN_HERO,
   OLSZTYN_MEASURE,
   OLSZTYN_PRICE,
+  OLSZTYN_RESEARCH,
   OLSZTYN_SEO,
   OLSZTYN_SERVICES,
   OLSZTYN_STEPS,
@@ -95,6 +96,35 @@ export default function OlsztynPage() {
           <div className={ui.container}>
             <h2 id="ol-measure" className={ui.h2}>{OLSZTYN_MEASURE.h2}</h2>
             {OLSZTYN_MEASURE.body.map((p) => <p key={p} className={`mt-5 ${ui.body}`}>{p}</p>)}
+          </div>
+        </section>
+
+        <section className={ui.section} aria-labelledby="ol-research">
+          <div className={ui.container}>
+            <h2 id="ol-research" className={ui.h2}>{OLSZTYN_RESEARCH.h2}</h2>
+            <p className={`mt-5 font-semibold text-[#14161c]`}>{OLSZTYN_RESEARCH.answer}</p>
+            <p className={`mt-5 ${ui.body}`}>{OLSZTYN_RESEARCH.intro}</p>
+            <div className="mt-6 overflow-x-auto">
+              <table className="w-full text-left text-[#3a3e48]">
+                <thead>
+                  <tr className="border-b border-[#dcd8cf]">
+                    {OLSZTYN_RESEARCH.columns.map((c) => <th key={c} className="py-2 pr-4 font-semibold">{c}</th>)}
+                  </tr>
+                </thead>
+                <tbody>
+                  {OLSZTYN_RESEARCH.rows.map((r) => (
+                    <tr key={r[0]} className="border-b border-[#dcd8cf]">
+                      {r.map((cell) => <td key={cell} className="py-2 pr-4">{cell}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className={`mt-3 ${ui.muted}`}>{OLSZTYN_RESEARCH.note}</p>
+            <h3 className="mt-8 font-heading text-xl font-bold text-[#14161c]">{OLSZTYN_RESEARCH.limitsH3}</h3>
+            <ul className="mt-3 list-disc space-y-2 pl-5 text-[#3a3e48]">
+              {OLSZTYN_RESEARCH.limits.map((l) => <li key={l}>{l}</li>)}
+            </ul>
           </div>
         </section>
 
