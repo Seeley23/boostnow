@@ -116,5 +116,5 @@ Jedno spotkanie. Konkretny plan. Pełne poszanowanie regulacji branży medycznej
 
 *Powiązane:*
 *[Audyt SEO →](/blog/audyt-seo)*
-*[Co to jest SEO →](/blog/co-to-jest-seo)*
+*[Co to jest SEO →](/blog/seo-co-to)*
 *[Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)*

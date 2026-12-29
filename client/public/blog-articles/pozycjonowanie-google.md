@@ -105,7 +105,7 @@ Cztery pytania oddzielają agencje z aktualną metodyką od tych operujących na
 ## Najczęściej zadawane pytania {#faq}
 
 **Co to jest pozycjonowanie Google?**
-Pozycjonowanie Google to dyscyplina SEO ukierunkowana na widoczność strony w wynikach wyszukiwarki Google — obejmująca pozycje organiczne, Local Pack, AI Overview, Knowledge Graph i Featured Snippets. **Google ma 96% udziału rynku w Polsce**, co czyni pozycjonowanie Google praktycznym synonimem SEO. → [Co to jest SEO →](/blog/co-to-jest-seo)
+Pozycjonowanie Google to dyscyplina SEO ukierunkowana na widoczność strony w wynikach wyszukiwarki Google — obejmująca pozycje organiczne, Local Pack, AI Overview, Knowledge Graph i Featured Snippets. **Google ma 96% udziału rynku w Polsce**, co czyni pozycjonowanie Google praktycznym synonimem SEO. → [Co to jest SEO →](/blog/seo-co-to)
 
 **Ile kosztuje pozycjonowanie Google?**
 Pozycjonowanie Google kosztuje 1 500-8 000 PLN miesięcznie w zależności od branży, miasta i zakresu (ile kanałów). BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie z udokumentowanym ROI (Caruma 151k wyświetleń w 90 dni). Pakiety poniżej 1 500 PLN często operują w modelach ryzykownych. → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
@@ -146,7 +146,7 @@ Jedno spotkanie. Audyt pozycji w Google + plan na pięć kanałów widoczności.
 ---
 
 *Powiązane artykuły:*
-*[Co to jest SEO →](/blog/co-to-jest-seo)*
+*[Co to jest SEO →](/blog/seo-co-to)*
 *[Audyt SEO →](/blog/audyt-seo)*
 *[Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)*
 *[SEO pod AI Overviews →](/blog/seo-pod-ai-overviews)*

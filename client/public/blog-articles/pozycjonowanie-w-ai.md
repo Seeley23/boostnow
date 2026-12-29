@@ -84,7 +84,7 @@ Wdrożenie obejmuje trzy etapy: audyt widoczności w AI, strategię GEO+AEO, wdr
 Pozycjonowanie w AI to optymalizacja strony internetowej pod cytowania przez modele językowe — ChatGPT, Perplexity, Google AI Mode i Gemini. Cel: pojawienie się jako cytowane źródło w odpowiedziach AI dla zapytań związanych z Twoją branżą. Strategia uzupełnia klasyczne SEO o widoczność w AI search. → [Co to jest GEO →](/blog/geo-co-to-jest)
 
 **Czy pozycjonowanie w AI zastępuje SEO?**
-Nie. Klasyczne SEO decyduje o widoczności w Google (60% wyszukiwań w 2026). AI search decyduje o widoczności w ChatGPT, Perplexity i Google AI Mode (40% wyszukiwań). Pełna strategia widoczności online obejmuje obie warstwy równolegle. → [SEO vs GEO →](/blog/co-to-jest-seo)
+Nie. Klasyczne SEO decyduje o widoczności w Google (60% wyszukiwań w 2026). AI search decyduje o widoczności w ChatGPT, Perplexity i Google AI Mode (40% wyszukiwań). Pełna strategia widoczności online obejmuje obie warstwy równolegle. → [SEO vs GEO →](/blog/seo-co-to)
 
 **Jak szybko widać efekty pozycjonowania w AI?**
 Perplexity odświeża wyniki w czasie rzeczywistym — pierwsze cytowania możliwe w 30 dni od wdrożenia. ChatGPT odświeża indeks co 30 dni. Google AI Mode buduje autorytet przez 4-8 tygodni. Caruma osiągnęła cytowania w Google AI Overview w 90 dni. → [Jak pojawić się w ChatGPT →](/blog/jak-pojawic-sie-w-chatgpt)

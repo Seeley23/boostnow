@@ -70,7 +70,7 @@ Audyt SEO w Polsce kosztuje 500-5 000 PLN. Tanie audyty to często automatyczne 
 Profesjonalny audyt SEO trwa 5-10 dni roboczych. BoostNow dostarcza pełny raport w 5 dniach + bezpłatną wstępną analizę w 30 minut. → [Bezpłatna konsultacja →](/kontakt)
 
 **Czy mogę zrobić audyt SEO samodzielnie?**
-Możesz wykonać podstawowy audyt z Google Search Console (bezpłatne). Jednak wykrycie wszystkich problemów wymaga doświadczenia i narzędzi (Ahrefs, Screaming Frog, SEMrush). BoostNow wykrywa problemy niewidoczne w automatycznych skanach. → [Co to jest SEO →](/blog/co-to-jest-seo)
+Możesz wykonać podstawowy audyt z Google Search Console (bezpłatne). Jednak wykrycie wszystkich problemów wymaga doświadczenia i narzędzi (Ahrefs, Screaming Frog, SEMrush). BoostNow wykrywa problemy niewidoczne w automatycznych skanach. → [Co to jest SEO →](/blog/seo-co-to)
 
 **Co zawiera audyt SEO BoostNow?**
 Audyt SEO BoostNow obejmuje 47 punktów w 7 obszarach: dostępność dla Google, Core Web Vitals, on-page SEO, jakość treści, linkowanie wewnętrzne, profil linków, GEO/AEO readiness. Plus plan wdrożenia z priorytetami. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
@@ -105,6 +105,6 @@ Jedno spotkanie. Konkretny plan. Zero zobowiązań.
 ---
 
 *Powiązane:*
-*[Co to jest SEO →](/blog/co-to-jest-seo)*
+*[Co to jest SEO →](/blog/seo-co-to)*
 *[Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)*
 *[Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)*

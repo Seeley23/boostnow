@@ -32,7 +32,7 @@ Pozycjonowanie lokalne to SEO dla wyszukiwań z miastem albo z okolicą, np. „
 
 Ma sens dla każdej firmy, która obsługuje klientów na miejscu: gabinetów, kancelarii, warsztatów, sklepów stacjonarnych i usług domowych.
 
-Firma, która sprzedaje tylko online na całą Polskę, potrzebuje raczej zwykłego SEO. [Co to jest SEO →](/blog/co-to-jest-seo)
+Firma, która sprzedaje tylko online na całą Polskę, potrzebuje raczej zwykłego SEO. [Co to jest SEO →](/blog/seo-co-to)
 
 ---
 

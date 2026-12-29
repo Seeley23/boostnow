@@ -103,7 +103,7 @@ Pięć błędów, które BoostNow obserwuje u firm próbujących samodzielnej op
 ## Najczęściej zadawane pytania {#faq}
 
 **Co to jest optymalizacja SEO?**
-Optymalizacja SEO to zintegrowana praca nad czterema warstwami widoczności marki: techniczną (Core Web Vitals, Schema), content (E-E-A-T, intencja), autorytetu (backlinki, Knowledge Graph) i AI (GEO + AEO). **To proces ciągły**, nie jednorazowa interwencja. → [SEO — pełna mapa dyscypliny →](/blog/seo)
+Optymalizacja SEO to zintegrowana praca nad czterema warstwami widoczności marki: techniczną (Core Web Vitals, Schema), content (E-E-A-T, intencja), autorytetu (backlinki, Knowledge Graph) i AI (GEO + AEO). **To proces ciągły**, nie jednorazowa interwencja. → [SEO — pełna mapa dyscypliny →](/blog/seo-co-to)
 
 **Ile czasu zajmuje optymalizacja SEO?**
 Warstwa techniczna i warstwa AI dostarczają efekty 4-12 tygodni. Warstwa content 3-9 miesięcy. Warstwa autorytetu 6-18 miesięcy. **Pełne efekty optymalizacji SEO 6-12 miesięcy**, ale pierwsze widoczne wzrosty zwykle po 4-8 tygodniach. Caruma osiągnęła +12 455% w 90 dni. → [Audyt SEO →](/blog/audyt-seo)
@@ -144,8 +144,8 @@ Jedno spotkanie. Audyt 4 warstw + plan działania. Zero zobowiązań.
 ---
 
 *Powiązane artykuły:*
-*[SEO — pełna mapa dyscypliny →](/blog/seo)*
+*[SEO — pełna mapa dyscypliny →](/blog/seo-co-to)*
 *[Audyt SEO →](/blog/audyt-seo)*
-*[Co to jest SEO →](/blog/co-to-jest-seo)*
+*[Co to jest SEO →](/blog/seo-co-to)*
 *[Generative Engine Optimization →](/blog/geo-co-to-jest)*
 *[Pozycjonowanie GEO →](/blog/pozycjonowanie-geo)*

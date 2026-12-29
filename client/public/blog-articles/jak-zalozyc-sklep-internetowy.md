@@ -121,7 +121,7 @@ Shopify lub IdoSell: 2-4 tygodnie do launchu. WooCommerce lub PrestaShop: 4-12 t
 Shopify i IdoSell pozwalają uruchomić sklep bez technikalia. **Praktycznie: konfiguracja techniczna sklepu to 20% sukcesu. 80% to fotografia, copywriting, SEO i strategia ruchu.** Te elementy wymagają albo czasu właściciela (20-30 godzin tygodniowo przez 6 miesięcy), albo budżetu agencyjnego. Trzecia opcja — zamykanie sklepu po roku — to wybor 90% właścicieli, którzy spróbowali bez planu. → [Bezpłatna konsultacja →](/kontakt)
 
 **Czy potrzebuję firmy, żeby założyć sklep internetowy?**
-W Polsce sprzedaż regularna online wymaga zarejestrowania działalności (JDG lub spółka). Wyjątek: sprzedaż okazjonalna własnych rzeczy używanych. Dla sklepu z produktami nowymi i regularną sprzedażą — JDG to minimum. **BoostNow nie doradza w sprawach prawnych** — skonsultuj się z księgowym lub doradcą podatkowym. Nasze doradztwo zaczyna się po rejestracji firmy. → [Co to jest SEO →](/blog/co-to-jest-seo)
+W Polsce sprzedaż regularna online wymaga zarejestrowania działalności (JDG lub spółka). Wyjątek: sprzedaż okazjonalna własnych rzeczy używanych. Dla sklepu z produktami nowymi i regularną sprzedażą — JDG to minimum. **BoostNow nie doradza w sprawach prawnych** — skonsultuj się z księgowym lub doradcą podatkowym. Nasze doradztwo zaczyna się po rejestracji firmy. → [Co to jest SEO →](/blog/seo-co-to)
 
 ---
 
@@ -154,4 +154,4 @@ Jedno spotkanie. Plan sklep + SEO + GEO od dnia 1. Zero zobowiązań.
 *[Ile kosztuje strona internetowa →](/blog/ile-kosztuje-strona-internetowa)*
 *[Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)*
 *[Pozycjonowanie GEO →](/blog/pozycjonowanie-geo)*
-*[Co to jest SEO →](/blog/co-to-jest-seo)*
+*[Co to jest SEO →](/blog/seo-co-to)*

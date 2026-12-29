@@ -84,7 +84,7 @@ Nie zastąpić całkowicie, ale obniżyć udział. Hotel z dobrym SEO może zwi�
 Pierwsze efekty 4-6 miesięcy. Pełne rezultaty 12-18 miesięcy. SU-2 Kiteboards (model analogiczny) osiągnęły TOP 1 globalnie w 120 dni. → [Bezpłatna analiza →](/kontakt)
 
 **Czy mały pensjonat może konkurować z dużymi hotelami?**
-Tak — przez specjalizację. „Hotel boutique [miasto]", „pensjonat dla rodzin [miasto]", „hotel pet-friendly [miasto]" — frazy o niższej konkurencji i wyższej konwersji. → [Co to jest SEO →](/blog/co-to-jest-seo)
+Tak — przez specjalizację. „Hotel boutique [miasto]", „pensjonat dla rodzin [miasto]", „hotel pet-friendly [miasto]" — frazy o niższej konkurencji i wyższej konwersji. → [Co to jest SEO →](/blog/seo-co-to)
 
 **Czy GEO ma sens dla hotelu?**
 Tak. Turyści coraz częściej pytają ChatGPT i Perplexity „jaki hotel polecasz w [miasto]". Pierwsze hotele w AI search budują trwałą widoczność. → [Co to jest GEO →](/blog/geo-co-to-jest)

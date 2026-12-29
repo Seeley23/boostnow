@@ -75,7 +75,7 @@ Wdrożenie AEO obejmuje trzy etapy: audyt fraz generujących AI Overview, optyma
 AEO co to jest — to optymalizacja strony pod bezpośrednie cytowania w Google AI Overview, Featured Snippet, ChatGPT i Siri. Cel AEO: być cytowanym jako źródło odpowiedzi na konkretne pytanie, nie tylko wynikiem na liście. AEO stosuje się razem z SEO i GEO. → [Co to jest GEO →](/blog/geo-co-to-jest)
 
 **Czym AEO różni się od SEO?**
-SEO optymalizuje pod pozycję w liście wyników Google. AEO optymalizuje pod bycie bezpośrednią odpowiedzią — Featured Snippet, AI Overview lub odpowiedź chatbota. Używają różnych formatów treści, choć część sygnałów technicznych jest wspólna. → [Co to jest SEO →](/blog/co-to-jest-seo)
+SEO optymalizuje pod pozycję w liście wyników Google. AEO optymalizuje pod bycie bezpośrednią odpowiedzią — Featured Snippet, AI Overview lub odpowiedź chatbota. Używają różnych formatów treści, choć część sygnałów technicznych jest wspólna. → [Co to jest SEO →](/blog/seo-co-to)
 
 **Czy AEO działa dla małych firm?**
 Tak. Caruma, klient BoostNow z niszowej kategorii DPP, osiągnęła cytowania w Google AI Overview obok globalnych autorytetów (KPMG, Komisja Europejska) w 90 dni. AEO premiuje precyzję merytoryczną, nie wielkość firmy. → [Bezpłatna konsultacja →](/kontakt)
