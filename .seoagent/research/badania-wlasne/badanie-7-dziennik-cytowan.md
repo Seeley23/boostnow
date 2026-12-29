@@ -1,0 +1,4 @@
+# Badanie 7: dziennik cytowań (start 29.12.2026)
+Pytanie: ile dni mija od publikacji wpisu do (a) indeksacji, (b) top 10 w Google, (c) pierwszego cytowania w Perplexity, (d) w Przeglądzie od AI Google, i dla jakiego odsetka wpisów cytowania w ogóle nie ma.
+Dane: `dziennik-cytowan-badanie-7.csv` (100 wpisów z datami publikacji; reszta kolumn do uzupełniania raz w tygodniu: indeksacja i pozycje z Search Console, cytowania ręczną kontrolą stałych pytań dla wpisu).
+Zasady: wpisujemy też brak cytowania (puste = jeszcze nie sprawdzono, „brak” = sprawdzono i nie ma, z datą w uwagach). Mediana dni liczona tylko dla wpisów z cytowaniem, osobno odsetek wpisów bez cytowania po 30/60/90 dniach. Wpisy opublikowane przed 29.12.2026 nie mają danych z dnia publikacji, więc dla nich liczymy tylko stan na dziś; pełny pomiar dotyczy wpisów publikowanych od teraz.
