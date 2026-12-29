@@ -19,5 +19,7 @@
 - Meta WYBRANA (132): „Odrzucone produkty w Merchant Center: 6 przyczyn z pomocy Google i 4 kroki naprawy. Sprawdź, czego nie robić, by nie zawiesić konta.” (pierwszy wariant 137 zn. za długi).
 - Test właściciela: 1 tak (zaczyna od „Odrzucone produkty”), 2 tak (produkty znikają z Google), 3 tak.
 
+- Korekta po audycie 28.12 (skill seo-powerful-title): „6 przyczyn” w title było naciągane (szósta to worek zbiorczy). Title „Odrzucone produkty w Merchant Center: jak je naprawić” (54), H1 „…: przyczyny i jak je naprawić”. Meta bez zmian (pozostaje „6 przyczyn” zgodnie z tabelą w treści).
+
 ## Przegląd redakcyjny
 - Brak gwarancji, konkurentów, telefonu. FAQ (5) = FAQPage. Lint OK. 390 px: niesprawdzone.
