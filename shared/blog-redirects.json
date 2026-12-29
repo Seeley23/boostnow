@@ -1,6 +1,8 @@
 {
   "_comment": "Wpisy połączone z innymi. Klucz: slug usuniętego wpisu, wartość: ścieżka docelowa. Każdy wpis musi mieć regułę 301 w client/public/.htaccess (sprawdza server/smarthost-migration.test.ts). scripts/sync-airtable.cjs pomija te rekordy i przepina na cel linki w treści.",
   "tanie-pozycjonowanie": "/blog/tanie-pozycjonowanie-stron",
+  "seo": "/blog/seo-co-to",
+  "co-to-jest-seo": "/blog/seo-co-to",
   "generative-engine-optimization": "/blog/geo-co-to-jest",
   "pozycjonowanie-stron-olsztyn-seo-dla-istniejacych-stron-firm-2026": "/olsztyn",
   "agencja-seo-olsztyn-czysty-seo-geo-aeo-dla-firm-z-warmii-2026": "/olsztyn",
