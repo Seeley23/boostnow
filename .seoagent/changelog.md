@@ -3,7 +3,8 @@
 ## 2026-12-29: kanibalizacja „SEO” (3 wpisy -> 1)
 - /blog/seo i /blog/co-to-jest-seo połączone z /blog/seo-co-to (301 w .htaccess, shared/blog-redirects.json, usunięte z sitemap.xml i bulk-index-urls.mjs, Glossary i linki w treści przepięte).
 - Powód: te same zapytania („seo”, „seo co to”, „co to jest seo”), te same sekcje i case Caruma; seo i seo-co-to miały po ok. 1750 słów. Danych GSC/Ahrefs do wyboru zwycięzcy nie było (Ahrefs: plan, Supermetrics: wygasły trial), więc wybór wg treści: seo-co-to jest już „stroną główną tematu” w seo-cluster/cluster-plan.md, w stopce i llms.txt.
-- Do zrobienia w Airtable (title/meta przez skille): dopisać do seo-co-to unikalne sekcje z połączonych wpisów (3 ery SEO, mapa klastrów, „ile klientów tracisz”, wybór agencji). Usunąć lub zarchiwizować oba rekordy, żeby sync ich nie przywracał (sync je pomija wg blog-redirects.json).
+- 29.12 (po scaleniu PR #245): rekord seo-co-to w Airtable zaktualizowany (Title/H1, SEO Title, Meta Description, Content, Schema JSON z 7 pytaniami FAQ, dateModified 29.12), liczby bez źródła usunięte, Caruma „z 1 209 do 151 795”. Rekordy seo i co-to-jest-seo: Status „Archived (301)”, bez usuwania. Dane strony odświeży sync z Airtable.
+- (zrobione) Do zrobienia w Airtable (title/meta przez skille): dopisać do seo-co-to unikalne sekcje z połączonych wpisów (3 ery SEO, mapa klastrów, „ile klientów tracisz”, wybór agencji). Usunąć lub zarchiwizować oba rekordy, żeby sync ich nie przywracał (sync je pomija wg blog-redirects.json).
 
 ## 2026-12-16: wpis 1 (rano): UCP Google w Polsce
 - Nowy wpis /blog/ucp-google-sklep-w-polsce (Airtable rec6VFD9NGHvXaqUD), fraza „ucp google”. Article + FAQPage (5). Title i meta ze skilli, test właściciela w reviews.
