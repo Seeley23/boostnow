@@ -25,6 +25,8 @@ import {
   GEO_SEO,
   GEO_STEPS,
 } from "@shared/geoService";
+import { CHART_AI, PROOF_AUDIT } from "@shared/serviceBlocks";
+import { DataChart, FormSection, GuideCards, PackageCards, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const inputClass =
@@ -176,18 +178,10 @@ export default function GeoServicePage() {
         <meta property="og:url" content={GEO_SEO.canonical} />
       </Helmet>
 
-      <header className="px-4 sm:px-6 pt-5">
-        <div className={`${ui.wide} flex items-center justify-between`}>
-          <Link href="/" className={`inline-flex rounded ${ui.focus}`} aria-label="BoostNow, strona główna">
-            <span className="font-heading text-xl font-bold tracking-tight text-[#14161c]">
-              Boost<span className="bg-[#c7ff4e] px-0.5">Now</span>
-            </span>
-          </Link>
-          <Link href="/blog" className={`text-sm font-semibold underline underline-offset-2 ${ui.focus}`}>
-            Blog
-          </Link>
-        </div>
-      </header>
+      <ServiceHeader cta="Bezpłatny audyt" links={[
+        { href: "/olsztyn", label: "Olsztyn" },
+        { href: "/blog", label: "Blog" },
+      ]} />
 
       <main>
         <section className="px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20">
@@ -207,6 +201,7 @@ export default function GeoServicePage() {
               <p className={`mt-3 ${ui.muted}`}>{GEO_HERO.microcopy}</p>
             </div>
           </div>
+          <ProofStrip items={PROOF_AUDIT} />
         </section>
 
         <section className={`${ui.section} bg-white`} aria-labelledby="geo-answer">
@@ -232,6 +227,10 @@ export default function GeoServicePage() {
             </ol>
           </div>
         </section>
+
+        <SampleAudit id="geo-sample" place="w Twoim mieście" tone="white" />
+
+        <DataChart id="geo-chart" chart={CHART_AI} tone="paper" />
 
         <section className={`${ui.section} bg-white`} aria-labelledby="geo-agency">
           <div className={ui.container}>
@@ -325,18 +324,11 @@ export default function GeoServicePage() {
           </div>
         </section>
 
-        <section className={ui.section} aria-labelledby="geo-price">
-          <div className={ui.container}>
-            <h2 id="geo-price" className={ui.h2}>{GEO_PRICE.h2}</h2>
-            <div className="mt-6 rounded-xl border-2 border-[#0b1020] bg-white p-6">
-              <p className="text-lg font-semibold">{GEO_PRICE.start}</p>
-              <p className="mt-1 font-heading text-3xl font-bold">
-                <mark className="bg-[#c7ff4e] px-1 text-[#14161c]">{GEO_PRICE.monthly}</mark>
-              </p>
-              <p className={`mt-4 ${ui.body}`}>{GEO_PRICE.body}</p>
-            </div>
-          </div>
-        </section>
+        <PackageCards id="geo-price" h2={GEO_PRICE.h2} featured="geo" tone="paper">
+          <p className={ui.body}>
+            <strong>{GEO_PRICE.start}</strong>, potem {GEO_PRICE.monthly}. {GEO_PRICE.body}
+          </p>
+        </PackageCards>
 
         <section className={`${ui.section} bg-white`} aria-labelledby="geo-steps">
           <div className={ui.container}>
@@ -347,13 +339,9 @@ export default function GeoServicePage() {
           </div>
         </section>
 
-        <section id={GEO_FORM_ID} className={`${ui.section} scroll-mt-4`} aria-labelledby="geo-form">
-          <div className="mx-auto w-full max-w-xl">
-            <h2 id="geo-form" className={ui.h2}>{GEO_FORM.h2}</h2>
-            <p className={`mt-4 ${ui.body}`}>{GEO_FORM.body}</p>
-            <GeoForm />
-          </div>
-        </section>
+        <FormSection id="geo-form" h2={GEO_FORM.h2} body={GEO_FORM.body} tone="paper">
+          <GeoForm />
+        </FormSection>
 
         <section className={`${ui.section} bg-white`} aria-labelledby="geo-faq">
           <div className={ui.container}>
@@ -375,6 +363,7 @@ export default function GeoServicePage() {
             </p>
           </div>
         </section>
+        <GuideCards id="geo-guides" tone="paper" />
       </main>
 
       <footer className="px-4 sm:px-6 py-8">
