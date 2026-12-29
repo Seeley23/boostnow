@@ -15,6 +15,7 @@ import {
   DOBRE_MIASTO_FAQ,
   DOBRE_MIASTO_FORM,
   DOBRE_MIASTO_HERO,
+  DOBRE_MIASTO_LOCAL_TEST,
   DOBRE_MIASTO_MEASURE,
   DOBRE_MIASTO_PRICE,
   DOBRE_MIASTO_SEO,
@@ -106,14 +107,22 @@ export default function DobreMiastoPage() {
           </div>
         </section>
 
-        <section className={`${ui.section} bg-white`} aria-labelledby="dm-measure">
+        <section className={`${ui.section} bg-white`} aria-labelledby="dm-local">
+          <div className={ui.container}>
+            <h2 id="dm-local" className={ui.h2}>{DOBRE_MIASTO_LOCAL_TEST.h2}</h2>
+            {DOBRE_MIASTO_LOCAL_TEST.body.map((p) => <p key={p} className={`mt-5 ${ui.body}`}>{p}</p>)}
+            <p className="mt-5 text-sm text-[#555a66]">{DOBRE_MIASTO_LOCAL_TEST.note}</p>
+          </div>
+        </section>
+
+        <section className={ui.section} aria-labelledby="dm-measure">
           <div className={ui.container}>
             <h2 id="dm-measure" className={ui.h2}>{DOBRE_MIASTO_MEASURE.h2}</h2>
             {DOBRE_MIASTO_MEASURE.body.map((p) => <p key={p} className={`mt-5 ${ui.body}`}>{p}</p>)}
           </div>
         </section>
 
-        <section className={ui.section} aria-labelledby="dm-case">
+        <section className={`${ui.section} bg-white`} aria-labelledby="dm-case">
           <div className={ui.container}>
             <h2 id="dm-case" className={ui.h2}>{DOBRE_MIASTO_CASE.h2}</h2>
             <p className={`mt-5 ${ui.body}`}>{DOBRE_MIASTO_CASE.intro}</p>
@@ -128,7 +137,7 @@ export default function DobreMiastoPage() {
           </div>
         </section>
 
-        <section className={`${ui.section} bg-white`} aria-labelledby="dm-price">
+        <section className={ui.section} aria-labelledby="dm-price">
           <div className={ui.container}>
             <h2 id="dm-price" className={ui.h2}>{DOBRE_MIASTO_PRICE.h2}</h2>
             <div className="mt-6 rounded-xl border-2 border-[#0b1020] bg-white p-6">
@@ -144,7 +153,7 @@ export default function DobreMiastoPage() {
           </div>
         </section>
 
-        <section className={ui.section} aria-labelledby="dm-area">
+        <section className={`${ui.section} bg-white`} aria-labelledby="dm-area">
           <div className={ui.container}>
             <h2 id="dm-area" className={ui.h2}>{DOBRE_MIASTO_AREA.h2}</h2>
             <p className={`mt-5 ${ui.body}`}>{DOBRE_MIASTO_AREA.body}</p>
@@ -156,7 +165,7 @@ export default function DobreMiastoPage() {
           </div>
         </section>
 
-        <section className={`${ui.section} bg-white`} aria-labelledby="dm-steps">
+        <section className={ui.section} aria-labelledby="dm-steps">
           <div className={ui.container}>
             <h2 id="dm-steps" className={ui.h2}>{DOBRE_MIASTO_STEPS.h2}</h2>
             <ol className="mt-6 list-decimal space-y-2 pl-6 text-[1.0625rem] text-[#3a3e48]">
@@ -165,7 +174,7 @@ export default function DobreMiastoPage() {
           </div>
         </section>
 
-        <section id={GEO_FORM_ID} className={`${ui.section} scroll-mt-4`} aria-labelledby="dm-form">
+        <section id={GEO_FORM_ID} className={`${ui.section} bg-white scroll-mt-4`} aria-labelledby="dm-form">
           <div className="mx-auto w-full max-w-xl">
             <h2 id="dm-form" className={ui.h2}>{DOBRE_MIASTO_FORM.h2}</h2>
             <p className={`mt-4 ${ui.body}`}>{DOBRE_MIASTO_FORM.body}</p>
@@ -173,7 +182,7 @@ export default function DobreMiastoPage() {
           </div>
         </section>
 
-        <section className={`${ui.section} bg-white`} aria-labelledby="dm-faq">
+        <section className={ui.section} aria-labelledby="dm-faq">
           <div className={ui.container}>
             <h2 id="dm-faq" className={ui.h2}>Najczęstsze pytania</h2>
             <div className="mt-6 divide-y divide-[#dcd8cf] border-y border-[#dcd8cf]">
