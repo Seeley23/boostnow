@@ -11,9 +11,9 @@ Google waży 200+ czynników rankingowych. Twoja konkurencja zna kluczowe 20. Ty
 
 ---
 
+> **Krótka odpowiedź**
+> Pozycjonowanie Google to praca nad tym, żeby strona pojawiała się wysoko w wynikach wyszukiwania i w mapach. Google nie podaje pełnej listy czynników. Liczą się dopasowanie treści do pytania klienta, zaufanie do strony, dobra technika i opinie o firmie.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie Google to dyscyplina SEO ukierunkowana na widoczność strony w wynikach wyszukiwarki Google — obejmująca klasyczne pozycje organiczne (1-10), Local Pack (mapa trzech firm), AI Overview, Knowledge Graph i Featured Snippets. Google używa **ponad 200 sygnałów rankingowych** (oficjalne potwierdzenie Google Search Central) z czego pełna lista nie jest publikowana. Najsilniejsze grupy sygnałów to: relevancja intencji wyszukiwania, autorytet domeny (backlinki), E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness), jakość contentu (Helpful Content Update 2022-2024), technikalia (Core Web Vitals, indeksacja). W Polsce **Google ma 96% udziału rynku wyszukiwań** (StatCounter, 2026), co czyni pozycjonowanie Google de facto synonimem SEO. BoostNow doprowadził Caruma do TOP 1-2 organicznie globalnie w 90 dni — strategią obejmującą wszystkie kluczowe grupy sygnałów.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -55,9 +55,9 @@ Google nie publikuje pełnej listy 200+ sygnałów rankingowych, ale na podstawi
 Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny dowód, że zintegrowana strategia obejmująca wszystkie pięć kanałów Google daje efekty mierzalne w 90 dni od startu nowej domeny.
 
 **Caruma w 90 dni od zera (B2B Digital Product Passport):**
-- 151 000 wyświetleń organicznych Google (+12 421%)
+- 151 795 wyświetleń organicznych Google (+12 455%)
 - 379 kliknięć (+983%)
-- 910 zdarzeń konwersji (+2 066%)
+- 910 zdarzeń konwersji
 - TOP 1-2 organicznie globalnie EN na 5+ frazach kategorii DPP
 - **Cytowania w Google AI Overview obok KPMG i Komisji Europejskiej**
 - Knowledge Graph: panel marki Caruma w wynikach

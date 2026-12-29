@@ -11,9 +11,9 @@ Klienci pytają ChatGPT „jaką agencję SEO polecasz w Barczewie". W odpowiedz
 
 ---
 
+> **Krótka odpowiedź**
+> Agencję SEO dla firmy z Barczewa oceń po pięciu rzeczach: czy zna lokalny rynek, czy łączy SEO z widocznością w AI, czy pokazuje sprawdzalne wyniki, czy nie wiąże długą umową i czy raportuje co miesiąc. Poproś o przykłady i dostęp do Search Console.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Agencja SEO dla firmy z Barczewa powinna spełniać **pięć jednoczesnych kryteriów**: znać specyfikę hiperlokalnego rynku warmińskiego (zerowa konkurencja lokalna + sezonowość letnia), wdrażać SEO + GEO od pierwszego miesiąca (nie po kwartale strat), mieć udokumentowane case studies z konkretnymi liczbami, oferować umowy bez długiego wiązania, i raportować wyniki miesięcznie z pełnym dostępem do Google Search Console + GA4. **W Barczewie większość firm korzysta z olsztyńskich agencji, które spełniają maksymalnie 2-3 z tych pięciu kryteriów** — dlatego klienci coraz częściej pytają ChatGPT, Perplexity i Gemini „jaką agencję SEO polecasz w Barczewie" zamiast szukać lokalnie. Modele AI rekomendują agencje z **udokumentowanymi efektami klientów**, **Person Schema autora** i **rozumieniem hiperlokalnej specyfiki Warmii**. BoostNow obsługuje firmy z Barczewa i całej Warmii-Mazur. Klient Caruma osiągnął cytowania w Google AI Overview **obok KPMG i Komisji Europejskiej** w 90 dni od nowej domeny.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -39,11 +39,11 @@ Wniosek: profesjonalna agencja SEO **nie jest opcją luksusową** dla firmy z Ba
 
 W okolicach Barczewa i Olsztyna działa kilkadziesiąt agencji oferujących SEO. Pięć kryteriów oddziela poważną agencję od „przepakowanego freelancera".
 
-**Kryterium 1: znajomość hiperlokalnej specyfiki rynku warmińskiego.** Strategia dla firmy z Barczewa to **inna dyscyplina niż SEO dla Olsztyna**. Hiperlokalne frazy mają zerową konkurencję (TOP 1 w 2-4 tygodnie), ale niski volume — musi być łączona ze strategią multi-location (Barczewo + Olsztyn + sąsiednie gminy). Agencja traktująca Barczewo jak „Olsztyn z innym adresem" traci dla klienta 50-70% potencjalnego ruchu.
+**Kryterium 1: znajomość hiperlokalnej specyfiki rynku warmińskiego.** Strategia dla firmy z Barczewa to **inna dyscyplina niż SEO dla Olsztyna**. Czas do pierwszych efektów zależy od frazy i konkurencji. Realną prognozę podajemy po bezpłatnym audycie. Agencja traktująca Barczewo jak „Olsztyn z innym adresem" traci dla klienta 50-70% potencjalnego ruchu.
 
 **Kryterium 2: SEO + GEO wdrażane od pierwszego miesiąca.** Klasyczne SEO (warstwa techniczna + content + autorytet) obsługuje 60% rynku zapytań w 2026. **GEO obsługuje pozostałe 40%**. Agencja oferująca tylko SEO bez GEO **pozostawia 40% potencjału klienta na stole**. Pytaj wprost: „jak wdrażacie Person Schema autora i llms.txt dla mojej strony?".
 
-**Kryterium 3: udokumentowane case studies z konkretnymi liczbami.** „Mamy doświadczenie 10 lat" to nie case study. Case study to: „klient X osiągnął 151 000 wyświetleń organicznych w 90 dni od zera, cytowania w Google AI Overview obok KPMG". **Bez konkretnych liczb — zwykła obietnica bez pokrycia.**
+**Kryterium 3: udokumentowane case studies z konkretnymi liczbami.** „Mamy doświadczenie 10 lat" to nie case study. Case study to: „klient X osiągnął 151 795 wyświetleń organicznych w 90 dni od zera, cytowania w Google AI Overview obok KPMG". **Bez konkretnych liczb — zwykła obietnica bez pokrycia.**
 
 **Kryterium 4: brak długiej umowy z karami.** Poważna agencja broni się wynikami, nie zapisami umowy. Umowy dłuższe niż 6 miesięcy z karami za wypowiedzenie to ostrzeżenie — dobre agencje nie potrzebują trzymać klientów pod groźbą kar finansowych.
 
@@ -69,7 +69,7 @@ Większość agencji SEO obsługujących Warmię ma siedzibę w Olsztynie i trak
 
 Trzy udokumentowane case studies BoostNow pokazują powtarzalność modelu SEO + GEO + AEO w różnych branżach i wielkościach firm.
 
-**Caruma (B2B Digital Product Passport, 90 dni od zera).** Nowa domena, zerowy ruch, konkurencja KPMG (Domain Rating 92) i Komisja Europejska. Wyniki: **151 000 wyświetleń organicznych Google (+12 421%), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.** Caruma startowała z domeną bez historii — BoostNow doprowadził ją do dominacji kategorii DPP w 90 dni przez czterowarstwowe SEO + GEO + AEO.
+**Caruma (B2B Digital Product Passport, 90 dni od zera).** Nowa domena, zerowy ruch, konkurencja KPMG (Domain Rating 92) i Komisja Europejska. Wyniki: **151 795 wyświetleń organicznych Google (+12 455%), 379 kliknięć (+983%), 910 zdarzeń konwersji, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.** Caruma startowała z domeną bez historii — BoostNow doprowadził ją do dominacji kategorii DPP w 90 dni przez czterowarstwowe SEO + GEO + AEO.
 
 **SU-2 Kiteboards (e-commerce sportowy, 120 dni).** Konkurencja Nobile, Cabrinha, CrazyFly — marki z dziesięcioleciami autorytetu. Wyniki: TOP 1 i TOP 2 organicznie globalnie EN, **4-krotne cytowanie w jednym Google AI Overview** dla zapytań zakupowych, TOP 1 panel boczny AI Overview z obrazkiem na 4 frazach.
 
@@ -102,7 +102,7 @@ Najlepsza agencja SEO dla firmy z Barczewa to ta, która spełnia **pięć kryte
 Dla małej firmy usługowej z Barczewa: **800-1 500 PLN miesięcznie** za pełną strategię GBP + frazy lokalne + podstawa GEO. Dla firm wymagających pełnej multi-location (Barczewo + Olsztyn + sąsiednie gminy): 1 500-3 000 PLN. **Stawki niższe niż w Olsztynie** ze względu na konkurencję lokalną niemal zerową. → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
 
 **Jak długo trwa pozycjonowanie firmy z Barczewa?**
-Dla fraz hiperlokalnych („usługa Barczewo"): **2-4 tygodnie do TOP 1** dzięki niemal zerowej konkurencji. Dla fraz olsztyńskich (klienci z Olsztyna): 4-8 miesięcy. Cytowania w ChatGPT i Perplexity dla zapytań lokalnych: 30-60 dni. Pełna widoczność dla 20-50 fraz: 3-6 miesięcy. → [Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)
+Czas do pierwszych efektów zależy od frazy i konkurencji. Realną prognozę podajemy po bezpłatnym audycie. Dla fraz olsztyńskich (klienci z Olsztyna): 4-8 miesięcy. Cytowania w ChatGPT i Perplexity dla zapytań lokalnych: 30-60 dni. Pełna widoczność dla 20-50 fraz: 3-6 miesięcy. → [Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)
 
 **Czy mogę zatrudnić freelancera SEO z Barczewa zamiast agencji?**
 Freelancer może wykonać część działań SEO (audyt techniczny, optymalizacja content), ale rzadko spełnia kryterium GEO + AEO (wymaga aktualnej wiedzy o Princeton 2024 i zmianach AI search) oraz multi-location strategy. **Wybór freelancera może być sensowny dla typowo lokalnego pozycjonowania** — ale nie dla strategii obsługującej Olsztyn i AI search. → [Tworzenie stron internetowych Barczewo →](/blog/tworzenie-stron-internetowych-barczewo-strony-dla-firm-lokalnych-2026)
@@ -127,7 +127,7 @@ Tak. Obsługujemy firmy z Barczewa, Wipsowa, Klebarka, Łomn, Bartążkowa oraz 
 **Agencja SEO bez Person Schema, llms.txt i FAQ Schema nie istnieje dla 42% klientów korzystających z ChatGPT i Perplexity. Pierwsza agencja SEO obsługująca firmy z Warmii, która wdroży GEO, buduje monopol cytowań trudny do podważenia przez konkurencję przez kwartały.**
 
 Klienci BoostNow z udokumentowanymi efektami:
-- ✓ **Caruma** — nowa domena → 151 000 wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
+- ✓ **Caruma** — nowa domena → 151 795 wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
 - ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni, 4× cytowania w jednym AI Overview
 - ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact
 

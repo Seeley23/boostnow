@@ -10,9 +10,9 @@
 
 ---
 
+> **Krótka odpowiedź**
+> Pozycjonowanie w AI to praca nad tym, żeby ChatGPT, Perplexity, Gemini i czat AI w Google wymieniały Twoją firmę w odpowiedziach. Nikt nie gwarantuje miejsca w odpowiedzi. Zacznij od sprawdzenia, kogo AI poleca zamiast Ciebie. BoostNow robi to w bezpłatnym audycie.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie w AI to optymalizacja strony internetowej pod cytowania przez modele AI — ChatGPT, Perplexity, Google AI Mode i Gemini. W 2026 roku 40% wyszukiwań trafia do AI search zamiast klasycznego Google (Search Engine Land, Q1 2026). BoostNow wdrożył tę strategię dla Caruma: 151 000 wyświetleń w Google w 90 dni od zera, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity. Firmy bez tej optymalizacji są pomijane w odpowiedziach modeli niezależnie od pozycji w klasycznym Google.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -72,7 +72,7 @@ Wdrożenie obejmuje trzy etapy: audyt widoczności w AI, strategię GEO+AEO, wdr
 2. **Strategia GEO + AEO dla Twojej firmy.** Optymalizujemy treści pod cytowania, wdrażamy Author Entity Schema, budujemy obecność marki w źródłach autorytatywnych dla AI (LinkedIn, branżowe media, Wikidata).
 3. **Wdrożenie z miesięcznym monitoringiem.** Mierzymy częstotliwość cytowań Twojej firmy w odpowiedziach AI. Raportujemy postępy. Iterujemy strategię na podstawie wyników.
 
-**Caruma przeszła ten proces w 90 dni: 151 000 wyświetleń w Google (+12 421% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.** SU-2 Kiteboards osiągnęły TOP 1 i TOP 2 organicznie globalnie w 120 dni i były cytowane 4x w jednym Google AI Overview. RudStudio pojawiła się w panelu bocznym Google AI Overview obok Carbonfact i Renoon.
+**Caruma przeszła ten proces w 90 dni: 151 795 wyświetleń w Google (+12 455% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.** SU-2 Kiteboards osiągnęły TOP 1 i TOP 2 organicznie globalnie w 120 dni i były cytowane 4x w jednym Google AI Overview. RudStudio pojawiła się w panelu bocznym Google AI Overview obok Carbonfact i Renoon.
 
 → [Zarezerwuj bezpłatną konsultację — sprawdzimy Twoją widoczność w AI](/kontakt)
 
@@ -112,7 +112,7 @@ BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 z�
 **Każdy tydzień bez pozycjonowania w AI to tydzień, w którym ChatGPT uczy się cytować Twojego konkurenta.**
 
 Klienci BoostNow z pełnym wdrożeniem GEO + AEO:
-- ✓ **Caruma**: 151 000 wyświetleń w 90 dni, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej
+- ✓ **Caruma**: 151 795 wyświetleń w 90 dni, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej
 - ✓ **SU-2 Kiteboards**: TOP 1 i TOP 2 globalnie w 120 dni, 4x cytowania w jednym AI Overview
 - ✓ **RudStudio**: panel boczny Google AI Overview obok Carbonfact i Renoon
 

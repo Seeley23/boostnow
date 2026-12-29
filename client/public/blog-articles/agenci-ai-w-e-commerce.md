@@ -57,7 +57,7 @@ Pamiętaj o ograniczeniach. Badanie dla Allegro jest deklaratywne, a zlecił je 
 ## Co mówią dane o agentach w sklepach? {#sklep}
 
 Salesforce podaje, że 1 na 3 sklepy w jego danych ma agenta AI na stronie. Według firmy:
-- takie marki rosnęły w Cyber Week o 69% szybciej niż sklepy bez agenta;
+- takie marki rosły w Cyber Week o 69% szybciej niż sklepy bez agenta;
 - klienci, którzy rozmawiali z agentem marki, wydali 54% więcej.
 
 To dane dostawcy takich agentów. Firma porównała marki z agentem i bez, ale nie wiemy, czym te grupy różniły się poza agentem. Korelacja nie dowodzi, że agent spowodował wzrost.

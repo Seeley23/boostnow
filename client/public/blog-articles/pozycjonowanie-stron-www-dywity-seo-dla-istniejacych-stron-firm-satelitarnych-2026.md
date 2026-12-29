@@ -1,4 +1,4 @@
-Masz już stronę dla firmy z Dywit, ale nie generuje klientów? Pozycjonowanie zmieni to w 2-4 tygodnie.
+Masz już stronę dla firmy z Dywit, ale nie generuje klientów?
 
 **W tym artykule:**
 - [Co odróżnia pozycjonowanie istniejącej strony od budowy nowej?](#pozycjonowanie-vs-budowa)
@@ -10,9 +10,9 @@ Masz już stronę dla firmy z Dywit, ale nie generuje klientów? Pozycjonowanie 
 
 ---
 
+> **Krótka odpowiedź**
+> Pozycjonowanie strony firmy z Dywit to poprawa istniejącej strony, żeby klienci znajdowali ją w Google, w mapach i w odpowiedziach AI. Pracujemy na tym, co już masz: poprawiamy technikę, treści i wzmianki o firmie. Czas efektów zależy od branży i konkurencji. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie stron www Dywity to **optymalizacja istniejącej strony firmy z Dywit pod widoczność w Google, Google Maps i AI search** (ChatGPT, Perplexity, Gemini). W odróżnieniu od budowy nowej strony — pracujemy z tym, co już masz, naprawiając sygnały techniczne, content i autorytet. **Pierwsze efekty (wzrost wyświetleń w Google Search Console) widoczne 2-4 tygodnie** dzięki niemal zerowej konkurencji lokalnej w Dywitach. Pełna widoczność dla 20-50 fraz lokalnych: 3-6 miesięcy. Pakiety pozycjonowania dla istniejących stron z Dywit w BoostNow zaczynają się od **1 000 PLN miesięcznie** (dla małej firmy usługowej) do 3 000 PLN/mies (dla firm wymagających pełnej multi-location strategy). Klient BoostNow Caruma osiągnął **+12 421% wzrost wyświetleń organicznych w 90 dni** — ten sam mechanizm strategiczny działa dla firmy z Dywit z proporcjonalnie szybszymi efektami.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -30,7 +30,6 @@ Dwa zupełnie różne projekty, które czasem się myli. Pozycjonowanie istniej�
 | **Zakres pracy** | Audyt + naprawa + rozbudowa contentu | Pełen proces projektowy (UX, copy, dev) |
 | **Koszt jednorazowy** | 0-2 000 PLN (audyt techniczny) | 4 500-25 000 PLN |
 | **Koszt miesięczny** | 1 000-3 000 PLN | 1 000-3 000 PLN po launchu |
-| **Czas do pierwszych efektów** | 2-4 tygodnie | 8-12 tygodni (do launchu) + 2-4 tygodnie |
 | **Ryzyko strategiczne** | Średnie (zależy od jakości istniejącej strony) | Niskie (kontrolujemy każdy element) |
 
 **Kiedy wybrać pozycjonowanie istniejącej strony:** jeśli strona ma do 5 lat, jest mobile-friendly, ma działający CMS (WordPress, Webflow) i podstawę grafiki która Ci się podoba. **Kiedy wybrać nowy projekt:** jeśli strona ma 7+ lat, nie jest mobile-friendly, ma przestarzały design lub problemy z bezpieczeństwem (np. brak aktualizacji od lat).
@@ -87,7 +86,7 @@ Pozycjonowanie istniejącej strony daje **mierzalne efekty szybciej niż budowa 
 | **Dni 60-90** | Pełna widoczność dla 20-50 fraz lokalnych, wzrost zapytań z formularzy kontaktowych, pierwsze cytowania w Google AI Overview |
 
 **Realne benchmarki klientów BoostNow:**
-- Caruma: **+12 421% wyświetleń w 90 dni** od zera (nowa domena, B2B globalna)
+- Caruma: **+12 455% wyświetleń w 90 dni** od zera (nowa domena, B2B globalna)
 - SU-2 Kiteboards: **TOP 1 i TOP 2 globalnie w 120 dni** (e-commerce sportowy)
 - Dla małej firmy usługowej z Dywit (mniejsza konkurencja lokalna) wzrosty mogą być **proporcjonalnie szybsze** — często pierwsze TOP 1 dla fraz lokalnych już po 14-30 dniach.
 
@@ -129,7 +128,7 @@ Tak. Obsługujemy firmy z Dywit, Spręcowa, Bukwałdu, Brusów, Gradek, Frączek
 **Strony, które nie generują klientów, zwykle nie wymagają przebudowy. Wymagają naprawienia 4 systematycznych problemów: Schema markup, NAP consistency, multi-location strategy, GEO. Naprawa wszystkich daje pierwsze efekty w 2-4 tygodnie.**
 
 Klienci BoostNow z udokumentowanymi wzrostami:
-- ✓ **Caruma** — +12 421% wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
+- ✓ **Caruma** — +12 455% wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
 - ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni, 4× cytowania w jednym AI Overview
 - ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact
 

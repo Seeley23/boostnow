@@ -10,9 +10,9 @@ Sprawdź swoje statystyki Google: ile zapytań, które kiedyś prowadziły do Tw
 
 ---
 
+> **Krótka odpowiedź**
+> AI SEO to praca nad tym, żeby ChatGPT, Perplexity, Gemini i czat AI w Google mogły znaleźć i zacytować Twoją stronę. Obejmuje krótkie odpowiedzi na pytania klientów, opis firmy w kodzie strony i dostęp robotów AI. Klasyczne SEO nadal jest potrzebne.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> AI SEO to optymalizacja strony pod widoczność w wyszukiwarkach AI — ChatGPT, Perplexity, Gemini i Google AI Mode. Różni się od klasycznego SEO trzema rzeczami: nie wymaga setek backlinków, premiuje autorytet encji autora (Person Schema) zamiast autorytetu domeny, i nagradza strukturę chunków 120-180 słów zamiast długiego contentu. W 2026 roku 42% zapytań informacyjnych kończy się w AI Overview bez kliknięcia w jakąkolwiek stronę (Search Engine Land, Q1 2026). Firma bez AI SEO traci ten ruch — niezależnie od pozycji w Google. BoostNow wdrożył AI SEO dla Caruma: cytowania w Google AI Overview obok KPMG, 151 000 wyświetleń w 90 dni od nowej domeny.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -70,7 +70,7 @@ Największa praktyczna różnica: **AI SEO daje pierwsze widoczne efekty w 4-8 t
 
 Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny dowód, że mała firma z dobrą strategią AI SEO może wyprzedzić globalnych liderów. Caruma startowała z **zera referring domains, zera ruchu organicznego, zera rozpoznawalności marki**. Konkurencja: KPMG, Komisja Europejska, globalne kancelarie compliance — podmioty z setkami tysięcy backlinków i dziesięcioleciami autorytetu.
 
-**Wyniki w 90 dni po wdrożeniu AI SEO przez BoostNow:** 151 000 wyświetleń organicznych (+12 421%), 910 zdarzeń konwersji (+2 066%), cytowania w Google AI Overview **obok KPMG i Komisji Europejskiej**, 41 sesji w Gemini, 9 w Perplexity, TOP 1-2 organicznie na 5+ frazach globalnych EN.
+**Wyniki w 90 dni po wdrożeniu AI SEO przez BoostNow:** 151 795 wyświetleń organicznych (+12 455%), 910 zdarzeń konwersji, cytowania w Google AI Overview **obok KPMG i Komisji Europejskiej**, 41 sesji w Gemini, 9 w Perplexity EN.
 
 Jak to możliwe bez backlinków? Modele AI nie nagradzają setek toksycznych linków — nagradzają **kompletną Person Schema autora, autonomię chunków 120-180 słów, FAQ Schema, llms.txt, indeksację w Bing i obecność w autorytatywnych źródłach** (LinkedIn, Wikidata, branżowe media).
 

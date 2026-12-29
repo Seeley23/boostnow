@@ -10,9 +10,9 @@ Twoja konkurencja zbiera klientów z Google. Ty? To może się zmienić.
 
 ---
 
+> **Krótka odpowiedź**
+> SEO to praca nad tym, żeby strona firmy pojawiała się wysoko w Google, gdy klienci szukają Twoich usług. Obejmuje technikę strony, treści i zaufanie do firmy w sieci. Efekty przychodzą po tygodniach lub miesiącach i zależą od konkurencji. Nikt nie może zagwarantować pierwszego miejsca.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Co to jest SEO — to skrót od Search Engine Optimization, czyli pozycjonowania strony w wyszukiwarce Google tak, żeby pojawiała się na pierwszych pozycjach gdy klienci szukają Twoich usług. Strona na pozycji 1 Google zbiera 27.6% kliknięć (Backlinko, 2024). BoostNow doprowadził Caruma z zera do 151 000 wyświetleń w Google w 90 dni (+12 421%), z TOP 1-2 organicznie na 5+ frazach globalnych. SEO to nie wydatek, to inwestycja która po 9-18 miesiącach generuje klientów bez płacenia za każde kliknięcie.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -32,7 +32,7 @@ Dla Twojej firmy SEO oznacza widoczność dla osób które aktywnie szukają Two
 
 ## Jak SEO przekłada się na klientów — na przykładzie Caruma {#caruma}
 
-Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny przykład, że SEO działa szybko gdy strategia jest właściwa. **W 90 dni od wdrożenia BoostNow Caruma osiągnęła: 151 000 wyświetleń w Google (+12 421% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie na 5+ frazach globalnych EN.**
+Caruma — klient BoostNow z sektora Digital Product Passport — to konkretny przykład, że SEO działa szybko gdy strategia jest właściwa. **W 90 dni od wdrożenia BoostNow Caruma osiągnęła: 151 795 wyświetleń w Google (+12 455% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji EN.**
 
 Caruma zdominowała kategorię DPP — fashion, textiles, batteries, electronics — wyprzedzając globalnych konkurentów. Drugi klient BoostNow, SU-2 Kiteboards, osiągnął TOP 1 i TOP 2 organicznie globalnie w 120 dni dla fraz e-commerce. To nie obietnice — to udokumentowane wyniki.
 
@@ -77,7 +77,7 @@ Wybór agencji SEO decyduje czy SEO będzie inwestycją czy stratą budżetu. Cz
 Co to jest SEO — to skrót od Search Engine Optimization, optymalizacja strony pod wyszukiwarki (głównie Google). Pozycjonowanie to polski termin oznaczający to samo. Obejmuje technikalia (szybkość, indeksowanie), content (słowa kluczowe, jakość) i autorytet domeny (linki, wzmianki). → [Audyt SEO →](/blog/audyt-seo)
 
 **Ile czasu zajmuje SEO?**
-Pierwsze efekty SEO pojawiają się po 3-6 miesiącach. Pełne rezultaty dla większości firm — po 9-18 miesiącach. BoostNow doprowadził Caruma do 151 000 wyświetleń w 90 dni — to szybciej niż branżowa średnia, dzięki dodaniu GEO do strategii. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
+Pierwsze efekty SEO pojawiają się po 3-6 miesiącach. Pełne rezultaty dla większości firm — po 9-18 miesiącach. BoostNow doprowadził Caruma do 151 795 wyświetleń w 90 dni — to szybciej niż branżowa średnia, dzięki dodaniu GEO do strategii. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
 
 **Ile kosztuje SEO w Polsce?**
 SEO w Polsce kosztuje 800-15 000 PLN miesięcznie w zależności od skali. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)

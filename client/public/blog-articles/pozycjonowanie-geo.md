@@ -11,9 +11,9 @@ Polski rynek pozycjonowania GEO jest pusty. Pierwsze firmy budują monopol cytow
 
 ---
 
+> **Krótka odpowiedź**
+> Pozycjonowanie GEO to praca nad tym, żeby ChatGPT, Gemini, Perplexity i czat AI w Google wymieniały Twoją firmę w odpowiedziach. Nikt nie może zagwarantować miejsca w odpowiedzi AI. Zaczyna się od sprawdzenia, kogo AI poleca zamiast Ciebie, potem poprawia się stronę, treści i wzmianki o firmie.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie GEO (Generative Engine Optimization) to polska nazwa dyscypliny optymalizacji treści pod cytowania w generatywnych silnikach AI — ChatGPT, Perplexity, Gemini, Claude. W odróżnieniu od klasycznego pozycjonowania (SEO walczące o pozycje w Google) pozycjonowanie GEO odpowiada za widoczność firmy w odpowiedziach generowanych przez AI — czyli dla ~40% wszystkich wyszukiwań informacyjnych w 2026 (Search Engine Land, Q1 2026). W Polsce większość agencji SEO **nie oferuje jeszcze pozycjonowania GEO**, co tworzy obecnie największe okno okazji w branży od czasu wybuchu Google. BoostNow jest jedną z pierwszych polskich agencji wdrażających pozycjonowanie GEO — z udokumentowanymi wynikami: Caruma (B2B Digital Product Passport) uzyskała cytowania w Google AI Overview **obok KPMG i Komisji Europejskiej w 90 dni** od startu nowej domeny.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -63,7 +63,7 @@ Klienci BoostNow nie dostają instrukcji „zrób X, Y, Z” — dostają zinteg
 
 Trzy udokumentowane case studies BoostNow pokazują powtarzalność modelu pozycjonowania GEO w różnych branżach i wielkościach klientów.
 
-**Caruma (B2B Digital Product Passport / regulacja UE):** Nowa domena, zerowy ruch, konkurencja KPMG i Komisja Europejska. W 90 dni: 151 000 wyświetleń organicznych Google (+12 421%), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, **cytowania w Google AI Overview obok KPMG i Komisji Europejskiej**, 41 sesji w Gemini, 9 w Perplexity. Dominacja kategorii DPP — fashion, textiles, batteries, electronics.
+**Caruma (B2B Digital Product Passport / regulacja UE):** Nowa domena, zerowy ruch, konkurencja KPMG i Komisja Europejska. W 90 dni: 151 795 wyświetleń organicznych Google (+12 455%), 379 kliknięć (+983%), 910 zdarzeń konwersji, **cytowania w Google AI Overview obok KPMG i Komisji Europejskiej**, 41 sesji w Gemini, 9 w Perplexity. Dominacja kategorii DPP — fashion, textiles, batteries, electronics.
 
 **SU-2 Kiteboards (e-commerce sportowy):** Konkurencja Nobile, Cabrinha, CrazyFly. W 120 dni od wdrożenia BoostNow: TOP 1 i TOP 2 organicznie globalnie EN, **4-krotne cytowanie w jednym Google AI Overview**, TOP 1 panel boczny AI Overview z obrazkiem na 4 różnych frazach zakupowych, widoczność w ChatGPT i Perplexity.
 

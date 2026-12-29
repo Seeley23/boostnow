@@ -145,7 +145,6 @@ OpenAI nie podaje, jak często odświeża wyniki. Powtórz test po 8 tygodniach.
 ## Jak pojawić się w ChatGPT w Twojej branży? {#branze}
 
 Klienci każdej branży pytają ChatGPT inaczej, więc kroki trzeba dopasować. Opisaliśmy to osobno dla kilku branż:
-- [Gabinet: dentysta, fizjoterapeuta, psycholog](/blog/gabinet-w-chatgpt);
 - [Kancelaria i biuro rachunkowe](/blog/kancelaria-w-chatgpt);
 - [Sklep specjalistyczny](/blog/sklep-specjalistyczny-w-chatgpt);
 - [Firma fotowoltaiczna](/blog/fotowoltaika-w-chatgpt);

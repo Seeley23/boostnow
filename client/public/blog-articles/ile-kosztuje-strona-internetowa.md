@@ -10,9 +10,9 @@ Strona za 2 000 PLN bez pozycjonowania = 0 zł zwrotu. Większość firm płaci 
 
 ---
 
+> **Krótka odpowiedź**
+> Koszt strony zależy od jej typu: prosta wizytówka kosztuje mniej niż sklep czy aplikacja. Porównując oferty, sprawdź, co wchodzi w cenę: projekt, treści, hosting, SEO i opieka po starcie. Strona, której nikt nie znajdzie w Google i ChatGPT, nie przyniesie klientów.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Strona internetowa w 2026 roku kosztuje od **1 500 PLN do 100 000+ PLN** w zależności od typu i złożoności: szablonowy landing page (1 500 – 5 000 PLN), custom WordPress dla firmy (5 000 – 15 000 PLN), sklep internetowy (8 000 – 30 000 PLN), zaawansowana aplikacja webowa (20 000 – 100 000+ PLN). Kluczowy fakt, którego większość wycen nie pokazuje: **strona bez pozycjonowania nie generuje ruchu, czyli nie generuje zwrotu z inwestycji.** Według Statista (2025) **75% użytkowników nie scrolluje poza pierwszą stronę wyników Google** — strona która nie rankuje, nie istnieje dla klientów. BoostNow rekomenduje proporcję **budżet strony : budżet pozycjonowania = 60:40 do 50:50** w pierwszym roku. Klient BoostNow Caruma startował z nową domeną i osiągnął 151 000 wyświetleń organicznych Google w 90 dni — dzięki wdrożeniu SEO + GEO od pierwszego dnia.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -66,7 +66,7 @@ Według Statista (2025) **75% użytkowników internetowych nie scrolluje poza pi
 
 Konkretny scenariusz, który BoostNow obserwuje u nowych klientów. Firma wydaje 15 000 PLN na pierną stronę internetową — ładną, szybką, responsywną. Po 6 miesiącach Google Analytics pokazuje 50-200 wizyt miesięcznie (głównie wpisane bezpośrednio przez znajomych). Brak konwersji z organicznego ruchu. Firma trafia do agencji SEO, płaci 3 000 PLN/mies. przez 6-12 miesięcy na naprawę problemów technicznych i budowę widoczności. **Łączny realny koszt = 33 000 – 51 000 PLN** zamiast 15 000-25 000 PLN jeśli SEO + GEO było zaplanowane od początku.
 
-Klient BoostNow Caruma (B2B Digital Product Passport) pokazuje, co daje wdrożenie strategii **od dnia pierwszego**. Nowa domena, zerowy ruch, konkurencja KPMG i Komisja Europejska. Wynik w 90 dni od launchu strony zoptymalizowanej pod SEO + GEO przez BoostNow: **151 000 wyświetleń organicznych Google (+12 421%), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.** Strona, która działa jako narzędzie sprzedaży od dnia 1 — nie strona „do wyzdrowienia" po roku.
+Klient BoostNow Caruma (B2B Digital Product Passport) pokazuje, co daje wdrożenie strategii **od dnia pierwszego**. Nowa domena, zerowy ruch, konkurencja KPMG i Komisja Europejska. Wynik w 90 dni od launchu strony zoptymalizowanej pod SEO + GEO przez BoostNow: **151 795 wyświetleń organicznych Google (+12 455%), 379 kliknięć (+983%), 910 zdarzeń konwersji, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.** Strona, która działa jako narzędzie sprzedaży od dnia 1 — nie strona „do wyzdrowienia" po roku.
 
 Dwóch innych klientów potwierdza model. **SU-2 Kiteboards (e-commerce sport, 120 dni):** TOP 1 i TOP 2 organicznie globalnie. **RudStudio:** panel boczny Google AI Overview obok Carbonfact i Renoon.
 
@@ -125,7 +125,7 @@ Dla większości małych firm — tak, ale pod jednym warunkiem: **podstawy tech
 **Strony internetowe bez planu pozycjonowania to wydatek, nie inwestycja. Strony zbudowane z myślą o SEO + GEO od pierwszego dnia generują zwrot szybciej i wielokrotnie większy.**
 
 Klienci BoostNow z udokumentowanymi wynikami od dnia launchu strony:
-- ✓ **Caruma** — nowa domena → 151 000 wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
+- ✓ **Caruma** — nowa domena → 151 795 wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
 - ✓ **SU-2 Kiteboards** — sklep → TOP 1 i TOP 2 globalnie w 120 dni
 - ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact
 

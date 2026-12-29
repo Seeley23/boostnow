@@ -11,9 +11,9 @@ Strona firmy z Olsztyna za 2 000 PLN bez fundamentów = 2 000 PLN straconych. St
 
 ---
 
+> **Krótka odpowiedź**
+> Strona firmy z Olsztyna powinna od początku mieć opisy usług, adres, dane kontaktowe i odpowiedzi na pytania klientów, żeby Google i ChatGPT mogły z niej korzystać. Porównując oferty, sprawdź, co wchodzi w cenę: projekt, treści, SEO, hosting i opieka po starcie.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Tworzenie stron internetowych Olsztyn to **budowa strony www dla firm z Olsztyna z fundamentem SEO + GEO od dnia pierwszego**, nie po roku napraw. Różnica między stroną „firmową do pokazania" a stroną „działającą jako narzędzie sprzedaży" to kompletna architektura informacji dopasowana do trzech grup klientów (mieszkańcy Olsztyna + region + AI search). W Olsztynie działa **kilkadziesiąt agencji web dev**, ale większość nie oferuje wbudowanego GEO (Person Schema autora, llms.txt, FAQ Schema, chunki cytowalne) — kluczowej warstwy dla widoczności w ChatGPT, Perplexity, Google AI Overview w 2026. Profesjonalny projekt strony dla firmy z Olsztyna: **6 500–25 000 PLN** za pełną stronę z SEO technicznym, Schema markup, FAQ, GEO fundamentem i hostingiem na pierwszy rok. Klient BoostNow Caruma osiągnął **151 000 wyświetleń organicznych i cytowania w AI Overview obok KPMG w 90 dni od launchu nowej domeny**.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -151,7 +151,7 @@ Tak. Projektujemy strony dla firm z Olsztyna oraz sąsiednich gmin: Dywity, Staw
 BoostNow projektuje strony dla firm z Olsztyna — od jednoosobowych usług po średnich pracodawców z zespołami. Pakiety dostosowane do skali i celu. Wypowiedzenie bez kar po 3 miesiącach.
 
 Klienci BoostNow z udokumentowanymi efektami stron projektowanych z fundamentem SEO + GEO od dnia 1:
-- ✓ **Caruma** — nowa domena → 151 000 wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
+- ✓ **Caruma** — nowa domena → 151 795 wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
 - ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni, 4× cytowania w jednym AI Overview
 - ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact
 

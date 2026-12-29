@@ -11,9 +11,9 @@ SEO nie umarło. Ewoluowało. Firmy, które tego nie wiedzą, tracą 40% rynku d
 
 ---
 
+> **Krótka odpowiedź**
+> SEO to praca nad widocznością firmy w wynikach Google. Dziś obejmuje też odpowiedzi AI, takie jak ChatGPT czy czat AI w Google. Cztery obszary to technika strony, treści, zaufanie do firmy w sieci i dostęp dla AI. Zacznij od sprawdzenia, czy klienci Cię znajdują.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> SEO (Search Engine Optimization) to dyscyplina optymalizacji widoczności strony w wyszukiwarkach — w 2026 obejmująca **cztery zintegrowane warstwy: techniczną** (Core Web Vitals, indeksowalność, Schema), **content** (E-E-A-T, fraza kluczowa, intencja użytkownika), **autorytet** (backlinki, wzmianki, Knowledge Graph) i **AI** (GEO + AEO dla ChatGPT, Perplexity, Gemini, Google AI Overview). W 2026 klasyczne pozycje Google obsługują ~60% zapytań informacyjnych — pozostałe ~40% trafia do AI search (Search Engine Land, Q1 2026). **Firma z SEO tylko w klasycznym sensie traci 40% potencjalnych klientów.** BoostNow buduje strategie SEO + GEO + AEO dla klientów B2B w Polsce i globalnie. Caruma (Digital Product Passport) osiągnęła 151 000 wyświetleń organicznych Google w 90 dni i cytowania w Google AI Overview **obok KPMG i Komisji Europejskiej** — od zera ruchu i zerowej rozpoznawalności marki.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -70,7 +70,7 @@ Zrozumienie ewolucji SEO pomaga zrozumieć, dlaczego praktyki, które działały
 
 Trzy udokumentowane case studies pokazują powtarzalność czterowarstwowego modelu SEO w różnych branżach i wielkościach klientów.
 
-**Caruma (B2B Digital Product Passport, 90 dni od zera).** Nowa domena, zerowy ruch, konkurencja KPMG i Komisja Europejska. Wynik wdrożenia czterowarstwowej strategii SEO + GEO + AEO przez BoostNow: **151 000 wyświetleń organicznych Google (+12 421%), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.** Caruma startowała z Domain Rating 0 — wynik osiągnięto bez budowy autorytetu domeny dzięki precyzji warstw 1, 2 i 4.
+**Caruma (B2B Digital Product Passport, 90 dni od zera).** Nowa domena, zerowy ruch, konkurencja KPMG i Komisja Europejska. Wynik wdrożenia czterowarstwowej strategii SEO + GEO + AEO przez BoostNow: **151 795 wyświetleń organicznych Google (+12 455%), 379 kliknięć (+983%), 910 zdarzeń konwersji, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.** Caruma startowała z Domain Rating 0 — wynik osiągnięto bez budowy autorytetu domeny dzięki precyzji warstw 1, 2 i 4.
 
 **SU-2 Kiteboards (e-commerce sportowy, 120 dni).** Konkurencja Nobile, Cabrinha, CrazyFly. Wynik: TOP 1 i TOP 2 organicznie globalnie EN, **4-krotne cytowanie w jednym Google AI Overview**, TOP 1 panel boczny AI Overview z obrazkiem na 4 frazach zakupowych. Model: synchronizacja Bing index (dla ChatGPT) + Google + Knowledge Graph + opinie. **Cztery warstwy SEO w pełni zsynchronizowane.**
 
@@ -87,7 +87,7 @@ BoostNow buduje SEO w klastrach tematycznych. Każdy klaster to integracja czter
 **Dla firm usługowych i B2B z fizycznym biurem (klinika, kancelaria, hotel, gastronomia, doradztwo):**
 - [Pozycjonowanie lokalne](/blog/pozycjonowanie-lokalne) — hub klastra Local SEO
 - [Pozycjonowanie wizytówki Google](/blog/pozycjonowanie-wizytowki-google) — GBP + Local Pack
-- [Pozycjonowanie Warszawa](/seo-warszawa), [Kraków](/seo-krakow), [Wrocław](/seo-wroclaw), [Katowice](/seo-katowice), [Poznań](/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026) — strategie miejskie
+- [Pozycjonowanie Warszawa](/blog/pozycjonowanie-warszawa-jak-firma-z-warszawy-trafia-do-top-google), [Kraków](/blog/pozycjonowanie-krakow-niedoinwestowany-rynek-seo-w-polsce), [Wrocław](/blog/pozycjonowanie-wroclaw-niedoinwestowany-rynek-seo), [Katowice](/blog/pozycjonowanie-katowice-2-miliony-klientow-niska-konkurencja), [Poznań](/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026) — strategie miejskie
 
 **Dla sklepów internetowych:**
 - [Pozycjonowanie sklepu internetowego](/blog/seo-dla-sklepu-internetowego) — strategia e-commerce

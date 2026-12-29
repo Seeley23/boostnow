@@ -10,9 +10,9 @@ Booking pobiera 15-20% od każdej rezerwacji. Twój hotel z SEO płaci 0%. To r�
 
 ---
 
+> **Krótka odpowiedź**
+> SEO dla hotelu ma przenieść część rezerwacji z portali takich jak Booking na stronę hotelu. Obejmuje frazy lokalne, wizytówkę w Google Maps i widoczność w odpowiedziach AI. Prowizje portali wynikają z Twojej umowy z nimi, więc sprawdź ją przed liczeniem oszczędności.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> SEO dla hotelu to pozycjonowanie strony hotelu w Google z celem przeniesienia rezerwacji z platform OTA (Booking, Expedia) na bezpośrednie rezerwacje przez stronę hotelu. OTA pobierają 15-25% prowizji od każdej rezerwacji — hotel z dobrym SEO może zaoszczędzić setki tysięcy złotych rocznie. Strategia obejmuje optymalizację pod frazy lokalne („hotel [miasto]"), Google Maps, GEO dla AI search oraz Hotel Schema dla rich results. BoostNow wdrożył podobny model dla SU-2 Kiteboards — sklep e-commerce z TOP 1 globalnie w 120 dni i widocznością w ChatGPT i Perplexity.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -50,7 +50,7 @@ SU-2 Kiteboards — klient BoostNow z sektora e-commerce sportowego — to konkr
 
 Model działa podobnie dla hoteli: e-commerce sklep odebrał udział rynku platformom z ogromnymi budżetami marketingowymi przez systematyczne SEO + GEO. **Dla hoteli ta sama strategia oznacza odzyskanie udziału rezerwacji bezpośrednich od Booking i Expedia.**
 
-Caruma osiągnęła 151 000 wyświetleń w 90 dni — dla hotelu z aktywnym popytem lokalnym efekty mogą być równie szybkie. RudStudio — panel boczny Google AI Overview obok globalnych autorytetów.
+Caruma osiągnęła 151 795 wyświetleń w 90 dni — dla hotelu z aktywnym popytem lokalnym efekty mogą być równie szybkie. RudStudio — panel boczny Google AI Overview obok globalnych autorytetów.
 
 ---
 

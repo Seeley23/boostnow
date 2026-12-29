@@ -27,9 +27,9 @@ GPTBot indeksuje Twoją stronę co miesiąc. Bez llms.txt nie wie, co jest na ni
 
 ---
 
+> **Krótka odpowiedź**
+> llms.txt to plik tekstowy w głównym katalogu strony. Opisuje AI, co jest na stronie i które adresy są najważniejsze. To propozycja społeczności, nie wymóg wyszukiwarek. Ważniejszy od niego jest dostęp robotów AI do strony i krótkie odpowiedzi na pytania klientów.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> llms.txt to plik tekstowy umieszczany w katalogu głównym domeny (np. twojadomena.pl/llms.txt), który informuje modele językowe — ChatGPT, Claude, Perplexity, Gemini — o strukturze i priorytetach treści Twojej strony. Standard zaproponowany przez Jeremy'ego Howarda w sierpniu 2024, jest odpowiednikiem robots.txt, ale dla AI crawlerów. Według Bortolato AI SEO Lab (2025) szansa na cytowanie w odpowiedzi AI spada o 23-40% dla stron bez llms.txt względem stron z poprawnie skonfigurowanym plikiem. Caruma (klient BoostNow z sektora B2B RegTech) uzyskała cytowania AI obok KPMG i Komisji Europejskiej w ciągu 90 dni — llms.txt był częścią pełnej strategii GEO.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -69,7 +69,9 @@ Każdy z tych botów inaczej interpretuje strukturę llms.txt. PerplexityBot wyk
 
 BoostNow wdraża llms.txt jako część kompleksowej strategii GEO dla klientów B2B. Trzy udokumentowane case studies pokazują wpływ tego elementu na widoczność w AI.
 
-**Caruma (B2B RegTech / Digital Product Passport, 90 dni od zera):** llms.txt zaprojektowany pod priorytetowe encje DPP, ESPR i CSRD. Wynik:
+**Caruma (B2B RegTech / Digital Product Passport, 90 dni od zera):** llms.txt zaprojektowany pod priorytetowe encje DPP, ESPR i CSRD. Wynik: 151 795 wyświetleń organicznych Google (+12 455% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji. Aktywne cytowania w Gemini (41 sesji), Perplexity (9 sesji), Google AI Overview obok KPMG i Komisji Europejskiej. Domena nowa, ruch zerowy na starcie.
+
+**SU-2 Kiteboards (e-commerce / sport, 120 dni):** llms.txt + entity schema + Bing indexing. Wynik: TOP 1 i TOP 2 organicznie globalnie dla fraz zaku
 
 ---
 
@@ -742,9 +744,9 @@ Pacjent wpisuje w Google nazwę specjalizacji i miasto. Trzy pierwsze gabinety d
 
 ---
 
+> **Krótka odpowiedź**
+> SEO dla kliniki to praca nad tym, żeby pacjenci znajdowali placówkę w Google, w mapach i w odpowiedziach AI. Strony o zdrowiu Google ocenia ostrożniej, więc liczą się dane lekarzy, ich kwalifikacje i rzetelne opisy zabiegów. Reklama usług zdrowotnych ma w Polsce własne ograniczenia.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> SEO dla kliniki to pozycjonowanie strony placuŋwki medycznej w Google z uwzględnieniem standardów E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) oraz wymogów YMYL (Your Money or Your Life). Google traktuje strony medyczne wymagają szczególnie wysokiej jakości treści i autorytetu autora. Klinika musi zbudować widoczność w trzech kanałach: Google organiczny, Google Maps (Local Pack) i AI search (ChatGPT, Perplexity, AI Overview). BoostNow wdraża kompleksową strategię SEO + GEO + AEO dla placówek medycznych z poszanowaniem regulacji reklamy usług zdrowotnych w Polsce.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -782,7 +784,11 @@ BoostNow wdraża pięcioobszarową strategię dla placówek medycznych.
 
 **Obszar 3: Frazy specjalistyczne i lokalne.** Strategia łącząca ogólne („dermatolog Warszawa") z długim ogonem („dermatolog egzemy stopa Warszawa"). Wyższa konwersja na frazach specjalistycznych.
 
-**Obszar 4: Content edukacyjny.** Artykuły o procedurach, chorobach, profilaktyce — zgodne z KEL, merytoryczne, podpisan
+**Obszar 4: Content edukacyjny.** Artykuły o procedurach, chorobach, profilaktyce — zgodne z KEL, merytoryczne, podpisane przez specjalistów. Budują autorytet domeny i pozyskują pacjentów na etapie poszukiwania informacji.
+
+**Obszar 5: GEO i AEO dla kliniki.** Optymalizacja pod cytowania w ChatGPT, Perplexity, Google AI Overview. Pierwsze kliniki w tym kanale budują trwałą przewagę.
+
+BoostNow nie obsługuje placówek oferujących usługi na
 
 ---
 
@@ -889,16 +895,16 @@ Optymalizacja SEO to nie checklista 50 zadań. To 4 warstwy, które muszą zagra
 - [Co to jest optymalizacja SEO i czego do niej nie należy zaliczać?](#czym-jest)
 - [Cztery warstwy optymalizacji SEO 2026](#warstwy)
 - [Co BoostNow optymalizuje dla klientów — bez ujawniania know-how](#zakres)
-- [Case studies: jak optymalizacja SEO + GEO daje 12 421% wzrost wyświetleń](#case-studies)
+- [Case studies: jak optymalizacja SEO + GEO daje 12 455% wzrost wyświetleń](#case-studies)
 - [Najczęstsze błędy w samodzielnej optymalizacji SEO](#bledy)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
+> **Krótka odpowiedź**
+> Optymalizacja SEO to praca nad czterema obszarami: techniką strony, treściami, zaufaniem do firmy w sieci i widocznością w odpowiedziach AI. Sama lista poprawek technicznych nie wystarczy. Zakres i czas zależą od branży i konkurencji, więc zaczyna się od audytu.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Optymalizacja SEO to **zintegrowana praca nad czterema warstwami widoczności marki w wyszukiwarkach**: techniczną (Core Web Vitals, indeksowalność, Schema markup), content (E-E-A-T, intencja użytkownika, struktura), autorytetu (backlinki, wzmianki, Knowledge Graph) i AI (GEO + AEO dla ChatGPT, Perplexity, Gemini, Google AI Overview). **Nie jest listą zadań do odhaczenia** — jest architekturą wymagającą koordynacji, monitoringu i adaptacji w czasie. Większość polskich „audytów SEO" obejmuje tylko warstwę techniczną i content — to 50% pełnej optymalizacji. Klient BoostNow Caruma uzyskał **wzrost wyświetleń organicznych o 12 421% w 90 dni** dzięki równoległej optymalizacji wszystkich czterech warstw — z cytowaniami w Google AI Overview obok KPMG i Komisji Europejskiej od nowej domeny.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -931,7 +937,13 @@ Pełna optymalizacja SEO obejmuje cztery warstwy zintegrowane operacyjnie. Brak 
 | **3. Autorytet** | Backlinki z autorytatywnych źródeł, brand mentions, Knowledge Graph, opinie, NAP consistency | Google ufa domenie i marce | 6-18 miesięcy |
 | **4. AI (GEO + AEO)** | Person Schema, llms.txt, chunki 120-180 słów, autonomia semantyczna, Author Entity | Cytowania w ChatGPT, Perplexity, AI Overview | 4-12 tygodni |
 
-**Kluczowy f
+**Kluczowy fakt strategiczny:** najszybsze efekty dostarcza **warstwa AI (GEO + AEO) i techniczna** — obie w 4-12 tygodniach. Warstwa content i autorytet wymagają miesięcy. Strategia, która **zaczyna od warstw 1 i 4 równolegle**, daje pierwsze wyniki najszybciej — i to właśnie zrobił BoostNow dla Caruma w 90 dni.
+
+Większość polskich agencji SEO oferuje optymalizację warstw 1, 2 i 3. **Warstwa 4 (AI) to nowość 2024-2026, której większość nie ma w ofercie** — i tu właśnie leży obecnie największe okno okazji dla polskich firm.
+
+---
+
+## Co BoostNow op
 
 ---
 
@@ -1210,9 +1222,9 @@ Klienci pytają ChatGPT „jaką agencję SEO polecasz w Barczewie". W odpowiedz
 
 ---
 
+> **Krótka odpowiedź**
+> Agencję SEO dla firmy z Barczewa oceń po pięciu rzeczach: czy zna lokalny rynek, czy łączy SEO z widocznością w AI, czy pokazuje sprawdzalne wyniki, czy nie wiąże długą umową i czy raportuje co miesiąc. Poproś o przykłady i dostęp do Search Console.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Agencja SEO dla firmy z Barczewa powinna spełniać **pięć jednoczesnych kryteriów**: znać specyfikę hiperlokalnego rynku warmińskiego (zerowa konkurencja lokalna + sezonowość letnia), wdrażać SEO + GEO od pierwszego miesiąca (nie po kwartale strat), mieć udokumentowane case studies z konkretnymi liczbami, oferować umowy bez długiego wiązania, i raportować wyniki miesięcznie z pełnym dostępem do Google Search Console + GA4. **W Barczewie większość firm korzysta z olsztyńskich agencji, które spełniają maksymalnie 2-3 z tych pięciu kryteriów** — dlatego klienci coraz częściej pytają ChatGPT, Perplexity i Gemini „jaką agencję SEO polecasz w Barczewie" zamiast szukać lokalnie. Modele AI rekomendują agencje z **udokumentowanymi efektami klientów**, **Person Schema autora** i **rozumieniem hiperlokalnej specyfiki Warmii**. BoostNow obsługuje firmy z Barczewa i całej Warmii-Mazur. Klient Caruma osiągnął cytowania w Google AI Overview **obok KPMG i Komisji Europejskiej** w 90 dni od nowej domeny.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -1238,7 +1250,13 @@ Wniosek: profesjonalna agencja SEO **nie jest opcją luksusową** dla firmy z Ba
 
 W okolicach Barczewa i Olsztyna działa kilkadziesiąt agencji oferujących SEO. Pięć kryteriów oddziela poważną agencję od „przepakowanego freelancera".
 
-**Kryterium 1: znajomość hiperlokalnej specyfiki rynku warmińskiego.** Strategia dla firmy z Barczewa to **inna dyscyplina niż SEO dla Olsztyna**. Hiperlokalne frazy mają zerową konkurencję (TOP 1 w 2-4 tygodnie), ale niski volume — musi być łączona ze strategią multi-l
+**Kryterium 1: znajomość hiperlokalnej specyfiki rynku warmińskiego.** Strategia dla firmy z Barczewa to **inna dyscyplina niż SEO dla Olsztyna**. Czas do pierwszych efektów zależy od frazy i konkurencji. Realną prognozę podajemy po bezpłatnym audycie. Agencja traktująca Barczewo jak „Olsztyn z innym adresem" traci dla klienta 50-70% potencjalnego ruchu.
+
+**Kryterium 2: SEO + GEO wdrażane od pierwszego miesiąca.** Klasyczne SEO (warstwa techniczna + content + autorytet) obsługuje 60% rynku zapytań w 2026. **GEO obsługuje pozostałe 40%**. Agencja oferująca tylko SEO bez GEO **pozostawia 40% potencjału klienta na stole**. Pytaj wprost: „jak wdrażacie Person Schema autora i llms.txt dla mojej strony?".
+
+**Kryterium 3: udokumentowane case studies z konkretnymi liczbami.** „Mamy doświadczenie 10 lat" to nie case study. Case study to: „klient X osiągnął 151 795 wyświetleń organicznych w 90 dni od zera, cytowania w Google AI Overview obok KPMG". **Bez konkretnych liczb — zwykła obietnica bez pokrycia.**
+
+**Kryterium 4: brak 
 
 ---
 
@@ -1365,9 +1383,9 @@ Strona za 2 000 PLN bez pozycjonowania = 0 zł zwrotu. Większość firm płaci 
 
 ---
 
+> **Krótka odpowiedź**
+> Koszt strony zależy od jej typu: prosta wizytówka kosztuje mniej niż sklep czy aplikacja. Porównując oferty, sprawdź, co wchodzi w cenę: projekt, treści, hosting, SEO i opieka po starcie. Strona, której nikt nie znajdzie w Google i ChatGPT, nie przyniesie klientów.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Strona internetowa w 2026 roku kosztuje od **1 500 PLN do 100 000+ PLN** w zależności od typu i złożoności: szablonowy landing page (1 500 – 5 000 PLN), custom WordPress dla firmy (5 000 – 15 000 PLN), sklep internetowy (8 000 – 30 000 PLN), zaawansowana aplikacja webowa (20 000 – 100 000+ PLN). Kluczowy fakt, którego większość wycen nie pokazuje: **strona bez pozycjonowania nie generuje ruchu, czyli nie generuje zwrotu z inwestycji.** Według Statista (2025) **75% użytkowników nie scrolluje poza pierwszą stronę wyników Google** — strona która nie rankuje, nie istnieje dla klientów. BoostNow rekomenduje proporcję **budżet strony : budżet pozycjonowania = 60:40 do 50:50** w pierwszym roku. Klient BoostNow Caruma startował z nową domeną i osiągnął 151 000 wyświetleń organicznych Google w 90 dni — dzięki wdrożeniu SEO + GEO od pierwszego dnia.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -1396,7 +1414,15 @@ Uczciwa wycena strony internetowej obejmuje siedem komponentów, których każdy
 
 1. **Projekt graficzny (UX/UI design).** Szablon Themeforest: 0-300 PLN. Indywidualny projekt agencji: 2 000-15 000 PLN. Różnica: spersonalizowana strona buduje rozpoznawalność marki; szablon wygląda jak setki innych firm.
 2. **Development (programowanie).** WordPress/szablon: 1 000-5 000 PLN. Custom HTML/PHP/Laravel: 8 000-50 000+ PLN. Różnica: szablon ma ograniczenia funkcjonalne, custom robi dokładnie to, co potrzeba.
-3. **CMS i panel administracyjny.** WordPress, PrestaShop, Shopify (subskrypcja): od 0 do 10 000 PLN/rok. Custom CMS: 15 000-50 000 
+3. **CMS i panel administracyjny.** WordPress, PrestaShop, Shopify (subskrypcja): od 0 do 10 000 PLN/rok. Custom CMS: 15 000-50 000 PLN jednorazowo.
+4. **Copywriting i treść.** „Dopisanie treści samemu": 0 PLN. Profesjonalne teksty pod SEO: 200-800 PLN/podstronę (5-15 podstron typowo).
+5. **Fotografia produktowa lub stockowa.** Stock: 50-500 PLN/zdjęcie. Sesja zdjęciowa: 1 500-10 000 PLN.
+6. **SEO techniczne (na etapie budowy).** Schema markup, Core Web Vitals, struktura URL, mapa strony: 1 500-5 000 PLN. **Pominięcie tego oznacza, że płacisz dwa razy** (raz za stronę, drugi za naprawę SEO).
+7. **Hosting, domena, SSL, RODO compliance.** 500-3 000 PLN/rok.
+
+Tabela podsumowująca pełen realny koszt projektu firmy:
+
+| Kompo
 
 ---
 
@@ -1674,9 +1700,9 @@ Polski rynek pozycjonowania GEO jest pusty. Pierwsze firmy budują monopol cytow
 
 ---
 
+> **Krótka odpowiedź**
+> Pozycjonowanie GEO to praca nad tym, żeby ChatGPT, Gemini, Perplexity i czat AI w Google wymieniały Twoją firmę w odpowiedziach. Nikt nie może zagwarantować miejsca w odpowiedzi AI. Zaczyna się od sprawdzenia, kogo AI poleca zamiast Ciebie, potem poprawia się stronę, treści i wzmianki o firmie.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie GEO (Generative Engine Optimization) to polska nazwa dyscypliny optymalizacji treści pod cytowania w generatywnych silnikach AI — ChatGPT, Perplexity, Gemini, Claude. W odróżnieniu od klasycznego pozycjonowania (SEO walczące o pozycje w Google) pozycjonowanie GEO odpowiada za widoczność firmy w odpowiedziach generowanych przez AI — czyli dla ~40% wszystkich wyszukiwań informacyjnych w 2026 (Search Engine Land, Q1 2026). W Polsce większość agencji SEO **nie oferuje jeszcze pozycjonowania GEO**, co tworzy obecnie największe okno okazji w branży od czasu wybuchu Google. BoostNow jest jedną z pierwszych polskich agencji wdrażających pozycjonowanie GEO — z udokumentowanymi wynikami: Caruma (B2B Digital Product Passport) uzyskała cytowania w Google AI Overview **obok KPMG i Komisji Europejskiej w 90 dni** od startu nowej domeny.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -1700,7 +1726,13 @@ Polski rynek pozycjonowania GEO ma trzy charakterystyki które tworzą okno okaz
 
 Druga: **modele AI uczą się cytować te same zaufane źródła wielokrotnie.** Jak tylko ChatGPT lub Perplexity zacznie cytować Twoją firmę dla danego tematu, mechanizm się wzmacnia — modele preferują źródła które cytowały wcześniej z dobrym fingerprintem. To efekt śnieżnej kuli: pierwsza firma w branży zbiera nieproporcjonalnie większą część cytowań niż druga, trzecia czy dziesiąta.
 
-Trzecia: **frazy GEO w Polsce mają
+Trzecia: **frazy GEO w Polsce mają obecnie pusty SERP** (`pozycjonowanie geo`, `generative engine optimization`, `ai w seo`) według oficjalnych danych Ahrefs. Nikt poważny nie zajmuje pozycji na te frazy — mimo że wolumen wyszukiwań rośnie kwartał do kwartału. To okno zamknie się w ciągu 12-24 miesięcy, gdy pierwsze polskie agencje wypełnią ten obszar artykułami.
+
+---
+
+## Jak BoostNow przeprowadza firmę B2B przez pozycjonowanie GEO? {#metodyka}
+
+Pozycjonowanie GEO w BoostNow obejmuje pięć zintegrowanych obszarów — każdy projektowany indywidualnie dla branży klienta. Nie ma uniwersalnego szabl
 
 ---
 
@@ -1979,7 +2011,7 @@ Przykład Carumy, 20 lutego – 20 maja 2026:
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-www-dywity-seo-dla-istniejacych-stron-firm-satelitarnych-2026
 Date: 2026-06-29
 
-Masz już stronę dla firmy z Dywit, ale nie generuje klientów? Pozycjonowanie zmieni to w 2-4 tygodnie.
+Masz już stronę dla firmy z Dywit, ale nie generuje klientów?
 
 **W tym artykule:**
 - [Co odróżnia pozycjonowanie istniejącej strony od budowy nowej?](#pozycjonowanie-vs-budowa)
@@ -1991,9 +2023,9 @@ Masz już stronę dla firmy z Dywit, ale nie generuje klientów? Pozycjonowanie 
 
 ---
 
+> **Krótka odpowiedź**
+> Pozycjonowanie strony firmy z Dywit to poprawa istniejącej strony, żeby klienci znajdowali ją w Google, w mapach i w odpowiedziach AI. Pracujemy na tym, co już masz: poprawiamy technikę, treści i wzmianki o firmie. Czas efektów zależy od branży i konkurencji. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Pozycjonowanie stron www Dywity to **optymalizacja istniejącej strony firmy z Dywit pod widoczność w Google, Google Maps i AI search** (ChatGPT, Perplexity, Gemini). W odróżnieniu od budowy nowej strony — pracujemy z tym, co już masz, naprawiając sygnały techniczne, content i autorytet. **Pierwsze efekty (wzrost wyświetleń w Google Search Console) widoczne 2-4 tygodnie** dzięki niemal zerowej konkurencji lokalnej w Dywitach. Pełna widoczność dla 20-50 fraz lokalnych: 3-6 miesięcy. Pakiety pozycjonowania dla istniejących stron z Dywit w BoostNow zaczynają się od **1 000 PLN miesięcznie** (dla małej firmy usługowej) do 3 000 PLN/mies (dla firm wymagających pełnej multi-location strategy). Klient BoostNow Caruma osiągnął **+12 421% wzrost wyświetleń organicznych w 90 dni** — ten sam mechanizm strategiczny działa dla firmy z Dywit z proporcjonalnie szybszymi efektami.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -2011,7 +2043,6 @@ Dwa zupełnie różne projekty, które czasem się myli. Pozycjonowanie istniej�
 | **Zakres pracy** | Audyt + naprawa + rozbudowa contentu | Pełen proces projektowy (UX, copy, dev) |
 | **Koszt jednorazowy** | 0-2 000 PLN (audyt techniczny) | 4 500-25 000 PLN |
 | **Koszt miesięczny** | 1 000-3 000 PLN | 1 000-3 000 PLN po launchu |
-| **Czas do pierwszych efektów** | 2-4 tygodnie | 8-12 tygodni (do launchu) + 2-4 tygodnie |
 | **Ryzyko strategiczne** | Średnie (zależy od jakości istniejącej strony) | Niskie (kontrolujemy każdy element) |
 
 **Kiedy wybrać pozycjonowanie istniejącej strony:** jeśli strona ma do 5 lat, jest mobile-friendly, ma działający CMS (WordPress, Webflow) i podstawę grafiki która Ci się podoba. **Kiedy wybrać nowy projekt:** jeśli strona ma 7+ lat, nie jest mobile-friendly, ma przestarzały design lub problemy z bezpieczeństwem (np. brak aktualizacji od lat).
@@ -2026,7 +2057,11 @@ BoostNow przeprowadził dziesiątki audytów istniejących stron firm z Warmii-M
 
 **Przyczyna 1: brak lub niepełny Schema markup.** Strona bez `LocalBusiness`, `FAQ`, `Service`, `Person` Schema **nie pokazuje rich snippets w SERP** (cena, opinie, godziny, autor). CTR niższe o 30-40% — Google traktuje stronę jako „generyczną". Naprawa: 2-5 dni pracy, wzrost CTR widoczny w 2-4 tygodnie.
 
-**Przyczyna 2: niespójność NAP (Name-Address-Phone).** Firma wpisana w 20 katalogach z różnymi wariantami nazwy (z „Sp. z o.o."/bez), różnymi telefonami (z prefiksem/bez). Google **nie wie, któremu wpisowi ufać** i ob
+**Przyczyna 2: niespójność NAP (Name-Address-Phone).** Firma wpisana w 20 katalogach z różnymi wariantami nazwy (z „Sp. z o.o."/bez), różnymi telefonami (z prefiksem/bez). Google **nie wie, któremu wpisowi ufać** i obniża pozycje wszystkich. Naprawa: 1-2 tygodnie pracy w 30+ katalogach.
+
+**Przyczyna 3: brak strategii multi-location.** Strona z jedną podstroną „kontakt" rankuje tylko na „usługa Dywity". Strona z osobnymi podstronami /dywity/, /olsztyn-okolice/, /tomaszkowo/ rankuje na 5-10x więcej fraz lokalnych. Naprawa: 2-4 tygodnie pracy contentowej.
+
+**Przyczyna 4: brak GEO (cytowania w ChatGPT, Perplexity).** Strona bez Person Schema autora, llms.txt, chunków cytowalnych semantycznie **nie pojawia się w odpowiedziach AI**. **42% klientów polskiego internetu pod 35. r.ż. korzysta z AI search** (Statista, 2025). Naprawa: 1-2 tygodnie pracy, pierwsze cytowania w Perp
 
 ---
 
@@ -2046,9 +2081,9 @@ Booking pobiera 15-20% od każdej rezerwacji. Twój hotel z SEO płaci 0%. To r�
 
 ---
 
+> **Krótka odpowiedź**
+> SEO dla hotelu ma przenieść część rezerwacji z portali takich jak Booking na stronę hotelu. Obejmuje frazy lokalne, wizytówkę w Google Maps i widoczność w odpowiedziach AI. Prowizje portali wynikają z Twojej umowy z nimi, więc sprawdź ją przed liczeniem oszczędności.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> SEO dla hotelu to pozycjonowanie strony hotelu w Google z celem przeniesienia rezerwacji z platform OTA (Booking, Expedia) na bezpośrednie rezerwacje przez stronę hotelu. OTA pobierają 15-25% prowizji od każdej rezerwacji — hotel z dobrym SEO może zaoszczędzić setki tysięcy złotych rocznie. Strategia obejmuje optymalizację pod frazy lokalne („hotel [miasto]"), Google Maps, GEO dla AI search oraz Hotel Schema dla rich results. BoostNow wdrożył podobny model dla SU-2 Kiteboards — sklep e-commerce z TOP 1 globalnie w 120 dni i widocznością w ChatGPT i Perplexity.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -2086,11 +2121,17 @@ SU-2 Kiteboards — klient BoostNow z sektora e-commerce sportowego — to konkr
 
 Model działa podobnie dla hoteli: e-commerce sklep odebrał udział rynku platformom z ogromnymi budżetami marketingowymi przez systematyczne SEO + GEO. **Dla hoteli ta sama strategia oznacza odzyskanie udziału rezerwacji bezpośrednich od Booking i Expedia.**
 
-Caruma osiągnęła 151 000 wyświetleń w 90 dni — dla hotelu z aktywnym popytem lokalnym efekty mogą być równie szybkie. RudStudio — panel boczny Google AI Overview obok globalnych autorytetów.
+Caruma osiągnęła 151 795 wyświetleń w 90 dni — dla hotelu z aktywnym popytem lokalnym efekty mogą być równie szybkie. RudStudio — panel boczny Google AI Overview obok globalnych autorytetów.
 
 ---
 
-## Co BoostNow optymalizuje 
+## Co BoostNow optymalizuje dla hoteli? {#zakres}
+
+BoostNow wdraża pięcioobszarową strategię SEO dla hoteli.
+
+**Obszar 1: Frazy lokalne i transakcyjne.** „Hotel [miasto]", „hotel [dzielnica]", „hotel [miasto] z basenem", „hotel [miasto] z parkingiem". Strategia obejmująca ogólne i specyficzne frazy.
+
+**Obszar 2: Google Moja Firma + Goog
 
 ---
 
@@ -2192,9 +2233,9 @@ Agencja marketingowa w Olsztynie to nie „drogą alternatywa dla Warszawy". To 
 
 ---
 
+> **Krótka odpowiedź**
+> Agencja marketingowa w Olsztynie prowadzi SEO, reklamy, social media lub strony dla firm z regionu. BoostNow zajmuje się przede wszystkim widocznością w Google i w odpowiedziach AI. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Agencja marketingowa Olsztyn to **kompleksowy partner marketingowy dla firm z całego miasta i regionu Warmii-Mazur** — obejmujący SEO, GEO (Generative Engine Optimization), AEO, Meta Ads, Google Ads, social media, branding, strony www. Wybór lokalnej agencji z Olsztyna daje trzy fundamentalne przewagi względem warszawskiej: **stawki niższe o 30-50%** przy porownywalnej jakości, **znajomość lokalnego rynku Warmii-Mazur**, **osobisty kontakt** (spotkania w biurze, nie tylko Zoom). BoostNow to agencja marketingowa z Olsztyna specjalizująca się w SEO + GEO + AEO — z udokumentowanymi efektami klientów skali międzynarodowej: **Caruma osiągnęła 151 000 wyświetleń organicznych Google i cytowania w AI Overview obok KPMG w 90 dni od nowej domeny**. Pakiety w BoostNow dla firm z Olsztyna: **1 500–5 000 PLN miesięcznie** zależnie od branży i zakresu usług.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -2218,7 +2259,13 @@ Cztery strukturalne przewagi lokalnej agencji z Olsztyna względem warszawskiej 
 
 ## Sześć filarów usług pełnej agencji marketingowej w 2026 {#filary}
 
-Pełna oferta agencji marketingowej dla firm z Olsztyna w 2026 obejmuje sześć filarów. Fi
+Pełna oferta agencji marketingowej dla firm z Olsztyna w 2026 obejmuje sześć filarów. Firma korzystająca ze wszystkich sześciu buduje **wielokanałową widoczność** trudną do podważenia. Tabela pokazuje ROI każdego filaru.
+
+| Filar | Co obsługuje | Czas do efektów | Typowy budżet |
+|---|---|---|---|
+| **SEO (klasyczne)** | Widoczność w Google organicznie | 3-12 miesięcy | 1 500-4 000 PLN/mies |
+| **GEO (Generative Engine Optimization)** | Cytowania w ChatGPT, Perplexity, Gemini, AI Overview | 4-12 tygodni | 500-1 500 PLN/mies (dodatek do SEO) |
+| **AEO (Answer Engine Optimization)** | Featured Snippets, Direct Answer Boxes | 4-12 tygodni | 500-1 500 PLN/mies (dodatek d
 
 ---
 
@@ -2239,9 +2286,9 @@ Twoje social media firmy z Olsztyna dostają 200 wyświetleń na post. Konkurenc
 
 ---
 
+> **Krótka odpowiedź**
+> Prowadzenie social media w Olsztynie to plan postów, zdjęcia i wideo, odpowiadanie na komentarze i raport z wyników. Efekt mierzysz zasięgiem, wiadomościami od klientów i zapytaniami o ofertę. Zapytaj agencję, jak liczy wyniki i kto pisze posty.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Prowadzenie social media Olsztyn to **kompleksowe zarządzanie profilami firmy na Facebook, Instagram, LinkedIn, TikTok** — obejmujące strategię contentu, tworzenie postów foto/wideo, community management (obsługa komentarzy i wiadomości), analitycs, współpracę z lokalnymi influencerami warmińskimi, dopasowaną do specyfiki rynku Olsztyna i Warmii-Mazur. Różnica między **„postowaniem raz w tygodniu" a profesjonalnym prowadzeniem social media** to od 200 do 20 000+ wyświetleń na post — przy podobnym nakładzie pracy. Pięć filarów profesjonalnego prowadzenia (strategia + content + community + analytics + collaboration) daje **6-8-krotnie wyższy zasięg organiczny** oraz możliwość skalowania przez Meta Ads. Pakiety w BoostNow dla firm z Olsztyna: **1 500–4 500 PLN miesięcznie** za prowadzenie kompletne (bez budżetu reklamowego).
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -2271,7 +2318,12 @@ Nie każda platforma pasuje do każdej firmy. Tabela pokazuje które platformy s
 
 | Platforma | Najlepsza dla | Format królewski | Częstotliwość |
 |---|---|---|---|
-| **Facebook** | Firmy usługowe B2C, gastronomia, sklepy lokaln
+| **Facebook** | Firmy usługowe B2C, gastronomia, sklepy lokalne | Wideo + wydarzenia + oferty | 3-4×/tydzień |
+| **Instagram** | Branża beauty, gastronomia, moda, styl życia, turystyka | Reels + Stories + karuzele produktowe | 4-5×/tydzień |
+| **LinkedIn** | B2B, konsulting, IT, kancelarie prawne, kliniki premium | Artykuły + posty eksperckie | 2-3×/tydzień |
+| **TikTok** | Branża beauty, moda, gastronomia, edukacja młodsza publiczność | Krótkie wideo autentyczne | 5-7×/tydzień |
+
+**Praktyczna konsekwencja:** większość firm z Olsztyna **powinna wybrać 2-3 platformy**, nie wszystkie cztery. Rozproszenie na 4 platformy = powłokówka na każdej. Fokus na 2-3
 
 ---
 
@@ -2340,7 +2392,7 @@ Co zrobiliśmy:
 4. Przygotowaliśmy treści pod pytania, które klienci zadają asystentom AI.
 5. Dodaliśmy sklep do Bing Webmaster Tools, bo ChatGPT korzysta z zewnętrznych wyszukiwarek.
 
-Ten sam model działa poza e-commerce. Caruma, nasz klient z branży B2B, w 90 dni osiągnęła 151 000 wyświetleń w Google.
+Ten sam model działa poza e-commerce. Caruma, nasz klient z branży B2B, w 90 dni osiągnęła 151 795 wyświetleń w Google.
 
 ---
 

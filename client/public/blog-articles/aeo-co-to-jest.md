@@ -10,9 +10,9 @@ Google odpowiada na pytanie Twojego klienta bez pokazania Twojej strony. AEO to 
 
 ---
 
+> **Krótka odpowiedź**
+> AEO (Answer Engine Optimization) to takie przygotowanie treści, żeby wyszukiwarki i asystenci AI mogli podać ją jako gotową odpowiedź. Dla właściciela firmy znaczy to krótką odpowiedź na początku strony i jasne nagłówki. AEO uzupełnia SEO i GEO.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> AEO co to jest — to skrót od Answer Engine Optimization, optymalizacji strony pod bezpośrednie cytowania w Google AI Overview, Featured Snippet, ChatGPT i Siri. Google AI Mode odpowiada na 38% zapytań informacyjnych bez pokazywania klasycznych wyników (Search Engine Land, 2026). BoostNow wdrożył AEO dla Caruma: cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, dominacja kategorii DPP w 90 dni. AEO uzupełnia SEO i GEO — bez niego tracisz klientów którzy nie klikają w żadne linki.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -34,7 +34,7 @@ Kluczowe formaty AEO to: pytanie-odpowiedź (FAQ Schema), definicje w pierwszym 
 
 Caruma — klient BoostNow z sektora Digital Product Passport — to dowód, że AEO działa również w wąskich B2B niszach. W 90 dni od wdrożenia Caruma była cytowana wielokrotnie w Google AI Overview obok takich autorytetów jak KPMG i Komisja Europejska. To efekt zoptymalizowanej struktury FAQ Schema, Direct Answer Box w pierwszych 30% każdej podstrony i autonomicznych fragmentów treści.
 
-**Caruma zdominowała kategorię DPP — fashion, textiles, batteries, electronics — wyprzedzając globalnych konkurentów.** Dodatkowo: 41 sesji w Gemini, 9 w Perplexity, TOP 1-2 organicznie na 5+ frazach globalnych EN.
+**Caruma zdominowała kategorię DPP — fashion, textiles, batteries, electronics — wyprzedzając globalnych konkurentów.** Dodatkowo: 41 sesji w Gemini, 9 w Perplexity EN.
 
 AEO działa, gdy każda kluczowa podstrona ma: jedno wyraźne pytanie w H1, Direct Answer Box w pierwszych 30%, FAQ Schema z minimum 3 pytaniami, autonomiczne sekcje 120-180 słów.
 

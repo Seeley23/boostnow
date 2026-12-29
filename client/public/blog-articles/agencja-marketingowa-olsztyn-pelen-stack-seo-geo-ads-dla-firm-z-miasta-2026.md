@@ -11,9 +11,9 @@ Agencja marketingowa w Olsztynie to nie „drogą alternatywa dla Warszawy". To 
 
 ---
 
+> **Krótka odpowiedź**
+> Agencja marketingowa w Olsztynie prowadzi SEO, reklamy, social media lub strony dla firm z regionu. BoostNow zajmuje się przede wszystkim widocznością w Google i w odpowiedziach AI. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Agencja marketingowa Olsztyn to **kompleksowy partner marketingowy dla firm z całego miasta i regionu Warmii-Mazur** — obejmujący SEO, GEO (Generative Engine Optimization), AEO, Meta Ads, Google Ads, social media, branding, strony www. Wybór lokalnej agencji z Olsztyna daje trzy fundamentalne przewagi względem warszawskiej: **stawki niższe o 30-50%** przy porownywalnej jakości, **znajomość lokalnego rynku Warmii-Mazur**, **osobisty kontakt** (spotkania w biurze, nie tylko Zoom). BoostNow to agencja marketingowa z Olsztyna specjalizująca się w SEO + GEO + AEO — z udokumentowanymi efektami klientów skali międzynarodowej: **Caruma osiągnęła 151 000 wyświetleń organicznych Google i cytowania w AI Overview obok KPMG w 90 dni od nowej domeny**. Pakiety w BoostNow dla firm z Olsztyna: **1 500–5 000 PLN miesięcznie** zależnie od branży i zakresu usług.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -70,7 +70,7 @@ W Olsztynie działa **kilkadziesiąt agencji marketingowych** — od jednoosobow
 
 Trzy udokumentowane case studies pokazują powtarzalność metodyki BoostNow w różnych branżach i wielkościach firm. **Wszystkie trzy case studies dotyczą firm konkurujących z markami z Domain Rating 80-95+ — i wszystkie wygrały na precyzji metodyki, nie na autorytecie domeny.**
 
-**Caruma (B2B Digital Product Passport, 90 dni od zera).** Nowa domena, zerowy ruch, konkurencja KPMG (DR 92) i Komisja Europejska. Wyniki: **151 000 wyświetleń organicznych Google (+12 421%), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie globalnie EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.** Caruma startowała z Domain Rating 0 — wynik osiągnięto bez budowy autorytetu domeny dzięki precyzji czterowarstwowego SEO + GEO + AEO.
+**Caruma (B2B Digital Product Passport, 90 dni od zera).** Nowa domena, zerowy ruch, konkurencja KPMG (DR 92) i Komisja Europejska. Wyniki: **151 795 wyświetleń organicznych Google (+12 455%), 379 kliknięć (+983%), 910 zdarzeń konwersji, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej, 41 sesji w Gemini, 9 w Perplexity.** Caruma startowała z Domain Rating 0 — wynik osiągnięto bez budowy autorytetu domeny dzięki precyzji czterowarstwowego SEO + GEO + AEO.
 
 **SU-2 Kiteboards (e-commerce sportowy, 120 dni).** Konkurencja Nobile, Cabrinha, CrazyFly — marki z dziesięcioleciami autorytetu i miliardowymi budżetami marketingu. Wyniki: TOP 1 i TOP 2 organicznie globalnie EN, **4-krotne cytowanie w jednym Google AI Overview** dla zapytań zakupowych, TOP 1 panel boczny AI Overview z obrazkiem na 4 frazach.
 

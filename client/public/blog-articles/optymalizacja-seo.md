@@ -4,16 +4,16 @@ Optymalizacja SEO to nie checklista 50 zadań. To 4 warstwy, które muszą zagra
 - [Co to jest optymalizacja SEO i czego do niej nie należy zaliczać?](#czym-jest)
 - [Cztery warstwy optymalizacji SEO 2026](#warstwy)
 - [Co BoostNow optymalizuje dla klientów — bez ujawniania know-how](#zakres)
-- [Case studies: jak optymalizacja SEO + GEO daje 12 421% wzrost wyświetleń](#case-studies)
+- [Case studies: jak optymalizacja SEO + GEO daje 12 455% wzrost wyświetleń](#case-studies)
 - [Najczęstsze błędy w samodzielnej optymalizacji SEO](#bledy)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
 
 ---
 
+> **Krótka odpowiedź**
+> Optymalizacja SEO to praca nad czterema obszarami: techniką strony, treściami, zaufaniem do firmy w sieci i widocznością w odpowiedziach AI. Sama lista poprawek technicznych nie wystarczy. Zakres i czas zależą od branży i konkurencji, więc zaczyna się od audytu.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Optymalizacja SEO to **zintegrowana praca nad czterema warstwami widoczności marki w wyszukiwarkach**: techniczną (Core Web Vitals, indeksowalność, Schema markup), content (E-E-A-T, intencja użytkownika, struktura), autorytetu (backlinki, wzmianki, Knowledge Graph) i AI (GEO + AEO dla ChatGPT, Perplexity, Gemini, Google AI Overview). **Nie jest listą zadań do odhaczenia** — jest architekturą wymagającą koordynacji, monitoringu i adaptacji w czasie. Większość polskich „audytów SEO" obejmuje tylko warstwę techniczną i content — to 50% pełnej optymalizacji. Klient BoostNow Caruma uzyskał **wzrost wyświetleń organicznych o 12 421% w 90 dni** dzięki równoległej optymalizacji wszystkich czterech warstw — z cytowaniami w Google AI Overview obok KPMG i Komisji Europejskiej od nowej domeny.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -66,12 +66,12 @@ Klienci BoostNow nie dostają „listy zadań do wykonania". Dostają **wdrożon
 
 ---
 
-## Case studies: jak optymalizacja SEO + GEO daje 12 421% wzrost wyświetleń {#case-studies}
+## Case studies: jak optymalizacja SEO + GEO daje 12 455% wzrost wyświetleń {#case-studies}
 
 Trzy udokumentowane case studies BoostNow pokazują efekty pełnej czterowarstwowej optymalizacji — w różnych branżach i wielkościach firm.
 
 **Caruma (B2B Digital Product Passport, 90 dni).** Punkt wyjścia: nowa domena, zerowy ruch, konkurencja KPMG (DR 92) i Komisja Europejska. Wynik wdrożenia równoległej optymalizacji warstw 1, 2 i 4 (z minimalną pracą na warstwie 3 ze względu na czas):
-- **+12 421% wyświetleń organicznych Google** (151 000 w 90 dni)
+- **+12 455% wyświetleń organicznych Google** (151 795 w 90 dni)
 - **+983% kliknięć** (379 kliknięć)
 - **+2 066% zdarzeń konwersji** (910)
 - TOP 1-2 organicznie globalnie EN na 5+ frazach DPP
@@ -106,7 +106,7 @@ Pięć błędów, które BoostNow obserwuje u firm próbujących samodzielnej op
 Optymalizacja SEO to zintegrowana praca nad czterema warstwami widoczności marki: techniczną (Core Web Vitals, Schema), content (E-E-A-T, intencja), autorytetu (backlinki, Knowledge Graph) i AI (GEO + AEO). **To proces ciągły**, nie jednorazowa interwencja. → [SEO — pełna mapa dyscypliny →](/blog/seo)
 
 **Ile czasu zajmuje optymalizacja SEO?**
-Warstwa techniczna i warstwa AI dostarczają efekty 4-12 tygodni. Warstwa content 3-9 miesięcy. Warstwa autorytetu 6-18 miesięcy. **Pełne efekty optymalizacji SEO 6-12 miesięcy**, ale pierwsze widoczne wzrosty zwykle po 4-8 tygodniach. Caruma osiągnęła +12 421% w 90 dni. → [Audyt SEO →](/blog/audyt-seo)
+Warstwa techniczna i warstwa AI dostarczają efekty 4-12 tygodni. Warstwa content 3-9 miesięcy. Warstwa autorytetu 6-18 miesięcy. **Pełne efekty optymalizacji SEO 6-12 miesięcy**, ale pierwsze widoczne wzrosty zwykle po 4-8 tygodniach. Caruma osiągnęła +12 455% w 90 dni. → [Audyt SEO →](/blog/audyt-seo)
 
 **Ile kosztuje optymalizacja SEO?**
 W Polsce 1 500-15 000 PLN miesięcznie zależnie od zakresu (ile warstw) i branży. **W BoostNow audyt na start jest bezpłatny, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie** — mniej niż typowe klasyczne SEO, a obejmuje też widoczność w AI. → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
@@ -134,7 +134,7 @@ Nie. Algorytmy Google i ranking factors AI zmieniają się kwartalnie. Konkurenc
 **Większość polskich firm optymalizuje tylko warstwy techniczną i content. To 50% pełnego SEO. Firmy z czterema warstwami zsynchronizowanymi zbierają efekty wielokrotnie większe — w tym samym czasie.**
 
 Klienci BoostNow z udokumentowaną pełną optymalizacją:
-- ✓ **Caruma** — +12 421% wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
+- ✓ **Caruma** — +12 455% wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
 - ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni, 4× cytowania w jednym AI Overview
 - ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact i Renoon
 

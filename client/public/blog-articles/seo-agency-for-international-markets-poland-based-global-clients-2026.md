@@ -11,9 +11,9 @@ Twoja firma eksportuje do UE lub USA? Warszawska agencja SEO to premium warszaws
 
 ---
 
+> **Krótka odpowiedź**
+> International SEO means making a site visible in Google and in AI answers in other countries and languages. It needs correct language versions (hreflang), content written for each market and separate tracking. BoostNow is a Poland-based agency; we start with a free audit.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> **International SEO agency** to specjalizacja poza zasięgiem większości lokalnych polskich agencji — wymaga znajomości **hreflang, multi-regional Schema, English-language content strategy, cross-market Google Search Console, international GEO** (cytowania w ChatGPT/Perplexity/Gemini dla zapytań EN/DE/FR). Polskie firmy B2B eksportujące do UE lub USA często **zatrudniają warszawskie agencje premium** (10 000-25 000 PLN/mies.), nie wiedząc że **polska specjalistyczna agencja SEO** może dać tę samą jakość za 4 500-10 000 PLN/mies. BoostNow to Poland-based SEO + GEO + AEO agency z **udokumentowanymi wynikami globalnymi**: Caruma (B2B Digital Product Passport) uzyskała 151 000 organic impressions i cytowania w Google AI Overview **obok KPMG i Komisji Europejskiej** w 90 dni. SU-2 Kiteboards (e-commerce) osiągnęło **TOP 1 i TOP 2 globally EN** w 120 dni.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -58,7 +58,7 @@ Międzynarodowa strategia SEO ma cztery poziomy złożoności. Każdy wymaga inn
 
 Trzy udokumentowane case studies BoostNow pokazują, że **polska agencja SEO może dostarczyć realny international expertise** — przy stawkach 30-50% niższych niż warszawskie.
 
-**Caruma (B2B Digital Product Passport, EU compliance).** Punkt wyjścia: nowa domena .com, zerowy ruch, konkurencja **KPMG (Domain Rating 92) i Komisja Europejska**. Cel: pozycja w EU compliance space dla frazy "Digital Product Passport" i pokrewnych. Wyniki po 90 dniach: **151 000 organic impressions Google, TOP 1-2 organic globally EN, citations in Google AI Overview alongside KPMG and European Commission, 41 sessions from Gemini, 9 from Perplexity, 910 conversion events (+2 066%)**. Metoda: pełen international SEO + GEO + AEO stack wdrożony od dnia 1 na domenie startowej.
+**Caruma (B2B Digital Product Passport, EU compliance).** Punkt wyjścia: nowa domena .com, zerowy ruch, konkurencja **KPMG (Domain Rating 92) i Komisja Europejska**. Cel: pozycja w EU compliance space dla frazy "Digital Product Passport" i pokrewnych. Wyniki po 90 dniach: **151 795 organic impressions Google, TOP 1-2 organic globally EN, citations in Google AI Overview alongside KPMG and European Commission, 41 sessions from Gemini, 9 from Perplexity, 910 conversion events**. Metoda: pełen international SEO + GEO + AEO stack wdrożony od dnia 1 na domenie startowej.
 
 **SU-2 Kiteboards (global e-Commerce, sportowy).** Konkurencja: Nobile, Cabrinha, CrazyFly — marki z dziesięcioleciami autorytetu. Cel: pozycjonowanie globalnie EN dla zapytań zakupowych. Wyniki po 120 dniach: **TOP 1 and TOP 2 organic globally EN, 4x citation in single Google AI Overview for buying queries, TOP 1 side panel AI Overview with image on 4 phrases**. Model: multi-regional SEO z Bing indexing (dla ChatGPT), Google + Knowledge Graph + reviews synchronization.
 
@@ -90,7 +90,7 @@ BoostNow świadczy usługi international SEO + GEO + AEO dla polskich firm B2B e
 
 **Pakiet EXPORT STARTER (poziom 1 international).** 4 500-6 500 PLN/mies. Content strategy dla podstron EN na polskiej domenie, hreflang, English keyword research, podstawa international GEO (Person Schema dla autorów EN, llms.txt bilingual). Idealny dla firm zaczynających ekspansję na UE lub UK.
 
-**Pakiet INTERNATIONAL STANDARD (poziom 2).** 6 500-10 000 PLN/mies. Osobna strategia dla domeny EN (.com, .eu), pełen hreflang cluster, cross-linking z domeną polską, international link building (branded mentions w mediach EU), monitoring cytowań w ChatGPT/Perplexity dla EN queries. **Model, który doprowadził Caruma do 151 000 impressions w 90 dni.**
+**Pakiet INTERNATIONAL STANDARD (poziom 2).** 6 500-10 000 PLN/mies. Osobna strategia dla domeny EN (.com, .eu), pełen hreflang cluster, cross-linking z domeną polską, international link building (branded mentions w mediach EU), monitoring cytowań w ChatGPT/Perplexity dla EN queries. **Model, który doprowadził Caruma do 151 795 impressions w 90 dni.**
 
 **Pakiet MULTI-REGIONAL (poziom 3).** 10 000-18 000 PLN/mies. Osobne strategie pod DE, FR, NL, DK. Multi-language Schema, lokalne Google Search Console dla każdego rynku, cross-market keyword strategy. Dla firm z sprzedażą do 3+ rynków EU.
 
@@ -136,7 +136,7 @@ Tak. Aktualnie obsługujemy klientów z Polski (eksportujących do UE, USA, UK),
 **Polskie firmy B2B eksportujące do UE lub USA często zatrudniają warszawskie agencje SEO za 10 000-25 000 PLN/mies., nie wiedząc że polska specjalistyczna agencja może dostarczyć tę samą jakość za 4 500-10 000 PLN. Różnica to lokalizacja operacji, nie jakość wykonania.**
 
 Klienci BoostNow z udokumentowanymi wynikami globalnymi:
-- ✓ **Caruma** (B2B EU compliance) — 151 000 organic impressions in 90 days, citations in AI Overview alongside KPMG
+- ✓ **Caruma** (B2B EU compliance) — 151 795 organic impressions in 90 days, citations in AI Overview alongside KPMG
 - ✓ **SU-2 Kiteboards** (global e-commerce) — TOP 1 and TOP 2 globally EN in 120 days, 4× AI Overview citations
 - ✓ **RudStudio** (fashion sustainability) — side panel AI Overview alongside Carbonfact
 

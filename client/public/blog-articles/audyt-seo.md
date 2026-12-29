@@ -10,9 +10,9 @@ Płacisz za audyt SEO i nie wiesz co z nim zrobić? Większość raportów jest 
 
 ---
 
+> **Krótka odpowiedź**
+> Audyt SEO to sprawdzenie strony pod kątem tego, co ogranicza jej widoczność w Google, z listą poprawek ułożoną według ważności. Dobry audyt wskazuje konkretne adresy i działania, a nie samą listę błędów. Bezpłatny audyt BoostNow obejmuje też widoczność w odpowiedziach AI.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Audyt SEO to analiza strony internetowej identyfikująca konkretne problemy ograniczające pozycje w Google — z konkretnym planem naprawy i szacowanym wpływem na ruch. Profesjonalny audyt SEO obejmuje 47+ punktów kontrolnych w 7 obszarach. BoostNow przeprowadził audyt dla Caruma, który doprowadził do 151 000 wyświetleń w Google w 90 dni od zera (+12 421%), cytowań w AI Overview obok KPMG. Większość audytów SEO w Polsce to bezużyteczne raporty z listami błędów bez kontekstu i priorytetów.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -42,7 +42,7 @@ Każdy problem w raporcie ma trzy atrybuty: wpływ na ruch (wysoki/średni/niski
 
 ## Jak audyt SEO doprowadził Caruma do 151k wyświetleń w 90 dni? {#caruma}
 
-Caruma — klient BoostNow z sektora Digital Product Passport — to dowód, że audyt SEO ma sens tylko wtedy, gdy prowadzi do wdrożenia z konkretnymi efektami. Audyt BoostNow zidentyfikował 23 krytyczne problemy w 7 obszarach. **Po wdrożeniu rekomendacji: 151 000 wyświetleń w Google w 90 dni (+12 421% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji (+2 066%), TOP 1-2 organicznie na 5+ frazach globalnych EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.**
+Caruma — klient BoostNow z sektora Digital Product Passport — to dowód, że audyt SEO ma sens tylko wtedy, gdy prowadzi do wdrożenia z konkretnymi efektami. Audyt BoostNow zidentyfikował 23 krytyczne problemy w 7 obszarach. **Po wdrożeniu rekomendacji: 151 795 wyświetleń w Google w 90 dni (+12 455% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.**
 
 Ten sam model audytu zastosowaliśmy dla SU-2 Kiteboards (TOP 1 globalnie w 120 dni) i RudStudio (panel boczny Google AI Overview). Audyt SEO to nie raport. To plan biznesowy — z mierzalnymi liczbami.
 

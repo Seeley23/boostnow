@@ -10,9 +10,9 @@ Dobre Miasto to 10 000 mieszkańców i 700 lat historii. Marketing większości 
 
 ---
 
+> **Krótka odpowiedź**
+> Marketing internetowy dla firm z Dobrego Miasta to widoczność w Google, w mapach i w odpowiedziach AI dla klientów z miasta, gminy i Olsztyna. Zacznij od wizytówki Google i strony z jasną ofertą. BoostNow ma siedzibę w Dobrym Mieście.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> Marketing internetowy dla firm w Dobrym Mieście to **strategia widoczności online dla firm z miasta i gminy Dobre Miasto** — ok. 10 000 mieszkańców, miasto w powiecie olsztyńskim, **30 km na północ od Olsztyna**. Dobre Miasto wyróżnia się **siedmioma stuleciami historii** — zabytkowa Kolegiata Najświętszego Zbawiciela z XIV wieku, klasztor kanoników, ratusz — oraz położeniem na trasie krajowej DK51 między Olsztynem a Lidzbarkiem Warmińskim. To **gmina o bardziej stabilnym, lokalnym charakterze niż Olsztynek czy Stawiguda** — z mniejszym ruchem turystycznym, ale **silnym lokalnym rynkiem powtarzalnych klientów**. Marketing internetowy dla firm z Dobrego Miasta to przede wszystkim **pełna dominacja lokalnego rynku gminy plus rozszerzenie na okoliczne miejscowości** (Smolajny, Knopin, Cerkiewnik, Mawry, Praslity). Zaczynamy od bezpłatnego audytu, potem współpraca od 800 zł netto miesięcznie, bez długich umów. Zamawiasz stronę? Zrób najpierw [test na 10 minut](/blog/strony-internetowe-dobre-miasto).
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -43,7 +43,6 @@ Firmy z Dobrego Miasta mogą wybrać jedną z dwóch strategii — lub połączy
 | **Zasięg geograficzny** | Dobre Miasto + okoliczne wsie (Smolajny, Knopin, Cerkiewnik) | Powiat olsztyński + Lidzbark + Reszel + Bisztynek |
 | **Liczba podstron lokalnych** | 3-5 | 8-15 |
 | **Budżet miesięczny** | od 800 zł netto, zakres po audycie | ustalany po audycie |
-| **Czas do efektów** | 2-4 tygodnie (lokalne frazy) | 4-8 miesięcy |
 | **Typ firmy** | Usługi codzienne, gastronomia, małe sklepy | Firmy usługowe z dojazdem, sklepy specjalistyczne, agroturystyka, kancelarie |
 
 **Strategia lokalna** (gmina) jest **idealnym wyborem dla 80% firm z Dobrego Miasta** — stabilna ekonomika, niski budżet, szybkie efekty. Dla rzemieślników, restauracji codziennych, małych sklepów.
@@ -96,7 +95,7 @@ Wiele firm z Dobrego Miasta osiągnęło stabilny lokalny rynek i pyta o **skalo
 Zaczynamy od bezpłatnego audytu, potem współpraca kosztuje od 800 zł netto miesięcznie. Ostateczną cenę ustalamy po audycie: zależy od liczby podstron, treści i zakresu link buildingu, a więc od tego, czy działasz lokalnie (gmina), czy regionalnie (powiat olsztyński + Lidzbark + Reszel). → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
 
 **Jak długo trwa pozycjonowanie firmy z Dobrego Miasta?**
-Dla strategii lokalnej: **2-4 tygodnie do TOP 1 dla fraz „usługa Dobre Miasto"** dzięki niemal zerowej konkurencji. Dla strategii regionalnej: 4-8 miesięcy do widoczności we wszystkich docelowych miejscowościach, 12-18 miesięcy do pełnej dominacji regionu. → [Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)
+Czas do pierwszych efektów zależy od frazy i konkurencji. Realną prognozę podajemy po bezpłatnym audycie. Dla strategii regionalnej: 4-8 miesięcy do widoczności we wszystkich docelowych miejscowościach, 12-18 miesięcy do pełnej dominacji regionu. → [Pozycjonowanie lokalne →](/blog/pozycjonowanie-lokalne)
 
 **Czy moja firma rzemieślnicza z Dobrego Miasta potrzebuje strony?**
 Dla rzemiosła (stolarstwo, kowalstwo, krawiectwo, rzemiosło regionalne): **tak, i to z bardzo wysokim ROI**. Klienci pomijający konkurencję z Olsztyna w poszukiwaniu „czegoś unikalnego z Warmii" wpisują „rzemieślnik Warmia", „folklor warmiński". Strona z odpowiednią architekturą informacji pozyskuje klientów z całej Polski, nie tylko z gminy. → [Ile kosztuje strona internetowa →](/blog/ile-kosztuje-strona-internetowa)

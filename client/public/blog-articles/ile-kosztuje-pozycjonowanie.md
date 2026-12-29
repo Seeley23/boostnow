@@ -98,9 +98,9 @@ Zwrot z pozycjonowania policzysz, porównując koszt SEO z kosztem tego samego r
 Wzór jest prosty: liczba kliknięć z Google × koszt kliknięcia w reklamie. Wynik to kwota, którą zapłaciłbyś za ten ruch w Google Ads.
 
 Caruma, nasz klient z branży cyfrowych paszportów produktów (DPP), w 90 dni od wdrożenia osiągnęła:
-- 151 000 wyświetleń w Google (+12 421%);
+- 151 795 wyświetleń w Google (+12 455%);
 - 379 kliknięć (+983%);
-- 910 zdarzeń konwersji (+2 066%);
+- 910 zdarzeń konwersji;
 - cytowania w Przeglądzie od AI Google obok KPMG i Komisji Europejskiej.
 
 Kliknięcie w reklamę w branży DPP kosztuje 4–8 USD (szacunek BoostNow). Ruch z SEO ma też drugą zaletę: nie znika w dniu, w którym kończy się budżet.

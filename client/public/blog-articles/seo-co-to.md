@@ -12,9 +12,9 @@ Wpisujesz w Google „seo co to" i chcesz jasnej odpowiedzi w 30 sekund. Masz j�
 
 ---
 
+> **Krótka odpowiedź**
+> SEO to praca nad widocznością firmy w wyszukiwarkach i w odpowiedziach AI: techniką strony, treściami i zaufaniem do firmy w sieci. Koszt zależy od zakresu i branży. BoostNow zaczyna od bezpłatnego audytu, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie.
 > **BEZPOŚREDNIA ODPOWIEDŹ**
-> **SEO co to jest** — SEO (Search Engine Optimization) to praca nad widocznością Twojej firmy w wyszukiwarkach: Google, Bing, ChatGPT, Perplexity, Gemini, Google AI Overview. W 2026 nowoczesne SEO obejmuje **cztery warstwy**: techniczną (Core Web Vitals, Schema), content (E-E-A-T, intencja), autorytet (backlinki, wzmianki) oraz AI (GEO + AEO dla cytowań w silnikach generatywnych). **Klasyczne SEO obsługuje ~60% zapytań informacyjnych 2026** — pozostałe 40% trafia do AI search. Firma z pełnym stackiem czterowarstwowym buduje pełną widoczność w ekosystemie wyszukiwań. Realny koszt profesjonalnego SEO w Polsce: **1 500-5 000 PLN miesięcznie** dla większości firm usługowych i B2B. Klient BoostNow Caruma osiągnął **151 000 wyświetleń organicznych i cytowania w Google AI Overview obok KPMG w 90 dni** od nowej domeny — to sprawdzony model, nie obietnica.
-> *Zaktualizowano: czerwiec 2026*
 
 ---
 
@@ -90,7 +90,7 @@ Na pytanie „SEO co to daje w praktyce" — najlepszym odpowiedzią jest realny
 - **Punkt startowy**: nowa domena bez historii, zerowy ruch, brak rozpoznawalności marki
 - **Konkurencja**: KPMG (Domain Rating 92), Komisja Europejska, duże międzynarodowe konsulting firmy
 - **Wyniki po 90 dniach**:
-  - **+12 421% wyświetleń organicznych Google** (151 000 w 90 dni)
+  - **+12 455% wyświetleń organicznych Google** (151 795 w 90 dni)
   - **+983% kliknięć** (379 kliknięć)
   - **+2 066% zdarzeń konwersji** (910 conversion events)
   - **TOP 1-2 organicznie globalnie EN** na 5+ frazach DPP
@@ -125,7 +125,7 @@ Osobom zastanawiającym się nad decyzją „czy SEO ma sens dla mojej firmy" �
 SEO co to jest — to praca nad widocznością Twojej firmy w wyszukiwarkach (Google, ChatGPT, Perplexity, Gemini). W 2026 SEO obejmuje 4 warstwy: techniczną, content, autorytet i AI (GEO + AEO). → [SEO pełna mapa dyscypliny →](/blog/seo)
 
 **SEO co to daje w praktyce?**
-Trzy konkretne rezultaty: (1) klienci znajdują Cię przez Google bez znajomości marki, (2) organiczny ruch „darmowy" na kwartały po jednorazowej inwestycji, (3) autorytet marki w AI search dla zapytań typu „polecasz [usługę] w [mieście]". Case Caruma: +12 421% wyświetleń w 90 dni. → [Optymalizacja SEO →](/blog/optymalizacja-seo)
+Trzy konkretne rezultaty: (1) klienci znajdują Cię przez Google bez znajomości marki, (2) organiczny ruch „darmowy" na kwartały po jednorazowej inwestycji, (3) autorytet marki w AI search dla zapytań typu „polecasz [usługę] w [mieście]". Case Caruma: +12 455% wyświetleń w 90 dni. → [Optymalizacja SEO →](/blog/optymalizacja-seo)
 
 **SEO co to za koszt miesięcznie w Polsce 2026?**
 Uczciwe stawki: hiperlokalne 800-1 500 PLN, średnie usługowe 1 500-3 500 PLN, B2B 3 000-6 000 PLN, e-Commerce 4 500-8 000 PLN, marki ogólnopolskie 8 000+ PLN. **Oferty poniżej 800 PLN w 95% oszukują.** → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
@@ -153,7 +153,7 @@ W 2026 potrzebujesz obu. Klasyczne SEO (warstwy 1-3) obsługuje 60% zapytań inf
 **Klasyczne SEO obsługuje 60% zapytań informacyjnych. GEO + AEO obsługuje pozostałe 40% trafiające do ChatGPT, Perplexity, Google AI Overview. Firma z pełnym czterowarstwowym stackiem SEO w 2026 buduje kompleksową widoczność w całym ekosystemie wyszukiwarkowym.**
 
 Klienci BoostNow z udokumentowanymi efektami pełnego SEO 2026:
-- ✓ **Caruma** — +12 421% wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
+- ✓ **Caruma** — +12 455% wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
 - ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni, 4× cytowania w jednym AI Overview
 - ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact
 

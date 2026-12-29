@@ -59,7 +59,7 @@ Co zrobiliśmy:
 4. Przygotowaliśmy treści pod pytania, które klienci zadają asystentom AI.
 5. Dodaliśmy sklep do Bing Webmaster Tools, bo ChatGPT korzysta z zewnętrznych wyszukiwarek.
 
-Ten sam model działa poza e-commerce. Caruma, nasz klient z branży B2B, w 90 dni osiągnęła 151 000 wyświetleń w Google.
+Ten sam model działa poza e-commerce. Caruma, nasz klient z branży B2B, w 90 dni osiągnęła 151 795 wyświetleń w Google.
 
 ---
 
