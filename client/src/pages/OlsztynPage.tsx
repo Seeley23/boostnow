@@ -7,7 +7,7 @@ import { Link } from "wouter";
 import { PAPER, ui } from "@/components/audit/auditUi";
 import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
-import { CHART_AI, PROOF_AUDIT } from "@shared/serviceBlocks";
+import { CHART_AI, CHART_AIO_CTR, CHART_REVIEWS, PROOF_AUDIT } from "@shared/serviceBlocks";
 import { DataChart, FormSection, GuideCards, PackageCards, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 import {
@@ -89,6 +89,8 @@ export default function OlsztynPage() {
         <SampleAudit id="ol-sample" onlyCity tone="white" />
 
         <DataChart id="ol-chart" chart={CHART_AI} tone="paper" />
+
+        <DataChart id="ol-chart2" chart={CHART_REVIEWS} tone="white" />
 
         <section className={`${ui.section} bg-white`} aria-labelledby="ol-measure">
           <div className={ui.container}>

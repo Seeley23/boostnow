@@ -35,6 +35,9 @@ export interface ChartData {
   rows: ChartRow[];
   beforeLabel?: string;
   nowLabel: string;
+  /** Unit shown after each value; default "%". The bar scale is max (default 100). */
+  unit?: string;
+  max?: number;
   source: string;
   caveat: string;
 }
@@ -188,4 +191,38 @@ export const FORM_ASIDE = {
     "Decydujesz, czy chcesz iść dalej. Do niczego nie zobowiązujesz się z góry.",
   ],
   contactLabel: "Wolisz napisać sam?",
+};
+
+/** Arlek.pl, "Kogo polecają asystenci AI" (pytania 16.11.2026, Mapy 17.11.2026), opened 29.12.2026. */
+export const CHART_REVIEWS: ChartData = {
+  h2: "Czy firmy polecane przez ChatGPT mają więcej opinii? Dane z listopada 2026",
+  intro: "Polska agencja sprawdziła 54 pytania o lokalne firmy z 9 branż w 6 miastach. Typowa firma polecona przez ChatGPT miała ponad dwa razy więcej opinii w Google niż pozostałe z czołówki Map.",
+  nowLabel: "mediana",
+  unit: " opinii",
+  max: 250,
+  rows: [
+    { label: "Firmy polecone przez ChatGPT", now: 232 },
+    { label: "Pozostałe firmy z pierwszej dwudziestki Map Google", now: 102 },
+  ],
+  source:
+    "Źródło: Arlek.pl, raport „Kogo polecają asystenci AI”, pytania zadane 16.11.2026 (Warszawa, Kraków, Wrocław, Poznań, Gdańsk, Katowice), dane z Map 17.11.2026. Iloraz 2,3 (przedział 95%: 2,0–2,7).",
+  caveat:
+    "To związek, a nie dowód przyczyny: autor zaznacza, że nie wiadomo, czy ChatGPT patrzy na opinie, czy na kolejność w Mapach. Próba z jednego dnia i 6 miast, bez Olsztyna. Przy innym sposobie liczenia wynik wyszedł nawet 5,4 razy. Te same pytania zadane drugi raz dały tylko 53% tych samych firm.",
+};
+
+/** Ahrefs, "AI Overviews reduce clicks" update (December 2023 vs December 2025, 300 000 keywords), opened 29.12.2026. */
+export const CHART_AIO_CTR: ChartData = {
+  h2: "Ile kliknięć zabiera Przegląd od AI w Google? Dane Ahrefs",
+  intro: "Narzędzie Ahrefs porównało 300 000 haseł. Na hasłach z Przeglądem od AI pierwszy wynik zbiera dziś ułamek dawnych kliknięć.",
+  beforeLabel: "grudzień 2023",
+  nowLabel: "grudzień 2025",
+  max: 10,
+  rows: [
+    { label: "Wynik nr 1 na hasłach z Przeglądem od AI", before: 7.3, now: 1.6 },
+    { label: "Wynik nr 1 na hasłach informacyjnych bez Przeglądu od AI", before: 7.6, now: 3.9 },
+  ],
+  source:
+    "Źródło: Ahrefs, „AI Overviews Reduce Clicks” (aktualizacja), dane z Google Search Console: średni CTR na desktopie, 150 000 haseł z Przeglądem od AI i 150 000 bez.",
+  caveat:
+    "Hasła bez Przeglądu od AI też straciły kliknięcia, więc nie cały spadek wynika z AI. Ahrefs podaje „o 58% mniej” jako szacunek modelowy, a nie pomiar bezpośredni, i pisze, że to korelacja. Dane Ahrefs, firmy sprzedającej narzędzia SEO.",
 };

@@ -7,7 +7,7 @@ import { Link } from "wouter";
 import { PAPER, ui } from "@/components/audit/auditUi";
 import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
-import { CHART_AI, PROOF_AUDIT } from "@shared/serviceBlocks";
+import { CHART_AI, CHART_AIO_CTR, CHART_REVIEWS, PROOF_AUDIT } from "@shared/serviceBlocks";
 import { DataChart, FormSection, GuideCards, PackageCards, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 import {
@@ -93,6 +93,8 @@ export default function DobreMiastoPage() {
         <SampleAudit id="dm-sample" onlyCity place="w Dobrym Mieście" tone="white" />
 
         <DataChart id="dm-chart" chart={CHART_AI} tone="paper" />
+
+        <DataChart id="dm-chart2" chart={CHART_REVIEWS} tone="white" />
 
         <section className={ui.section} aria-labelledby="dm-check">
           <div className={ui.container}>

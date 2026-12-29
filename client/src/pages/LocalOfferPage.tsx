@@ -5,7 +5,7 @@ import { PAPER, ui } from "@/components/audit/auditUi";
 import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
 import type { LocalOffer } from "@shared/localOfferPages";
-import { CHART_AI, CHART_WEBSITE, PROOF_AUDIT, PROOF_STRONY } from "@shared/serviceBlocks";
+import { CHART_AI, CHART_REVIEWS, CHART_WEBSITE, PROOF_AUDIT, PROOF_STRONY } from "@shared/serviceBlocks";
 import { DataChart, FormSection, GuideCards, PackageCards, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 const linkCls = `underline underline-offset-2 ${ui.focus}`;
@@ -75,7 +75,9 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
 
-        <section className={`${ui.section} ${p.id === "ai-olsztyn" ? "bg-white" : ""}`} aria-labelledby="dm-market">
+        {p.id === "ai-olsztyn" && <DataChart id="dm-chart2" chart={CHART_REVIEWS} tone="white" />}
+
+        <section className={`${ui.section} ${p.id === "ai-olsztyn" ? "" : "bg-white"}`} aria-labelledby="dm-market">
           <div className={ui.container}>
             <h2 id="dm-market" className={ui.h2}>{p.market.h2}</h2>
             <p className={`mt-5 ${ui.body}`}>{p.market.intro}</p>

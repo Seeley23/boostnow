@@ -26,7 +26,7 @@ import {
 } from "@shared/serviceBlocks";
 
 const linkCls = `underline underline-offset-2 ${ui.focus}`;
-const pl = (n: number) => String(n).replace(".", ",") + "%";
+const fmt = (n: number, unit = "%") => String(n).replace(".", ",") + unit;
 
 export function ServiceHeader({ links, cta }: { links: { href: string; label: string }[]; cta: string }) {
   return (
@@ -66,6 +66,7 @@ export function ProofStrip({ items }: { items: ProofItem[] }) {
 }
 
 export function DataChart({ chart, id, tone = "white" }: { chart: ChartData; id: string; tone?: "white" | "paper" }) {
+  const max = chart.max ?? 100;
   return (
     <section className={`${ui.section} ${tone === "white" ? "bg-white" : ""}`} aria-labelledby={id}>
       <div className={ui.container}>
@@ -85,16 +86,16 @@ export function DataChart({ chart, id, tone = "white" }: { chart: ChartData; id:
                 {r.before !== undefined && (
                   <div className="mt-2 flex items-center gap-3">
                     <div aria-hidden="true" className="h-4 flex-1 rounded-sm bg-[#e8e5dd]">
-                      <div className="h-4 rounded-sm bg-[#b7b9c2]" style={{ width: `${r.before}%` }} />
+                      <div className="h-4 rounded-sm bg-[#b7b9c2]" style={{ width: `${(r.before / max) * 100}%` }} />
                     </div>
-                    <span className="w-28 shrink-0 whitespace-nowrap text-right text-sm tabular-nums text-[#555a66]">{chart.beforeLabel}: {pl(r.before)}</span>
+                    <span className="w-36 shrink-0 whitespace-nowrap text-right text-sm tabular-nums text-[#555a66]">{chart.beforeLabel}: {fmt(r.before, chart.unit)}</span>
                   </div>
                 )}
                 <div className="mt-2 flex items-center gap-3">
                   <div aria-hidden="true" className="h-4 flex-1 rounded-sm bg-[#e8e5dd]">
-                    <div className="h-4 rounded-sm bg-[#0b1020]" style={{ width: `${r.now}%` }} />
+                    <div className="h-4 rounded-sm bg-[#0b1020]" style={{ width: `${(r.now / max) * 100}%` }} />
                   </div>
-                  <span className="w-28 shrink-0 whitespace-nowrap text-right font-semibold tabular-nums">{r.before !== undefined ? `${chart.nowLabel}: ` : ""}{pl(r.now)}</span>
+                  <span className="w-36 shrink-0 whitespace-nowrap text-right font-semibold tabular-nums">{r.before !== undefined ? `${chart.nowLabel}: ` : ""}{fmt(r.now, chart.unit)}</span>
                 </div>
               </li>
             ))}
