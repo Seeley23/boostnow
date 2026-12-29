@@ -52,7 +52,7 @@ export const DOBRE_MIASTO_LOCAL_TEST = {
   h2: "Kto jest w Mapach Google w Dobrym Mieście?",
   body: [
     "29.12.2026 wpisaliśmy w Mapy Google frazę „agencja marketingowa Dobre Miasto”. W pierwszych 10 wynikach było 5 firm z Dobrego Miasta i okolic: my, agencja artystyczna, drukarnia, firma transportowa i producent słodyczy. Pozostałe 5 wyników to firmy z innych miejscowości.",
-    "W tym teście żadna inna firma z Dobrego Miasta nie była agencją marketingową ani firmą SEO. Dla porównania, przy frazie „agencja SEO Olsztyn” w pierwszej dziesiątce były wyłącznie firmy z Olsztyna.",
+    "W tym teście żadna inna firma z Dobrego Miasta nie była agencją marketingową ani firmą SEO.",
   ],
   note: "Ograniczenia: jedno zapytanie, jeden dzień, pierwsza strona wyników, wyniki Map zmieniają się z miejsca, z którego pytasz. To obraz z dnia testu, nie stały ranking.",
 };

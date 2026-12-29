@@ -17,8 +17,8 @@ Fraza główna „seo dobre miasto” (BoostNow #4 z artykułem) oraz „strony 
 - Standard hybrydowy: ramka „Krótka odpowiedź”, H2 jako pytania lub opis usługi, FAQ + schema (ProfessionalService, FAQPage, BreadcrumbList), test na 10 minut. Scena we wstępie jest ilustracją bez zmyślonych klientów.
 
 ## Dane własne (29.12.2026)
-- Sekcja „Kto jest w Mapach Google w Dobrym Mieście?”: test Serper Places, fraza „agencja marketingowa Dobre Miasto”, 5 z 10 wyników z Dobrego Miasta i okolic, żadna inna firma z miasta nie jest marketingowa. Zdanie o „agencja SEO Olsztyn” (same firmy z Olsztyna) pochodzi z drugiego zapytania Places. Metoda i ograniczenia w treści i w pliku `boostnow/test-liczb-lokalnych-dobre-miasto-2026-12-29.md`.
-- Search Console 90 dni: 0 zapytań z „Dobre Miasto”, więc na stronie brak twierdzeń o popycie.
+- Sekcja „Kto jest w Mapach Google w Dobrym Mieście?”: test Serper Places, fraza „agencja marketingowa Dobre Miasto”, pierwsza strona, 5 z 10 wyników z Dobrego Miasta i okolic. Metoda i ograniczenia w treści strony.
+- Decyzja właściciela (29.12): na stronie i w artykułach nie pokazujemy własnych słabych liczb (pozycje, kliknięcia, opinie). Zamiast tego badanie rynku lokalnego (osobny plik w materiałach projektu).
 
 ## Do zrobienia przed publikacją
 - Weryfikacja przez właściciela (editorial-seo-review), podgląd na 390 px niesprawdzony.
