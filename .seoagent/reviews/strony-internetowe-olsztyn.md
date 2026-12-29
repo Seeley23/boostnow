@@ -33,3 +33,22 @@ Wszystkie liczby z raportu `/mnt/project-files/boostnow/badanie-rynku-lokalnego-
 ## Do zrobienia przed publikacją
 
 Przegląd `editorial-seo-review`, widok 390 px, zgoda GM na wdrożenie.
+
+
+## Odświeżenie pod sprzedaż i CTR (29.12.2026, skille offer-extraction, seo-powerful-title, meta-description)
+
+### Oferta (offer-extraction)
+- Wynik: klient wchodzi na stronę, od razu widzi, co robisz, ile to kosztuje i jak się skontaktować.
+- Ból (dane własne, badanie 464 stron, odpowiedziało 328): 60,7% bez ceny, 51,2% bez przycisku „zadzwoń”, 92,4% bez zapisu online (wynik mniej pewny), 57,3% bez danych firmy w kodzie.
+- Oferta dominująca: strona od 1000 zł (bez dopisku netto/brutto, nie potwierdzono), wycena z zakresem prac przed startem, odpowiedź w 24 h, bezpłatna rozmowa.
+- Ryzyko: wycena przed startem, projekt po akceptacji. Brak obietnic widoczności.
+
+### Tytuł
+- A „Strony internetowe Olsztyn od 1000 zł z ceną i kontaktem” (56) WYBRANY; B „Strony internetowe Olsztyn od 1000 zł: sprawdź, co dostaniesz” (61, za długi, odrzucony); C „Strona firmowa Olsztyn: czy klient znajdzie cenę i telefon?” (58).
+- Powód: fraza na początku, cena (jawna w regionie wg badania cen), skutek: klient widzi cenę i kontakt. Bez obietnicy rankingu.
+- H1: „Strona firmowa w Olsztynie, na której klient od razu znajdzie cenę i kontakt”.
+- Meta (127): „Strona firmowa w Olsztynie od 1000 zł: cena, kontakt i opinie na wierzchu, gotowa pod Google i ChatGPT. Umów bezpłatną rozmowę.” Alternatywy: „Strony internetowe w Olsztynie od 1000 zł. Klient od razu widzi cenę i kontakt. Umów bezpłatną rozmowę.”; „Ile kosztuje strona firmowa w Olsztynie? Od 1000 zł, z wyceną przed startem. Umów bezpłatną rozmowę.”
+- Test właściciela: tak, tak, tak.
+
+### Zmiany w treści
+Nowy hero, sekcja bólów z badania 464 stron (z ograniczeniami i linkiem do /olsztyn), usługi jako „strona, która nie traci klientów”, 6 korzyści, dwa pasy CTA, nowe pytanie FAQ o wycenę przed startem. Cena 1000 zł bez zmian.

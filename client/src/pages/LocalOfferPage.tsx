@@ -5,8 +5,8 @@ import { PAPER, ui } from "@/components/audit/auditUi";
 import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
 import type { LocalOffer } from "@shared/localOfferPages";
-import { CHART_AI, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, PROOF_AUDIT, PROOF_STRONY } from "@shared/serviceBlocks";
-import { DataChart, FormSection, GuideCards, PackageCards, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
+import { CHART_AI, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, HERO_MICROCOPY, PROOF_AUDIT, PROOF_STRONY } from "@shared/serviceBlocks";
+import { BenefitsSection, CtaBand, DataChart, FormSection, GuideCards, PackageCards, PainSection, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 const linkCls = `underline underline-offset-2 ${ui.focus}`;
 
@@ -43,6 +43,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
             <div className="mt-8">
               <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{p.hero.cta}</a>
             </div>
+            <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
           </div>
           <ProofStrip items={p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
         </section>
@@ -54,7 +55,9 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           </div>
         </section>
 
-        <section className={ui.section} aria-labelledby="dm-services">
+        <PainSection id="dm-pain" pain={p.pain} tone="paper" />
+
+        <section className={`${ui.section} bg-white`} aria-labelledby="dm-services">
           <div className={ui.container}>
             <h2 id="dm-services" className={ui.h2}>{p.services.h2}</h2>
             <ol className="mt-8 space-y-6">
@@ -70,6 +73,10 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
             </ol>
           </div>
         </section>
+
+        <BenefitsSection id="dm-benefits" benefits={p.benefits} tone="paper" />
+
+        <CtaBand copy={p.cta} />
 
         {p.id === "ai-olsztyn" && <SampleAudit id="dm-sample" onlyCity tone="white" />}
 
@@ -108,6 +115,8 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
             <p className="mt-5 text-sm text-[#555a66]">{p.market.note}</p>
           </div>
         </section>
+
+        <CtaBand copy={p.cta2} />
 
         <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "ai-olsztyn" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"}>
           <p className={ui.body}>{p.price.body}</p>

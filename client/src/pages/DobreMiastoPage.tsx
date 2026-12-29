@@ -7,20 +7,24 @@ import { Link } from "wouter";
 import { PAPER, ui } from "@/components/audit/auditUi";
 import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
-import { CHART_AI, CHART_AIO_CTR, CHART_REVIEWS, PROOF_AUDIT } from "@shared/serviceBlocks";
-import { DataChart, FormSection, GuideCards, PackageCards, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
+import { CHART_AI, CHART_REVIEWS, HERO_MICROCOPY, PROOF_AUDIT } from "@shared/serviceBlocks";
+import { BenefitsSection, CtaBand, DataChart, FormSection, GuideCards, PackageCards, PainSection, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 import {
   DOBRE_MIASTO_ANSWER,
   DOBRE_MIASTO_AREA,
+  DOBRE_MIASTO_BENEFITS,
   DOBRE_MIASTO_CASE,
   DOBRE_MIASTO_CHECK,
+  DOBRE_MIASTO_CTA,
+  DOBRE_MIASTO_CTA2,
   DOBRE_MIASTO_FAQ,
   DOBRE_MIASTO_FORM,
   DOBRE_MIASTO_HERO,
   DOBRE_MIASTO_LOCAL_TEST,
   DOBRE_MIASTO_MARKET,
   DOBRE_MIASTO_MEASURE,
+  DOBRE_MIASTO_PAIN,
   DOBRE_MIASTO_PRICE,
   DOBRE_MIASTO_SEO,
   DOBRE_MIASTO_SERVICES,
@@ -62,6 +66,7 @@ export default function DobreMiastoPage() {
             <div className="mt-8">
               <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{DOBRE_MIASTO_HERO.cta}</a>
             </div>
+            <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
           </div>
           <ProofStrip items={PROOF_AUDIT} />
         </section>
@@ -73,7 +78,9 @@ export default function DobreMiastoPage() {
           </div>
         </section>
 
-        <section className={ui.section} aria-labelledby="dm-services">
+        <PainSection id="dm-pain" pain={DOBRE_MIASTO_PAIN} tone="paper" />
+
+        <section className={`${ui.section} bg-white`} aria-labelledby="dm-services">
           <div className={ui.container}>
             <h2 id="dm-services" className={ui.h2}>{DOBRE_MIASTO_SERVICES.h2}</h2>
             <ol className="mt-8 space-y-6">
@@ -89,6 +96,10 @@ export default function DobreMiastoPage() {
             </ol>
           </div>
         </section>
+
+        <BenefitsSection id="dm-benefits" benefits={DOBRE_MIASTO_BENEFITS} tone="paper" />
+
+        <CtaBand copy={DOBRE_MIASTO_CTA} />
 
         <SampleAudit id="dm-sample" onlyCity place="w Dobrym Mieście" tone="white" />
 
@@ -163,6 +174,8 @@ export default function DobreMiastoPage() {
             </p>
           </div>
         </section>
+
+        <CtaBand copy={DOBRE_MIASTO_CTA2} />
 
         <PackageCards id="dm-price" h2={DOBRE_MIASTO_PRICE.h2} featured="geo" tone="white">
           <p className={ui.body}>
