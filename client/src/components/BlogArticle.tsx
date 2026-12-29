@@ -9,7 +9,7 @@ import { resolveArticleDates } from '@shared/articleDates';
 import { AUDIT_ARTICLE_LINKS, AUDIT_CTA_HEADING, AUDIT_CTA_TEXT, AUDIT_URL_PATH } from '@shared/auditLinks';
 import { GEO_ARTICLE_CTA } from '@shared/geoService';
 import { AUTHOR, credentialLabel } from '@shared/author';
-import { OLSZTYN_ARTICLE_LINK } from '@shared/olsztynPage';
+import { localArticleLink } from '@shared/olsztynPage';
 import { DEFAULT_OG_IMAGE } from '@shared/ogImage';
 import Navigation from './Navigation';
 import Footer from './Footer';
@@ -327,10 +327,10 @@ const BlogArticle: React.FC = () => {
               </div>
             </motion.div>
 
-            {id && OLSZTYN_ARTICLE_LINK.match.test(id) && (
+            {id && localArticleLink(id) && (
               <div className="bg-[#141829] border border-[#5ccf86]/40 rounded-lg p-6 mb-8">
-                <p className="text-white font-bold mb-2">{OLSZTYN_ARTICLE_LINK.text}</p>
-                <Link href={OLSZTYN_ARTICLE_LINK.href} className="text-[#5ccf86] hover:text-white transition-colors font-semibold">{OLSZTYN_ARTICLE_LINK.cta}</Link>
+                <p className="text-white font-bold mb-2">{localArticleLink(id)!.text}</p>
+                <Link href={localArticleLink(id)!.href} className="text-[#5ccf86] hover:text-white transition-colors font-semibold">{localArticleLink(id)!.cta}</Link>
               </div>
             )}
 

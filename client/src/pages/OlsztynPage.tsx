@@ -7,6 +7,9 @@ import { Link } from "wouter";
 import { PAPER, ui } from "@/components/audit/auditUi";
 import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
+import { CHART_AI, CHART_AIO_CTR, CHART_REVIEWS, PROOF_AUDIT } from "@shared/serviceBlocks";
+import { DataChart, FormSection, GuideCards, PackageCards, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
+
 import {
   OLSZTYN_ANSWER,
   OLSZTYN_AREA,
@@ -36,19 +39,10 @@ export default function OlsztynPage() {
         <meta property="og:url" content={OLSZTYN_SEO.canonical} />
       </Helmet>
 
-      <header className="px-4 sm:px-6 pt-5">
-        <div className={`${ui.wide} flex items-center justify-between`}>
-          <Link href="/" className={`inline-flex rounded ${ui.focus}`} aria-label="BoostNow, strona główna">
-            <span className="font-heading text-xl font-bold tracking-tight text-[#14161c]">
-              Boost<span className="bg-[#c7ff4e] px-0.5">Now</span>
-            </span>
-          </Link>
-          <nav className="flex gap-4 text-sm font-semibold">
-            <Link href="/pozycjonowanie-geo" className={linkCls}>Pozycjonowanie GEO</Link>
-            <Link href="/blog" className={linkCls}>Blog</Link>
-          </nav>
-        </div>
-      </header>
+      <ServiceHeader cta="Bezpłatny audyt" links={[
+        { href: "/pozycjonowanie-geo", label: "Pozycjonowanie GEO" },
+        { href: "/blog", label: "Blog" },
+      ]} />
 
       <main>
         <section className="px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20">
@@ -65,6 +59,7 @@ export default function OlsztynPage() {
               <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{OLSZTYN_HERO.cta}</a>
             </div>
           </div>
+          <ProofStrip items={PROOF_AUDIT} />
         </section>
 
         <section className={`${ui.section} bg-white`} aria-labelledby="ol-answer">
@@ -91,6 +86,12 @@ export default function OlsztynPage() {
           </div>
         </section>
 
+        <SampleAudit id="ol-sample" onlyCity tone="white" />
+
+        <DataChart id="ol-chart" chart={CHART_AI} tone="paper" />
+
+        <DataChart id="ol-chart2" chart={CHART_REVIEWS} tone="white" />
+
         <section className={`${ui.section} bg-white`} aria-labelledby="ol-measure">
           <div className={ui.container}>
             <h2 id="ol-measure" className={ui.h2}>{OLSZTYN_MEASURE.h2}</h2>
@@ -112,21 +113,12 @@ export default function OlsztynPage() {
           </div>
         </section>
 
-        <section className={`${ui.section} bg-white`} aria-labelledby="ol-price">
-          <div className={ui.container}>
-            <h2 id="ol-price" className={ui.h2}>{OLSZTYN_PRICE.h2}</h2>
-            <div className="mt-6 rounded-xl border-2 border-[#0b1020] bg-white p-6">
-              <p className="text-lg font-semibold">{OLSZTYN_PRICE.start}</p>
-              <p className="mt-1 font-heading text-3xl font-bold">
-                <mark className="bg-[#c7ff4e] px-1 text-[#14161c]">{OLSZTYN_PRICE.monthly}</mark>
-              </p>
-              <p className={`mt-4 ${ui.body}`}>{OLSZTYN_PRICE.body}</p>
-            </div>
-            <p className="mt-6">
-              <Link href={OLSZTYN_PRICE.more.href} className={linkCls}>{OLSZTYN_PRICE.more.label}</Link>
-            </p>
-          </div>
-        </section>
+        <PackageCards id="ol-price" h2={OLSZTYN_PRICE.h2} featured="geo" tone="white">
+          <p className={ui.body}>
+            <strong>{OLSZTYN_PRICE.start}</strong>, potem {OLSZTYN_PRICE.monthly}. {OLSZTYN_PRICE.body}
+          </p>
+          <p className="mt-4"><Link href={OLSZTYN_PRICE.more.href} className={linkCls}>{OLSZTYN_PRICE.more.label}</Link></p>
+        </PackageCards>
 
         <section className={ui.section} aria-labelledby="ol-area">
           <div className={ui.container}>
@@ -149,13 +141,9 @@ export default function OlsztynPage() {
           </div>
         </section>
 
-        <section id={GEO_FORM_ID} className={`${ui.section} scroll-mt-4`} aria-labelledby="ol-form">
-          <div className="mx-auto w-full max-w-xl">
-            <h2 id="ol-form" className={ui.h2}>{OLSZTYN_FORM.h2}</h2>
-            <p className={`mt-4 ${ui.body}`}>{OLSZTYN_FORM.body}</p>
-            <GeoForm location="olsztyn" />
-          </div>
-        </section>
+        <FormSection id="ol-form" h2={OLSZTYN_FORM.h2} body={OLSZTYN_FORM.body} tone="paper">
+          <GeoForm location="olsztyn" />
+        </FormSection>
 
         <section className={`${ui.section} bg-white`} aria-labelledby="ol-faq">
           <div className={ui.container}>
@@ -173,6 +161,7 @@ export default function OlsztynPage() {
             </div>
           </div>
         </section>
+        <GuideCards id="ol-guides" tone="paper" />
       </main>
 
       <footer className="px-4 sm:px-6 py-8">
