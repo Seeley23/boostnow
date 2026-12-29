@@ -14,7 +14,7 @@ export default function AuthorPage() {
         <title>Mateusz Nowotka – Ekspert GEO & SEO | BoostNow</title>
         <meta
           name="description"
-          content="Mateusz Nowotka – założyciel i CEO BoostNow. Ponad 4 lata w marketingu, od 3 lat SEO i GEO: pozycjonowanie firm w Google i w ChatGPT. Certyfikaty Google i PARP."
+          content="Mateusz Nowotka, założyciel BoostNow: 3 lata SEO i GEO, pozycjonowanie firm w Google i ChatGPT. Certyfikaty Google i PARP."
         />
         <link rel="canonical" href="https://boostnow.pl/mateusz-nowotka" />
         <script type="application/ld+json">{JSON.stringify(personSchema)}</script>

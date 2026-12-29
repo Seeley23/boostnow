@@ -245,7 +245,7 @@
       "name": "Blog",
       "seo": {
         "title": "Blog | BoostNow",
-        "description": "Wiedza o AI i automatyzacji.",
+        "description": "Poradniki o pozycjonowaniu w Google i ChatGPT dla sklepów i firm lokalnych. Proste testy do zrobienia samodzielnie, bez żargonu.",
         "schemaType": "Article",
         "author": {},
         "lastUpdated": "2026-12-29"
@@ -254,7 +254,7 @@
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "Blog | BoostNow",
-        "description": "Wiedza o AI i automatyzacji.",
+        "description": "Poradniki o pozycjonowaniu w Google i ChatGPT dla sklepów i firm lokalnych. Proste testy do zrobienia samodzielnie, bez żargonu.",
         "dateModified": "2026-12-29",
         "author": {
           "@type": "Person",
@@ -305,7 +305,7 @@
       "name": "Strona Główna",
       "seo": {
         "title": "Agencja SEO AI: pozycjonowanie w Google i ChatGPT | BoostNow",
-        "description": "Agencja SEO AI BoostNow: pozycjonowanie w Google, ChatGPT i Google AI Overviews. Case studies: Caruma 151 tys. wyświetleń w 90 dni. Bezpłatna analiza.",
+        "description": "Agencja SEO AI: pozycjonowanie w Google i ChatGPT. Case Caruma: 151 tys. wyświetleń w 90 dni. Zamów bezpłatną analizę.",
         "primaryKeyword": "agencja SEO AI",
         "semanticKeywords": "GEO, AI Search Optimization, ChatGPT SEO, Perplexity Optimization",
         "aiSummary": "BoostNow to wiodąca agencja specjalizująca się w Generative Engine Optimization (GEO).",
@@ -321,7 +321,7 @@
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "headline": "Agencja SEO AI: pozycjonowanie w Google i ChatGPT | BoostNow",
-        "description": "Agencja SEO AI BoostNow: pozycjonowanie w Google, ChatGPT i Google AI Overviews. Case studies: Caruma 151 tys. wyświetleń w 90 dni. Bezpłatna analiza.",
+        "description": "Agencja SEO AI: pozycjonowanie w Google i ChatGPT. Case Caruma: 151 tys. wyświetleń w 90 dni. Zamów bezpłatną analizę.",
         "dateModified": "2026-12-29",
         "author": {
           "@type": "Person",

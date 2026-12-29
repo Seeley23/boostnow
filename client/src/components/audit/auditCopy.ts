@@ -211,7 +211,7 @@ export const BOOKING_URL =
 export const SEO = {
   title: "Bezpłatny audyt sklepu pod ChatGPT i AI | BoostNow",
   description:
-    "Sprawdź, czy ChatGPT, Gemini i Perplexity mogą polecać Twój sklep internetowy. Bezpłatny audyt pokaże, co poprawić najpierw, by zdobywać klientów z AI.",
+    "Czy ChatGPT, Gemini i Perplexity polecają Twój sklep? Bezpłatny audyt pokaże, co poprawić najpierw, żeby zdobywać klientów z AI.",
   canonical: "https://boostnow.pl/audyt-ai-dla-sklepu",
   datePublished: "2026-11-24",
   dateModified: "2026-11-24",
