@@ -46,6 +46,8 @@ ChatGPT ocenia produkt w trzech krokach:
 
 W efekcie wygrywa sklep z pełnymi danymi, a nie sklep z najładniejszą stroną. Konkurent z ceną i dostępnością w kodzie strony ma przewagę nad sklepem z samymi zdjęciami. Prosty przykład: ChatGPT działa jak sprzedawca w hurtowni z listą towarów. Produktu bez ceny i stanu magazynowego na tej liście nie poleci, nawet jeśli leży na półce.
 
+Jak wygląda lista sklepów w praktyce, pokazuje nasz [test 60 odpowiedzi ChatGPT](/blog/kogo-chatgpt-pokazuje-klientowi-sklepu).
+
 ## Jak sprawdzić w 10 minut, czy ChatGPT poleca mój sklep? {#test}
 
 Test widoczności sklepu w ChatGPT ma pięć kroków. Każdy krok zajmuje około dwóch minut.
@@ -142,6 +144,7 @@ Jedna rozmowa. Lista konkretnych poprawek. Bez zobowiązań.
 ---
 
 *Powiązane artykuły:*
+*[Test 60 odpowiedzi ChatGPT: kogo pokazuje klientowi sklepu →](/blog/kogo-chatgpt-pokazuje-klientowi-sklepu)*
 *[Jak pojawić się w ChatGPT: praktyczny test dla firmy →](https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt)*
 *[SEO dla sklepu internetowego →](https://boostnow.pl/blog/seo-dla-sklepu-internetowego)*
 *[Sklep gotowy na zakupy przez AI? Lista kontrolna na 20 minut →](/blog/przygotowanie-sklepu-na-agentow-ai)*

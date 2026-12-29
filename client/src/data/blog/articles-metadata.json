@@ -2722,9 +2722,9 @@
     "meta_description": "ChatGPT poleca Twój produkt, ale odsyła do innego sklepu? Sprawdź, dlaczego i co może zrobić producent. Test w 10 minut.",
     "semantic_anchors": "chatgpt poleca mój produkt u innego sprzedawcy",
     "target_industry": "General",
-    "word_count": 1002,
+    "word_count": 1232,
     "slug": "chatgpt-poleca-produkt-u-innego-sprzedawcy",
-    "date": "2026-12-05",
+    "date": "2026-12-28",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -2734,7 +2734,7 @@
           "description": "ChatGPT poleca Twój produkt, ale odsyła do innego sklepu? Sprawdź, dlaczego i co może zrobić producent. Test w 10 minut.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-05",
-          "dateModified": "2026-12-05",
+          "dateModified": "2026-12-28",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://boostnow.pl/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy"
@@ -2795,6 +2795,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Zapytaj ChatGPT w tymczasowym czacie, gdzie kupić Twój produkt, podając jego nazwę. Zapisz kolejność sklepów i źródła pod odpowiedzią."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy ChatGPT zawsze pokazuje najtańszy sklep jako pierwszy?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. W teście 100 pytań na 42 z 75 kart z co najmniej dwiema ofertami tańsza oferta była niżej na liście. To jeden test, więc traktuj wynik jako sygnał."
               }
             }
           ]
@@ -3244,9 +3252,9 @@
     "meta_description": "Polski sklep też może mieć profil w ChatGPT. Sprawdź, jak go dodać w 6 krokach, co z produktami i czego profil nie zapewni.",
     "semantic_anchors": "jak dodać sklep do chatgpt",
     "target_industry": "General",
-    "word_count": 1049,
+    "word_count": 1431,
     "slug": "jak-dodac-sklep-do-chatgpt",
-    "date": "2026-12-10",
+    "date": "2026-12-28",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
@@ -3256,7 +3264,7 @@
           "description": "Polski sklep też może mieć profil w ChatGPT. Sprawdź, jak go dodać w 6 krokach, co z produktami i czego profil nie zapewni.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-10",
-          "dateModified": "2026-12-10",
+          "dateModified": "2026-12-28",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://boostnow.pl/blog/jak-dodac-sklep-do-chatgpt"
@@ -3317,6 +3325,22 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Nie. Business Hub pokazuje wzmianki, kliknięcia i tematy, ale nie rozmowy ani pojedyncze pytania."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy ChatGPT zawsze poleca najtańszy sklep?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. W teście 100 pytań na 42 z 75 kart z dwiema ofertami tańsza oferta była niżej. To jeden test, więc traktuj wynik jako sygnał."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ile sprzedaży daje dziś ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "W sześciu sklepach z jednego źródła GA4 przypisało ChatGPT 0,26% zakupów w okresie 19 sierpnia–17 listopada 2026. Sprawdź własne dane w GA4, w źródle sesji chatgpt.com."
               }
             }
           ]
@@ -5483,7 +5507,7 @@
     "meta_description": "ChatGPT nie widzi sklepu, gdy robot OAI-SearchBot jest zablokowany lub nie czyta produktów. Sprawdź 6 przyczyn i zrób test w 10 minut.",
     "semantic_anchors": "ChatGPT nie widzi mojego sklepu",
     "target_industry": "General",
-    "word_count": 1558,
+    "word_count": 1580,
     "slug": "chatgpt-nie-widzi-sklepu",
     "date": "2026-11-19",
     "schemaJson": {
@@ -7003,6 +7027,93 @@
   },
   {
     "id": 79,
+    "title": "Kogo ChatGPT pokazuje klientowi sklepu? Test 60 odpowiedzi",
+    "seoTitle": "Sklep w ChatGPT: kogo pokaże klientowi? Test 60 odpowiedzi",
+    "meta_description": "Sklep w ChatGPT: lista zmieniała się w 60 odpowiedziach, a pierwszy sklep był zwykle najtańszy. Zobacz wyniki.",
+    "semantic_anchors": "sklep w chatgpt",
+    "target_industry": "General",
+    "word_count": 1226,
+    "slug": "kogo-chatgpt-pokazuje-klientowi-sklepu",
+    "date": "2026-12-29",
+    "schemaJson": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Sklep w ChatGPT: kogo pokaże klientowi? Test 60 odpowiedzi",
+          "description": "Sklep w ChatGPT: lista zmieniała się w 60 odpowiedziach, a pierwszy sklep był zwykle najtańszy. Zobacz wyniki.",
+          "inLanguage": "pl-PL",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://boostnow.pl/blog/kogo-chatgpt-pokazuje-klientowi-sklepu"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Mateusz Nowotka",
+            "url": "https://boostnow.pl/mateusz-nowotka"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "BoostNow",
+            "url": "https://boostnow.pl",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://boostnow.pl/images/logo.svg"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Czy ChatGPT pokazuje klientowi zawsze te same sklepy?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. W naszym teście identyczną trójkę sklepów we wszystkich trzech seriach dostaliśmy w 1 z 20 pytań. Ten sam pierwszy sklep padł w 3 z 20 pytań."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy ChatGPT poleca tylko duże sieci?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie tylko. W 37 z 60 odpowiedzi pierwszy był duży sklep, ale w 21 z 60 sklep specjalistyczny lub sklep marki. Allegro było pierwsze w 2 z 60."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy pierwszy sklep w ChatGPT jest najtańszy?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Zwykle tak, w 49 z 60 odpowiedzi, ale tylko wśród trzech pokazanych ofert. ChatGPT nie sprawdzał kosztu dostawy pod nasz adres."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy mogę zagwarantować, że ChatGPT poleci mój sklep?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Nikt tego nie gwarantuje, bo lista zmienia się między próbami. Możesz poprawić ceny, opisy i zasady dostawy oraz sprawdzać wynik co kilka tygodni."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy wynik testu dotyczy każdego sklepu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. To test 20 pytań na jednym koncie. Pokazuje kierunek, a nie regułę dla każdej branży."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 80,
     "title": "ChatGPT poleca fałszywe sklepy? Jak chronić swój sklep i klientów",
     "seoTitle": "ChatGPT poleca fałszywe sklepy? Jak chronić swój sklep",
     "meta_description": "Fałszywy sklep podszywa się pod Twój? Sprawdź w 5 minut, co widzi klient w ChatGPT, i zrób 5 kroków ochrony.",
@@ -7089,7 +7200,7 @@
     }
   },
   {
-    "id": 80,
+    "id": 81,
     "title": "Pozycjonowanie Lokalne dla Sklepów w Stawigudzie — Stacjonarne i e-Commerce [2026]",
     "seoTitle": "Pozycjonowanie Lokalne Sklepów Stawiguda 2026",
     "meta_description": "Pozycjonowanie lokalne sklepów Stawiguda 2026 — sklepy stacjonarne i e-Commerce z gminy. Pakiety od 1 200 PLN. BoostNow.",
@@ -7171,7 +7282,7 @@
     }
   },
   {
-    "id": 81,
+    "id": 82,
     "title": "Kancelaria i biuro rachunkowe w ChatGPT: jak trafić do poleceń AI",
     "seoTitle": "Kancelaria i biuro rachunkowe w ChatGPT | BoostNow",
     "meta_description": "Jak sprawić, żeby ChatGPT polecał Twoją kancelarię albo biuro rachunkowe? Specjalizacje, ludzie z uprawnieniami, ceny i YMYL.",
@@ -7265,7 +7376,7 @@
     }
   },
   {
-    "id": 82,
+    "id": 83,
     "title": "Ruch z ChatGPT w Google Analytics: jak sprawdzić, ilu klientów przysłało AI",
     "seoTitle": "Ruch z ChatGPT w Google Analytics: jak go znaleźć | BoostNow",
     "meta_description": "Jak sprawdzić ruch z ChatGPT w Google Analytics 4? Kanał „Asystent AI” krok po kroku i czego nie pokazuje. Instrukcja dla sklepu.",
@@ -7352,7 +7463,7 @@
     }
   },
   {
-    "id": 83,
+    "id": 84,
     "title": "Pozycjonowanie Google — Jak Działa Algorytm i Co Decyduje o Pozycji [2026]",
     "seoTitle": "Pozycjonowanie Google — Sygnały Rankingowe 2026",
     "meta_description": "Pozycjonowanie Google — jak działa algorytm i co decyduje o pozycji w 2026. 200+ sygnałów rankingowych. Case Caruma: TOP 1-2 w 90 dni. BoostNow.",
@@ -7454,7 +7565,7 @@
     }
   },
   {
-    "id": 84,
+    "id": 85,
     "title": "Płatność w ChatGPT: czy klient zapłaci w czacie, czy w Twoim sklepie?",
     "seoTitle": "Płatność w ChatGPT: klient zapłaci w czacie czy w sklepie?",
     "meta_description": "W Polsce nie da się zapłacić w ChatGPT. Klient znajduje tam produkt, ale płaci w Twoim sklepie. Sprawdź, co to znaczy dla sprzedaży.",
@@ -7541,7 +7652,7 @@
     }
   },
   {
-    "id": 85,
+    "id": 86,
     "title": "Agencja Reklamowa Stawiguda — Meta Ads, Google Ads, Social Media, Branding [2026]",
     "seoTitle": "Agencja Reklamowa Stawiguda — Meta + Google Ads 2026",
     "meta_description": "Agencja reklamowa Stawiguda 2026 — Meta Ads, Google Ads, social media, branding dla firm z gminy. Pakiety od 1 500 PLN. BoostNow.",
@@ -7623,7 +7734,7 @@
     }
   },
   {
-    "id": 86,
+    "id": 87,
     "title": "Projektowanie Stron WWW Stawiguda — Strony dla Firm Lokalnych [2026]",
     "seoTitle": "Projektowanie Stron WWW Stawiguda — Pakiety 2026",
     "meta_description": "Projektowanie stron www Stawiguda 2026 — strona dla firmy z gminy z SEO od dnia 1. Pakiety od 4 500 PLN. BoostNow.",
@@ -7705,7 +7816,7 @@
     }
   },
   {
-    "id": 87,
+    "id": 88,
     "title": "Pozycjonowanie Jonkowo: czy klient znajdzie Twoją firmę? Test na 10 minut",
     "seoTitle": "Pozycjonowanie Jonkowo: czy klient znajdzie Twoją firmę?",
     "meta_description": "Pozycjonowanie Jonkowo: sprawdź w 10 minut, czy klient znajdzie firmę w Google, na mapie i w ChatGPT. Audyt bezpłatny.",
@@ -7792,7 +7903,7 @@
     }
   },
   {
-    "id": 88,
+    "id": 89,
     "title": "Tworzenie Stron Internetowych Olsztyn — Strony z SEO + GEO od Dnia 1 [2026]",
     "seoTitle": "Tworzenie Stron Internetowych Olsztyn 2026",
     "meta_description": "Tworzenie stron internetowych Olsztyn 2026 — strony z SEO + GEO od dnia 1 dla firm miejskich. Pakiety od 6 500 PLN. BoostNow.",
@@ -7874,7 +7985,7 @@
     }
   },
   {
-    "id": 89,
+    "id": 90,
     "title": "Pozycjonowanie w AI: Co Musi Wiedzieć Twoja Firma w 2026",
     "seoTitle": "Pozycjonowanie w AI — Czy ChatGPT Zna Twoją Firmę?",
     "meta_description": "Pozycjonowanie w AI — case Caruma: 151k wyświetleń w 90 dni, cytowania w Google AI Overview obok KPMG. Sprawdź widoczność Twojej firmy z BoostNow.",
@@ -7978,7 +8089,7 @@
     }
   },
   {
-    "id": 90,
+    "id": 91,
     "title": "Sklep na PrestaShop w ChatGPT: moduł nie wystarczy, liczy się 5 warunków",
     "seoTitle": "Czy ChatGPT poleci Twój sklep na PrestaShop? 5 warunków",
     "meta_description": "Moduł z czatem w PrestaShop nie sprawi, że AI poleci Twój sklep. Sprawdź 5 warunków, które to robią, i co zrobisz sam.",
@@ -8065,7 +8176,7 @@
     }
   },
   {
-    "id": 91,
+    "id": 92,
     "title": "Sklep na Shoperze w ChatGPT: 5 rzeczy, żeby AI polecało Twoje produkty",
     "seoTitle": "Czy ChatGPT poleci Twój sklep na Shoperze? 5 warunków",
     "meta_description": "Shoper nie ma gotowego połączenia z ChatGPT, ale Twój sklep i tak może tam trafić. Sprawdź 5 warunków i co zrobisz sam.",
@@ -8152,7 +8263,7 @@
     }
   },
   {
-    "id": 92,
+    "id": 93,
     "title": "Pozycjonowanie Katowice: cena od 800 zł, Google i ChatGPT [2026]",
     "seoTitle": "Pozycjonowanie Katowice: od 800 zł | BoostNow",
     "meta_description": "Ile kosztuje pozycjonowanie w Katowicach? Cennik, zakres prac i wyniki klientów. BoostNow: bezpłatny audyt, potem od 800 zł netto miesięcznie.",
@@ -8234,7 +8345,7 @@
     }
   },
   {
-    "id": 93,
+    "id": 94,
     "title": "Marketing dla Małych Firm Olsztynek — Strategia 2026 dla Historycznej Gminy",
     "seoTitle": "Marketing dla Małych Firm Olsztynek — Strategia 2026",
     "meta_description": "Marketing dla małych firm Olsztynek 2026 — strategia dla gminy historycznej i bramy autostrady A7. Pakiety od 900 PLN. BoostNow.",
@@ -8316,7 +8427,7 @@
     }
   },
   {
-    "id": 94,
+    "id": 95,
     "title": "Jak Google AI wybiera produkty: co może zrobić Twój sklep i co ustawić dziś",
     "seoTitle": "Jak Google AI wybiera produkty: co może zrobić Twój sklep",
     "meta_description": "Jak Google AI wybiera produkty: fakty z Google z 11.01.2026 i 4 kroki w Merchant Center dla polskiego sklepu.",
@@ -8403,7 +8514,7 @@
     }
   },
   {
-    "id": 95,
+    "id": 96,
     "title": "Agencja Marketingowa Blisko Jaroty Olsztyn — Hiperlokalna Strategia [2026]",
     "seoTitle": "Agencja Marketingowa Blisko Jaroty Olsztyn 2026",
     "meta_description": "Agencja marketingowa blisko Jaroty Olsztyn 2026 — hiperlokalna strategia dla firm z największej dzielnicy Olsztyna. Pakiety od 1 200 PLN. BoostNow.",
@@ -8485,7 +8596,7 @@
     }
   },
   {
-    "id": 96,
+    "id": 97,
     "title": "Jak pojawić się w Google AI Overviews? 6 kroków, żeby AI polecało Twój sklep",
     "seoTitle": "Jak pojawić się w Google AI Overviews? 6 kroków | BoostNow",
     "meta_description": "Chcesz, żeby Google AI polecało Twój sklep nad wynikami? 6 kroków, test w 5 minut i przykład sklepu, który to osiągnął.",
@@ -8572,7 +8683,7 @@
     }
   },
   {
-    "id": 97,
+    "id": 98,
     "title": "AEO Co To Jest — Answer Engine Optimization Wyjaśnione",
     "seoTitle": "AEO Co To Jest — Answer Engine Optimization 2026",
     "meta_description": "AEO co to jest? Optymalizacja pod Google AI Overview i Featured Snippet. Case Caruma — cytowania obok KPMG i Komisji Europejskiej w 90 dni.",
@@ -8674,7 +8785,7 @@
     }
   },
   {
-    "id": 98,
+    "id": 99,
     "title": "Czy Polacy kupują przez AI? Dane z badań i 4 kroki dla sklepu",
     "seoTitle": "Czy Polacy kupują przez AI? Liczby i 4 kroki dla sklepu",
     "meta_description": "Gdzie Polacy kończą zakup po poradzie AI? 53% na platformach handlowych, 13% w czacie. Dane z badań i 4 kroki dla sklepu.",
@@ -8761,7 +8872,7 @@
     }
   },
   {
-    "id": 99,
+    "id": 100,
     "title": "Audyt sklepu pod AI: co sprawdzamy, co dostajesz i jak go zamówić",
     "seoTitle": "Audyt sklepu pod AI: co sprawdzamy i co dostajesz za darmo",
     "meta_description": "Audyt sklepu pod AI: co sprawdzamy w 4 obszarach i co dostajesz. Bezpłatnie, 3 priorytety, bez gwarancji polecenia.",
@@ -8840,100 +8951,6 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Po audycie możemy pracować nad widocznością sklepu od 800 zł netto miesięcznie, bez długich umów."
-              }
-            }
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "id": 100,
-    "title": "Gabinet w ChatGPT: jak dentysta, fizjoterapeuta i psycholog trafiają do poleceń AI",
-    "seoTitle": "Gabinet w ChatGPT: jak AI poleca dentystę i fizjo | BoostNow",
-    "meta_description": "Jak sprawić, żeby ChatGPT polecał Twój gabinet? Co podać na stronie, jak pisać o zdrowiu (YMYL) i jak sprawdzić polecenia AI.",
-    "semantic_anchors": "gabinet w chatgpt",
-    "target_industry": "General",
-    "word_count": 1156,
-    "slug": "gabinet-w-chatgpt",
-    "date": "2026-12-01",
-    "schemaJson": {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Article",
-          "headline": "Gabinet w ChatGPT: jak dentysta, fizjoterapeuta i psycholog trafiają do poleceń AI",
-          "description": "Jak sprawić, żeby ChatGPT polecał Twój gabinet? Co podać na stronie, jak pisać o zdrowiu (YMYL) i jak sprawdzić polecenia AI.",
-          "inLanguage": "pl-PL",
-          "datePublished": "2026-12-01",
-          "dateModified": "2026-12-01",
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://boostnow.pl/blog/gabinet-w-chatgpt"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Mateusz Nowotka",
-            "jobTitle": "Założyciel i CEO",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "BoostNow",
-              "url": "https://boostnow.pl"
-            },
-            "url": "https://boostnow.pl/mateusz-nowotka",
-            "sameAs": [
-              "https://www.linkedin.com/in/mateusz-nowotka-34aa1018a/"
-            ],
-            "knowsAbout": [
-              "SEO dla gabinetów",
-              "GEO",
-              "ChatGPT",
-              "YMYL"
-            ]
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "BoostNow",
-            "url": "https://boostnow.pl",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://boostnow.pl/images/logo.svg"
-            }
-          }
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Jak sprawić, żeby ChatGPT polecał mój gabinet?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Podaj na stronie specjalistów z nazwiskami, zakres leczenia, ceny, adres i sposób zapisu. Sprawdź, czy roboty AI mają dostęp do strony. Zadbaj o opinie w Google i te same dane w katalogach medycznych."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy lekarz może pozycjonować gabinet w ChatGPT?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Tak, jeśli strona informuje, a nie reklamuje. Rzeczowy opis usług, cennik i podpisane artykuły nie są reklamą w rozumieniu zasad etyki. W razie wątpliwości sprawdź zasady swojego samorządu zawodowego."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Czy opinie pacjentów wpływają na polecenia AI?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "ChatGPT szuka w sieci i może cytować strony z opiniami o gabinecie. Opinie z konkretami, np. „krótki termin, dokładne badanie”, dają AI gotowe argumenty. Odpowiadaj na opinie bez ujawniania danych o leczeniu."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Ile kosztuje pozycjonowanie gabinetu w ChatGPT?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "W BoostNow zaczynasz od bezpłatnego audytu widoczności w AI. Pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. Dokładną cenę podajemy po audycie."
               }
             }
           ]

@@ -3,6 +3,7 @@ ChatGPT poleca Twój produkt, ale link prowadzi do innego sklepu?
 **Spis treści:**
 - [Dlaczego ChatGPT odsyła do innego sprzedawcy?](#dlaczego)
 - [Sprawdź to w 10 minut](#test)
+- [Czy ChatGPT wybiera najtańszy sklep?](#test-100)
 - [Co może zrobić producent albo marka?](#kroki)
 - [Business Hub: firma w ChatGPT](#business-hub)
 - [Czy to zawsze problem?](#czy-problem)
@@ -13,7 +14,7 @@ ChatGPT poleca Twój produkt, ale link prowadzi do innego sklepu?
 
 > **Krótka odpowiedź**
 > ChatGPT wybiera sklep na podstawie danych o produkcie i sprzedawcach. Według OpenAI liczą się dostępność, cena, jakość i to, czy sklep jest producentem albo głównym sprzedawcą. Jeśli Twój sklep nie pokazuje tego jasno, link trafi do kogoś innego. Od 19 listopada 2026 sklepy spoza USA mogą też przejąć swoją firmę w ChatGPT i dodać tam listę produktów z cenami.
-> *Aktualizacja: grudzień 2026*
+> *Aktualizacja: 28 grudnia 2026*
 
 ---
 
@@ -52,6 +53,23 @@ Wniosek: jeśli sprzedawca ma niższą cenę albo lepsze dane, może wygrać naw
 5. Zapytaj: „kto jest producentem [nazwa produktu]?”. Sprawdź, czy ChatGPT wskazuje Twoją markę i Twoją stronę.
 
 Powtórz test dla 3–5 produktów. Jeśli wszędzie wygrywa ten sam sprzedawca, porównaj jego dane ze swoimi.
+
+---
+
+## Czy ChatGPT wybiera najtańszy sklep? Co pokazał test 100 pytań {#test-100}
+
+Niezależna specjalistka SEO z Polski zadała ChatGPT 100 pytań zakupowych. Test przeprowadziła 23 grudnia 2026, bez logowania do ChatGPT. Za każdym razem prosiła o trzy propozycje z cenami i sklepami.
+
+Wyniki z kart produktów, na których były co najmniej dwie oferty:
+- na **42 z 75** kart tańsza oferta była niżej na liście;
+- na **52 z 83** kart pierwsza była duża platforma albo sieć;
+- na **68 z 83** kart autorka znalazła ślad po Google Shopping w danych karty.
+
+Co to znaczy dla marki? Najniższa cena nie wystarczy, a duże platformy często wygrywają kolejnością. Autorka radzi sprawdzić, czy Twoje produkty są w bezpłatnych wynikach Google Shopping. To nie gwarantuje miejsca w ChatGPT.
+
+**Ograniczenia.** To jeden test jednej osoby, bez logowania. Nawet tego samego wieczoru zmieniały się produkty i sklepy.
+
+Porównanie cen obejmuje tylko oferty z danej karty. Autorka nie wie, ile osób klika i ile kupuje. To nie dowód, co decyduje o kolejności.
 
 ---
 
@@ -118,6 +136,9 @@ W ogłoszeniu OpenAI nie ma mowy o opłacie za przejęcie firmy. Płatne są rek
 **Jak sprawdzić, który sklep ChatGPT poleca dla mojego produktu?**
 Zapytaj ChatGPT w tymczasowym czacie, gdzie kupić Twój produkt, podając jego nazwę. Zapisz kolejność sklepów i źródła pod odpowiedzią.
 
+**Czy ChatGPT zawsze pokazuje najtańszy sklep jako pierwszy?**
+Nie. W teście 100 pytań na 42 z 75 kart z co najmniej dwiema ofertami tańsza oferta była niżej na liście. To jeden test, więc traktuj wynik jako sygnał.
+
 ---
 
 ## Źródła {#zrodla}
@@ -125,7 +146,8 @@ Zapytaj ChatGPT w tymczasowym czacie, gdzie kupić Twój produkt, podając jego 
 1. OpenAI Help Center. *Shopping with ChatGPT Search* (sprawdzone 5 grudnia 2026). https://help.openai.com/en/articles/11128490-improved-shopping-results-from-chatgpt-search
 2. OpenAI. *Introducing Businesses in ChatGPT* (10 listopada 2026, aktualizacja 19 listopada 2026). https://openai.com/index/introducing-businesses-chatgpt/
 3. SE Ranking (22 grudnia 2026). *Web traffic from AI platforms hits an all-time high.* https://seranking.com/blog/ai-traffic-research-study/ (liczby z notatki z odczytu z 28 grudnia 2026).
-3. OpenAI. *Lepsze znajdowanie produktów w ChatGPT* (strona dla sprzedawców, sprawdzona 5 grudnia 2026). https://chatgpt.com/pl-PL/merchants/
+4. OpenAI. *Lepsze znajdowanie produktów w ChatGPT* (strona dla sprzedawców, sprawdzona 5 grudnia 2026). https://chatgpt.com/pl-PL/merchants/
+5. Test 100 pytań zakupowych w ChatGPT, polska specjalistka SEO, opublikowany 23 grudnia 2026 (opracowanie otwarte 28 grudnia 2026).
 
 ---
 
