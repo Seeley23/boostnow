@@ -5,6 +5,7 @@ import { motion } from 'framer-motion';
 import articlesMetadata from '../data/blog/articles-metadata.json';
 import articleFilesMap from '../data/blog/article-files.json';
 import { renderMarkdown } from '@shared/markdown';
+import { resolveArticleDates } from '@shared/articleDates';
 import { AUDIT_ARTICLE_LINKS, AUDIT_CTA_HEADING, AUDIT_CTA_TEXT, AUDIT_URL_PATH } from '@shared/auditLinks';
 import { GEO_ARTICLE_CTA } from '@shared/geoService';
 import { AUTHOR, credentialLabel } from '@shared/author';
@@ -21,6 +22,7 @@ interface Article {
   word_count: number;
   slug: string;
   date: string;
+  datePublished?: string;
 }
 
 interface ArticleContent {
@@ -33,6 +35,7 @@ interface ArticleContent {
   seoTitle?: string | null;
   schemaJson?: any;
   date?: string;
+  datePublished?: string;
 }
 
 const ARTICLES: Article[] = articlesMetadata as Article[];
@@ -93,16 +96,18 @@ const BlogArticle: React.FC = () => {
         ? ARTICLES[parseInt(id!) - 1]
         : ARTICLES.find((a: any) => a.slug === id)) as any;
 
+      const dates = resolveArticleDates({ date: articleData?.date, datePublished: articleData?.datePublished, schemaJson: articleData?.schemaJson });
       const articleSchema = {
         '@context': 'https://schema.org',
-        '@type': 'Article',
+        '@type': 'BlogPosting',
         '@id': articleUrl,
         mainEntityOfPage: { '@type': 'WebPage', '@id': articleUrl },
         headline: article.title,
         description: article.meta_description,
         image: { '@type': 'ImageObject', url: `https://boostnow.pl/og-images/${id}.png`, width: 1200, height: 630 },
-        datePublished: articleData?.date || '2026-01-01',
-        dateModified: new Date().toISOString().split('T')[0],
+        // Te same daty co pod tytułem, w JSON-LD i w meta article:* (shared/articleDates.ts).
+        // Bez fikcyjnego '2026-01-01' i bez "dzisiaj" jako daty modyfikacji.
+        ...(dates ? { datePublished: dates.publishedIso, dateModified: dates.modifiedIso } : {}),
         author: {
           '@type': 'Person',
           name: 'Mateusz Nowotka',
@@ -189,6 +194,7 @@ const BlogArticle: React.FC = () => {
           seoTitle: (articleMeta as any).seoTitle || null,
           schemaJson: (articleMeta as any).schemaJson || null,
           date: articleMeta.date,
+          datePublished: (articleMeta as any).datePublished,
         });
 
         const filename = fileInfo?.filename || `${articleMeta.slug}.md`;
@@ -232,6 +238,7 @@ const BlogArticle: React.FC = () => {
   const leadAnswer = extractShortAnswer(article.content) || article.meta_description;
   // Same renderer as the static prerender; CMS HTML is escaped (shared/markdown.ts).
   const articleHtml = renderMarkdown(article.content);
+  const dates = resolveArticleDates({ date: article.date, datePublished: article.datePublished, schemaJson: article.schemaJson });
   const lastUpdated = article.date || new Date().toISOString().split('T')[0];
 
   return (
@@ -252,7 +259,8 @@ const BlogArticle: React.FC = () => {
         <meta name="twitter:title" content={article.seoTitle || article.title} />
         <meta name="twitter:description" content={article.meta_description} />
         <link rel="canonical" href={`https://boostnow.pl/blog/${id}`} />
-        <meta property="article:modified_time" content={lastUpdated} />
+        {dates && <meta property="article:published_time" content={dates.publishedIso} />}
+        <meta property="article:modified_time" content={dates ? dates.modifiedIso : lastUpdated} />
       </Helmet>
 
       <div className="max-w-6xl mx-auto">
@@ -275,11 +283,11 @@ const BlogArticle: React.FC = () => {
               <div className="mb-6 p-5 rounded-xl bg-[#5ccf86]/10 border border-[#5ccf86]/30">
                 <p className="text-[#5ccf86] font-bold text-sm mb-2 uppercase tracking-wide">Szybka odpowiedź</p>
                 <p className="text-white text-lg leading-relaxed">{leadAnswer}</p>
-                <p className="text-[#9aa0b3] text-xs mt-3">Ostatnia aktualizacja: {lastUpdated}</p>
+                <p className="text-[#9aa0b3] text-xs mt-3">{dates ? (<>Opublikowano: <time dateTime={dates.publishedIso}>{dates.publishedLabel}</time>{!dates.sameDay && (<> · Zaktualizowano: <time dateTime={dates.modifiedIso}>{dates.modifiedLabel}</time></>)}</>) : <>Ostatnia aktualizacja: {lastUpdated}</>}</p>
               </div>
 
               <div className="flex flex-wrap items-center gap-6 text-sm text-[#9aa0b3] border-t border-b border-[#2a2f3e] py-4">
-                <div className="flex items-center gap-2"><span>📅</span><span>{lastUpdated}</span></div>
+                <div className="flex items-center gap-2"><span>📅</span><span>{dates ? (dates.sameDay ? dates.publishedLabel : `${dates.publishedLabel} (akt. ${dates.modifiedLabel})`) : lastUpdated}</span></div>
                 <div className="flex items-center gap-2"><span>📝</span><span>{article.word_count} słów</span></div>
                 <div className="flex items-center gap-2"><span>⏱️</span><span>~{Math.ceil(article.word_count / 200)} min czytania</span></div>
               </div>

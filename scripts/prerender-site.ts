@@ -20,6 +20,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { renderMarkdown } from "../shared/markdown";
+import { resolveArticleDates } from "../shared/articleDates";
 import { HERO_VARIANTS } from "../client/src/components/audit/auditCopy";
 import { VARIANT_KEY } from "../client/src/components/audit/auditTracking";
 import { AUDIT_ARTICLE_LINKS, AUDIT_CTA_HEADING, AUDIT_CTA_TEXT, AUDIT_URL_PATH } from "../shared/auditLinks";
@@ -91,6 +92,14 @@ function textToHtml(text: string): string {
 
 const articleBySlug = new Map(articles.filter((a) => a.slug).map((a) => [a.slug, a]));
 
+function articleDatesHtml(a: any): string {
+  const d = a ? resolveArticleDates(a) : null;
+  if (!d) return "";
+  const pub = `Opublikowano: <time datetime="${esc(d.publishedIso)}">${esc(d.publishedLabel)}</time>`;
+  const mod = d.sameDay ? "" : ` · Zaktualizowano: <time datetime="${esc(d.modifiedIso)}">${esc(d.modifiedLabel)}</time>`;
+  return `${pub}${mod} · `;
+}
+
 function articlePage(slug: string, meta: { title: string; description: string }): string {
   const a = articleBySlug.get(slug);
   const title = a?.title || stripBrand(meta.title);
@@ -104,7 +113,7 @@ function articlePage(slug: string, meta: { title: string; description: string })
       <nav aria-label="Breadcrumb"><a href="/">Strona główna</a> / <a href="/blog">Blog</a></nav>
       <article>
         <h1>${esc(title)}</h1>
-        <p>${a?.date ? `<time datetime="${esc(a.date)}">${esc(a.date)}</time> · ` : ""}Autor: <a href="/mateusz-nowotka">Mateusz Nowotka</a></p>
+        <p>${articleDatesHtml(a)}Autor: <a href="/mateusz-nowotka">Mateusz Nowotka</a></p>
         <div class="article-body">${a?.content ? renderMarkdown(a.content) : `<p>${esc(meta.description)}</p>`}</div>
         ${AUDIT_ARTICLE_LINKS[slug] ? `<aside><h2>${esc(AUDIT_CTA_HEADING)}</h2><p>${esc(AUDIT_CTA_TEXT)} <a href="${AUDIT_URL_PATH}">${esc(AUDIT_ARTICLE_LINKS[slug])}</a></p></aside>` : ""}
         <aside class="pr-author"><img src="${AUTHOR.photoSmall}" alt="${esc(AUTHOR.name)}, ${esc(AUTHOR.role)}" width="80" height="80" loading="lazy"><p>Autor: <a href="${AUTHOR.path}">${esc(AUTHOR.name)}</a>, ${esc(AUTHOR.role)}. ${esc(AUTHOR.bio)}</p><p>Certyfikaty: ${esc(AUTHOR.credentials.map(credentialLabel).join(" · "))}</p></aside>
@@ -218,6 +227,12 @@ function render(route: string): string | null {
     `<meta property="og:title" content="${esc(meta.title)}" />`,
     `<meta property="og:description" content="${esc(meta.description)}" />`,
     `<meta property="og:url" content="${BASE}${route}" />`,
+    ...(meta.articleDates
+      ? [
+          `<meta property="article:published_time" content="${esc(meta.articleDates.published)}" />`,
+          `<meta property="article:modified_time" content="${esc(meta.articleDates.modified)}" />`,
+        ]
+      : []),
     ...(meta.schema || []).map(
       (s) =>
         `<script type="application/ld+json">${JSON.stringify(s).replace(/<\/script/gi, "<\\/script")}</script>`

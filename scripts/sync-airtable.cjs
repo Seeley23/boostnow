@@ -115,6 +115,23 @@ async function sync() {
     return new Date().toISOString().split('T')[0];
   }
 
+  // Prawdziwy moment publikacji: czas utworzenia rekordu w Airtable (ISO, UTC), jeśli wypada
+  // tego samego dnia co Article.datePublished (albo gdy schema nie ma daty). Inaczej zostaje
+  // dzień ze schemy; godziny nie zgadujemy (zob. shared/articleDates.ts).
+  function articlePublished(schemaJson, record) {
+    const nodes = !schemaJson ? [] : Array.isArray(schemaJson)
+      ? schemaJson.flatMap((s) => (s && s['@graph']) || [s])
+      : (schemaJson['@graph'] || [schemaJson]);
+    const hit = nodes.find((s) => s && typeof s.datePublished === 'string' && /^\d{4}-\d{2}-\d{2}/.test(s.datePublished));
+    const created = record.createdTime;
+    if (!hit) return created || undefined;
+    if (hit.datePublished.length > 10) return hit.datePublished;
+    const warsawDay = created
+      ? new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Warsaw' }).format(new Date(created))
+      : null;
+    return warsawDay === hit.datePublished ? created : hit.datePublished;
+  }
+
   // 1. Blog
   const articles = await fetchAirtableData(TABLES.ARTICLES);
   const blogData = articles.map((record, index) => {
@@ -141,6 +158,7 @@ async function sync() {
       // Prawdziwa data wpisu (sitemap lastmod, data na stronie). Wcześniej był tu dzień
       // synchronizacji, więc każdy deploy „odświeżał” wszystkie 64 wpisy (5.12.2026).
       date: articleDate(schemaJson, record),
+      datePublished: articlePublished(schemaJson, record),
       excerpt: f['Meta Description'] || '',
       seoTitle: f['SEO Title'] || f.Title || '',
       keyPhrase: f['Key Phrase'] || '',
@@ -168,6 +186,7 @@ async function sync() {
     word_count: article.content ? Math.ceil(article.content.split(/\s+/).length) : 0,
     slug: article.slug,
     date: article.date,
+    datePublished: article.datePublished,
     schemaJson: article.schemaJson || null,
   }));
   fs.writeFileSync(path.join(dataPath, 'articles-metadata.json'), JSON.stringify(articlesMetadata, null, 2));
