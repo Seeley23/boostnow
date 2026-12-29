@@ -25,7 +25,7 @@ import { VARIANT_KEY } from "../client/src/components/audit/auditTracking";
 import { AUDIT_ARTICLE_LINKS, AUDIT_CTA_HEADING, AUDIT_CTA_TEXT, AUDIT_URL_PATH } from "../shared/auditLinks";
 import { GEO_ARTICLE_CTA } from "../shared/geoService";
 import { AUTHOR, credentialLabel } from "../shared/author";
-import { OLSZTYN_ARTICLE_LINK } from "../shared/olsztynPage";
+import { localArticleLink } from "../shared/olsztynPage";
 import { getMetaForPath } from "../server/page-meta";
 
 const ROOT = process.cwd();
@@ -59,6 +59,7 @@ const NAV = [
   ["/pozycjonowanie-geo", "Pozycjonowanie GEO"],
   ["/aio", "AIO dla e-commerce"],
   ["/olsztyn", "SEO Olsztyn"],
+  ["/dobre-miasto", "SEO Dobre Miasto"],
   ["/calculator", "Oblicz straty"],
   ["/blog", "Blog"],
   ["/glossary", "Słownik"],
@@ -108,7 +109,7 @@ function articlePage(slug: string, meta: { title: string; description: string })
         <div class="article-body">${a?.content ? renderMarkdown(a.content) : `<p>${esc(meta.description)}</p>`}</div>
         ${AUDIT_ARTICLE_LINKS[slug] ? `<aside><h2>${esc(AUDIT_CTA_HEADING)}</h2><p>${esc(AUDIT_CTA_TEXT)} <a href="${AUDIT_URL_PATH}">${esc(AUDIT_ARTICLE_LINKS[slug])}</a></p></aside>` : ""}
         <aside class="pr-author"><img src="${AUTHOR.photoSmall}" alt="${esc(AUTHOR.name)}, ${esc(AUTHOR.role)}" width="80" height="80" loading="lazy"><p>Autor: <a href="${AUTHOR.path}">${esc(AUTHOR.name)}</a>, ${esc(AUTHOR.role)}. ${esc(AUTHOR.bio)}</p><p>Certyfikaty: ${esc(AUTHOR.credentials.map(credentialLabel).join(" · "))}</p></aside>
-        ${OLSZTYN_ARTICLE_LINK.match.test(slug) ? `<aside><p>${esc(OLSZTYN_ARTICLE_LINK.text)} <a href="${OLSZTYN_ARTICLE_LINK.href}">${esc(OLSZTYN_ARTICLE_LINK.cta)}</a></p></aside>` : ""}
+        ${(() => { const l = localArticleLink(slug); return l ? `<aside><p>${esc(l.text)} <a href="${l.href}">${esc(l.cta)}</a></p></aside>` : ""; })()}
         <aside><h2>${esc(GEO_ARTICLE_CTA.heading)}</h2><p>${esc(GEO_ARTICLE_CTA.text)} <a href="${GEO_ARTICLE_CTA.href}">${esc(GEO_ARTICLE_CTA.cta)}</a></p></aside>
       </article>
       <aside>

@@ -28,6 +28,7 @@ const AuthorPage = lazy(() => import("./pages/AuthorPage"));
 const AiCommerceAuditPage = lazy(() => import("./pages/AiCommerceAuditPage"));
 const GeoServicePage = lazy(() => import("./pages/GeoServicePage"));
 const OlsztynPage = lazy(() => import("./pages/OlsztynPage"));
+const DobreMiastoPage = lazy(() => import("./pages/DobreMiastoPage"));
 
 function Router() {
   return (
@@ -50,6 +51,7 @@ function Router() {
       <Route path={"/audyt-ai-dla-sklepu"} component={AiCommerceAuditPage} />
       <Route path={"/pozycjonowanie-geo"} component={GeoServicePage} />
       <Route path={"/olsztyn"} component={OlsztynPage} />
+      <Route path={"/dobre-miasto"} component={DobreMiastoPage} />
 
       <Route path={"/:slug"} component={DynamicPage} />
       

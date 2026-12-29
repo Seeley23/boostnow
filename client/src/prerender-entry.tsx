@@ -21,6 +21,7 @@ import PolitykaCookies from "./pages/PolitykaCookies";
 import AiCommerceAuditPage from "./pages/AiCommerceAuditPage";
 import GeoServicePage from "./pages/GeoServicePage";
 import OlsztynPage from "./pages/OlsztynPage";
+import DobreMiastoPage from "./pages/DobreMiastoPage";
 import Home from "./pages/Home";
 
 const PAGES: Record<string, ComponentType> = {
@@ -35,6 +36,7 @@ const PAGES: Record<string, ComponentType> = {
   "/audyt-ai-dla-sklepu": AiCommerceAuditPage,
   "/pozycjonowanie-geo": GeoServicePage,
   "/olsztyn": OlsztynPage,
+  "/dobre-miasto": DobreMiastoPage,
 };
 
 // Pages that render their own Navigation and Footer. Their static HTML is the
@@ -42,7 +44,7 @@ const PAGES: Record<string, ComponentType> = {
 // (otherwise visitors see a text-only page that React then swaps out).
 export const FULL_PAGES = new Set([
   "/", "/aio", "/mateusz-nowotka", "/calculator",
-  "/audyt-ai-dla-sklepu", "/pozycjonowanie-geo", "/olsztyn",
+  "/audyt-ai-dla-sklepu", "/pozycjonowanie-geo", "/olsztyn", "/dobre-miasto",
 ]);
 
 export function render(route: string): string | null {

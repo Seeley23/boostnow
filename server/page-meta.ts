@@ -4,6 +4,7 @@ import path from "path";
 import { FAQ as AUDIT_FAQ, SEO as AUDIT_SEO } from "../client/src/components/audit/auditCopy";
 import { GEO_AGENCY, GEO_FAQ, GEO_FORM_ID, GEO_SEO } from "../shared/geoService";
 import { OLSZTYN_FAQ, OLSZTYN_SEO } from "../shared/olsztynPage";
+import { DOBRE_MIASTO_FAQ, DOBRE_MIASTO_SEO } from "../shared/dobreMiastoPage";
 
 const BASE = "https://boostnow.pl";
 
@@ -283,6 +284,57 @@ const OLSZTYN_SCHEMA = {
   ],
 };
 
+// /dobre-miasto: local offer page for BoostNow's home town.
+const DM_URL = DOBRE_MIASTO_SEO.canonical;
+const DOBRE_MIASTO_SCHEMA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": DM_URL + "#business",
+      name: "BoostNow – agencja SEO i GEO Dobre Miasto",
+      url: DM_URL,
+      description: DOBRE_MIASTO_SEO.description,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "ul. Marii Konopnickiej 11",
+        postalCode: "11-040",
+        addressLocality: "Dobre Miasto",
+        addressRegion: "warmińsko-mazurskie",
+        addressCountry: "PL",
+      },
+      areaServed: [
+        { "@type": "City", name: "Dobre Miasto" },
+        { "@type": "City", name: "Olsztyn" },
+        { "@type": "AdministrativeArea", name: "Warmińsko-Mazurskie" },
+        { "@type": "Country", name: "Polska" },
+      ],
+      founder: { "@id": BASE + "/mateusz-nowotka#person" },
+      sameAs: ["https://www.linkedin.com/company/boostnowmarketing"],
+      makesOffer: [
+        { "@type": "Offer", name: "Bezpłatny audyt widoczności w Google i AI", price: "0", priceCurrency: "PLN" },
+        {
+          "@type": "Offer",
+          name: "Pozycjonowanie w Google i ChatGPT (SEO + GEO)",
+          priceSpecification: { "@type": "UnitPriceSpecification", minPrice: 800, priceCurrency: "PLN", unitText: "miesiąc", valueAddedTaxIncluded: false },
+        },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": DM_URL + "#faq",
+      mainEntity: DOBRE_MIASTO_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Strona główna", item: BASE + "/" },
+        { "@type": "ListItem", position: 2, name: "SEO Dobre Miasto", item: DM_URL },
+      ],
+    },
+  ],
+};
+
 function serviceSchema(name: string, description: string, routePath: string): any {
   return {
     "@context": "https://schema.org",
@@ -391,6 +443,12 @@ function buildMetaMap(): Record<string, PageMeta> {
       canonical: OLSZTYN_SEO.canonical,
       schema: [OLSZTYN_SCHEMA],
     },
+    "/dobre-miasto": {
+      title: DOBRE_MIASTO_SEO.title,
+      description: DOBRE_MIASTO_SEO.description,
+      canonical: DOBRE_MIASTO_SEO.canonical,
+      schema: [DOBRE_MIASTO_SCHEMA],
+    },
     "/pozycjonowanie-geo": {
       title: GEO_SEO.title,
       description: GEO_SEO.description,
@@ -446,6 +504,7 @@ function buildMetaMap(): Record<string, PageMeta> {
   withServiceSchema(merged, "/aio", "AIO – AI Optimization dla e-commerce");
   withServiceSchema(merged, "/aio-ecommerce", "AIO dla e-commerce");
   withServiceSchema(merged, "/olsztyn", "Agencja SEO i GEO Olsztyn");
+  withServiceSchema(merged, "/dobre-miasto", "Agencja SEO i GEO Dobre Miasto");
   return merged;
 }
 
