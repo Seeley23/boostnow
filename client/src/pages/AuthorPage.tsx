@@ -116,7 +116,7 @@ export default function AuthorPage() {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/blog/widocznosc-w-chatgpt" className="text-primary hover:underline">
+                  <Link href="/blog/jak-pojawic-sie-w-chatgpt" className="text-primary hover:underline">
                     Jak zwiększyć widoczność w ChatGPT
                   </Link>
                 </li>
