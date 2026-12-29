@@ -7,7 +7,7 @@ SEO to nie lista sztuczek. Sprawdź, co daje firmie, ile kosztuje i czy się op�
 - [Cztery warstwy nowoczesnego SEO — co realnie robi agencja](#warstwy)
 - [Ile kosztuje SEO w praktyce — uczciwe stawki 2026](#koszt)
 - [Ile klientów tracisz bez SEO? Policz to sam](#tracisz)
-- [Case Caruma: co daje pełne SEO nowej firmie w 90 dni](#case)
+- [Case Caruma: co daje pełne SEO nowej stronie w 90 dni](#case)
 - [Jak wybrać agencję SEO, która faktycznie dowiezie wyniki?](#wybor)
 - [Cztery pytania, które pomogą Ci zdecydować czy SEO jest dla Ciebie](#decyzja)
 - [Gdzie zacząć: mapa tematów BoostNow](#mapa)
@@ -118,10 +118,10 @@ Jeśli Twojej firmy nie ma w pierwszej dziesiątce dla głównych fraz, dla osó
 Na pytanie „SEO co to daje w praktyce" — najlepszym odpowiedzią jest realny udokumentowany case study.
 
 **Caruma** (B2B Digital Product Passport, EU compliance software):
-- **Punkt startowy**: nowa domena bez historii, zerowy ruch, brak rozpoznawalności marki
+- **Punkt startowy**: nowa domena bez historii, 1 209 wyświetleń organicznych w Google przed wdrożeniem, brak rozpoznawalności marki
 - **Konkurencja**: KPMG (Domain Rating 92), Komisja Europejska, duże międzynarodowe konsulting firmy
 - **Wyniki po 90 dniach**:
-  - **+12 455% wyświetleń organicznych Google** (151 795 w 90 dni)
+  - **+12 455% wyświetleń organicznych Google** (z 1 209 do 151 795 w 90 dni)
   - **+983% kliknięć** (379 kliknięć)
   - **+2 066% zdarzeń konwersji** (910 conversion events)
   - **TOP 1-2 organicznie globalnie EN** na 5+ frazach DPP
@@ -192,13 +192,13 @@ Wybierz ścieżkę zależnie od tego, kim jesteś.
 SEO co to jest — to praca nad widocznością Twojej firmy w wyszukiwarkach (Google, ChatGPT, Perplexity, Gemini). W 2026 SEO obejmuje 4 warstwy: techniczną, content, autorytet i AI (GEO + AEO). → [Mapa tematów →](#mapa)
 
 **SEO co to daje w praktyce?**
-Trzy konkretne rezultaty: (1) klienci znajdują Cię przez Google bez znajomości marki, (2) organiczny ruch „darmowy" na kwartały po jednorazowej inwestycji, (3) autorytet marki w AI search dla zapytań typu „polecasz [usługę] w [mieście]". Case Caruma: +12 455% wyświetleń w 90 dni. → [Optymalizacja SEO →](/blog/optymalizacja-seo)
+Trzy konkretne rezultaty: (1) klienci znajdują Cię przez Google bez znajomości marki, (2) organiczny ruch „darmowy" na kwartały po jednorazowej inwestycji, (3) autorytet marki w AI search dla zapytań typu „polecasz [usługę] w [mieście]". Case Caruma: z 1 209 do 151 795 wyświetleń w 90 dni (+12 455%). → [Optymalizacja SEO →](/blog/optymalizacja-seo)
 
 **SEO co to za koszt miesięcznie w Polsce 2026?**
 Uczciwe stawki: hiperlokalne 800-1 500 PLN, średnie usługowe 1 500-3 500 PLN, B2B 3 000-6 000 PLN, e-Commerce 4 500-8 000 PLN, marki ogólnopolskie 8 000+ PLN. **Oferty wyraźnie poniżej 800 PLN zwykle nie pokrywają realnej pracy.** → [Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)
 
 **Ile trwa SEO zanim zobaczę efekty?**
-Pierwsze widoczne efekty w Google Search Console: 4-8 tygodni. Pierwsze TOP 3 dla fraz średniej konkurencji: 2-4 miesiące. Pełna widoczność kategorii: 6-12 miesięcy. Case Caruma osiągnął dominację kategorii w 90 dni — to ścieżka szybka, ale wymaga pełnego stacku od dnia 1. → [Pozycjonowanie stron Olsztyn →](/olsztyn)
+Pierwsze widoczne efekty w Google Search Console: 4-8 tygodni. Pierwsze TOP 3 dla fraz średniej konkurencji: 2-4 miesiące. Pełna widoczność kategorii: 6-12 miesięcy. Case Caruma: wzrost z 1 209 do 151 795 wyświetleń w 90 dni — to ścieżka szybka, ale wymaga pełnego stacku od dnia 1. → [Pozycjonowanie stron Olsztyn →](/olsztyn)
 
 **SEO co to jest lepsze — klasyczne czy z GEO?**
 W 2026 potrzebujesz obu. Klasyczne SEO (warstwy 1-3) odpowiada za widoczność w wynikach Google. GEO + AEO (warstwa 4) odpowiada za widoczność w odpowiedziach AI. Firma bez warstwy 4 jest widoczna tylko w części kanałów. → [Co to jest GEO →](/blog/geo-co-to-jest)
@@ -225,7 +225,7 @@ Tak. Pozycjonowanie to polska nazwa działań SEO (Search Engine Optimization). 
 **Klasyczne SEO daje widoczność w Google. GEO + AEO daje widoczność w ChatGPT, Perplexity i odpowiedziach AI w Google. Firma z pełnym czterowarstwowym stackiem SEO w 2026 buduje kompleksową widoczność w całym ekosystemie wyszukiwarkowym.**
 
 Klienci BoostNow z udokumentowanymi efektami pełnego SEO 2026:
-- ✓ **Caruma** — +12 455% wyświetleń w 90 dni, cytowania w AI Overview obok KPMG
+- ✓ **Caruma** — z 1 209 do 151 795 wyświetleń w 90 dni (+12 455%), cytowania w AI Overview obok KPMG
 - ✓ **SU-2 Kiteboards** — TOP 1 i TOP 2 globalnie w 120 dni, 4× cytowania w jednym AI Overview
 - ✓ **RudStudio** — panel boczny AI Overview obok Carbonfact
 

@@ -31,7 +31,7 @@ Fraza: „seo co to”, artykuł informacyjny.
 
 ## Liczby usunięte ze szkicu 29.12 (brak źródła pierwotnego otwartego w sesji)
 „42% użytkowników poniżej 35 lat używa AI search” (Statista), podział 60/40 klasyczne SEO do GEO (3 miejsca), „40% zapytań”, „95% ofert to oszustwo” (2 miejsca), „ChatGPT 700M+ użytkowników”, źródło Statista z listy. Zostały sformułowania bez liczb.
-Zostają do decyzji: widełki cen w tabeli kosztów (dane własne? wpisać „cennik BoostNow”) oraz „Caruma +12 455% / 151 795 wyświetleń”: w innym wpisie ustalono, że przed wdrożeniem Caruma miała 1 209 wyświetleń, więc trzeba uzgodnić ujęcie z `.seoagent/context.md`. Źródła Ahrefs i Search Engine Land z listy: sprawdzić, czy jeszcze coś potwierdzają.
+Rozstrzygnięte przez właściciela 29.12: widełki cen to dane BoostNow i zostają; liczby Carumy podajemy precyzyjnie („z 1 209 do 151 795 wyświetleń, +12 455%”), bez „od zera” (wprowadzone w szkicu). Pozostaje do sprawdzenia: widełki cen w tabeli kosztów (dane własne? wpisać „cennik BoostNow”) oraz „Caruma +12 455% / 151 795 wyświetleń”: w innym wpisie ustalono, że przed wdrożeniem Caruma miała 1 209 wyświetleń, więc trzeba uzgodnić ujęcie z `.seoagent/context.md`. Źródła Ahrefs i Search Engine Land z listy: sprawdzić, czy jeszcze coś potwierdzają.
 
 ## Następny krok
 Po akceptacji: wgrać treść i metadane do rekordu `seo-co-to` w Airtable (z `drafts/seo-co-to.md`), z aktualizacją `dateModified`, następnie sync. Rekordy `seo` i `co-to-jest-seo` zarchiwizować.
