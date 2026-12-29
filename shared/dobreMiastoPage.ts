@@ -57,6 +57,27 @@ export const DOBRE_MIASTO_LOCAL_TEST = {
   note: "Ograniczenia: jedno zapytanie, jeden dzień, pierwsza strona wyników, wyniki Map zmieniają się z miejsca, z którego pytasz. To obraz z dnia testu, nie stały ranking.",
 };
 
+export const DOBRE_MIASTO_MARKET = {
+  h2: "Rynek lokalny w liczbach: ile firm działa w Dobrym Mieście i Olsztynie?",
+  intro: "W gminie Dobre Miasto jest 1 535 firm zarejestrowanych w REGON, z czego 970 w samym mieście. W Olsztynie jest ich 26 367.",
+  table: {
+    head: ["Branża", "Gmina Dobre Miasto", "Olsztyn"],
+    rows: [
+      ["Budownictwo", "287", "2 717"],
+      ["Handel i naprawa pojazdów", "230", "3 992"],
+      ["Przemysł", "155", "1 663"],
+      ["Obsługa nieruchomości", "144", "2 263"],
+      ["Opieka zdrowotna i pomoc społeczna", "97", "2 440"],
+      ["Wszystkie firmy", "1 535", "26 367"],
+    ],
+  },
+  body: [
+    "Większość to małe firmy. W całym województwie 96,9% podmiotów zatrudnia do 9 osób, więc zwykle nie mają własnego działu marketingu.",
+    "Z GUS wiemy też, że w Polsce w 2026 roku własną stronę internetową miało 70,7% firm, a za reklamę w internecie płaciło 28,2%. AI wykorzystywało 17,8% firm, rok wcześniej 8,7%.",
+  ],
+  note: "Źródła: GUS, Urząd Statystyczny w Olsztynie, tablice REGON, stan na 31.12.2025 (publikacja z 31.03.2026); GUS, REGON II kwartał 2026 (30.09.2026), udział firm do 9 osób dla województwa; GUS, Społeczeństwo informacyjne w Polsce w 2026 r. (29.10.2026), dane dla kraju. REGON obejmuje też firmy z zawieszoną działalnością. Dane nie mówią, ile z tych firm szuka dziś wykonawcy usług SEO.",
+};
+
 export const DOBRE_MIASTO_MEASURE = {
   h2: "Jak sprawdzamy, czy AI poleca Twoją firmę?",
   body: [

@@ -24,6 +24,8 @@ describe("/dobre-miasto local page", () => {
     expect(html).toContain("Konopnickiej 11");
     expect(html).toContain("29.12.2026 wpisaliśmy w Mapy Google");
     expect(html).toContain("Ograniczenia: jedno zapytanie");
+    expect(html).toContain("1 535");
+    expect(html).toContain("Rynek lokalny");
     expect(html).toContain('id="formularz"');
     expect(html).not.toMatch(/Elite GEO|1 200 zł|2–4 tygodnie|gwarantujemy/);
   });
