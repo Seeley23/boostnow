@@ -16,5 +16,7 @@
 - Meta WYBRANA (132): „Sprawdź, co to marketing dla agentów AI i jak zostać wybranym przez agenta klienta: 4 kroki, dane z dokumentacji OpenAI i Anthropic.”
 - Test właściciela: tak (skutek: bycie wybranym, bez angielskiej nazwy na początku).
 
+- Korekta po audycie 28.12 (skille seo-powerful-title, meta-description): tytuł A „jak zostać wybranym” obiecywał więcej, niż wpis wie (sekcja „Czego nie wiemy”: brak publicznego rankingu). Title i H1 „Marketing dla agentów AI: 4 kroki dla małej firmy” (51; liczba = sekcja #kroki). Meta WYBRANA (130): „Marketing dla agentów AI: 4 kroki, dzięki którym agent klienta zrozumie Twoją ofertę. Dane z dokumentacji OpenAI i Anthropic.” Alternatywy: „Jak ułatwić agentowi AI znalezienie Twojej firmy? Poznaj 4 kroki oparte na dokumentacji OpenAI i Anthropic.” (109).
+
 ## Przegląd redakcyjny
 - Brak gwarancji, konkurentów, telefonu. FAQ (5) = FAQPage. Lint OK. 390 px: niesprawdzone.

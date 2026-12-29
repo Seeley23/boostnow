@@ -16,5 +16,7 @@
 - Meta WYBRANA (125): „Sprawdź, jak agenci AI zmieniają e-commerce: 2 rodzaje agentów, dane z badań i 4 kroki dla małego sklepu bez dużych wydatków.”
 - Test właściciela: 1 tak, 2 tak (co zrobić w sklepie), 3 tak.
 
+- Korekta po audycie 28.12 (skill meta-description): title bez zmian. Meta bez „bez dużych wydatków” (brak pokrycia w treści), WYBRANA (120): „Agenci AI w e-commerce: agent klienta kontra agent sklepu. Poznaj 2 rodzaje, dane z badań i 4 kroki dla małego sklepu.” Literówka „rosnęły” → „rosły” w Airtable przez airtable-replacements.json.
+
 ## Przegląd redakcyjny
 - Brak gwarancji, konkurentów, telefonu. Salesforce opisany jako dostawca z korelacją. FAQ (5) = FAQPage. Lint OK. 390 px: niesprawdzone.

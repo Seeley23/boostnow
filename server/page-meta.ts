@@ -5,8 +5,13 @@ import path from "path";
 import { FAQ as AUDIT_FAQ, SEO as AUDIT_SEO } from "../client/src/components/audit/auditCopy";
 import { GEO_AGENCY, GEO_FAQ, GEO_FORM_ID, GEO_SEO } from "../shared/geoService";
 import { OLSZTYN_FAQ, OLSZTYN_SEO } from "../shared/olsztynPage";
+import { DEFAULT_OG_IMAGE } from "../shared/ogImage";
+import { DOBRE_MIASTO_FAQ, DOBRE_MIASTO_SEO } from "../shared/dobreMiastoPage";
+import { LOCAL_OFFERS, type LocalOffer } from "../shared/localOfferPages";
 
 const BASE = "https://boostnow.pl";
+
+const DEFAULT_IMAGE_OBJECT = { "@type": "ImageObject", url: DEFAULT_OG_IMAGE, width: 1200, height: 630 };
 
 export interface PageMeta {
   title: string;
@@ -76,6 +81,8 @@ function normalizeBlogPosting(node: any, dates: { publishedIso: string; modified
       datePublished: dates.publishedIso,
       dateModified: dates.modifiedIso,
       author: node.author?.["@type"] === "Person" ? node.author : AUTHOR_PERSON,
+      // Google recommends an image for Article; Airtable's Schema JSON has none.
+      image: node.image || DEFAULT_IMAGE_OBJECT,
     };
   }
   return node;
@@ -307,6 +314,94 @@ const OLSZTYN_SCHEMA = {
   ],
 };
 
+// Olsztyn offer pages (shared/localOfferPages.ts): service, FAQ and breadcrumb schema.
+function localOfferSchema(o: LocalOffer) {
+  const url = o.seo.canonical;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": url + "#service",
+        name: o.schemaName,
+        url,
+        description: o.seo.description,
+        provider: { "@type": "ProfessionalService", name: "BoostNow", url: BASE },
+        areaServed: [
+          { "@type": "City", name: "Olsztyn" },
+          { "@type": "AdministrativeArea", name: "Warmińsko-Mazurskie" },
+        ],
+        ...(o.offer.minPrice
+          ? { offers: { "@type": "Offer", name: o.offer.name, priceSpecification: { "@type": "UnitPriceSpecification", minPrice: o.offer.minPrice, priceCurrency: "PLN", ...(o.offer.oneTime ? {} : { unitText: "miesiąc" }) } } }
+          : {}),
+      },
+      {
+        "@type": "FAQPage",
+        "@id": url + "#faq",
+        mainEntity: o.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Strona główna", item: BASE + "/" },
+          { "@type": "ListItem", position: 2, name: o.breadcrumb, item: url },
+        ],
+      },
+    ],
+  };
+}
+
+// /dobre-miasto: local offer page for BoostNow's home town.
+const DM_URL = DOBRE_MIASTO_SEO.canonical;
+const DOBRE_MIASTO_SCHEMA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": DM_URL + "#business",
+      name: "BoostNow – agencja SEO i GEO Dobre Miasto",
+      url: DM_URL,
+      description: DOBRE_MIASTO_SEO.description,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "ul. Marii Konopnickiej 11",
+        postalCode: "11-040",
+        addressLocality: "Dobre Miasto",
+        addressRegion: "warmińsko-mazurskie",
+        addressCountry: "PL",
+      },
+      areaServed: [
+        { "@type": "City", name: "Dobre Miasto" },
+        { "@type": "City", name: "Olsztyn" },
+        { "@type": "AdministrativeArea", name: "Warmińsko-Mazurskie" },
+        { "@type": "Country", name: "Polska" },
+      ],
+      founder: { "@id": BASE + "/mateusz-nowotka#person" },
+      sameAs: ["https://www.linkedin.com/company/boostnowmarketing"],
+      makesOffer: [
+        { "@type": "Offer", name: "Bezpłatny audyt widoczności w Google i AI", price: "0", priceCurrency: "PLN" },
+        {
+          "@type": "Offer",
+          name: "Pozycjonowanie w Google i ChatGPT (SEO + GEO)",
+          priceSpecification: { "@type": "UnitPriceSpecification", minPrice: 800, priceCurrency: "PLN", unitText: "miesiąc", valueAddedTaxIncluded: false },
+        },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": DM_URL + "#faq",
+      mainEntity: DOBRE_MIASTO_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Strona główna", item: BASE + "/" },
+        { "@type": "ListItem", position: 2, name: "SEO Dobre Miasto", item: DM_URL },
+      ],
+    },
+  ],
+};
+
 function serviceSchema(name: string, description: string, routePath: string): any {
   return {
     "@context": "https://schema.org",
@@ -327,6 +422,25 @@ function withServiceSchema(
   const m = map[routePath];
   if (!m || m.schema?.length) return;
   m.schema = [serviceSchema(name, m.description || name, routePath)];
+}
+
+/** Adds JSON-LD to a page whose title and description come from the CMS (does not replace existing schema). */
+function addSchema(map: Record<string, PageMeta>, routePath: string, nodes: any[]): void {
+  const m = map[routePath];
+  if (!m) return;
+  m.schema = [...(m.schema || []), ...nodes];
+}
+
+function breadcrumb(routePath: string, name: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": BASE + routePath + "#breadcrumb",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "BoostNow", item: BASE + "/" },
+      { "@type": "ListItem", position: 2, name: name, item: BASE + routePath },
+    ],
+  };
 }
 
 // ── Meta map builder ──────────────────────────────────────────────────────────────────
@@ -381,6 +495,7 @@ function buildMetaMap(): Record<string, PageMeta> {
           datePublished: dates.publishedIso,
           dateModified: dates.modifiedIso,
           mainEntityOfPage: { "@type": "WebPage", "@id": BASE + routePath },
+          image: DEFAULT_IMAGE_OBJECT,
           author: AUTHOR_PERSON,
           publisher: { "@type": "Organization", name: "BoostNow", url: BASE },
         },
@@ -437,6 +552,15 @@ function buildMetaMap(): Record<string, PageMeta> {
       canonical: OLSZTYN_SEO.canonical,
       schema: [OLSZTYN_SCHEMA],
     },
+    ...Object.fromEntries(
+      LOCAL_OFFERS.map((o) => [o.path, { title: o.seo.title, description: o.seo.description, canonical: o.seo.canonical, schema: [localOfferSchema(o)] }])
+    ),
+    "/dobre-miasto": {
+      title: DOBRE_MIASTO_SEO.title,
+      description: DOBRE_MIASTO_SEO.description,
+      canonical: DOBRE_MIASTO_SEO.canonical,
+      schema: [DOBRE_MIASTO_SCHEMA],
+    },
     "/pozycjonowanie-geo": {
       title: GEO_SEO.title,
       description: GEO_SEO.description,
@@ -492,6 +616,71 @@ function buildMetaMap(): Record<string, PageMeta> {
   withServiceSchema(merged, "/aio", "AIO – AI Optimization dla e-commerce");
   withServiceSchema(merged, "/aio-ecommerce", "AIO dla e-commerce");
   withServiceSchema(merged, "/olsztyn", "Agencja SEO i GEO Olsztyn");
+
+  // Author, contact, about and blog index pages: a page type instead of the bare WebSite from the shell.
+  const orgRef = { "@id": BASE + "/#organization" };
+  addSchema(merged, "/mateusz-nowotka", [
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "@id": BASE + "/mateusz-nowotka#profilepage",
+      url: BASE + "/mateusz-nowotka",
+      name: merged["/mateusz-nowotka"]?.title,
+      inLanguage: "pl-PL",
+      mainEntity: AUTHOR_PERSON,
+    },
+    breadcrumb("/mateusz-nowotka", "Mateusz Nowotka"),
+  ]);
+  addSchema(merged, "/kontakt", [
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "@id": BASE + "/kontakt#contactpage",
+      url: BASE + "/kontakt",
+      name: merged["/kontakt"]?.title,
+      inLanguage: "pl-PL",
+      about: orgRef,
+      mainEntity: orgRef,
+    },
+    breadcrumb("/kontakt", "Kontakt"),
+  ]);
+  addSchema(merged, "/o-nas", [
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "@id": BASE + "/o-nas#aboutpage",
+      url: BASE + "/o-nas",
+      name: merged["/o-nas"]?.title,
+      inLanguage: "pl-PL",
+      about: orgRef,
+    },
+    breadcrumb("/o-nas", "O nas"),
+  ]);
+  addSchema(merged, "/blog", [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": BASE + "/blog#collection",
+      url: BASE + "/blog",
+      name: merged["/blog"]?.title,
+      inLanguage: "pl-PL",
+      isPartOf: { "@type": "WebSite", name: "BoostNow", url: BASE },
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: articles.filter((a: any) => a.slug).length,
+        itemListElement: articles
+          .filter((a: any) => a.slug)
+          .map((a: any, i: number) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            url: BASE + "/blog/" + a.slug,
+            name: a.title || a.slug,
+          })),
+      },
+    },
+    breadcrumb("/blog", "Blog"),
+  ]);
+  withServiceSchema(merged, "/dobre-miasto", "Agencja SEO i GEO Dobre Miasto");
   return merged;
 }
 

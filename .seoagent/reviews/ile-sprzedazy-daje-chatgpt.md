@@ -17,5 +17,7 @@
 - Meta WYBRANA (124): „Sprawdź, ile sprzedaży daje ChatGPT: dane Similarweb, Salesforce, SE Ranking i Allegro oraz 3 kroki pomiaru w Twoim sklepie.”
 - Test właściciela: 1 tak, 2 tak (sprzedaż), 3 tak (fraza z Airtable).
 
+- Korekta po audycie 28.12 (skill seo-powerful-title): wariant A zamiast B, bo „sklepowi” rozbijało frazę „ile sprzedaży daje chatgpt”. Title „Ile sprzedaży daje ChatGPT? Dane z badań dla sklepu” (53), H1 „Ile sprzedaży daje ChatGPT? Dane z badań i jak policzyć u siebie”. Meta bez zmian. „Około 1 z 4 dolarów” sprawdzone w źródle: Salesforce pisze „nearly $1 in every $4 spent online”, więc sformułowanie jest zgodne ze źródłem.
+
 ## Przegląd redakcyjny
 - Brak gwarancji, konkurentów, telefonu. Brak wymyślonych liczb (wzór pomiaru bez przykładów liczbowych). FAQ (5) = FAQPage. Lint OK. 390 px: niesprawdzone.

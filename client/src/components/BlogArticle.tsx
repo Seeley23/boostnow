@@ -9,7 +9,8 @@ import { resolveArticleDates } from '@shared/articleDates';
 import { AUDIT_ARTICLE_LINKS, AUDIT_CTA_HEADING, AUDIT_CTA_TEXT, AUDIT_URL_PATH } from '@shared/auditLinks';
 import { GEO_ARTICLE_CTA } from '@shared/geoService';
 import { AUTHOR, credentialLabel } from '@shared/author';
-import { OLSZTYN_ARTICLE_LINK } from '@shared/olsztynPage';
+import { localArticleLink } from '@shared/olsztynPage';
+import { DEFAULT_OG_IMAGE } from '@shared/ogImage';
 import Navigation from './Navigation';
 import Footer from './Footer';
 
@@ -104,7 +105,7 @@ const BlogArticle: React.FC = () => {
         mainEntityOfPage: { '@type': 'WebPage', '@id': articleUrl },
         headline: article.title,
         description: article.meta_description,
-        image: { '@type': 'ImageObject', url: `https://boostnow.pl/og-images/${id}.png`, width: 1200, height: 630 },
+        image: { '@type': 'ImageObject', url: DEFAULT_OG_IMAGE, width: 1200, height: 630 },
         // Te same daty co pod tytułem, w JSON-LD i w meta article:* (shared/articleDates.ts).
         // Bez fikcyjnego '2026-01-01' i bez "dzisiaj" jako daty modyfikacji.
         ...(dates ? { datePublished: dates.publishedIso, dateModified: dates.modifiedIso } : {}),
@@ -254,8 +255,9 @@ const BlogArticle: React.FC = () => {
         <meta property="og:url" content={`https://boostnow.pl/blog/${id}`} />
         <meta property="og:title" content={article.seoTitle || article.title} />
         <meta property="og:description" content={article.meta_description} />
-        <meta property="og:image" content={`https://boostnow.pl/og-images/${id}.png`} />
+        <meta property="og:image" content={DEFAULT_OG_IMAGE} />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content={DEFAULT_OG_IMAGE} />
         <meta name="twitter:title" content={article.seoTitle || article.title} />
         <meta name="twitter:description" content={article.meta_description} />
         <link rel="canonical" href={`https://boostnow.pl/blog/${id}`} />
@@ -325,10 +327,10 @@ const BlogArticle: React.FC = () => {
               </div>
             </motion.div>
 
-            {id && OLSZTYN_ARTICLE_LINK.match.test(id) && (
+            {id && localArticleLink(id) && (
               <div className="bg-[#141829] border border-[#5ccf86]/40 rounded-lg p-6 mb-8">
-                <p className="text-white font-bold mb-2">{OLSZTYN_ARTICLE_LINK.text}</p>
-                <Link href={OLSZTYN_ARTICLE_LINK.href} className="text-[#5ccf86] hover:text-white transition-colors font-semibold">{OLSZTYN_ARTICLE_LINK.cta}</Link>
+                <p className="text-white font-bold mb-2">{localArticleLink(id)!.text}</p>
+                <Link href={localArticleLink(id)!.href} className="text-[#5ccf86] hover:text-white transition-colors font-semibold">{localArticleLink(id)!.cta}</Link>
               </div>
             )}
 

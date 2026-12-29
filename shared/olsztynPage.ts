@@ -66,6 +66,9 @@ export const OLSZTYN_AREA = {
   h2: "Gdzie działamy?",
   body: "Olsztyn i gminy wokół: Barczewo, Dywity, Stawiguda, Olsztynek i Dobre Miasto. Firmy z innych miast obsługujemy zdalnie.",
   links: [
+    { href: "/dobre-miasto", label: "Pozycjonowanie w Dobrym Mieście" },
+    { href: "/strony-internetowe-olsztyn", label: "Strony internetowe w Olsztynie" },
+    { href: "/pozycjonowanie-w-ai-olsztyn", label: "Pozycjonowanie w AI w Olsztynie" },
     { href: "/blog/seo-dla-firm-barczewo-strategia-pozycjonowania-malych-firm-2026", label: "SEO dla firm z Barczewa" },
     { href: "/blog/pozycjonowanie-stron-stawiguda-strategia-seo-dla-firm-z-gminy-2026", label: "Pozycjonowanie w Stawigudzie" },
     { href: "/blog/marketing-internetowy-dywity-strategia-dla-firm-satelitarnych-olsztyna-2026", label: "Marketing w Dywitach" },
@@ -111,6 +114,14 @@ export const OLSZTYN_FAQ = [
   },
 ];
 
+/** Link box under the Dobre Miasto articles: they point to the local offer page. */
+export const DOBRE_MIASTO_ARTICLE_LINK = {
+  match: /dobre-miasto|dobrym-miescie/,
+  text: "Szukasz agencji SEO w Dobrym Mieście?",
+  cta: "Pozycjonowanie w Dobrym Mieście: Google, Mapy i ChatGPT →",
+  href: "/dobre-miasto",
+};
+
 /** Link box shown under local articles, so /olsztyn collects their authority. */
 export const OLSZTYN_ARTICLE_LINK = {
   match: /olsztyn|barczewo|dywit|stawigud|jaroty|dobrym-miescie|dobre-miasto/,
@@ -118,3 +129,10 @@ export const OLSZTYN_ARTICLE_LINK = {
   cta: "Pozycjonowanie w Olsztynie: Google, Mapy i ChatGPT →",
   href: OLSZTYN_PATH,
 };
+
+/** Which local link box an article gets: Dobre Miasto articles go to /dobre-miasto. */
+export function localArticleLink(slug: string) {
+  if (DOBRE_MIASTO_ARTICLE_LINK.match.test(slug)) return DOBRE_MIASTO_ARTICLE_LINK;
+  if (OLSZTYN_ARTICLE_LINK.match.test(slug)) return OLSZTYN_ARTICLE_LINK;
+  return null;
+}
