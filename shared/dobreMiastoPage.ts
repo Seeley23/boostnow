@@ -7,34 +7,73 @@
  * Title and meta come from the seo-powerful-title and meta-description skills
  * (see .seoagent/reviews/dobre-miasto.md).
  */
+import type { BenefitsBlock, CtaBandCopy, PainBlock } from "./serviceBlocks";
+
 export const DOBRE_MIASTO_PATH = "/dobre-miasto";
 
 export const DOBRE_MIASTO_SEO = {
-  title: "Pozycjonowanie Dobre Miasto: klienci z Google i ChatGPT",
+  title: "Pozycjonowanie Dobre Miasto: niech klient Cię znajdzie",
   description:
-    "Agencja SEO z Dobrego Miasta: zamów bezpłatny audyt firmy w Google i ChatGPT. Potem od 800 zł netto/mies.",
+    "Agencja SEO z Dobrego Miasta. Sprawdź za 0 zł, czy klient znajdzie Twoją firmę w Google i ChatGPT. Potem od 800 zł netto/mies.",
   canonical: "https://boostnow.pl" + DOBRE_MIASTO_PATH,
 };
 
 export const DOBRE_MIASTO_HERO = {
   eyebrow: "Agencja SEO i GEO · Dobre Miasto",
-  h1: "Pozycjonowanie firm z Dobrego Miasta: Google, Mapy i ChatGPT",
-  lead: "Mieszkaniec pyta ChatGPT o dobrego fachowca z Dobrego Miasta. W odpowiedzi pada kilka firm. Czy Twoja jest wśród nich?",
+  h1: "Pozycjonowanie firm z Dobrego Miasta: niech klient znajdzie Ciebie, nie konkurenta",
+  lead: "Klient szuka fachowca z Dobrego Miasta w Google, w Mapach albo pyta ChatGPT. Dostaje kilka nazw i dzwoni pod jedną z nich. Czy Twoja firma jest wśród nich?",
   price: "Start: bezpłatny audyt. Potem od 800 zł netto miesięcznie.",
-  cta: "Zamów bezpłatny audyt",
+  cta: "Sprawdź, co widzi mój klient (0 zł)",
 };
 
 export const DOBRE_MIASTO_ANSWER =
   "BoostNow ma siedzibę w Dobrym Mieście, 20 km od Olsztyna. Pozycjonujemy firmy z Dobrego Miasta i okolic w Google, w Mapach Google oraz w odpowiedziach ChatGPT, Gemini i Perplexity. Zaczynamy od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie. Nikt nie może zagwarantować miejsca w Google, dlatego co miesiąc pokazujemy pozycje i polecenia w AI.";
 
-export const DOBRE_MIASTO_SERVICES = {
-  h2: "Co robimy dla firm z Dobrego Miasta?",
+export const DOBRE_MIASTO_PAIN: PainBlock = {
+  h2: "Dlaczego klient z Dobrego Miasta dzwoni do kogoś innego?",
+  intro: "Mała firma często traci zapytania nie dlatego, że robi złą robotę, ale dlatego, że klient jej nie widzi. Oto cztery powody.",
   items: [
-    { title: "Pozycjonowanie w Google", body: "Frazy, które wpisują Twoi klienci: usługa plus Dobre Miasto, a gdy trzeba, także Olsztyn i okoliczne gminy." },
-    { title: "Wizytówka Google i Mapy", body: "Kompletna wizytówka, opinie i te same dane firmy (nazwa, adres, telefon) na stronie i w katalogach." },
-    { title: "Polecenia w ChatGPT i Gemini", body: "Treści i wzmianki, z których asystenci AI biorą odpowiedź na pytanie „kogo polecasz w Dobrym Mieście”." },
-    { title: "Strona, która odpowiada klientom", body: "Dla firm bez dobrej strony: usługi, ceny, dojazd i opinie w jednym miejscu. Wcześniej sprawdzisz sam, czego brakuje." },
+    { title: "Nie ma Cię tam, gdzie klient patrzy", body: "Klient wpisuje w Google lub w Mapy usługę i „Dobre Miasto”. Jeśli wizytówka jest niekompletna, a strona nie mówi, co robisz i za ile, wybierze firmę, którą widzi." },
+    { title: "Klient pyta AI, a Ty nie wiesz, co odpowiada", body: "Z narzędzi AI korzystało w 2026 roku 39,8% osób w Polsce, ale używało ich tylko 17,8% firm (GUS, dane dla kraju). Klienci są więc dalej niż większość firm, które chcą do nich dotrzeć." },
+    { title: "Nie masz czasu na marketing", body: "W województwie 96,9% firm zatrudnia do 9 osób (GUS, 30.06.2026). Zwykle nie ma kto zajmować się wizytówką, opiniami i treścią strony." },
+    { title: "Nie wiesz, co dziś widzi klient", body: "Łatwo nie zajrzeć, co Google, Mapy i ChatGPT pokazują o Twojej firmie. Bez tego nie wiadomo, co poprawić najpierw." },
   ],
+  note: "Dane GUS dotyczą całego kraju lub województwa, nie samego Dobrego Miasta. Nie mówią, ile osób szuka dziś lokalnych usług w AI.",
+  bridge: "Zaczynamy od tego ostatniego punktu: sprawdzamy, co widzi Twój klient. To bezpłatne.",
+};
+
+export const DOBRE_MIASTO_SERVICES = {
+  h2: "Jak to naprawiamy? Co robimy dla firm z Dobrego Miasta",
+  items: [
+    { title: "Jesteś w Google na frazy Twoich klientów", body: "Pozycjonujemy frazy, które klienci naprawdę wpisują: usługa plus Dobre Miasto, a gdy trzeba, także Olsztyn i okoliczne gminy." },
+    { title: "Wizytówka w Mapach Google w komplecie", body: "Kompletna wizytówka, opinie i te same dane firmy (nazwa, adres, telefon) na stronie i w katalogach, żeby klient i Google widzieli to samo." },
+    { title: "ChatGPT i Gemini mają z czego Cię polecić", body: "Treści i wzmianki, z których asystenci AI biorą odpowiedź na pytanie „kogo polecasz w Dobrym Mieście”." },
+    { title: "Strona, która odpowiada, zanim klient zapyta", body: "Dla firm bez dobrej strony: usługi, ceny, dojazd i opinie w jednym miejscu. Wcześniej sprawdzisz sam, czego brakuje." },
+  ],
+};
+
+export const DOBRE_MIASTO_BENEFITS: BenefitsBlock = {
+  h2: "Co dostajesz, pracując z BoostNow?",
+  items: [
+    { title: "Wiesz, co widzi klient", body: "Bezpłatny audyt: sprawdzamy Google, Mapy i ChatGPT i dostajesz listę rzeczy do poprawy. Wdrożysz je sam albo z nami." },
+    { title: "Znasz cenę, zanim zdecydujesz", body: "Od 800 zł netto miesięcznie. Dokładną kwotę podajemy po audycie, a nie po kilku spotkaniach." },
+    { title: "Raport co miesiąc", body: "Pozycje w Google i w Mapach oraz to, czy ChatGPT, Gemini i Perplexity wymieniają Twoją firmę. Widzisz, za co płacisz." },
+    { title: "Bez długich umów", body: "Nie wiążemy klientów długimi umowami. Zostajesz, jeśli raport Ci się podoba." },
+    { title: "Agencja z Dobrego Miasta", body: "Siedziba BoostNow: ul. Marii Konopnickiej 11, 20 km od Olsztyna. Znamy lokalny rynek, bo tu pracujemy." },
+    { title: "Uczciwie o wynikach", body: "Nikt nie może zagwarantować miejsca w Google ani w ChatGPT, więc tego nie obiecujemy. Pokazujemy za to pomiar." },
+  ],
+};
+
+export const DOBRE_MIASTO_CTA: CtaBandCopy = {
+  h2: "Zobacz, co klient znajduje o Twojej firmie",
+  body: "Bezpłatny audyt: Google, Mapy i ChatGPT. Odpowiadamy w ciągu 24 godzin, a do niczego się nie zobowiązujesz.",
+  cta: "Zamów bezpłatny audyt",
+};
+
+export const DOBRE_MIASTO_CTA2: CtaBandCopy = {
+  h2: "Chcesz być wśród firm, które klient widzi?",
+  body: "Zacznij od bezpłatnego audytu. Potem decydujesz, czy chcesz iść dalej.",
+  cta: "Zamów bezpłatny audyt",
 };
 
 export const DOBRE_MIASTO_CHECK = {
@@ -149,6 +188,10 @@ export const DOBRE_MIASTO_FAQ = [
   {
     q: "Kiedy zobaczę efekty?",
     a: "Z naszych wdrożeń: pierwsze cytowania w Perplexity pojawiają się po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Sklep SU-2 Kiteboards z Olsztyna doszedł do TOP 1 w Google w 120 dni.",
+  },
+  {
+    q: "Co jeśli po audycie nie będę chciał kontynuować?",
+    a: "Audyt jest bezpłatny i do niczego nie zobowiązuje. Dostajesz wynik i listę rzeczy do poprawy, które możesz wdrożyć sam albo z nami. Długich umów nie ma.",
   },
   {
     q: "Czy gwarantujecie pierwsze miejsce w Google?",

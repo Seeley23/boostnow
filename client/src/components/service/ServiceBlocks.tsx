@@ -19,8 +19,11 @@ import {
   PACKS_LEAD,
   SAMPLES,
   SAMPLE_INTRO,
+  type BenefitsBlock,
   type ChartData,
+  type CtaBandCopy,
   type Guide,
+  type PainBlock,
   type Pack,
   type ProofItem,
 } from "@shared/serviceBlocks";
@@ -62,6 +65,62 @@ export function ProofStrip({ items }: { items: ProofItem[] }) {
         ))}
       </dl>
     </div>
+  );
+}
+
+export function PainSection({ id, pain, tone = "paper" }: { id: string; pain: PainBlock; tone?: "white" | "paper" }) {
+  return (
+    <section className={`${ui.section} ${tone === "white" ? "bg-white" : ""}`} aria-labelledby={id}>
+      <div className={ui.container}>
+        <h2 id={id} className={ui.h2}>{pain.h2}</h2>
+        <p className={`mt-5 ${ui.body}`}>{pain.intro}</p>
+        <ul className="mt-8 space-y-6">
+          {pain.items.map((it) => (
+            <li key={it.title} className="border-l-4 border-[#14161c] pl-4">
+              <h3 className="font-heading text-xl font-bold">{it.title}</h3>
+              <p className={`mt-1 ${ui.body}`}>{it.body}</p>
+            </li>
+          ))}
+        </ul>
+        {pain.note && <p className="mt-6 text-sm text-[#555a66]">{pain.note}</p>}
+        {pain.more && (
+          <p className="mt-4"><Link href={pain.more.href} className={`font-semibold ${linkCls}`}>{pain.more.label}</Link></p>
+        )}
+        <p className="mt-8 text-lg font-semibold">{pain.bridge}</p>
+      </div>
+    </section>
+  );
+}
+
+export function BenefitsSection({ id, benefits, tone = "white" }: { id: string; benefits: BenefitsBlock; tone?: "white" | "paper" }) {
+  return (
+    <section className={`${ui.section} ${tone === "white" ? "bg-white" : ""}`} aria-labelledby={id}>
+      <div className={ui.wide}>
+        <h2 id={id} className={ui.h2}>{benefits.h2}</h2>
+        <ul className="mt-8 grid gap-5 sm:grid-cols-2">
+          {benefits.items.map((it) => (
+            <li key={it.title} className="rounded-xl border border-[#dcd8cf] bg-[#f7f5f0] p-5">
+              <h3 className="font-heading text-lg font-bold"><span aria-hidden="true" className="mr-2 bg-[#c7ff4e] px-1">✓</span>{it.title}</h3>
+              <p className={`mt-2 ${ui.body}`}>{it.body}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+export function CtaBand({ copy }: { copy: CtaBandCopy }) {
+  return (
+    <section className="px-4 sm:px-6 py-12 sm:py-14" aria-label={copy.h2}>
+      <div className={`${ui.wide} rounded-2xl bg-[#0b1020] px-6 py-8 text-[#f7f5f0] sm:px-10 sm:py-10`}>
+        <p className="font-heading text-2xl font-bold leading-tight sm:text-3xl">{copy.h2}</p>
+        <p className="mt-3 max-w-2xl text-[1.0625rem] leading-relaxed text-[#d9dce3]">{copy.body}</p>
+        <a href={`#${GEO_FORM_ID}`} className={`mt-6 inline-flex min-h-12 items-center justify-center rounded-lg bg-[#c7ff4e] px-7 py-3.5 text-base font-semibold text-[#0b1020] hover:bg-[#d8ff7d] ${ui.focus}`}>
+          {copy.cta}
+        </a>
+      </div>
+    </section>
   );
 }
 

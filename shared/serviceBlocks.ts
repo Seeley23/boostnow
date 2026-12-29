@@ -13,6 +13,23 @@ export const CONTACT_EMAIL = "kontakt@boostnow.pl";
 
 export interface ProofItem { value: string; label: string }
 
+/** Sales blocks shared by the three local offer pages (pain, benefits, call to action). */
+export interface PainBlock {
+  h2: string;
+  intro: string;
+  items: { title: string; body: string }[];
+  /** Plain-language limits of the figures quoted in the items. */
+  note?: string;
+  more?: { href: string; label: string };
+  /** One sentence that turns the problem into the offer. */
+  bridge: string;
+}
+export interface BenefitsBlock { h2: string; items: { title: string; body: string }[] }
+export interface CtaBandCopy { h2: string; body: string; cta: string }
+
+/** Under every hero CTA. Both facts come from FORM_ASIDE below. */
+export const HERO_MICROCOPY = "Odpowiadamy w ciągu 24 godzin. Do niczego się nie zobowiązujesz.";
+
 export const PROOF_AUDIT: ProofItem[] = [
   { value: "0 zł", label: "kosztuje audyt na start" },
   { value: "24 h", label: "odpowiadamy na zgłoszenie" },

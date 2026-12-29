@@ -4,6 +4,8 @@
  * /mnt/project-files/boostnow/badanie-rynku-lokalnego-olsztyn-dobre-miasto-2026-12-29.md).
  * No competitor names, no own weak numbers.
  */
+import type { BenefitsBlock, CtaBandCopy, PainBlock } from "./serviceBlocks";
+
 export interface LocalOffer {
   id: string;
   path: string;
@@ -12,6 +14,10 @@ export interface LocalOffer {
   breadcrumb: string;
   hero: { eyebrow: string; h1: string; lead: string; price: string; cta: string };
   answer: string;
+  pain: PainBlock;
+  benefits: BenefitsBlock;
+  cta: CtaBandCopy;
+  cta2: CtaBandCopy;
   services: { h2: string; items: { title: string; body: string }[] };
   market: { h2: string; intro: string; table: { head: string[]; rows: string[][] }; body: string[]; note: string };
   price: { h2: string; start: string; monthly: string; body: string; more: { href: string; label: string } };
@@ -40,29 +46,63 @@ export const STRONY_OLSZTYN: LocalOffer = {
   id: "strony-olsztyn",
   path: "/strony-internetowe-olsztyn",
   seo: {
-    title: "Strony internetowe Olsztyn widoczne w Google i ChatGPT",
-    description: "Strony internetowe w Olsztynie od 1000 zł: gotowe pod Google, Mapy i ChatGPT. Umów bezpłatną rozmowę.",
+    title: "Strony internetowe Olsztyn od 1000 zł z ceną i kontaktem",
+    description: "Strona firmowa w Olsztynie od 1000 zł: cena, kontakt i opinie na wierzchu, gotowa pod Google i ChatGPT. Umów bezpłatną rozmowę.",
     canonical: "https://boostnow.pl/strony-internetowe-olsztyn",
   },
   schemaName: "Strony internetowe dla firm z Olsztyna",
   breadcrumb: "Strony internetowe Olsztyn",
   hero: {
     eyebrow: "Strony internetowe · Olsztyn",
-    h1: "Strona firmowa w Olsztynie, którą klienci znajdą w Google i ChatGPT",
-    lead: "Klient szuka Twojej usługi w Olsztynie. Trafia na stronę, która mówi, co robisz, ile to kosztuje i jak się z Tobą skontaktować, albo na stronę konkurenta.",
+    h1: "Strona firmowa w Olsztynie, na której klient od razu znajdzie cenę i kontakt",
+    lead: "Klient szuka usługi w Olsztynie i otwiera kilka stron. Zostaje na tej, która mówi, co robisz, ile to kosztuje i jak się skontaktować. Czy to jest Twoja?",
     price: "Strona firmowa od 1000 zł. Start: bezpłatna rozmowa.",
-    cta: "Umów bezpłatną rozmowę",
+    cta: "Umów bezpłatną rozmowę o stronie",
   },
   answer:
     "BoostNow tworzy strony internetowe dla firm z Olsztyna i okolic od początku przygotowane pod Google, Mapy Google i odpowiedzi ChatGPT: z krótką odpowiedzią na pytania klientów, cennikiem, danymi firmy i opiniami. Strona kosztuje od 1000 zł, a dokładną cenę podajemy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. Nikt nie może zagwarantować miejsca w Google, dlatego sama strona to dobry start, a pozycjonowanie to osobna decyzja.",
-  services: {
-    h2: "Co dostajesz w stronie firmowej z Olsztyna?",
+  pain: {
+    h2: "Co sprawia, że klient wychodzi ze strony firmy z Olsztyna?",
+    intro: "Sprawdziliśmy 464 strony firm z Olsztyna i powiatu (29.12.2026). Odpowiedziało 328 stron i tylko od nich liczymy odsetki. W tej próbie:",
     items: [
-      { title: "Strona, która odpowiada klientom", body: "Usługi, ceny lub widełki, dojazd, godziny i opinie w jednym miejscu, tak żeby klient nie musiał dzwonić po podstawowe informacje." },
-      { title: "Przygotowanie pod Google i Mapy", body: "Tytuły, opisy i dane firmy (nazwa, adres, telefon) takie same na stronie i w wizytówce Google." },
-      { title: "Przygotowanie pod ChatGPT i Gemini", body: "Krótkie odpowiedzi na pytania klientów i dane strukturalne, z których asystenci AI mogą wziąć informację o Twojej firmie." },
+      { title: "60,7% stron nie pokazuje ceny", body: "Klient, który nie widzi ceny, musi zadzwonić albo napisać, żeby dowiedzieć się podstaw. Strona z ceną odpowiada na to pytanie od razu." },
+      { title: "51,2% nie ma przycisku „zadzwoń”", body: "Na telefonie klient musi przepisywać numer. Przycisk dzwoni jednym dotknięciem." },
+      { title: "92,4% nie ma zapisu online", body: "Klient, który szuka po godzinach, nie ma jak się umówić. Ten wynik jest mniej pewny niż pozostałe (opis w badaniu)." },
+      { title: "57,3% nie ma danych firmy w kodzie strony", body: "Z tych danych korzystają Google i asystenci AI, kiedy mają powiedzieć, czym zajmuje się firma." },
+    ],
+    note: "To jedna próba z jednego dnia, adresy z OpenStreetMap, wynik robi automat. Brak ceny na stronie nie znaczy, że firma jej nie podaje: może robić to przez telefon.",
+    more: { href: "/olsztyn", label: "Pełne badanie, metoda i ograniczenia →" },
+    bridge: "Każdą z tych luk zamykamy w stronie od BoostNow.",
+  },
+  services: {
+    h2: "Jak wygląda strona, która nie traci klientów?",
+    items: [
+      { title: "Cena, usługi i opinie w jednym miejscu", body: "Usługi, ceny lub widełki, dojazd, godziny i opinie, tak żeby klient nie musiał dzwonić po podstawowe informacje." },
+      { title: "Google i Mapy widzą to samo co klient", body: "Tytuły, opisy i dane firmy (nazwa, adres, telefon) takie same na stronie i w wizytówce Google." },
+      { title: "ChatGPT i Gemini mają z czego Cię opisać", body: "Krótkie odpowiedzi na pytania klientów i dane strukturalne, z których asystenci AI mogą wziąć informację o Twojej firmie." },
       { title: "Wygodna na telefonie", body: "Większość klientów lokalnych sprawdza firmę na telefonie, więc stronę projektujemy najpierw na telefon." },
     ],
+  },
+  benefits: {
+    h2: "Co dostajesz, zamawiając stronę w BoostNow?",
+    items: [
+      { title: "Jasna cena startowa", body: "Strona firmowa od 1000 zł. Dokładną cenę podajemy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji." },
+      { title: "Wycena z zakresem prac przed startem", body: "Najpierw rozmowa, potem wycena. Projektujemy i uruchamiamy stronę dopiero po Twojej akceptacji." },
+      { title: "Strona gotowa pod Google, Mapy i AI", body: "Nie musisz dopłacać za to, żeby wyszukiwarki i asystenci AI rozumieli, czym się zajmujesz." },
+      { title: "Odpowiedź w 24 godziny", body: "Odzywamy się w ciągu doby od zgłoszenia, a pierwsza rozmowa jest bezpłatna." },
+      { title: "Firma spod Olsztyna", body: "Siedziba w Dobrym Mieście, 20 km od Olsztyna. Firmy z innych miast obsługujemy zdalnie." },
+      { title: "Uczciwie o widoczności", body: "Sama strona to dobry start, ale nikt nie może zagwarantować miejsca w Google. Pozycjonowanie to osobna decyzja, gdy będziesz jej potrzebować." },
+    ],
+  },
+  cta: {
+    h2: "Pokaż klientom cenę, kontakt i opinie",
+    body: "Umów bezpłatną rozmowę. Odpowiadamy w ciągu 24 godzin, a wycenę dostajesz przed startem prac.",
+    cta: "Umów bezpłatną rozmowę",
+  },
+  cta2: {
+    h2: "Zamień odwiedzających w zapytania",
+    body: "Podaj adres obecnej strony albo nazwę firmy. Powiemy, co zmienić.",
+    cta: "Umów bezpłatną rozmowę",
   },
   market: {
     h2: "Rynek lokalny w liczbach: ilu masz konkurentów w Olsztynie i czy mają stronę?",
@@ -98,6 +138,7 @@ export const STRONY_OLSZTYN: LocalOffer = {
     { q: "Ile kosztuje strona internetowa w Olsztynie?", a: "Strony firmowe w BoostNow kosztują od 1000 zł. Dokładną cenę ustalamy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. W 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres." },
     { q: "Czy strona od BoostNow będzie widoczna w Google?", a: "Przygotowujemy ją pod Google, Mapy i AI, ale nikt nie może zagwarantować miejsca w wynikach. Widoczność w czasie to osobna usługa, czyli pozycjonowanie." },
     { q: "Czy pracujecie z firmami spoza Olsztyna?", a: "Tak. Siedziba BoostNow jest w Dobrym Mieście, 20 km od Olsztyna, a firmy z innych miast obsługujemy zdalnie." },
+    { q: "Czy dostanę wycenę, zanim zacznie się praca?", a: "Tak. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac. Projektujemy i uruchamiamy stronę dopiero po Twojej akceptacji." },
     { q: "Czy potrzebuję strony, skoro mam profil w mediach społecznościowych?", a: "Własną stronę ma 70,7% firm w Polsce, a z mediów społecznościowych korzysta 48,6% (GUS, 2026). Strona to jedyne miejsce, nad którym masz pełną kontrolę, i z niej korzystają Google oraz asystenci AI." },
   ],
   links: [
@@ -112,21 +153,33 @@ export const AI_OLSZTYN: LocalOffer = {
   id: "ai-olsztyn",
   path: "/pozycjonowanie-w-ai-olsztyn",
   seo: {
-    title: "Pozycjonowanie w AI Olsztyn: czy ChatGPT zna Twoją firmę?",
-    description: "Sprawdź, czy ChatGPT poleca Twoją firmę z Olsztyna. Bezpłatny audyt, potem od 800 zł netto/mies. Bez obietnic miejsca w AI.",
+    title: "Pozycjonowanie w AI Olsztyn: czy ChatGPT poleca Ciebie?",
+    description: "Sprawdź za 0 zł, kogo ChatGPT poleca w Olsztynie zamiast Ciebie. Potem od 800 zł netto/mies., bez długich umów.",
     canonical: "https://boostnow.pl/pozycjonowanie-w-ai-olsztyn",
   },
   schemaName: "Pozycjonowanie w AI i ChatGPT dla firm z Olsztyna",
   breadcrumb: "Pozycjonowanie w AI Olsztyn",
   hero: {
     eyebrow: "Pozycjonowanie w AI · Olsztyn",
-    h1: "Czy ChatGPT poleca Twoją firmę z Olsztyna? Sprawdzimy i poprawimy",
-    lead: "Klient pyta ChatGPT o dobrego fachowca w Olsztynie. W odpowiedzi pada kilka firm. Czy Twoja jest wśród nich?",
+    h1: "Klient pyta ChatGPT o firmę z Olsztyna. Wymieni Ciebie czy konkurenta?",
+    lead: "Klient pyta ChatGPT o dobrego fachowca w Olsztynie i dostaje kilka nazw. Jeśli Twojej nie ma wśród nich, nie zadzwoni, bo nie wie, że istniejesz. Sprawdzimy to za darmo.",
     price: "Start: bezpłatny audyt. Potem od 800 zł netto miesięcznie.",
-    cta: "Zamów bezpłatny audyt",
+    cta: "Sprawdź, kogo ChatGPT poleca (0 zł)",
   },
   answer:
     "Pozycjonowanie w AI (GEO) to praca nad tym, żeby ChatGPT, Gemini i Perplexity wymieniały Twoją firmę, gdy klient z Olsztyna pyta o usługę. BoostNow zaczyna od bezpłatnego audytu, potem pozycjonowanie w Google, Mapach i AI kosztuje od 800 zł netto miesięcznie. Nikt nie może zagwarantować polecenia w ChatGPT, dlatego co miesiąc pokazujemy, czy i gdzie AI wymienia Twoją firmę.",
+  pain: {
+    h2: "Dlaczego ChatGPT może nie znać Twojej firmy?",
+    intro: "Nie dlatego, że robisz coś źle. Zwykle z czterech powodów, które da się sprawdzić i poprawić.",
+    items: [
+      { title: "Klienci są w AI szybciej niż firmy", body: "W 2026 roku z narzędzi AI korzystało 39,8% osób w Polsce, a używało ich 17,8% firm (GUS, dane dla kraju). Zapytanie o fachowca coraz częściej trafia do asystenta, a nie do Google." },
+      { title: "Polecane firmy mają więcej opinii", body: "Polska agencja sprawdziła 54 pytania o lokalne firmy z 9 branż w 6 miastach (listopad 2026). Firmy polecone przez ChatGPT miały medianę 232 opinii w Google, a pozostałe z czołówki Map 102. To związek, nie dowód przyczyny." },
+      { title: "Roboty AI mogą nie mieć wstępu na Twoją stronę", body: "W naszym badaniu 568 polskich sklepów (29.12.2026) 21,5% odrzucało kodem serwera co najmniej jednego z sześciu robotów AI. To sklepy, nie firmy z Olsztyna, ale taką blokadę łatwo przeoczyć: na naszej własnej stronie hosting blokował roboty AI bez naszej wiedzy." },
+      { title: "Odpowiedzi AI się zmieniają", body: "W naszym teście 3 serii po 20 pytań o zakup produktów ta sama trójka sklepów we wszystkich seriach pojawiła się tylko przy 1 z 20 pytań. Jedno sprawdzenie niczego nie przesądza, dlatego mierzymy co miesiąc." },
+    ],
+    note: "Dane GUS są dla całego kraju. Badanie opinii dotyczy 6 większych miast, bez Olsztyna. Nasze testy dotyczą sklepów, jedno konto, krótki odstęp między seriami, więc to ilustracja, nie wyrok dla firm lokalnych.",
+    bridge: "Zaczynamy od sprawdzenia, kogo ChatGPT poleca w Twojej branży w Olsztynie. To bezpłatne.",
+  },
   services: {
     h2: "Co robimy, żeby AI znało Twoją firmę?",
     items: [
@@ -135,6 +188,27 @@ export const AI_OLSZTYN: LocalOffer = {
       { title: "Wzmianki w miejscach, z których czyta AI", body: "Wizytówka Google, katalogi i strony z opiniami. Te same dane firmy wszędzie." },
       { title: "Raport co miesiąc", body: "Pozycje w Google i Mapach oraz to, czy i jak AI wymienia Twoją firmę." },
     ],
+  },
+  benefits: {
+    h2: "Co dostajesz od BoostNow?",
+    items: [
+      { title: "Wiesz, kogo ChatGPT poleca zamiast Ciebie", body: "Bezpłatny audyt: zadajemy ChatGPT, Gemini i Perplexity pytania Twoich klientów i pokazujemy, kogo wymieniają i skąd to biorą." },
+      { title: "Lista rzeczy do poprawy", body: "Po audycie dostajesz wynik i listę zmian. Możesz je wdrożyć sam albo z nami." },
+      { title: "Google, Mapy i AI w jednej usłudze", body: "Od 800 zł netto miesięcznie. Dokładną cenę podajemy po audycie." },
+      { title: "Raport, który pokazuje zmiany", body: "Powtarzamy te same pytania co miesiąc, więc widzisz, czy AI zaczyna Cię wymieniać." },
+      { title: "Bez długich umów", body: "Nie wiążemy klientów długimi umowami." },
+      { title: "Uczciwie o efektach", body: "Nikt nie może zagwarantować polecenia w ChatGPT, więc tego nie obiecujemy. Mierzymy i pokazujemy wynik." },
+    ],
+  },
+  cta: {
+    h2: "Dowiedz się, czy ChatGPT zna Twoją firmę",
+    body: "Bezpłatny audyt. Odpowiadamy w ciągu 24 godzin, a do niczego się nie zobowiązujesz.",
+    cta: "Zamów bezpłatny audyt",
+  },
+  cta2: {
+    h2: "Niech klient, który pyta AI, trafi na Ciebie",
+    body: "Zacznij od bezpłatnego audytu. Potem decydujesz, czy chcesz iść dalej.",
+    cta: "Zamów bezpłatny audyt",
   },
   market: {
     h2: "Rynek lokalny w liczbach: jak firmy i klienci używają AI?",
@@ -169,6 +243,7 @@ export const AI_OLSZTYN: LocalOffer = {
   faq: [
     { q: "Czym jest pozycjonowanie w AI?", a: "To działania, dzięki którym asystenci AI (ChatGPT, Gemini, Perplexity) częściej wymieniają Twoją firmę w odpowiedziach: porządne dane firmy, strona z krótkimi odpowiedziami i wzmianki w źródłach, z których AI czerpie wiedzę." },
     { q: "Ile kosztuje pozycjonowanie w AI w Olsztynie?", a: "W BoostNow zaczynasz od bezpłatnego audytu. Pozycjonowanie kosztuje od 800 zł netto miesięcznie i obejmuje Google, Mapy oraz widoczność w ChatGPT. Dokładną cenę podajemy po audycie." },
+    { q: "Co dostanę po bezpłatnym audycie?", a: "Wynik audytu: kogo ChatGPT, Gemini i Perplexity polecają w Twojej branży w Olsztynie i z jakich stron to biorą, oraz listę rzeczy do poprawy. Możesz je wdrożyć sam albo z nami, a audyt do niczego Cię nie zobowiązuje." },
     { q: "Czy gwarantujecie, że ChatGPT poleci moją firmę?", a: "Nie. Nikt nie może tego zagwarantować. Pokazujemy za to co miesiąc, czy i jak AI wymienia Twoją firmę, i co zmieniamy." },
     { q: "Kiedy zobaczę efekty?", a: "Z naszych wdrożeń: pierwsze cytowania w Perplexity pojawiają się po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. To obserwacje z kilku wdrożeń, nie obietnica." },
   ],
