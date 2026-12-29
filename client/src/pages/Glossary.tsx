@@ -190,7 +190,7 @@ const glossaryItems: GlossaryItem[] = [
         "id": "co-to-jest-seo",
         "title": "Co to jest SEO",
         "description": "Wyjaśnienie dla właścicieli firm",
-        "url": "/blog/co-to-jest-seo"
+        "url": "/blog/seo-co-to"
       },
       {
         "id": "seo-dla-sklepu-internetowego",
