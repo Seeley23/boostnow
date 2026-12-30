@@ -134,7 +134,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
               </div>
               <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
             </div>
-            {showBuild && <HeroBuild />}
+            {p.example && <HeroBuild example={p.example} />}
           </div>
           <ProofStrip countUp={showBuild} items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
         </section>
