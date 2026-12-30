@@ -17,5 +17,15 @@
 - W treści nie piszemy o konkurencji ani o tym, że zrobiliśmy wpis w odpowiedzi na cudzy artykuł. Autorów badań, które są agencjami, opisujemy neutralnie („polska agencja”, „raport z listopada 2026”).
 - Przy odświeżaniu wpisu sprawdź, czy liczby nie są nieaktualne (np. udział ruchu z AI).
 
+## Prosty, precyzyjny język (polecenie właściciela, 30.12.2026)
+Cel: najmniejsze tarcie poznawcze czytelnika. Piszemy tak, żeby właściciel małej firmy zrozumiał zdanie za pierwszym razem, bez wiedzy o stronach i marketingu.
+- Klątwa wiedzy: nie zakładaj, że czytelnik zna nasze pojęcia. Zamiast abstrakcji (zakres prac, realizacja, uruchomienie, widoczność, opowiadać o firmie) pisz o konkretnych rzeczach i czynnościach: co zrobimy, ile to kosztuje, do kiedy, co klient zobaczy, jaki przycisk kliknie.
+- Żargon i skróty (podstrony, funkcje, widełki, dane strukturalne, AI) tłumacz zwykłymi słowami albo pomiń.
+- Nie komplikuj, żeby brzmieć mądrze. Prosty tekst czyta się płynniej i autor wydaje się kompetentniejszy.
+- Zdania aktywne, z podmiotem: „Zrobimy stronę”, nie „Strona zostanie wykonana”.
+- Bez asekuracji (zwykle, w pewnym stopniu, raczej) i bez cudzysłowów dystansujących. Wyjątek: ograniczenia badań i brak gwarancji miejsca w Google podajemy wprost.
+- Bez języka „swoich”: nie szyfrujemy treści pod branżę ani instytucję. Używamy słów klienta.
+- Szablon z innej strony nie jest dowodem, że zdanie jest dobre. Każde zdanie sprawdzamy testem: czy właściciel firmy zrozumie je od razu?
+
 ## Pozostałe zasady
 - Pełne zasady treści, faktów i publikacji: `.seoagent/context.md` i `.seoagent/content-plan-30.md`.

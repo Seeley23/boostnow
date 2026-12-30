@@ -205,7 +205,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
         <section className={`${ui.section}`} aria-labelledby="dm-steps">
           <div className={ui.container}>
             <h2 id="dm-steps" className={ui.h2}>{p.steps.h2}</h2>
-            <StepsTimeline steps={p.steps.steps} endNote={showBuild ? "Realizacja: od 5 dni roboczych" : undefined} />
+            <StepsTimeline steps={p.steps.steps} endNote={showBuild ? "Strona gotowa od 5 dni roboczych" : undefined} />
           </div>
         </section>
 
