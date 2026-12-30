@@ -1,14 +1,41 @@
 /** Generic local offer page for the Olsztyn pages (copy in shared/localOfferPages.ts). */
+import { useEffect, useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
 import { PAPER, ui } from "@/components/audit/auditUi";
 import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
 import type { LocalOffer } from "@shared/localOfferPages";
-import { CHART_AI, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, HERO_MICROCOPY, PROOF_AUDIT, PROOF_STRONY } from "@shared/serviceBlocks";
+import { CHART_AI, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, HERO_MICROCOPY, PROOF_AUDIT, PROOF_STRONY, PROOF_STRONY_DM } from "@shared/serviceBlocks";
 import { BenefitsSection, CtaBand, DataChart, FormSection, GuideCards, PackageCards, PainSection, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 const linkCls = `underline underline-offset-2 ${ui.focus}`;
+
+/** Mobile-only bar with price and CTA; shows after the hero, hides when the form is on screen. */
+function StickyCta({ price, cta }: { price: string; cta: string }) {
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    const onScroll = () => {
+      const form = document.getElementById(GEO_FORM_ID);
+      const formTop = form ? form.getBoundingClientRect().top : Infinity;
+      setShow(window.scrollY > 600 && formTop > window.innerHeight * 0.85);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+  return (
+    <div
+      aria-hidden={!show}
+      className={`fixed inset-x-0 bottom-0 z-40 border-t border-[#d9dce3] bg-white/95 px-4 py-3 shadow-[0_-4px_16px_rgba(11,16,32,0.08)] backdrop-blur transition-transform duration-300 sm:hidden ${show ? "translate-y-0" : "translate-y-full"}`}
+    >
+      <div className="flex items-center justify-between gap-3">
+        <p className="text-sm font-semibold leading-tight">{price}</p>
+        <a href={`#${GEO_FORM_ID}`} tabIndex={show ? 0 : -1} className={`${ui.cta} ${ui.focus} !px-4 !py-2 text-sm`}>{cta}</a>
+      </div>
+    </div>
+  );
+}
 
 export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
   return (
@@ -45,7 +72,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
             </div>
             <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
           </div>
-          <ProofStrip items={p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
+          <ProofStrip items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
         </section>
 
         <section className={`${ui.section} bg-white`} aria-labelledby="dm-answer">
@@ -125,6 +152,23 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           </p>
         </PackageCards>
 
+        {p.portfolio && (
+          <section className={`${ui.section}`} aria-labelledby="dm-portfolio">
+            <div className={ui.container}>
+              <h2 id="dm-portfolio" className={ui.h2}>{p.portfolio.h2}</h2>
+              <p className={`mt-3 ${ui.body}`}>{p.portfolio.intro}</p>
+              <ul className="mt-4 space-y-3">
+                {p.portfolio.items.map((it) => (
+                  <li key={it.href}>
+                    <a href={it.href} target="_blank" rel="noopener" className={linkCls}>{it.name}</a>
+                    <span className={`block ${ui.body}`}>{it.desc}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+
         <section className={`${ui.section} bg-white`} aria-labelledby="dm-area">
           <div className={ui.container}>
             <h2 id="dm-area" className={ui.h2}>Zobacz też</h2>
@@ -176,6 +220,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           <Link href="/regulamin" className={linkCls}>Regulamin</Link>
         </div>
       </footer>
+      <StickyCta price={p.price.monthly} cta={p.hero.cta.replace(/ o stronie$/, "")} />
     </div>
   );
 }

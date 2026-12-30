@@ -5,7 +5,7 @@
  * shared/serviceBlocks.ts. All blocks render the same HTML on the server and in
  * the browser (no window access), so the static prerender stays valid.
  */
-import { useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link } from "wouter";
 import { ui } from "@/components/audit/auditUi";
 import { GEO_FORM_ID } from "@shared/geoService";
@@ -124,6 +124,34 @@ export function CtaBand({ copy }: { copy: CtaBandCopy }) {
   );
 }
 
+/**
+ * Bar that grows from 0 to its value when scrolled into view. The server and
+ * the first client render show the final width (prerender and no-JS stay
+ * correct); the animation only arms after mount, and never with
+ * prefers-reduced-motion.
+ */
+function GrowBar({ pct, className }: { pct: number; className: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [w, setW] = useState(pct);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) return; // already visible: keep static
+    setW(0);
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        setW(pct);
+        io.disconnect();
+      }
+    }, { threshold: 0.4 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [pct]);
+  return <div ref={ref} className={`${className} transition-[width] duration-1000 ease-out`} style={{ width: `${w}%` }} />;
+}
+
 export function DataChart({ chart, id, tone = "white" }: { chart: ChartData; id: string; tone?: "white" | "paper" }) {
   const max = chart.max ?? 100;
   return (
@@ -145,14 +173,14 @@ export function DataChart({ chart, id, tone = "white" }: { chart: ChartData; id:
                 {r.before !== undefined && (
                   <div className="mt-2 flex items-center gap-3">
                     <div aria-hidden="true" className="h-4 flex-1 rounded-sm bg-[#e8e5dd]">
-                      <div className="h-4 rounded-sm bg-[#b7b9c2]" style={{ width: `${(r.before / max) * 100}%` }} />
+                      <GrowBar className="h-4 rounded-sm bg-[#b7b9c2]" pct={(r.before / max) * 100} />
                     </div>
                     <span className="w-36 shrink-0 whitespace-nowrap text-right text-sm tabular-nums text-[#555a66]">{chart.beforeLabel}: {fmt(r.before, chart.unit)}</span>
                   </div>
                 )}
                 <div className="mt-2 flex items-center gap-3">
                   <div aria-hidden="true" className="h-4 flex-1 rounded-sm bg-[#e8e5dd]">
-                    <div className="h-4 rounded-sm bg-[#0b1020]" style={{ width: `${(r.now / max) * 100}%` }} />
+                    <GrowBar className="h-4 rounded-sm bg-[#0b1020]" pct={(r.now / max) * 100} />
                   </div>
                   <span className="w-36 shrink-0 whitespace-nowrap text-right font-semibold tabular-nums">{r.before !== undefined ? `${chart.nowLabel}: ` : ""}{fmt(r.now, chart.unit)}</span>
                 </div>

@@ -68,6 +68,30 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://boostnow.pl/dobre-miasto</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://boostnow.pl/strony-internetowe-olsztyn</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://boostnow.pl/strony-internetowe-dobre-miasto</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://boostnow.pl/pozycjonowanie-w-ai-olsztyn</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://boostnow.pl/regulamin</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>yearly</changefreq>

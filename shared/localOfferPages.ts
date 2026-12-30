@@ -26,6 +26,10 @@ export interface LocalOffer {
   faq: { q: string; a: string }[];
   links: { href: string; label: string }[];
   offer: { name: string; minPrice?: number; oneTime?: boolean };
+  /** Optional portfolio block: external links to client sites (shown with consent). */
+  portfolio?: { h2: string; intro: string; items: { name: string; href: string; desc: string }[] };
+  /** City used in schema areaServed (default Olsztyn). */
+  areaCity?: string;
 }
 
 const MARKET_TABLE = {
@@ -145,6 +149,7 @@ export const STRONY_OLSZTYN: LocalOffer = {
     { href: "/olsztyn", label: "Pozycjonowanie w Olsztynie" },
     { href: "/pozycjonowanie-w-ai-olsztyn", label: "Pozycjonowanie w AI w Olsztynie" },
     { href: "/dobre-miasto", label: "SEO w Dobrym Mieście" },
+    { href: "/strony-internetowe-dobre-miasto", label: "Strony internetowe w Dobrym Mieście" },
   ],
   offer: { name: "Strona internetowa dla firmy z Olsztyna", minPrice: 1000, oneTime: true },
 };
@@ -256,4 +261,131 @@ export const AI_OLSZTYN: LocalOffer = {
   offer: { name: "Pozycjonowanie w AI i ChatGPT (GEO)", minPrice: 800 },
 };
 
-export const LOCAL_OFFERS: LocalOffer[] = [STRONY_OLSZTYN, AI_OLSZTYN];
+export const STRONY_DOBRE_MIASTO: LocalOffer = {
+  id: "strony-dobre-miasto",
+  path: "/strony-internetowe-dobre-miasto",
+  seo: {
+    title: "Strony internetowe Dobre Miasto: od 1000 zł, od 5 dni",
+    description: "Szukasz wykonawcy strony internetowej w Dobrym Mieście? Od 1000 zł, od 5 dni roboczych. Wycenę dostaniesz przed startem.",
+    canonical: "https://boostnow.pl/strony-internetowe-dobre-miasto",
+  },
+  schemaName: "Strony internetowe dla firm z Dobrego Miasta",
+  breadcrumb: "Strony internetowe Dobre Miasto",
+  areaCity: "Dobre Miasto",
+  portfolio: {
+    h2: "Jakie strony zrobiliśmy dla firm z Dobrego Miasta?",
+    intro: "Dwie strony lokalnych firm. Otwórz je na telefonie i sprawdź, czy od razu widać, czym firma się zajmuje i jak się z nią skontaktować.",
+    items: [
+      { name: "Biuro rachunkowe Anna Uszler", href: "https://www.annaubiuro.pl/", desc: "Księgowość dla przedsiębiorców z Dobrego Miasta, Olsztyna i okolic." },
+      { name: "Kwiaciarnia Rose", href: "https://kwiaciarniarose.pl/", desc: "Rodzinna kwiaciarnia przy ul. Warszawskiej 11, od 1983 roku." },
+    ],
+  },
+  hero: {
+    eyebrow: "Strony internetowe · Dobre Miasto",
+    h1: "Strony internetowe w Dobrym Mieście od 1000 zł, gotowe od 5 dni roboczych",
+    lead: "Klient z Dobrego Miasta otwiera kilka stron i zostaje na tej, na której od razu widzi, ile to kosztuje i jak zadzwonić. W naszej próbie 60,7% stron firm z Olsztyna i powiatu nie pokazuje ceny, a 51,2% nie ma przycisku „zadzwoń”.",
+    price: "Wycena przed startem. Strona powstaje dopiero po Twojej akceptacji.",
+    cta: "Umów bezpłatną rozmowę o stronie",
+  },
+  answer:
+    "BoostNow tworzy strony internetowe dla firm z Dobrego Miasta i okolic. Strona firmowa kosztuje od 1000 zł, a realizacja trwa od 5 dni roboczych. Dokładną cenę i termin podajemy po bezpłatnej rozmowie, bo zależą od liczby podstron i funkcji. Siedziba BoostNow jest w Dobrym Mieście, 20 km od Olsztyna. Strona jest od początku przygotowana pod Google, Mapy Google i odpowiedzi ChatGPT. Nikt nie może zagwarantować miejsca w Google, dlatego sama strona to dobry start, a pozycjonowanie to osobna decyzja.",
+  pain: {
+    h2: "Co sprawia, że klient wychodzi ze strony małej firmy?",
+    intro: "Sprawdziliśmy 464 strony firm z Olsztyna i powiatu olsztyńskiego (29.12.2026). Odpowiedziało 328 stron i tylko od nich liczymy odsetki. W tej próbie:",
+    items: [
+      { title: "60,7% stron nie pokazuje ceny", body: "Klient, który nie widzi ceny, musi zadzwonić albo napisać, żeby dowiedzieć się podstaw. Strona z ceną odpowiada na to pytanie od razu." },
+      { title: "51,2% nie ma przycisku „zadzwoń”", body: "Na telefonie klient musi przepisywać numer. Przycisk dzwoni jednym dotknięciem." },
+      { title: "92,4% nie ma zapisu online", body: "Klient, który szuka po godzinach, nie ma jak się umówić. Ten wynik jest mniej pewny niż pozostałe (opis w badaniu)." },
+      { title: "57,3% nie ma danych firmy w kodzie strony", body: "Z tych danych korzystają Google i asystenci AI, kiedy mają powiedzieć, czym zajmuje się firma." },
+    ],
+    note: "To jedna próba z jednego dnia, adresy z OpenStreetMap, wynik robi automat. Próba obejmuje Olsztyn i powiat, nie samo Dobre Miasto. Brak ceny na stronie nie znaczy, że firma jej nie podaje: może robić to przez telefon.",
+    more: { href: "/olsztyn", label: "Pełne badanie, metoda i ograniczenia →" },
+    bridge: "Każdą z tych luk zamykamy w stronie od BoostNow.",
+  },
+  services: {
+    h2: "Jak wygląda strona, która nie traci klientów?",
+    items: [
+      { title: "Cena, usługi i opinie w jednym miejscu", body: "Usługi, ceny lub widełki, dojazd, godziny i opinie, tak żeby klient nie musiał dzwonić po podstawowe informacje." },
+      { title: "Google i Mapy widzą to samo co klient", body: "Tytuły, opisy i dane firmy (nazwa, adres, telefon) takie same na stronie i w wizytówce Google." },
+      { title: "ChatGPT i Gemini mają z czego Cię opisać", body: "Krótkie odpowiedzi na pytania klientów i dane strukturalne, z których asystenci AI mogą wziąć informację o Twojej firmie." },
+      { title: "Wygodna na telefonie", body: "Większość klientów lokalnych sprawdza firmę na telefonie, więc stronę projektujemy najpierw na telefon." },
+    ],
+  },
+  benefits: {
+    h2: "Co dostajesz, zamawiając stronę w BoostNow?",
+    items: [
+      { title: "Cena i termin przed startem", body: "Strona firmowa od 1000 zł, realizacja od 5 dni roboczych. Dokładną cenę i termin podajemy po bezpłatnej rozmowie." },
+      { title: "Wycena z zakresem prac", body: "Najpierw rozmowa, potem wycena. Projektujemy i uruchamiamy stronę dopiero po Twojej akceptacji." },
+      { title: "Strona gotowa pod Google, Mapy i AI", body: "Nie musisz dopłacać za to, żeby wyszukiwarki i asystenci AI rozumieli, czym się zajmujesz." },
+      { title: "Odpowiedź w 24 godziny", body: "Odzywamy się w ciągu doby od zgłoszenia, a pierwsza rozmowa jest bezpłatna." },
+      { title: "Firma z Dobrego Miasta", body: "Siedziba: ul. Marii Konopnickiej 11, Dobre Miasto. Znamy lokalny rynek, bo tu pracujemy. Firmy z innych miast obsługujemy zdalnie." },
+      { title: "Uczciwie o widoczności", body: "Sama strona to dobry start, ale nikt nie może zagwarantować miejsca w Google. Pozycjonowanie to osobna decyzja, gdy będziesz jej potrzebować." },
+    ],
+  },
+  cta: {
+    h2: "Pokaż klientom cenę, kontakt i opinie",
+    body: "Umów bezpłatną rozmowę. Odpowiadamy w ciągu 24 godzin, a wycenę dostajesz przed startem prac.",
+    cta: "Umów bezpłatną rozmowę",
+  },
+  cta2: {
+    h2: "Zamień odwiedzających w zapytania",
+    body: "Podaj adres obecnej strony albo nazwę firmy. Powiemy, co zmienić.",
+    cta: "Umów bezpłatną rozmowę",
+  },
+  market: {
+    h2: "Rynek lokalny w liczbach: ilu masz konkurentów w Dobrym Mieście?",
+    intro: "W gminie Dobre Miasto jest 1 535 firm zarejestrowanych w REGON, z czego 970 w samym mieście. Dla porównania w Olsztynie jest ich 26 367. W całym kraju własną stronę internetową ma 70,7% firm, czyli prawie 3 na 10 nie ma żadnej.",
+    table: {
+      head: ["Branża", "Gmina Dobre Miasto", "Olsztyn"],
+      rows: [
+        ["Budownictwo", "287", "2 717"],
+        ["Handel i naprawa pojazdów", "230", "3 992"],
+        ["Przemysł", "155", "1 663"],
+        ["Obsługa nieruchomości", "144", "2 263"],
+        ["Wszystkie firmy w REGON", "1 535", "26 367"],
+      ],
+    },
+    body: [
+      "W województwie 96,9% firm zatrudnia do 9 osób. To małe firmy, które zwykle nie mają własnego działu marketingu, więc dobra strona szybko odróżnia Cię od reszty.",
+      "Z narzędzi AI w 2026 roku korzystało 39,8% osób w Polsce, rok wcześniej 22,7%. Coraz częściej zapytanie o lokalną usługę trafia więc do asystenta AI, nie tylko do Google.",
+    ],
+    note: MARKET_NOTE + " Liczby dla gminy Dobre Miasto: te same tablice REGON, stan na 31.12.2025.",
+  },
+  price: {
+    h2: "Ile kosztuje strona internetowa w Dobrym Mieście?",
+    start: "Strona firmowa, realizacja od 5 dni roboczych",
+    monthly: "od 1000 zł",
+    body: "Ostateczna cena i termin zależą od liczby podstron, sklepu lub rezerwacji online i od tego, czy potrzebujesz tekstów. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac. Dla porównania: w 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres, więc tylko orientacja.",
+    more: { href: "/blog/strony-internetowe-dobre-miasto", label: "5 pytań do wykonawcy strony i test na 10 minut →" },
+  },
+  steps: {
+    h2: "Jak zacząć?",
+    steps: [
+      "Wypełniasz formularz. Zajmie Ci to 2 minuty.",
+      "Rozmawiamy o firmie, klientach i tym, co strona ma robić.",
+      "Dostajesz wycenę z zakresem prac i terminem.",
+      "Po akceptacji projektujemy i uruchamiamy stronę.",
+    ],
+  },
+  form: {
+    h2: "Umów bezpłatną rozmowę o stronie dla firmy z Dobrego Miasta",
+    body: "Podaj adres obecnej strony lub nazwę firmy. Odezwiemy się w ciągu 24 godzin.",
+  },
+  faq: [
+    { q: "Ile kosztuje strona internetowa w Dobrym Mieście?", a: "Strony firmowe w BoostNow kosztują od 1000 zł. Dokładną cenę ustalamy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. W 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres." },
+    { q: "Ile trwa zrobienie strony internetowej?", a: "W BoostNow realizacja strony firmowej trwa od 5 dni roboczych. Dokładny termin podajemy w wycenie, bo zależy od liczby podstron, funkcji i tego, kiedy dostarczysz materiały." },
+    { q: "Czy strona od BoostNow będzie widoczna w Google?", a: "Przygotowujemy ją pod Google, Mapy i AI, ale nikt nie może zagwarantować miejsca w wynikach. Widoczność w czasie to osobna usługa, czyli pozycjonowanie, od 800 zł netto miesięcznie." },
+    { q: "Czy jesteście firmą z Dobrego Miasta?", a: "Tak. Siedziba BoostNow mieści się przy ul. Marii Konopnickiej 11 w Dobrym Mieście, 20 km od Olsztyna. Obsługujemy też Olsztyn i gminy wokół oraz firmy z całej Polski zdalnie." },
+    { q: "Czy dostanę wycenę, zanim zacznie się praca?", a: "Tak. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac i terminem. Projektujemy i uruchamiamy stronę dopiero po Twojej akceptacji." },
+    { q: "Czy potrzebuję strony, skoro mam profil w mediach społecznościowych?", a: "Własną stronę ma 70,7% firm w Polsce, a z mediów społecznościowych korzysta 48,6% (GUS, 2026). Strona to jedyne miejsce, nad którym masz pełną kontrolę, i z niej korzystają Google oraz asystenci AI." },
+  ],
+  links: [
+    { href: "/dobre-miasto", label: "Pozycjonowanie w Dobrym Mieście" },
+    { href: "/strony-internetowe-olsztyn", label: "Strony internetowe w Olsztynie" },
+    { href: "/olsztyn", label: "Pozycjonowanie w Olsztynie" },
+    { href: "/blog/strony-internetowe-dobre-miasto", label: "Strony internetowe w Dobrym Mieście: test na 10 minut" },
+  ],
+  offer: { name: "Strona internetowa dla firmy z Dobrego Miasta", minPrice: 1000, oneTime: true },
+};
+
+export const LOCAL_OFFERS: LocalOffer[] = [STRONY_OLSZTYN, STRONY_DOBRE_MIASTO, AI_OLSZTYN];
