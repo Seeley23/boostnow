@@ -44,6 +44,13 @@ export const PROOF_STRONY: ProofItem[] = [
   { value: "Telefon najpierw", label: "stronę projektujemy na telefon" },
 ];
 
+export const PROOF_STRONY_DM: ProofItem[] = [
+  { value: "od 1000 zł", label: "strona firmowa" },
+  { value: "od 5 dni roboczych", label: "czas realizacji" },
+  { value: "0 zł", label: "bezpłatna rozmowa i wycena przed startem" },
+  { value: "24 h", label: "odpowiadamy na zgłoszenie" },
+];
+
 /** GUS, "Społeczeństwo informacyjne w Polsce w 2026 r." (29.10.2026), data for Poland. */
 export interface ChartRow { label: string; before?: number; now: number; note?: string }
 export interface ChartData {

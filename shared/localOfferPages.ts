@@ -284,7 +284,7 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
     eyebrow: "Strony internetowe · Dobre Miasto",
     h1: "Strona firmowa w Dobrym Mieście od 1000 zł, realizacja od 5 dni roboczych",
     lead: "Klient z Dobrego Miasta szuka fachowca w Google i otwiera kilka stron. Zostaje na tej, która mówi, co robisz, ile to kosztuje i jak się skontaktować. Czy to jest Twoja?",
-    price: "Strona firmowa od 1000 zł, realizacja od 5 dni roboczych. Start: bezpłatna rozmowa.",
+    price: "Wycena przed startem. Pierwsza rozmowa jest bezpłatna.",
     cta: "Umów bezpłatną rozmowę o stronie",
   },
   answer:
