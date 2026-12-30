@@ -292,3 +292,7 @@
 - Analiza Search Console boostnow.pl (30.09–28.12): 60 kliknięć, 11 532 wyświetleń, CTR 0,52%, poz. ok. 14,6. Raport: `.seoagent/measure/gsc-analiza-2026-12-30.md` (SWOT, plan contentu, plan CTR).
 - /blog/agencja-seo-ai: nowy SEO Title i meta description w Airtable (3 warianty ze skilli w `.seoagent/reviews/agencja-seo-ai.md`). Pomiar CTR po 28 dniach, bez zmian tytułu przed 27.01.2027.
 - Bez zmian, z powodu świeżych przeglądów: /blog/jak-pojawic-sie-w-google-ai-mode, /blog/seo-co-to, /blog/geo-co-to-jest.
+- /blog/agencja-seo-ai: treść w Airtable: 5 pytań na górze (Krótka odpowiedź i kolejność sekcji), link do /pozycjonowanie-geo na pierwszym ekranie. Liczby bez zmian.
+- /blog/geo-co-to-jest: jeden link wewnętrzny do /blog/jak-pojawic-sie-w-google-ai-mode (strona miała 6 linków przychodzących, a 9 wpisów wspomina o AI Mode). Reszta bez zmian. Stara liczba „800 mln użytkowników ChatGPT (październik 2025)” zostaje z datą; nowszej nie potwierdzono w źródle pierwotnym, a arxiv.org jest poza siecią sesji, więc nie powtórzono wyniku z badania Princeton.
+- Strona marki: /o-nas i dane LocalBusiness/Organization już istnieją. Frazy z nazwą marki (90 wyśw. w 90 dni) poprawią wzmianki zewnętrzne, nie zmiana strony.
+- Punkt wyjścia do porównania 27.01.2027 (90 dni do 28.12): strona agencja-seo-ai 2496 wyśw. / 5 klik. / CTR 0,2% / poz. 9,9; geo-co-to-jest 1381 / 9 / 0,7% / 7,7; jak-pojawic-sie-w-google-ai-mode 814 / 0 / 0% / 9,5; seo-co-to 908 / 0 / 0% / 24,3.

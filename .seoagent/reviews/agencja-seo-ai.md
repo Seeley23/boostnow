@@ -21,4 +21,5 @@ Hipoteza, nie gwarancja: CTR na poz. ≤ 10 wzrośnie. Porównać 28 dni po wdro
 
 ## Zastosowano
 - Airtable, tabela „Articles 2”, rekord agencja-seo-ai: SEO Title i Meta Description (30.12.2026).
-- Nie zmieniono: Title (H1), treści, Schema JSON.
+- Treść (Airtable, pole Content): „Krótka odpowiedź” zaczyna się od 5 pytań do agencji (zgodnie z tytułem), sekcja „Jak wybrać agencję GEO? 5 pytań” przeniesiona przed „Kto w Polsce zajmuje się GEO” (spis treści zaktualizowany), dodany link do /pozycjonowanie-geo na pierwszym ekranie i pod listą pytań. Oferta BoostNow (ceny, case) zostaje w sekcjach niżej i na stronie /pozycjonowanie-geo, która ma tabelę odpowiedzi na te same 5 pytań (shared/geoService.ts).
+- Nie zmieniono: Title (H1), faktów i liczb, Schema JSON.
