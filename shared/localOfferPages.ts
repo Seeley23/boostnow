@@ -266,7 +266,7 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
   path: "/strony-internetowe-dobre-miasto",
   seo: {
     title: "Strony internetowe Dobre Miasto: od 1000 zł, od 5 dni",
-    description: "Strony internetowe Dobre Miasto od 1000 zł. Realizacja od 5 dni roboczych, wycena przed startem. Umów bezpłatną rozmowę.",
+    description: "Strony internetowe Dobre Miasto: cena i telefon widoczne od razu. Od 1000 zł, od 5 dni roboczych. Wycena przed startem.",
     canonical: "https://boostnow.pl/strony-internetowe-dobre-miasto",
   },
   schemaName: "Strony internetowe dla firm z Dobrego Miasta",
@@ -282,9 +282,9 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
   },
   hero: {
     eyebrow: "Strony internetowe · Dobre Miasto",
-    h1: "Strona firmowa w Dobrym Mieście od 1000 zł, realizacja od 5 dni roboczych",
-    lead: "Klient z Dobrego Miasta szuka fachowca w Google i otwiera kilka stron. Zostaje na tej, która mówi, co robisz, ile to kosztuje i jak się skontaktować. Czy to jest Twoja?",
-    price: "Wycena przed startem. Pierwsza rozmowa jest bezpłatna.",
+    h1: "Strona firmowa w Dobrym Mieście, na której klient od razu widzi cenę i telefon",
+    lead: "Klient z Dobrego Miasta otwiera kilka stron i zostaje na tej, na której od razu widzi, ile to kosztuje i jak zadzwonić. W naszej próbie 60,7% stron firm z Olsztyna i powiatu nie pokazuje ceny, a 51,2% nie ma przycisku „zadzwoń”.",
+    price: "Od 1000 zł, realizacja od 5 dni roboczych. Strona powstaje dopiero po Twojej akceptacji wyceny.",
     cta: "Umów bezpłatną rozmowę o stronie",
   },
   answer:

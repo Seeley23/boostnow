@@ -10,6 +10,13 @@ Fraza główna „strony internetowe dobre miasto”, intencja komercyjna. Anali
 - Meta WYBRANA (120): „Strony internetowe Dobre Miasto od 1000 zł. Realizacja od 5 dni roboczych, wycena przed startem. Umów bezpłatną rozmowę.” Alternatywy: „Strona firmowa w Dobrym Mieście od 1000 zł, realizacja od 5 dni roboczych. Umów bezpłatną rozmowę, wycenę dostaniesz przed startem.” (131); „Strona dla firmy z Dobrego Miasta: cena od 1000 zł, termin od 5 dni roboczych. Firma z miasta, odpowiedź w 24 h.”
 - Test właściciela: 1 tak (zrozumiały dla właściciela firmy), 2 tak (cena i termin = skutek dla decyzji), 3 tak (brak angielskiej nazwy).
 
+## Zmiana kąta (30.12, offer-extraction + skille ponownie)
+- Nowy kąt: klient od razu widzi cenę i telefon (dane: 60,7% stron bez ceny, 51,2% bez „zadzwoń”, próba 464 stron z 29.12). Cena i termin zostają w tytule i w pasku pod H1.
+- Title: bez zmian, A „Strony internetowe Dobre Miasto: od 1000 zł, od 5 dni” (53). Inne warianty ze skilla: B „…z ceną i telefonem na wierzchu” (62, za długi), C „Strony internetowe Dobre Miasto: cena i telefon od razu” (55). A zostaje, bo cena i termin w tytule odróżniają nas od rywali (cena u nich tylko w opisie).
+- H1 NOWY: „Strona firmowa w Dobrym Mieście, na której klient od razu widzi cenę i telefon” (78). Nie obiecuję „w 10 sekund”, bo nie mierzyliśmy.
+- Meta NOWA (119): „Strony internetowe Dobre Miasto: cena i telefon widoczne od razu. Od 1000 zł, od 5 dni roboczych. Wycena przed startem.” Alternatywy: „Strony internetowe Dobre Miasto od 1000 zł. Cena i telefon od razu na stronie, od 5 dni roboczych. Umów rozmowę.” (112); „Znajdź wykonawcę strony w Dobrym Mieście: od 1000 zł, od 5 dni roboczych. Wycena przed startem, rozmowa bezpłatna.” (114).
+- Test właściciela: 1 tak, 2 tak (cena i telefon = decyzja klienta), 3 tak.
+
 ## Fakty
 - Cena „od 1000 zł” i termin „od 5 dni roboczych”: potwierdził GM 30.12.2026. Technologii, pakietów i zawartości ceny nie opisuję, bo nie mam danych (do uzupełnienia przez GM).
 - REGON gminy i Olsztyna, GUS (70,7% firm ze stroną, 96,9% do 9 osób, 39,8% osób z AI): z `boostnow/badanie-rynku-lokalnego-olsztyn-dobre-miasto-2026-12-29.md` (źródła otwarte 29.12.2026; w tej sesji nie otwierałem ich ponownie).
