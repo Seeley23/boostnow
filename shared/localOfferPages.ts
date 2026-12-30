@@ -266,7 +266,7 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
   path: "/strony-internetowe-dobre-miasto",
   seo: {
     title: "Strony internetowe Dobre Miasto: od 1000 zł, od 5 dni",
-    description: "Strony internetowe Dobre Miasto: cena i telefon widoczne od razu. Od 1000 zł, od 5 dni roboczych. Wycena przed startem.",
+    description: "Strony internetowe od firmy z Dobrego Miasta: bezpłatna rozmowa, wycena przed startem. Strona powstaje po Twojej akceptacji.",
     canonical: "https://boostnow.pl/strony-internetowe-dobre-miasto",
   },
   schemaName: "Strony internetowe dla firm z Dobrego Miasta",
