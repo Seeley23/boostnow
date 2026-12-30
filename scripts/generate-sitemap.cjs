@@ -27,6 +27,7 @@ const STATIC_PAGES = [
   { loc: 'https://boostnow.pl/olsztyn', priority: '0.7', changefreq: 'monthly' },
   { loc: 'https://boostnow.pl/dobre-miasto', priority: '0.8', changefreq: 'monthly' },
   { loc: 'https://boostnow.pl/strony-internetowe-olsztyn', priority: '0.8', changefreq: 'monthly' },
+  { loc: 'https://boostnow.pl/strony-internetowe-dobre-miasto', priority: '0.9', changefreq: 'monthly' },
   { loc: 'https://boostnow.pl/pozycjonowanie-w-ai-olsztyn', priority: '0.8', changefreq: 'monthly' },
   { loc: 'https://boostnow.pl/regulamin', priority: '0.2', changefreq: 'yearly' },
   { loc: 'https://boostnow.pl/polityka-prywatnosci', priority: '0.2', changefreq: 'yearly' },

@@ -6,13 +6,14 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { HelmetProvider } from "react-helmet-async";
 import { Router } from "wouter";
 import StronyOlsztynPage from "../client/src/pages/StronyOlsztynPage";
+import StronyDobreMiastoPage from "../client/src/pages/StronyDobreMiastoPage";
 import PozycjonowanieAiOlsztynPage from "../client/src/pages/PozycjonowanieAiOlsztynPage";
 import { LOCAL_OFFERS } from "../shared/localOfferPages";
 import { getMetaForPath } from "./page-meta";
 
 const root = path.resolve(import.meta.dirname, "..");
 const read = (p: string) => fs.readFileSync(path.join(root, p), "utf8");
-const pages = { "strony-olsztyn": StronyOlsztynPage, "ai-olsztyn": PozycjonowanieAiOlsztynPage } as const;
+const pages = { "strony-olsztyn": StronyOlsztynPage, "strony-dobre-miasto": StronyDobreMiastoPage, "ai-olsztyn": PozycjonowanieAiOlsztynPage } as const;
 
 describe("Olsztyn local offer pages", () => {
   for (const o of LOCAL_OFFERS) {

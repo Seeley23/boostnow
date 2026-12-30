@@ -328,7 +328,7 @@ function localOfferSchema(o: LocalOffer) {
         description: o.seo.description,
         provider: { "@type": "ProfessionalService", name: "BoostNow", url: BASE },
         areaServed: [
-          { "@type": "City", name: "Olsztyn" },
+          { "@type": "City", name: o.areaCity ?? "Olsztyn" },
           { "@type": "AdministrativeArea", name: "Warmińsko-Mazurskie" },
         ],
         ...(o.offer.minPrice
