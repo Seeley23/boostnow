@@ -13,7 +13,8 @@ Fraza główna „strony internetowe dobre miasto”, intencja komercyjna. Anali
 ## Zmiana kąta (30.12, offer-extraction + skille ponownie)
 - Nowy kąt: klient od razu widzi cenę i telefon (dane: 60,7% stron bez ceny, 51,2% bez „zadzwoń”, próba 464 stron z 29.12). Cena i termin zostają w tytule i w pasku pod H1.
 - Title: bez zmian, A „Strony internetowe Dobre Miasto: od 1000 zł, od 5 dni” (53). Inne warianty ze skilla: B „…z ceną i telefonem na wierzchu” (62, za długi), C „Strony internetowe Dobre Miasto: cena i telefon od razu” (55). A zostaje, bo cena i termin w tytule odróżniają nas od rywali (cena u nich tylko w opisie).
-- H1 NOWY: „Strona firmowa w Dobrym Mieście, na której klient od razu widzi cenę i telefon” (78). Nie obiecuję „w 10 sekund”, bo nie mierzyliśmy.
+- H1 (30.12, poprawka po uwadze właściciela, że poprzedni był sztuczny, skill seo-powerful-title): A „Strony internetowe w Dobrym Mieście od 1000 zł, gotowe od 5 dni roboczych” (72) WYBRANY; B „Strona internetowa dla firmy z Dobrego Miasta: od 1000 zł” (56); C „Strony internetowe w Dobrym Mieście od 1000 zł. Cena i telefon od razu” (69). Powód: fraza, cena i termin prostym językiem, spójne z tytułem. Kąt „cena i telefon od razu” zostaje w leadzie.
+- Odrzucony H1: „Strona firmowa w Dobrym Mieście, na której klient od razu widzi cenę i telefon” (zbyt kostrukcyjny, bez frazy „strony internetowe”).
 - Meta NOWA (119): „Strony internetowe Dobre Miasto: cena i telefon widoczne od razu. Od 1000 zł, od 5 dni roboczych. Wycena przed startem.” Alternatywy: „Strony internetowe Dobre Miasto od 1000 zł. Cena i telefon od razu na stronie, od 5 dni roboczych. Umów rozmowę.” (112); „Znajdź wykonawcę strony w Dobrym Mieście: od 1000 zł, od 5 dni roboczych. Wycena przed startem, rozmowa bezpłatna.” (114).
 - Test właściciela: 1 tak, 2 tak (cena i telefon = decyzja klienta), 3 tak.
 

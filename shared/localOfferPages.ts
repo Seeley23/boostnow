@@ -282,9 +282,9 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
   },
   hero: {
     eyebrow: "Strony internetowe · Dobre Miasto",
-    h1: "Strona firmowa w Dobrym Mieście, na której klient od razu widzi cenę i telefon",
+    h1: "Strony internetowe w Dobrym Mieście od 1000 zł, gotowe od 5 dni roboczych",
     lead: "Klient z Dobrego Miasta otwiera kilka stron i zostaje na tej, na której od razu widzi, ile to kosztuje i jak zadzwonić. W naszej próbie 60,7% stron firm z Olsztyna i powiatu nie pokazuje ceny, a 51,2% nie ma przycisku „zadzwoń”.",
-    price: "Od 1000 zł, realizacja od 5 dni roboczych. Strona powstaje dopiero po Twojej akceptacji wyceny.",
+    price: "Wycena przed startem. Strona powstaje dopiero po Twojej akceptacji.",
     cta: "Umów bezpłatną rozmowę o stronie",
   },
   answer:
