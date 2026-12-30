@@ -1,7 +1,8 @@
 <?php
 /**
  * Public form endpoint for the static site on Smarthost.
- * Accepts JSON from the contact form ("contact"), the AIO lead form ("aio") and
+ * Accepts JSON from the contact form ("contact"), the AIO lead form ("aio"), the
+ * website offer form ("strona", /strony-internetowe-dobre-miasto) and
  * the store audit landing page ("audit", /audyt-ai-dla-sklepu) and e-mails it
  * to kontakt@boostnow.pl with PHP mail(). Audit requests are also appended to
  * a JSON Lines file (one lead per line) outside the web root when possible,
@@ -113,7 +114,7 @@ if (count($hits) >= RATE_LIMIT) {
     respond(429, ['success' => false, 'message' => 'Za dużo zgłoszeń. Spróbuj za kilka minut.']);
 }
 
-$form = in_array($p['form'] ?? '', ['aio', 'audit', 'geo'], true) ? $p['form'] : 'contact';
+$form = in_array($p['form'] ?? '', ['aio', 'audit', 'geo', 'strona'], true) ? $p['form'] : 'contact';
 $email = line($p, 'email', 254);
 $errors = [];
 $lead = null;
@@ -218,6 +219,25 @@ if ($form === 'contact') {
         . "E-mail: {$email}\n"
         . "Strona: {$siteUrl}\n"
         . 'Cel: ' . ($message !== '' ? $message : 'nie podano') . "\n"
+        . 'Zgoda na kontakt: tak (' . gmdate('Y-m-d H:i:s') . " UTC)\n";
+} elseif ($form === 'strona') {
+    // Website offer (/strony-internetowe-dobre-miasto): the visitor often has no website yet,
+    // so the address is optional and a phone number can be left instead.
+    $phone = line($p, 'phone', 30);
+    $siteUrl = line($p, 'siteUrl', 2048);
+    $message = trim(str_replace("\r\n", "\n", (string)($p['message'] ?? '')));
+    $message = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]+/u', '', $message) ?? '';
+    if ($phone !== '' && !preg_match('/^[0-9+()\-.\s]{6,30}$/', $phone)) $errors[] = 'telefon';
+    if ($siteUrl !== '' && !preg_match('/\.[a-z]{2,}/i', $siteUrl)) $errors[] = 'adres strony';
+    if (mb_strlen($message) > 2000) $errors[] = 'wiadomość';
+    if (($p['consent'] ?? false) !== true) $errors[] = 'zgoda na kontakt';
+    $subject = 'Nowe zgłoszenie: strona internetowa (Dobre Miasto)';
+    $body = "Formularz: strona internetowa (boostnow.pl/strony-internetowe-dobre-miasto)\n\n"
+        . "Imię: {$name}\n"
+        . "E-mail: {$email}\n"
+        . 'Telefon: ' . ($phone !== '' ? $phone : 'nie podano') . "\n"
+        . 'Obecna strona: ' . ($siteUrl !== '' ? $siteUrl : 'brak') . "\n"
+        . 'Firma i potrzeby: ' . ($message !== '' ? $message : 'nie podano') . "\n"
         . 'Zgoda na kontakt: tak (' . gmdate('Y-m-d H:i:s') . " UTC)\n";
 } elseif ($form === 'aio') {
     $domain = line($p, 'domain', 253);

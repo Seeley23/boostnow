@@ -28,6 +28,10 @@ export interface LocalOffer {
   offer: { name: string; minPrice?: number; oneTime?: boolean };
   /** Optional portfolio block: external links to client sites (shown with consent). */
   portfolio?: { h2: string; intro: string; items: { name: string; href: string; desc: string }[] };
+  /** Overrides for the form block (default: the audit form texts). */
+  formAside?: { heading: string; points: string[] };
+  /** Lead line above the price card(s); when set, only the website pack is shown. */
+  priceLead?: string;
   /** Real example shown in the hero mock (a local client site); data taken from the portfolio entry. */
   example?: { url: string; name: string; line: string; caption: string };
   /** City used in schema areaServed (default Olsztyn). */
@@ -296,7 +300,7 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
     cta: "Umów bezpłatną rozmowę o stronie",
   },
   answer:
-    "BoostNow tworzy strony internetowe dla firm z Dobrego Miasta i okolic. Strona firmowa kosztuje od 1000 zł, a realizacja trwa od 5 dni roboczych. Dokładną cenę i termin podajemy po bezpłatnej rozmowie, bo zależą od liczby podstron i funkcji. Siedziba BoostNow jest w Dobrym Mieście, 20 km od Olsztyna. Strona jest od początku przygotowana pod Google, Mapy Google i odpowiedzi ChatGPT. Nikt nie może zagwarantować miejsca w Google, dlatego sama strona to dobry start, a pozycjonowanie to osobna decyzja.",
+    "Strona firmowa w BoostNow kosztuje od 1000 zł i powstaje od 5 dni roboczych. Zaczynasz od bezpłatnej rozmowy, po której dostajesz wycenę z zakresem prac i terminem. Stronę robimy dopiero po Twojej akceptacji. Jesteśmy z Dobrego Miasta (ul. Marii Konopnickiej 11, 20 km od Olsztyna) i przygotowujemy stronę pod Google, Mapy Google i ChatGPT. Miejsca w wynikach nikt nie gwarantuje, dlatego pozycjonowanie to osobna decyzja na później.",
   pain: {
     h2: "Co sprawia, że klient wychodzi ze strony małej firmy?",
     intro: "Sprawdziliśmy 464 strony firm z Olsztyna i powiatu olsztyńskiego (29.12.2026). Odpowiedziało 328 stron i tylko od nich liczymy odsetki. W tej próbie:",
@@ -327,12 +331,11 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
       { title: "Ty opowiadasz o firmie, my robimy stronę", body: "Mówisz, czym się zajmujesz i kim są Twoi klienci. Projektujemy i uruchamiamy stronę, a zakres opisujemy prostym językiem." },
       { title: "Nic nie ruszy bez Twojego „tak”", body: "Stronę robimy dopiero po akceptacji wyceny i zakresu prac. Zasady poprawek ustalamy w wycenie." },
       { title: "Wykonawca z Twojego miasta", body: "Siedziba BoostNow: ul. Marii Konopnickiej 11 w Dobrym Mieście. Niżej zobaczysz strony dwóch lokalnych firm, które zrobiliśmy." },
-      { title: "Google, Mapy i ChatGPT mają z czego Cię pokazać", body: "Nazwa, adres i telefon są takie same na stronie i w Google. Miejsca w wynikach nikt nie gwarantuje, a pozycjonowanie to osobna decyzja na później." },
     ],
   },
   cta: {
-    h2: "Pokaż klientom cenę, kontakt i opinie",
-    body: "Umów bezpłatną rozmowę. Odpowiadamy w ciągu 24 godzin, a wycenę dostajesz przed startem prac.",
+    h2: "Porozmawiajmy o Twojej stronie. To nic nie kosztuje",
+    body: "Bezpłatna rozmowa, wycena przed startem i odpowiedź w ciągu 24 godzin. Strona od 1000 zł.",
     cta: "Umów bezpłatną rozmowę",
   },
   cta2: {
@@ -367,18 +370,27 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
     more: { href: "/blog/strony-internetowe-dobre-miasto", label: "5 pytań do wykonawcy strony i test na 10 minut →" },
   },
   steps: {
-    h2: "Jak zacząć?",
+    h2: "Jak to wygląda krok po kroku?",
     steps: [
-      "Wypełniasz formularz. Zajmie Ci to 2 minuty.",
-      "Rozmawiamy o firmie, klientach i tym, co strona ma robić.",
+      "Piszesz do nas. Formularz zajmuje 2 minuty.",
+      "Rozmawiamy o Twojej firmie i klientach.",
       "Dostajesz wycenę z zakresem prac i terminem.",
-      "Po akceptacji projektujemy i uruchamiamy stronę.",
+      "Akceptujesz, a my projektujemy i uruchamiamy stronę.",
     ],
   },
   form: {
     h2: "Umów bezpłatną rozmowę o stronie dla firmy z Dobrego Miasta",
     body: "Napisz, czym zajmuje się firma. Odezwiemy się w ciągu 24 godzin.",
   },
+  formAside: {
+    heading: "Co dzieje się dalej?",
+    points: [
+      "Odpowiadamy w ciągu 24 godzin.",
+      "Rozmawiamy o firmie i o tym, co strona ma robić.",
+      "Dostajesz wycenę z zakresem i terminem. Decydujesz Ty.",
+    ],
+  },
+  priceLead: "Cena zależy od liczby podstron i funkcji. Dokładną kwotę poznasz po bezpłatnej rozmowie.",
   faq: [
     { q: "Ile kosztuje strona internetowa w Dobrym Mieście?", a: "Strony firmowe w BoostNow kosztują od 1000 zł. Dokładną cenę ustalamy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. W 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres." },
     { q: "Co muszę przygotować, żeby zamówić stronę?", a: "Na start wystarczy rozmowa o firmie i klientach. Jeśli do strony potrzeba czegoś więcej, na przykład zdjęć albo tekstów, mówimy o tym w wycenie, zanim cokolwiek ruszy." },
@@ -387,8 +399,7 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
     { q: "Ile trwa zrobienie strony internetowej?", a: "W BoostNow realizacja strony firmowej trwa od 5 dni roboczych. Dokładny termin podajemy w wycenie, bo zależy od liczby podstron, funkcji i tego, kiedy dostarczysz materiały." },
     { q: "Czy strona od BoostNow będzie widoczna w Google?", a: "Przygotowujemy ją pod Google, Mapy i AI, ale nikt nie może zagwarantować miejsca w wynikach. Widoczność w czasie to osobna usługa, czyli pozycjonowanie, od 800 zł netto miesięcznie." },
     { q: "Czy jesteście firmą z Dobrego Miasta?", a: "Tak. Siedziba BoostNow mieści się przy ul. Marii Konopnickiej 11 w Dobrym Mieście, 20 km od Olsztyna. Obsługujemy też Olsztyn i gminy wokół oraz firmy z całej Polski zdalnie." },
-    { q: "Czy dostanę wycenę, zanim zacznie się praca?", a: "Tak. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac i terminem. Projektujemy i uruchamiamy stronę dopiero po Twojej akceptacji." },
-    { q: "Czy potrzebuję strony, skoro mam profil w mediach społecznościowych?", a: "Własną stronę ma 70,7% firm w Polsce, a z mediów społecznościowych korzysta 48,6% (GUS, 2026). Strona to jedyne miejsce, nad którym masz pełną kontrolę, i z niej korzystają Google oraz asystenci AI." },
+    { q: "Czy wystarczy mi profil w mediach społecznościowych?", a: "Własną stronę ma 70,7% firm w Polsce, a z mediów społecznościowych korzysta 48,6% (GUS, 2026). Strona to jedyne miejsce, nad którym masz pełną kontrolę, i z niej korzystają Google oraz asystenci AI." },
   ],
   links: [
     { href: "/dobre-miasto", label: "Pozycjonowanie w Dobrym Mieście" },
