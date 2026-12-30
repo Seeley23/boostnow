@@ -7,6 +7,7 @@ import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
 import type { LocalOffer } from "@shared/localOfferPages";
 import { CHART_AI, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, HERO_MICROCOPY, PROOF_AUDIT, PROOF_STRONY, PROOF_STRONY_DM } from "@shared/serviceBlocks";
+import { HeroBuild, StepsTimeline, useOfferTracking } from "@/components/service/OfferMotion";
 import { BenefitsSection, CtaBand, DataChart, FormSection, GuideCards, PackageCards, PainSection, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 const linkCls = `underline underline-offset-2 ${ui.focus}`;
@@ -26,6 +27,7 @@ function StickyCta({ price, cta }: { price: string; cta: string }) {
   }, []);
   return (
     <div
+      data-cta-zone="sticky"
       aria-hidden={!show}
       className={`fixed inset-x-0 bottom-0 z-40 border-t border-[#d9dce3] bg-white/95 px-4 py-3 shadow-[0_-4px_16px_rgba(11,16,32,0.08)] backdrop-blur transition-transform duration-300 sm:hidden ${show ? "translate-y-0" : "translate-y-full"}`}
     >
@@ -38,6 +40,8 @@ function StickyCta({ price, cta }: { price: string; cta: string }) {
 }
 
 export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
+  useOfferTracking(p.id);
+  const showBuild = p.id === "strony-dobre-miasto";
   return (
     <div style={{ background: PAPER, colorScheme: "light" }} className="min-h-screen font-body text-[#14161c]">
       <Helmet>
@@ -58,25 +62,28 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
       <main>
         <section className="px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20">
-          <div className={ui.container}>
-            <p className={ui.eyebrow}>{p.hero.eyebrow}</p>
-            <h1 className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight">
-              {p.hero.h1}
-            </h1>
-            <p className={`mt-5 ${ui.body}`}>{p.hero.lead}</p>
-            <p className="mt-5 text-lg font-semibold">
-              <mark className="bg-[#c7ff4e] px-1 text-[#14161c]">{p.hero.price}</mark>
-            </p>
-            <div className="mt-8">
-              <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{p.hero.cta}</a>
+          <div className={showBuild ? `${ui.wide} grid gap-10 lg:grid-cols-[minmax(0,1fr)_21rem] lg:items-center` : ui.container}>
+            <div className={showBuild ? "max-w-3xl" : undefined}>
+              <p className={ui.eyebrow}>{p.hero.eyebrow}</p>
+              <h1 className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight">
+                {p.hero.h1}
+              </h1>
+              <p className={`mt-5 ${ui.body}`}>{p.hero.lead}</p>
+              <p className="mt-5 text-lg font-semibold">
+                <mark className="bg-[#c7ff4e] px-1 text-[#14161c]">{p.hero.price}</mark>
+              </p>
+              <div className="mt-8" data-cta-zone="hero">
+                <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{p.hero.cta}</a>
+              </div>
+              <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
             </div>
-            <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
+            {showBuild && <HeroBuild />}
           </div>
-          <ProofStrip items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
+          <ProofStrip countUp={showBuild} items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
         </section>
 
         <section className={`${ui.section} bg-white`} aria-labelledby="dm-answer">
-          <div className={ui.container}>
+          <div className={`${ui.container} reveal`}>
             <h2 id="dm-answer" className={ui.h2}>Krótka odpowiedź</h2>
             <p className={`mt-5 ${ui.body}`}>{p.answer}</p>
           </div>
@@ -89,7 +96,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
             <h2 id="dm-services" className={ui.h2}>{p.services.h2}</h2>
             <ol className="mt-8 space-y-6">
               {p.services.items.map((it, i) => (
-                <li key={it.title} className="flex gap-4">
+                <li key={it.title} className="reveal flex gap-4">
                   <span aria-hidden="true" className="font-heading text-2xl font-bold text-[#555a66]">{i + 1}</span>
                   <div>
                     <h3 className="font-heading text-xl font-bold">{it.title}</h3>
@@ -119,7 +126,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
         )}
 
         <section className={`${ui.section} ${p.id === "ai-olsztyn" ? "" : "bg-white"}`} aria-labelledby="dm-market">
-          <div className={ui.container}>
+          <div className={`${ui.container} reveal`}>
             <h2 id="dm-market" className={ui.h2}>{p.market.h2}</h2>
             <p className={`mt-5 ${ui.body}`}>{p.market.intro}</p>
             <div className="mt-6 overflow-x-auto">
@@ -159,7 +166,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
               <p className={`mt-3 ${ui.body}`}>{p.portfolio.intro}</p>
               <ul className="mt-4 space-y-3">
                 {p.portfolio.items.map((it) => (
-                  <li key={it.href}>
+                  <li key={it.href} className="reveal">
                     <a href={it.href} target="_blank" rel="noopener" className={linkCls}>{it.name}</a>
                     <span className={`block ${ui.body}`}>{it.desc}</span>
                   </li>
@@ -183,9 +190,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
         <section className={`${ui.section}`} aria-labelledby="dm-steps">
           <div className={ui.container}>
             <h2 id="dm-steps" className={ui.h2}>{p.steps.h2}</h2>
-            <ol className="mt-6 list-decimal space-y-2 pl-6 text-[1.0625rem] text-[#3a3e48]">
-              {p.steps.steps.map((s) => <li key={s}>{s}</li>)}
-            </ol>
+            <StepsTimeline steps={p.steps.steps} endNote={showBuild ? "Realizacja: od 5 dni roboczych" : undefined} />
           </div>
         </section>
 
@@ -198,7 +203,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
             <h2 id="dm-faq" className={ui.h2}>Najczęstsze pytania</h2>
             <div className="mt-6 divide-y divide-[#dcd8cf] border-y border-[#dcd8cf]">
               {p.faq.map((item) => (
-                <details key={item.q} className="group py-4">
+                <details key={item.q} className="reveal group py-4">
                   <summary className={`flex cursor-pointer list-none items-center justify-between gap-4 rounded font-semibold ${ui.focus} [&::-webkit-details-marker]:hidden`}>
                     {item.q}
                     <span aria-hidden="true" className="text-xl leading-none transition-transform group-open:rotate-45">+</span>
