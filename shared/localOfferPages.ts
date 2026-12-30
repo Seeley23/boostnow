@@ -317,18 +317,18 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
   services: {
     h2: "Co klient zobaczy na Twojej stronie?",
     items: [
-      { title: "Od razu widać, czym się zajmujesz", body: "Usługi, ceny, godziny otwarcia i dojazd klient znajdzie w jednym miejscu. Nie musi dzwonić, żeby o to zapytać." },
-      { title: "Dzwoni jednym kliknięciem", body: "W telefonie widać przycisk „Zadzwoń”. Stronę robimy najpierw pod telefon, bo właśnie tam klienci szukają firm w okolicy." },
+      { title: "Od razu widać, czym się zajmujesz", body: "Usługi, ceny, godziny otwarcia i dojazd są na jednej stronie. Nikt nie musi dzwonić, żeby zapytać o podstawy." },
+      { title: "Zadzwoni jednym kliknięciem", body: "W telefonie jest przycisk „Zadzwoń”. Stronę robimy przede wszystkim pod telefon, bo tam klienci szukają firm w okolicy." },
       { title: "Znajdzie Cię w Google i na Mapach", body: "Nazwa, adres i telefon na stronie są takie same jak w wizytówce Twojej firmy w Google. Miejsca w wynikach Google nikt nie może obiecać." },
-      { title: "Dane firmy czyta też ChatGPT", body: "Na stronie są krótkie odpowiedzi na pytania klientów i dane firmy zapisane tak, że ChatGPT może je odczytać. Gdy ktoś zapyta go o taką firmę jak Twoja, ma z czego odpowiedzieć." },
+      { title: "Dane firmy czyta też ChatGPT", body: "Na stronie są krótkie odpowiedzi na pytania klientów i dane firmy zapisane tak, żeby ChatGPT mógł je przeczytać. Gdy ktoś zapyta go o firmę taką jak Twoja, będzie miał z czego odpowiedzieć." },
     ],
   },
   benefits: {
     h2: "Co dostajesz, zamawiając stronę w BoostNow?",
     items: [
       { title: "Od 1000 zł, a cenę poznasz przed startem", body: "Po darmowej rozmowie dostajesz wycenę z ceną i terminem." },
-      { title: "Strona gotowa od 5 dni roboczych", body: "Dokładny termin podamy w wycenie. Na zgłoszenie odpisujemy w ciągu 24 godzin." },
-      { title: "Stroną zajmujemy się my, Ty swoją firmą", body: "Wystarczy krótka rozmowa o Twoich usługach i klientach. Resztę robimy my: projekt strony i jej publikację." },
+      { title: "Strona gotowa od 5 dni roboczych", body: "Dokładny termin podamy w wycenie, bo zależy od tego, ile ma być na stronie." },
+      { title: "Nie musisz znać się na stronach", body: "Wystarczy krótka rozmowa o Twoich usługach i klientach. Projekt strony i jej publikację bierzemy na siebie." },
       { title: "Zaczynamy dopiero po Twojej zgodzie na cenę", body: "Dopóki się nie zgodzisz, nic nie robimy. Zasady poprawek wpisujemy do wyceny." },
       { title: "Jesteśmy z Dobrego Miasta", body: "Mieścimy się przy ul. Marii Konopnickiej 11. Niżej zobaczysz strony dwóch lokalnych firm, które zrobiliśmy." },
     ],
@@ -370,7 +370,7 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
     more: { href: "/blog/strony-internetowe-dobre-miasto", label: "5 pytań do wykonawcy strony i test na 10 minut →" },
   },
   steps: {
-    h2: "Jak to wygląda krok po kroku?",
+    h2: "Jak wygląda zamówienie strony?",
     steps: [
       "Piszesz do nas. Formularz zajmuje 2 minuty.",
       "Rozmawiamy o tym, czym się zajmujesz i kto jest Twoim klientem.",
