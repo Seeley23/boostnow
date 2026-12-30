@@ -296,3 +296,5 @@
 - /blog/geo-co-to-jest: jeden link wewnętrzny do /blog/jak-pojawic-sie-w-google-ai-mode (strona miała 6 linków przychodzących, a 9 wpisów wspomina o AI Mode). Reszta bez zmian. Stara liczba „800 mln użytkowników ChatGPT (październik 2025)” zostaje z datą; nowszej nie potwierdzono w źródle pierwotnym, a arxiv.org jest poza siecią sesji, więc nie powtórzono wyniku z badania Princeton.
 - Strona marki: /o-nas i dane LocalBusiness/Organization już istnieją. Frazy z nazwą marki (90 wyśw. w 90 dni) poprawią wzmianki zewnętrzne, nie zmiana strony.
 - Punkt wyjścia do porównania 27.01.2027 (90 dni do 28.12): strona agencja-seo-ai 2496 wyśw. / 5 klik. / CTR 0,2% / poz. 9,9; geo-co-to-jest 1381 / 9 / 0,7% / 7,7; jak-pojawic-sie-w-google-ai-mode 814 / 0 / 0% / 9,5; seo-co-to 908 / 0 / 0% / 24,3.
+- /blog/ile-kosztuje-pozycjonowanie: „Google AI Mode” w sekcji o AI linkuje do /blog/jak-pojawic-sie-w-google-ai-mode (Airtable). Reszta tekstu bez zmian.
+- Pominięte: /blog/pozycjonowanie-wizytowki-google (status Draft w Airtable) i /blog/audyt-seo (zawiera liczbę „40% rynku wyszukiwań” bez źródła, do sprawdzenia przed edycją).
