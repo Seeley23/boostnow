@@ -328,7 +328,7 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
     items: [
       { title: "Od 1000 zł, cenę znasz przed startem", body: "Po bezpłatnej rozmowie dostajesz wycenę: co zrobimy, ile to kosztuje i do kiedy." },
       { title: "Strona gotowa od 5 dni roboczych", body: "Dokładny termin jest w wycenie. Na zgłoszenie odpowiadamy w ciągu 24 godzin." },
-      { title: "Ty mówisz, co robisz. My robimy stronę", body: "Na rozmowie mówisz, jakie usługi oferujesz i kto do Ciebie przychodzi. Projektujemy i publikujemy stronę, a wycenę piszemy zwykłym językiem." },
+      { title: "Stroną zajmujemy się my, Ty swoją firmą", body: "Wystarczy krótka rozmowa o Twoich usługach i klientach. Projektujemy i publikujemy stronę, a wycenę piszemy zwykłym językiem." },
       { title: "Zaczynamy dopiero po Twojej zgodzie na cenę", body: "Do czasu Twojej zgody na wycenę nic nie robimy. Zasady poprawek są w tej samej wycenie." },
       { title: "Jesteśmy z Dobrego Miasta", body: "Nasza siedziba jest przy ul. Marii Konopnickiej 11. Niżej zobaczysz strony dwóch lokalnych firm, które zrobiliśmy." },
     ],
