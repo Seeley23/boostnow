@@ -125,6 +125,23 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           </p>
         </PackageCards>
 
+        {p.portfolio && (
+          <section className={`${ui.section}`} aria-labelledby="dm-portfolio">
+            <div className={ui.container}>
+              <h2 id="dm-portfolio" className={ui.h2}>{p.portfolio.h2}</h2>
+              <p className={`mt-3 ${ui.body}`}>{p.portfolio.intro}</p>
+              <ul className="mt-4 space-y-3">
+                {p.portfolio.items.map((it) => (
+                  <li key={it.href}>
+                    <a href={it.href} target="_blank" rel="noopener" className={linkCls}>{it.name}</a>
+                    <span className={`block ${ui.body}`}>{it.desc}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+
         <section className={`${ui.section} bg-white`} aria-labelledby="dm-area">
           <div className={ui.container}>
             <h2 id="dm-area" className={ui.h2}>Zobacz też</h2>

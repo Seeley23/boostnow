@@ -18,6 +18,10 @@ Fraza główna „strony internetowe dobre miasto”, intencja komercyjna. Anali
 - Brak nazw konkurentów w treści publicznej. Brak własnych słabych liczb.
 - Schema: Service (areaServed Dobre Miasto), FAQPage (6 pytań), BreadcrumbList.
 
+## Aktualizacja 30.12 (odpowiedzi GM)
+- Zawartość ceny od 1000 zł: GM ustala szczegóły w rozmowie, więc strona nie opisuje liczby podstron, domeny ani hostingu.
+- Realizacje (podał GM): annaubiuro.pl (biuro rachunkowe, Dobre Miasto) i kwiaciarniarose.pl (kwiaciarnia, Dobre Miasto). Odczyt stron 30.12.2026 potwierdza lokalizację i branżę; opisy na stronie wzięte z tych witryn. Nie opisuję efektów (brak danych).
+
 ## Do zrobienia przed publikacją
 - GM: co jest w cenie od 1000 zł (liczba podstron, domena, hosting?) i czy podajemy to na stronie; realizacje z regionu za zgodą klientów.
 - Link z artykułu `/blog/strony-internetowe-dobre-miasto` do nowej strony: zmiana przez Airtable (treść bloga jest synchronizowana z CMS), nie w tym PR.

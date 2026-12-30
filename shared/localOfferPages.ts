@@ -26,6 +26,8 @@ export interface LocalOffer {
   faq: { q: string; a: string }[];
   links: { href: string; label: string }[];
   offer: { name: string; minPrice?: number; oneTime?: boolean };
+  /** Optional portfolio block: external links to client sites (shown with consent). */
+  portfolio?: { h2: string; intro: string; items: { name: string; href: string; desc: string }[] };
   /** City used in schema areaServed (default Olsztyn). */
   areaCity?: string;
 }
@@ -270,6 +272,14 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
   schemaName: "Strony internetowe dla firm z Dobrego Miasta",
   breadcrumb: "Strony internetowe Dobre Miasto",
   areaCity: "Dobre Miasto",
+  portfolio: {
+    h2: "Jakie strony zrobiliśmy dla firm z Dobrego Miasta?",
+    intro: "Dwie strony lokalnych firm. Otwórz je na telefonie i sprawdź, czy od razu widać, czym firma się zajmuje i jak się z nią skontaktować.",
+    items: [
+      { name: "Biuro rachunkowe Anna Uszler", href: "https://www.annaubiuro.pl/", desc: "Księgowość dla przedsiębiorców z Dobrego Miasta, Olsztyna i okolic." },
+      { name: "Kwiaciarnia Rose", href: "https://kwiaciarniarose.pl/", desc: "Rodzinna kwiaciarnia przy ul. Warszawskiej 11, od 1983 roku." },
+    ],
+  },
   hero: {
     eyebrow: "Strony internetowe · Dobre Miasto",
     h1: "Strona firmowa w Dobrym Mieście od 1000 zł, realizacja od 5 dni roboczych",
