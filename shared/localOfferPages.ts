@@ -283,8 +283,8 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
   hero: {
     eyebrow: "Strony internetowe · Dobre Miasto",
     h1: "Strony internetowe w Dobrym Mieście od 1000 zł, gotowe od 5 dni roboczych",
-    lead: "Klient z Dobrego Miasta otwiera kilka stron i zostaje na tej, na której od razu widzi, ile to kosztuje i jak zadzwonić. W naszej próbie 60,7% stron firm z Olsztyna i powiatu nie pokazuje ceny, a 51,2% nie ma przycisku „zadzwoń”.",
-    price: "Wycena przed startem. Strona powstaje dopiero po Twojej akceptacji.",
+    lead: "Robimy strony internetowe dla firm z Dobrego Miasta i okolic. Klient od razu widzi, czym się zajmujesz, ile to kosztuje i jak do Ciebie zadzwonić.",
+    price: "Najpierw bezpłatna rozmowa i wycena. Stronę robimy po Twojej akceptacji.",
     cta: "Umów bezpłatną rozmowę o stronie",
   },
   answer:
@@ -328,8 +328,8 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
     cta: "Umów bezpłatną rozmowę",
   },
   cta2: {
-    h2: "Zamień odwiedzających w zapytania",
-    body: "Podaj adres obecnej strony albo nazwę firmy. Powiemy, co zmienić.",
+    h2: "Chcesz mieć stronę, która przyciąga klientów?",
+    body: "Napisz, czym zajmuje się firma. Wycenę dostaniesz przed startem prac.",
     cta: "Umów bezpłatną rozmowę",
   },
   market: {
@@ -369,7 +369,7 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
   },
   form: {
     h2: "Umów bezpłatną rozmowę o stronie dla firmy z Dobrego Miasta",
-    body: "Podaj adres obecnej strony lub nazwę firmy. Odezwiemy się w ciągu 24 godzin.",
+    body: "Napisz, czym zajmuje się firma. Odezwiemy się w ciągu 24 godzin.",
   },
   faq: [
     { q: "Ile kosztuje strona internetowa w Dobrym Mieście?", a: "Strony firmowe w BoostNow kosztują od 1000 zł. Dokładną cenę ustalamy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. W 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres." },
