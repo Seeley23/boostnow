@@ -42,6 +42,63 @@ function StickyCta({ price, cta }: { price: string; cta: string }) {
 export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
   useOfferTracking(p.id);
   const showBuild = p.id === "strony-dobre-miasto";
+  // On the website-offer page the proof (portfolio) comes before the research data, which sits lower.
+  const painBlock = <PainSection id="dm-pain" pain={p.pain} tone="paper" />;
+  const portfolioBlock = p.portfolio && (
+    <section className={`${ui.section}`} aria-labelledby="dm-portfolio">
+      <div className={ui.container}>
+        <h2 id="dm-portfolio" className={ui.h2}>{p.portfolio.h2}</h2>
+        <p className={`mt-3 ${ui.body}`}>{p.portfolio.intro}</p>
+        <ul className="mt-4 space-y-3">
+          {p.portfolio.items.map((it) => (
+            <li key={it.href} className="reveal">
+              <a href={it.href} target="_blank" rel="noopener" className={linkCls}>{it.name}</a>
+              <span className={`block ${ui.body}`}>{it.desc}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+  const dataBlocks = (
+    <>
+        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
+
+        {p.id === "ai-olsztyn" && <DataChart id="dm-chart2" chart={CHART_REVIEWS} tone="white" />}
+
+        {p.id === "strony-olsztyn" && (
+          <>
+            <DataChart id="dm-chart3" chart={CHART_MENTIONS} tone="paper" />
+            <DataChart id="dm-chart4" chart={CHART_TOP10} tone="white" />
+          </>
+        )}
+
+        <section className={`${ui.section} ${p.id === "ai-olsztyn" ? "" : "bg-white"}`} aria-labelledby="dm-market">
+          <div className={`${ui.container} reveal`}>
+            <h2 id="dm-market" className={ui.h2}>{p.market.h2}</h2>
+            <p className={`mt-5 ${ui.body}`}>{p.market.intro}</p>
+            <div className="mt-6 overflow-x-auto">
+              <table className="w-full text-left text-sm sm:text-base">
+                <thead>
+                  <tr className="border-b border-[#d9dce3]">
+                    {p.market.table.head.map((h) => <th key={h} scope="col" className="py-2 pr-4 font-semibold">{h}</th>)}
+                  </tr>
+                </thead>
+                <tbody>
+                  {p.market.table.rows.map((r) => (
+                    <tr key={r[0]} className="border-b border-[#eceef2]">
+                      {r.map((c, i) => <td key={c} className={`py-2 pr-4 ${i === 0 ? "font-semibold" : ""}`}>{c}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            {p.market.body.map((p) => <p key={p} className={`mt-5 ${ui.body}`}>{p}</p>)}
+            <p className="mt-5 text-sm text-[#555a66]">{p.market.note}</p>
+          </div>
+        </section>
+    </>
+  );
   return (
     <div style={{ background: PAPER, colorScheme: "light" }} className="min-h-screen font-body text-[#14161c]">
       <Helmet>
@@ -89,7 +146,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           </div>
         </section>
 
-        <PainSection id="dm-pain" pain={p.pain} tone="paper" />
+        {!showBuild && painBlock}
 
         <section className={`${ui.section} bg-white`} aria-labelledby="dm-services">
           <div className={ui.container}>
@@ -112,43 +169,11 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         <CtaBand copy={p.cta} />
 
+        {showBuild && portfolioBlock}
+
         {p.id === "ai-olsztyn" && <SampleAudit id="dm-sample" onlyCity tone="white" />}
 
-        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
-
-        {p.id === "ai-olsztyn" && <DataChart id="dm-chart2" chart={CHART_REVIEWS} tone="white" />}
-
-        {p.id === "strony-olsztyn" && (
-          <>
-            <DataChart id="dm-chart3" chart={CHART_MENTIONS} tone="paper" />
-            <DataChart id="dm-chart4" chart={CHART_TOP10} tone="white" />
-          </>
-        )}
-
-        <section className={`${ui.section} ${p.id === "ai-olsztyn" ? "" : "bg-white"}`} aria-labelledby="dm-market">
-          <div className={`${ui.container} reveal`}>
-            <h2 id="dm-market" className={ui.h2}>{p.market.h2}</h2>
-            <p className={`mt-5 ${ui.body}`}>{p.market.intro}</p>
-            <div className="mt-6 overflow-x-auto">
-              <table className="w-full text-left text-sm sm:text-base">
-                <thead>
-                  <tr className="border-b border-[#d9dce3]">
-                    {p.market.table.head.map((h) => <th key={h} scope="col" className="py-2 pr-4 font-semibold">{h}</th>)}
-                  </tr>
-                </thead>
-                <tbody>
-                  {p.market.table.rows.map((r) => (
-                    <tr key={r[0]} className="border-b border-[#eceef2]">
-                      {r.map((c, i) => <td key={c} className={`py-2 pr-4 ${i === 0 ? "font-semibold" : ""}`}>{c}</td>)}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            {p.market.body.map((p) => <p key={p} className={`mt-5 ${ui.body}`}>{p}</p>)}
-            <p className="mt-5 text-sm text-[#555a66]">{p.market.note}</p>
-          </div>
-        </section>
+        {!showBuild && dataBlocks}
 
         <CtaBand copy={p.cta2} />
 
@@ -159,22 +184,14 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           </p>
         </PackageCards>
 
-        {p.portfolio && (
-          <section className={`${ui.section}`} aria-labelledby="dm-portfolio">
-            <div className={ui.container}>
-              <h2 id="dm-portfolio" className={ui.h2}>{p.portfolio.h2}</h2>
-              <p className={`mt-3 ${ui.body}`}>{p.portfolio.intro}</p>
-              <ul className="mt-4 space-y-3">
-                {p.portfolio.items.map((it) => (
-                  <li key={it.href} className="reveal">
-                    <a href={it.href} target="_blank" rel="noopener" className={linkCls}>{it.name}</a>
-                    <span className={`block ${ui.body}`}>{it.desc}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </section>
+        {showBuild && (
+          <>
+            {painBlock}
+            {dataBlocks}
+          </>
         )}
+
+        {!showBuild && portfolioBlock}
 
         <section className={`${ui.section} bg-white`} aria-labelledby="dm-area">
           <div className={ui.container}>
