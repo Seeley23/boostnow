@@ -287,3 +287,8 @@
 
 ## 29.12.2026 (GM: audyt meta)
 - Audyt wszystkich 114 meta (raport: projekt, plik audyt-meta-2026-12-29.md). Podmieniono meta w 54 miejscach: strona główna, usługi (/aio, /audyt-ai-dla-sklepu, /pozycjonowanie-geo, /olsztyn, /mateusz-nowotka, /blog, /glossary, regulamin, cookies) i 44 wpisy blogowe (articles.json, articles-metadata.json). Usunięto obietnice „TOP 1 w 2-4 tygodnie”, ceny pakietów w PLN i zbędne „KPMG”; obowiązuje „od 800 zł netto/mies.”. Meta w Airtable (pole meta_description) nie zmieniono, trzeba zsynchronizować.
+
+## 30.12.2026
+- Analiza Search Console boostnow.pl (30.09–28.12): 60 kliknięć, 11 532 wyświetleń, CTR 0,52%, poz. ok. 14,6. Raport: `.seoagent/measure/gsc-analiza-2026-12-30.md` (SWOT, plan contentu, plan CTR).
+- /blog/agencja-seo-ai: nowy SEO Title i meta description w Airtable (3 warianty ze skilli w `.seoagent/reviews/agencja-seo-ai.md`). Pomiar CTR po 28 dniach, bez zmian tytułu przed 27.01.2027.
+- Bez zmian, z powodu świeżych przeglądów: /blog/jak-pojawic-sie-w-google-ai-mode, /blog/seo-co-to, /blog/geo-co-to-jest.
