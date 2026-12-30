@@ -327,7 +327,7 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
     h2: "Co dostajesz, zamawiając stronę w BoostNow?",
     items: [
       { title: "Strona firmowa od 1000 zł, kwota znana przed startem", body: "Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac. Wiesz, za co płacisz, zanim cokolwiek ruszy." },
-      { title: "Strona w telefonie klienta już od 5 dni roboczych", body: "Dokładny termin jest w wycenie. Na zgłoszenie odpowiadamy w ciągu 24 godzin." },
+      { title: "Strona gotowa od 5 dni roboczych", body: "Dokładny termin jest w wycenie. Na zgłoszenie odpowiadamy w ciągu 24 godzin." },
       { title: "Ty opowiadasz o firmie, my robimy stronę", body: "Mówisz, czym się zajmujesz i kim są Twoi klienci. Projektujemy i uruchamiamy stronę, a zakres opisujemy prostym językiem." },
       { title: "Nic nie ruszy bez Twojego „tak”", body: "Stronę robimy dopiero po akceptacji wyceny i zakresu prac. Zasady poprawek ustalamy w wycenie." },
       { title: "Wykonawca z Twojego miasta", body: "Siedziba BoostNow: ul. Marii Konopnickiej 11 w Dobrym Mieście. Niżej zobaczysz strony dwóch lokalnych firm, które zrobiliśmy." },
