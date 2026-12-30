@@ -18,12 +18,12 @@ Fraza główna „strony internetowe dobre miasto”, intencja komercyjna. Anali
 - Meta NOWA (119): „Strony internetowe Dobre Miasto: cena i telefon widoczne od razu. Od 1000 zł, od 5 dni roboczych. Wycena przed startem.” Alternatywy: „Strony internetowe Dobre Miasto od 1000 zł. Cena i telefon od razu na stronie, od 5 dni roboczych. Umów rozmowę.” (112); „Znajdź wykonawcę strony w Dobrym Mieście: od 1000 zł, od 5 dni roboczych. Wycena przed startem, rozmowa bezpłatna.” (114).
 - Test właściciela: 1 tak, 2 tak (cena i telefon = decyzja klienta), 3 tak.
 
-## Meta (30.12, ponownie ze skilla meta-description, po uwadze GM)
-Meta uzupełnia tytuł i H1 (które mają cenę i termin) zamiast je powtarzać.
-- A (124) WYBRANA: „Strony internetowe od firmy z Dobrego Miasta: bezpłatna rozmowa, wycena przed startem. Strona powstaje po Twojej akceptacji.”
-- B (117): „Zamów stronę internetową w Dobrym Mieście. Rozmowa bezpłatna, wycena przed startem, odpowiedź w 24 h. Bez zobowiązań.”
-- C (123): „Potrzebujesz strony dla firmy? Napisz do firmy z Dobrego Miasta. Wycena przed startem, odpowiedź w 24 h, rozmowa bezpłatna.”
-- Powód A: dokładna fraza „strony internetowe” (Google ją pogrubi), przewaga lokalna, odwrócenie ryzyka. B i C mają „odpowiedź w 24 h”, ale to mniejszy argument niż akceptacja przed startem.
+## Meta (30.12, trzecia wersja ze skilla meta-description, po uwadze GM: pisać do kogoś, kto nie ma strony i szuka wykonawcy)
+- Odrzucona: „Strony internetowe od firmy z Dobrego Miasta: bezpłatna rozmowa…” (pisana z perspektywy firmy, nie klienta).
+- A (127): „Nie masz strony internetowej? Zrobimy ją w Dobrym Mieście: od 1000 zł, od 5 dni roboczych. Najpierw bezpłatna rozmowa i wycena.”
+- B (120) WYBRANA: „Szukasz wykonawcy strony internetowej w Dobrym Mieście? Od 1000 zł, od 5 dni roboczych. Wycenę dostaniesz przed startem.”
+- C (126): „Potrzebujesz strony dla firmy w Dobrym Mieście? Od 1000 zł, od 5 dni roboczych. Opisz, czego chcesz, a wycenę dostaniesz przed startem.”
+- Powód B: powtarza pytanie, które klient ma w głowie, ma frazę „strony internetowej” i „Dobrym Mieście”, cenę, termin i brak ryzyka (wycena przed startem).
 
 ## Fakty
 - Cena „od 1000 zł” i termin „od 5 dni roboczych”: potwierdził GM 30.12.2026. Technologii, pakietów i zawartości ceny nie opisuję, bo nie mam danych (do uzupełnienia przez GM).
