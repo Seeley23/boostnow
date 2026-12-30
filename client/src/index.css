@@ -374,3 +374,73 @@
 .pr .pr-main li {
   overflow-wrap: anywhere;
 }
+
+/* ── Motion on the local offer pages (client/src/components/service/OfferMotion.tsx) ──
+   Default state = final state, so SSR, no-JS and prefers-reduced-motion show the
+   finished page. Animations opt in with prefers-reduced-motion: no-preference;
+   scroll-driven ones also need @supports and are purely decorative (no fallback).
+   Only opacity, translate and scale are animated (compositor). */
+@media (prefers-reduced-motion: no-preference) {
+  /* Hero: the mock page builds itself once, on load (about 2 s, no flashing). */
+  @keyframes hb-in { from { opacity: 0; translate: 0 10px; } }
+  @keyframes hb-load { from { scale: 0 1; } }
+  .hero-build .hb-step {
+    animation: hb-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+    animation-delay: calc(0.4s + var(--i, 0) * 0.35s);
+  }
+  .hero-build .hb-load {
+    transform-origin: left;
+    animation: hb-load 1.6s cubic-bezier(0.3, 0.6, 0.3, 1) backwards;
+  }
+
+  /* The nudge on the main CTAs when the price block is reached: two soft pulses. */
+  @keyframes cta-nudge { 50% { scale: 1.06; } }
+  .cta-nudge { animation: cta-nudge 0.9s ease-in-out 2; }
+
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    /* Sections slide up and fade in as they enter the viewport. */
+    @keyframes reveal-up { from { opacity: 0; translate: 0 14px; } }
+    .reveal {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+
+    /* Steps: each segment of the line fills as its step scrolls in, each dot pops in. */
+    @keyframes tl-fill { from { scale: 1 0; } }
+    @keyframes tl-pop { from { scale: 0.6; opacity: 0.35; } }
+    .steps-tl-item:not(:last-child)::before { background: #dcd8cf; }
+    .steps-tl-item:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      left: 0.9375rem;
+      top: 1rem;
+      height: 100%;
+      width: 2px;
+      background: #14161c;
+      transform-origin: top;
+      animation: tl-fill linear both;
+      animation-timeline: view();
+      animation-range: entry 25% cover 45%;
+    }
+    .steps-tl-dot {
+      animation: tl-pop linear both;
+      animation-timeline: view();
+      animation-range: entry 20% entry 100%;
+    }
+  }
+}
+
+/* Steps line. Default (and reduced motion, and browsers without scroll-driven animations): a solid line.
+   The motion block above recolors ::before to a grey track and fills it with ::after. */
+.steps-tl { list-style: none; padding: 0; }
+.steps-tl-item:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 0.9375rem;
+  top: 1rem;
+  height: 100%;
+  width: 2px;
+  background: #14161c;
+}
+.steps-tl-dot { z-index: 1; }

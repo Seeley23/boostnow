@@ -9,6 +9,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link } from "wouter";
 import { ui } from "@/components/audit/auditUi";
 import { GEO_FORM_ID } from "@shared/geoService";
+import { CountUp } from "./OfferMotion";
 import {
   CONTACT_EMAIL,
   FORM_ASIDE,
@@ -53,13 +54,13 @@ export function ServiceHeader({ links, cta }: { links: { href: string; label: st
   );
 }
 
-export function ProofStrip({ items }: { items: ProofItem[] }) {
+export function ProofStrip({ items, countUp = false }: { items: ProofItem[]; countUp?: boolean }) {
   return (
     <div className={`${ui.wide} mt-10`}>
       <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-[#dcd8cf] bg-[#dcd8cf] md:grid-cols-4">
         {items.map((it) => (
           <div key={it.value + it.label} className="bg-white px-4 py-4 sm:px-5">
-            <dt className="font-heading text-xl font-bold leading-tight sm:text-2xl">{it.value}</dt>
+            <dt className="font-heading text-xl font-bold leading-tight sm:text-2xl">{countUp ? <CountUp value={it.value} /> : it.value}</dt>
             <dd className="mt-1 text-sm leading-snug text-[#555a66]">{it.label}</dd>
           </div>
         ))}
