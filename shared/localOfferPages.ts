@@ -295,7 +295,7 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
   hero: {
     eyebrow: "Strony internetowe · Dobre Miasto",
     h1: "Strony internetowe w Dobrym Mieście od 1000 zł, gotowe od 5 dni roboczych",
-    lead: "Masz firmę w Dobrym Mieście i nie masz strony? Zrobimy Ci stronę, na której klient od razu widzi, czym się zajmujesz, ile to kosztuje i jak do Ciebie zadzwonić.",
+    lead: "Masz firmę w Dobrym Mieście i nie masz strony? Zrobimy Ci stronę, dzięki której klient zadzwoni do Ciebie zamiast szukać dalej: od razu widzi, czym się zajmujesz i ile to kosztuje, a numer ma pod palcem.",
     price: "Rozmowa i wycena są za darmo. Zaczynamy dopiero wtedy, gdy zgodzisz się na cenę.",
     cta: "Umów bezpłatną rozmowę o stronie",
   },
