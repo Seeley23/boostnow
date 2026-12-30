@@ -40,7 +40,7 @@ Pojęcie opisali badacze z Princeton University i współpracujących uczelni (A
 
 SEO walczy o miejsce na liście wyników Google. GEO walczy o miejsce w odpowiedzi, którą pisze AI.
 
-Obie dziedziny pracują na tej samej stronie. Tryb AI korzysta z indeksu Google, a ChatGPT szuka przez zewnętrzne wyszukiwarki. Dlatego GEO bez SEO zwykle nie działa.
+Obie dziedziny pracują na tej samej stronie. Tryb AI korzysta z indeksu Google ([jak pojawić się w Google AI Mode →](/blog/jak-pojawic-sie-w-google-ai-mode)), a ChatGPT szuka przez zewnętrzne wyszukiwarki. Dlatego GEO bez SEO zwykle nie działa.
 
 | | SEO | GEO | AEO |
 |---|---|---|---|

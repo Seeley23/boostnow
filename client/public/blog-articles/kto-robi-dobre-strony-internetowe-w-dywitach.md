@@ -83,7 +83,7 @@ Zadaj je przed podpisaniem zlecenia. Dobry wykonawca odpowie bez wahania.
 
 BoostNow ma siedzibę w Dobrym Mieście: ul. Marii Konopnickiej 11, 11-040 Dobre Miasto. Firmy z Dywit i okolic obsługujemy zdalnie. Napiszesz do nas na adres kontakt@boostnow.pl.
 
-Cennika wykonania nowej strony tu nie podajemy. Zajmujemy się tym, żeby firma i sklep były widoczne w Google, w ChatGPT i w innych czatach AI. Zaczynamy od bezpłatnego audytu, potem pracujemy od 800 zł netto miesięcznie, bez długich umów.
+Tworzymy też strony internetowe: od 1000 zł, realizacja od 5 dni roboczych ([oferta dla firm z Dobrego Miasta](/strony-internetowe-dobre-miasto)). Zajmujemy się też tym, żeby firma i sklep były widoczne w Google, w ChatGPT i w innych czatach AI. Pracę nad widocznością zaczynamy od bezpłatnego audytu, potem od 800 zł netto miesięcznie, bez długich umów.
 
 Przykład z okolicy: sklep SU-2 Kiteboards z Olsztyna. W 120 dni osiągnął TOP 1 i TOP 2 w Google, a jego produkty pojawiły się w ChatGPT i Perplexity. To wynik jednego klienta, nie obietnica: miejsca w Google ani polecenia w ChatGPT nie gwarantujemy.
 

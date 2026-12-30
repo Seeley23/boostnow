@@ -83,7 +83,7 @@ Zadaj je przed podpisaniem zlecenia. Dobry wykonawca odpowie bez wahania.
 
 BoostNow ma siedzibę w Dobrym Mieście, 20 km od Olsztyna: ul. Marii Konopnickiej 11, 11-040 Dobre Miasto. Napiszesz do nas na adres kontakt@boostnow.pl.
 
-Cennika wykonania nowej strony tu nie podajemy. Zajmujemy się tym, żeby firma i sklep były widoczne w Google, w ChatGPT i w innych czatach AI. Zaczynamy od bezpłatnego audytu, potem pracujemy od 800 zł netto miesięcznie, bez długich umów.
+Tworzymy też strony internetowe: od 1000 zł, realizacja od 5 dni roboczych ([oferta dla firm z Dobrego Miasta](/strony-internetowe-dobre-miasto)). Zajmujemy się też tym, żeby firma i sklep były widoczne w Google, w ChatGPT i w innych czatach AI. Pracę nad widocznością zaczynamy od bezpłatnego audytu, potem od 800 zł netto miesięcznie, bez długich umów.
 
 Firma z Jonkowa? Zobacz [test dla firm z Jonkowa](/blog/pozycjonowanie-jonkowo).
 

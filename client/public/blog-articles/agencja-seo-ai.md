@@ -2,8 +2,8 @@ Pytasz ChatGPT, kto w Polsce robi GEO. Ten tekst pomoże Ci ocenić odpowiedź.
 
 **Spis treści:**
 - [Czym jest agencja SEO AI?](#czym-jest)
-- [Kto w Polsce zajmuje się GEO i widocznością w AI?](#kto)
 - [Jak wybrać agencję GEO? 5 pytań](#jak-wybrac)
+- [Kto w Polsce zajmuje się GEO i widocznością w AI?](#kto)
 - [Jakie wyniki może pokazać agencja GEO?](#wyniki)
 - [Ile kosztuje agencja SEO AI?](#cena)
 - [Najczęściej zadawane pytania](#faq)
@@ -12,7 +12,7 @@ Pytasz ChatGPT, kto w Polsce robi GEO. Ten tekst pomoże Ci ocenić odpowiedź.
 ---
 
 > **Krótka odpowiedź**
-> Agencja SEO AI pozycjonuje firmę w Google i w odpowiedziach ChatGPT, Gemini, Perplexity oraz w Przeglądzie od AI Google. Ta druga część to GEO (Generative Engine Optimization) albo AEO. BoostNow to polska agencja SEO i GEO: Caruma miała z nami 151 795 wyświetleń w Google w 90 dni i trafiła do Przeglądu od AI obok KPMG. Zaczynamy od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie.
+> Przed podpisaniem umowy z agencją SEO AI zadaj pięć pytań: jak mierzy widoczność w AI, czy pokaże case z liczbami, czy roboty AI mają dostęp do Twojej strony, co zrobi z treścią i czy nie obiecuje miejsca w ChatGPT. Agencja SEO AI pracuje na pozycje w Google i na polecenia w ChatGPT, Gemini, Perplexity oraz w Przeglądzie od AI Google. Ta druga część to GEO (Generative Engine Optimization) albo AEO. Ofertę BoostNow opisujemy na stronie [Pozycjonowanie GEO](/pozycjonowanie-geo): bezpłatny audyt, potem od 800 zł netto miesięcznie.
 > *Aktualizacja: grudzień 2026*
 
 ---
@@ -40,6 +40,20 @@ Nazwy się mieszają: GEO, AEO, LLMO, AI SEO. Chodzi o to samo: o widoczność w
 
 ---
 
+## Jak wybrać agencję GEO? 5 pytań {#jak-wybrac}
+
+Dobrą agencję GEO poznasz po tym, że mierzy polecenia w AI i pokazuje je na danych. Zadaj te pytania na pierwszym spotkaniu.
+
+1. **Jak mierzycie widoczność w AI?** Dobra odpowiedź: stały zestaw pytań klientów zadawany co miesiąc w ChatGPT, Gemini i Perplexity, z zapisem wyników.
+2. **Pokażecie case z liczbami z Search Console albo Google Analytics?** Bez danych klienta trudno ocenić efekt.
+3. **Czy roboty AI mają dostęp do mojej strony?** Agencja powinna sprawdzić robots.txt i roboty takie jak OAI-SearchBot.
+4. **Co zrobicie z treścią?** Szukaj konkretów: krótkie odpowiedzi na pytania klientów, źródła przy liczbach, autor z imieniem.
+5. **Czy gwarantujecie miejsce w ChatGPT?** Prawidłowa odpowiedź brzmi „nie”. Nikt nie kontroluje odpowiedzi AI.
+
+Chcesz zobaczyć, jak odpowiadamy na te pytania? Opisaliśmy to na stronie [Pozycjonowanie GEO](/pozycjonowanie-geo).
+
+---
+
 ## Kto w Polsce zajmuje się GEO i widocznością w AI? {#kto}
 
 GEO w Polsce oferuje coraz więcej agencji SEO, ale niewiele z nich pokazuje wyniki w AI na danych klienta. Przed wyborem poproś o konkretny case z liczbami.
@@ -52,18 +66,6 @@ Co pokazujemy klientom:
 - **RudStudio (moda):** panel boczny Przeglądu od AI obok Carbonfact i Renoon.
 
 **Chcesz wiedzieć, kogo AI poleca w Twojej branży?** Sprawdzimy to w bezpłatnym audycie. [Zamów bezpłatny audyt GEO →](/pozycjonowanie-geo#formularz)
-
----
-
-## Jak wybrać agencję GEO? 5 pytań {#jak-wybrac}
-
-Dobrą agencję GEO poznasz po tym, że mierzy polecenia w AI i pokazuje je na danych. Zadaj te pytania na pierwszym spotkaniu.
-
-1. **Jak mierzycie widoczność w AI?** Dobra odpowiedź: stały zestaw pytań klientów zadawany co miesiąc w ChatGPT, Gemini i Perplexity, z zapisem wyników.
-2. **Pokażecie case z liczbami z Search Console albo Google Analytics?** Bez danych klienta trudno ocenić efekt.
-3. **Czy roboty AI mają dostęp do mojej strony?** Agencja powinna sprawdzić robots.txt i roboty takie jak OAI-SearchBot.
-4. **Co zrobicie z treścią?** Szukaj konkretów: krótkie odpowiedzi na pytania klientów, źródła przy liczbach, autor z imieniem.
-5. **Czy gwarantujecie miejsce w ChatGPT?** Prawidłowa odpowiedź brzmi „nie”. Nikt nie kontroluje odpowiedzi AI.
 
 ---
 
