@@ -113,12 +113,12 @@ Jeśli Twojej firmy nie ma w pierwszej dziesiątce dla głównych fraz, dla osó
 
 ---
 
-## Case Caruma: co daje pełne SEO nowej firmie w 90 dni {#case}
+## Case Caruma: co daje pełne SEO nowej stronie w 90 dni {#case}
 
 Na pytanie „SEO co to daje w praktyce" — najlepszym odpowiedzią jest realny udokumentowany case study.
 
 **Caruma** (B2B Digital Product Passport, EU compliance software):
-- **Punkt startowy**: nowa domena bez historii, 1 209 wyświetleń organicznych w Google przed wdrożeniem, brak rozpoznawalności marki
+- **Punkt startowy**: bardzo mała widoczność (1 209 wyświetleń organicznych w Google przed wdrożeniem), brak rozpoznawalności marki
 - **Konkurencja**: KPMG (Domain Rating 92), Komisja Europejska, duże międzynarodowe konsulting firmy
 - **Wyniki po 90 dniach**:
   - **+12 455% wyświetleń organicznych Google** (z 1 209 do 151 795 w 90 dni)
@@ -128,7 +128,7 @@ Na pytanie „SEO co to daje w praktyce" — najlepszym odpowiedzią jest realny
   - **Cytowania w Google AI Overview** obok KPMG i Komisji Europejskiej
   - 41 sesji w Gemini, 9 w Perplexity
 
-**Metoda**: pełny czterowarstwowy stack SEO + GEO + AEO wdrożony od dnia launchu domeny. **Bez klasycznego budowania autorytetu backlinkami** (na które nie było czasu 90-dniowym) — wygrana dzięki precyzji warstw 1, 2 i 4.
+**Metoda**: pełny czterowarstwowy stack SEO + GEO + AEO wdrożony od pierwszego dnia współpracy. **Bez klasycznego budowania autorytetu backlinkami** (na które nie było czasu w 90 dni) — wygrana dzięki precyzji warstw 1, 2 i 4.
 
 To pokazuje **realne możliwości nowoczesnego SEO 2026** — dla ambitnej firmy B2B, która decyduje się na pełen stack, nie okrojony pakiet.
 
