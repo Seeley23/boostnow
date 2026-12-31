@@ -10,6 +10,7 @@ import VideoAnimationSection from "@/components/VideoAnimationSection";
 import ComparisonSection from "@/components/ComparisonSection";
 import ResultsSection from "@/components/ResultsSection";
 import RecentArticlesSection from "@/components/RecentArticlesSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
 import FAQSection from "@/components/FAQSection";
 import ContactSection from "@/components/ContactSection";
 
@@ -58,6 +59,7 @@ export default function Home() {
           <ResultsSection />
         </div>
         <RecentArticlesSection />
+        <TestimonialsSection />
         <FAQSection />
         <div id="contact-section">
           <ContactSection />
