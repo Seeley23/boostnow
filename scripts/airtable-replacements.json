@@ -1,10 +1,6 @@
 [
   {
-    "from": "- [Co mówią badania o sprzedaży z AI?](#liczby)",
-    "to": "- [Ile sprzedaży daje ChatGPT małemu sklepowi?](#maly-sklep)\n- [Co mówią badania o sprzedaży z AI?](#liczby)"
-  },
-  {
-    "from": "## Co mówią badania o sprzedaży z AI? {#liczby}",
-    "to": "## Ile sprzedaży daje ChatGPT małemu sklepowi? {#maly-sklep}\n\nDla polskich sklepów tego nie wiemy. Nie znaleźliśmy otwartych danych o sprzedaży z ChatGPT. Według Similarweb (wrzesień 2026) AI wysyła do sklepów internetowych 0,4% wizyt. Według SE Ranking (grudzień 2026) AI dawało 1,18% wizyt na stronach w próbie. Własną sprzedaż policzysz w Google Analytics, w kanale „Asystent AI”.\n\n---\n\n## Co mówią badania o sprzedaży z AI? {#liczby}"
+    "from": "Dla polskich sklepów tego nie wiemy. Nie znaleźliśmy otwartych danych o sprzedaży z ChatGPT. Według Similarweb",
+    "to": "Dla polskich sklepów tego nie wiemy. Nie znaleźliśmy otwartych danych o sprzedaży z ChatGPT.\n\nWedług Similarweb"
   }
 ]
