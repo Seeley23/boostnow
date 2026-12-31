@@ -19,7 +19,8 @@ const caseStudies = [
     problem: "Nowa strona B2B bez żadnego ruchu organicznego.",
     strategy: "SEO i GEO od zera: treści odpowiadające na pytania o regulacje UE, struktura pod cytowania w odpowiedziach AI.",
     results: [
-      { label: "Wyświetlenia w Google w 90 dni", value: "151 tys." },
+      { label: "Wyświetlenia w AI Google (12 mies.)", value: "35,3 tys." },
+      { label: "Kliknięcia z AI Google (12 mies.)", value: "554" },
       { label: "Kluczowe zdarzenia w 90 dni", value: "910" },
       { label: "Wizyty z Gemini i Perplexity", value: "50" },
     ],
