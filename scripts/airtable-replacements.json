@@ -1,22 +1,6 @@
 [
   {
-    "from": "Na 85 wizyt w sklepach jedna przychodzi z AI. Czy warto za to płacić?",
-    "to": "Na 85 wizyt na stronach w badaniu jedna przychodzi z AI. Czy warto za to płacić?"
-  },
-  {
-    "from": "WooCommerce pisze, że agenci AI mogą już kupować w Twoim sklepie.",
-    "to": "WooCommerce pisze, że agent AI może już zapłacić w Twoim sklepie. Ale nie wszędzie."
-  },
-  {
-    "from": "Wyobraź sobie sklep z 300 produktami.",
-    "to": "Wyobraź sobie sklep z setkami produktów."
-  },
-  {
-    "from": "*[Czy Polacy kupują przez AI? →](/blog/czy-polacy-kupuja-przez-ai)*\n*[Agenci AI w e-commerce: 2 rodzaje →](/blog/agenci-ai-w-e-commerce)*",
-    "to": "*[Czy Polacy kupują przez AI? →](/blog/czy-polacy-kupuja-przez-ai)*\n*[Agenci AI w e-commerce: 2 rodzaje →](/blog/agenci-ai-w-e-commerce)*\n*[Marketing dla agentów AI: jak zostać wybranym →](/blog/marketing-dla-agentow-ai)*"
-  },
-  {
-    "from": "*[ChatGPT pokazuje złą cenę produktu? →](/blog/chatgpt-zla-cena-produktu)*",
-    "to": "*[ChatGPT pokazuje złą cenę produktu? →](/blog/chatgpt-zla-cena-produktu)*\n*[WooCommerce i agentic commerce: co działa dziś →](/blog/agentic-commerce-woocommerce)*"
+    "from": "Na 85 wizyt na stronach w badaniu jedna przychodzi z AI. Czy warto za to płacić?",
+    "to": "Na 85 wizyt na stronach jedna przychodzi z AI. Czy warto za to płacić?"
   }
 ]

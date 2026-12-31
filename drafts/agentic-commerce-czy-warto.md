@@ -1,4 +1,4 @@
-Na 85 wizyt na stronach w badaniu jedna przychodzi z AI. Czy warto za to płacić?
+Na 85 wizyt na stronach jedna przychodzi z AI. Czy warto za to płacić?
 
 **Spis treści**
 - [Ile klientów przychodzi z AI?](#skala)
