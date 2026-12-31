@@ -17,9 +17,9 @@ Agent AI może stać po obu stronach lady: u klienta i w Twoim sklepie.
 
 ---
 
-Wyobraź sobie dwa czaty w jeden wieczór. W pierwszym klient prosi ChatGPT o buty do biegania. W drugim pyta asystenta na stronie sklepu o rozmiar.
+Według Salesforce 1 na 3 sklepy w jego danych ma już agenta AI na stronie. Według Allegro tylko 13% kupujących z AI kończy zakup w czacie.
 
-To dwa różne rodzaje agentów i dwa różne zadania dla Ciebie.
+Za tymi liczbami stoją dwa rodzaje agentów i dwa różne zadania dla Ciebie.
 
 ---
 
@@ -34,8 +34,6 @@ To dwa różne rodzaje agentów i dwa różne zadania dla Ciebie.
 
 Zakupy wprost w czacie działają według OpenAI na razie dla użytkowników w USA. Google opisuje przycisk „Kup” w AI Mode, Gemini i reklamach YouTube dla USA, Kanady i Australii.
 
-**Wynik:** w Polsce agent klienta głównie doradza, a zakup kończy się gdzie indziej.
-
 ---
 
 ## Co mówią dane o agentach klienta? {#klient}
@@ -48,9 +46,7 @@ Najlepsze polskie dane pochodzą z raportu „Customer Journey 2026”. Zrobiła
 
 Salesforce opisuje Cyber Week 2026 (24–30 listopada). Według firmy 1 na 5 kupujących zaczął zakupy w narzędziu AI, a 31% wypróbowało osobistego agenta. To dane globalne, bez Polski z nazwy.
 
-Pamiętaj o ograniczeniach. Badanie dla Allegro jest deklaratywne, a zlecił je sprzedawca. Salesforce sprzedaje agentów dla sklepów.
-
-**Wynik:** klienci używają AI do wyboru, ale zakup często kończą na platformach.
+Ograniczenia: badanie dla Allegro jest deklaratywne, a zlecił je sprzedawca. Salesforce sprzedaje agentów dla sklepów.
 
 ---
 
