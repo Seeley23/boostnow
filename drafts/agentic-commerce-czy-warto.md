@@ -17,7 +17,7 @@ Na 85 wizyt na stronach jedna przychodzi z AI. Czy warto za to płacić?
 
 ---
 
-Wyobraź sobie właściciela sklepu. Słyszy o „zakupach przez agentów AI” i pyta, czy ma wydać pieniądze.
+Właściciel sklepu słyszy o „zakupach przez agentów AI” i pyta, czy ma wydać pieniądze.
 
 Zanim odpowiesz, zobacz, ile ruchu to dziś daje. Liczby są w pierwszej sekcji.
 
@@ -35,9 +35,7 @@ SE Ranking zbadał 101 574 strony z 250 krajów. Dane pochodzą z Google Analyti
 
 ChatGPT dawał 95,66% wizyt z AI. Gemini 3,29%.
 
-**Wynik:** AI rośnie szybko, ale to wciąż niewielka część ruchu.
-
-Pamiętaj o ograniczeniach.
+Ograniczenia badania:
 
 To średnia ze świata, nie z Polski. Próba obejmuje strony z podłączoną analityką, a wizyty to jeszcze nie sprzedaż.
 
@@ -50,8 +48,6 @@ Polacy używają czatów AI codziennie. Mediapanel i Gemius mierzyli to w dniach
 Przeciętnego dnia było to 5,9 mln osób. ChatGPT miał blisko 3,7 mln dziennie.
 
 Zakupy wprost w czacie to inna sprawa. Strona OpenAI dla sprzedawców podaje, że zakupy w ChatGPT są na razie dostępne dla użytkowników w USA. Google 10 grudnia 2026 opisał zakupy w reklamach YouTube w USA i nie wymienił Polski.
-
-**Wynik:** Polacy pytają AI, ale kupować w czacie jeszcze nie mogą.
 
 ---
 

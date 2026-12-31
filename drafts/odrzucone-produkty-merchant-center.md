@@ -18,7 +18,7 @@ Jedna różnica w cenie potrafi wyłączyć produkt z Google.
 
 ---
 
-Wyobraź sobie wyprzedaż. Na stronie sklepu cena spadła o 20%, a w pliku dla Google została stara.
+Przykład z wyprzedaży: cena na stronie sklepu spadła o 20%, a w pliku dla Google została stara.
 
 Google porównuje obie ceny. Gdy się różnią, produkt może zniknąć z wyników.
 
@@ -35,8 +35,6 @@ To dwie różne rzeczy. Według pomocy Google:
 | Ryzyko dalej | trzeba poprawić dane | może prowadzić do odrzucenia lub zawieszenia |
 
 Produkty wysłane dla kilku krajów mogą dostać różne odrzucenia w różnych krajach. Wynika to z różnic w zasadach.
-
-**Wynik:** ostrzeżenia traktuj jak zapowiedź odrzucenia.
 
 ---
 

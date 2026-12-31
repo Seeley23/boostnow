@@ -18,9 +18,9 @@ AI wysyła do sklepów 0,4% wizyt. Czy to znaczy, że nic nie sprzedaje?
 
 ---
 
-Wyobraź sobie klienta, który pyta ChatGPT o ekspres do kawy. Dostaje trzy marki, zamyka czat i wpisuje jedną z nich w Google.
+Salesforce szacuje, że AI i agenci „wpłynęli” na około 1 z 4 dolarów wydanych w Cyber Week 2026. Similarweb mierzy co innego: wejścia na strony sklepów.
 
-W Twoich statystykach to wejście z wyszukiwarki. A pomysł zrodził się w czacie.
+To dwie różne miary. Poniżej: co każda z nich znaczy dla Twojego sklepu.
 
 ---
 
@@ -45,8 +45,6 @@ Poniżej cztery źródła, które otworzyliśmy. Każde mierzy co innego.
 
 Similarweb podaje też, że ścieżki łączące AI i wyszukiwarkę kończą się zakupem w 23% przypadków. To o 84% częściej niż ścieżki z samym AI.
 
-**Wynik:** nie ma jednej liczby „sprzedaży z ChatGPT”. Są wizyty, wpływ i miejsce zakupu.
-
 ---
 
 ## Dlaczego liczby tak się różnią? {#roznice}
@@ -57,7 +55,7 @@ Druga przyczyna to definicja. Salesforce liczy zakupy, na które AI „wpłynę�
 
 Trzecia przyczyna to miejsce zakupu. W badaniu dla Allegro większość osób po poradzie AI kończy zakup na platformie handlowej.
 
-Pamiętaj o ograniczeniach. Salesforce bada świat i 18 rynków, a Polski nie wymienia z nazwy. Similarweb nie podaje, czy dane dotyczą Polski.
+Ograniczenia: Salesforce bada świat i 18 rynków, a Polski nie wymienia z nazwy. Similarweb nie podaje, czy dane dotyczą Polski.
 
 **Wynik:** 0,4% wizyt i 1 na 4 dolary nie przeczą sobie. Mówią o czymś innym.
 
