@@ -1,4 +1,4 @@
-WooCommerce pisze, że agenci AI mogą już kupować w Twoim sklepie.
+WooCommerce pisze, że agent AI może już zapłacić w Twoim sklepie. Ale nie wszędzie.
 
 **Spis treści**
 - [Co WooCommerce mówi, że już działa?](#status)

@@ -179,3 +179,4 @@ Sprawdzimy Twój sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, przy j
 *[Jak pojawić się w Google AI Overviews →](/blog/seo-pod-ai-overviews)*
 *[Czy Polacy kupują przez AI? →](/blog/czy-polacy-kupuja-przez-ai)*
 *[Agenci AI w e-commerce: 2 rodzaje →](/blog/agenci-ai-w-e-commerce)*
+*[Marketing dla agentów AI: jak zostać wybranym →](/blog/marketing-dla-agentow-ai)*

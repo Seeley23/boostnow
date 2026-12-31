@@ -138,3 +138,4 @@ Sprawdzimy Twój sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, co blo
 *[ChatGPT nie widzi mojego sklepu? →](/blog/chatgpt-nie-widzi-sklepu)*
 *[Zgłoszenie sklepu do ChatGPT: czy warto? →](/blog/chatgpt-merchants)*
 *[ChatGPT pokazuje złą cenę produktu? →](/blog/chatgpt-zla-cena-produktu)*
+*[WooCommerce i agentic commerce: co działa dziś →](/blog/agentic-commerce-woocommerce)*
