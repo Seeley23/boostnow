@@ -17,7 +17,7 @@ Pusty kod GTIN potrafi zablokować produkt. Nie zawsze, a naprawa bywa prosta.
 
 ---
 
-Wyobraź sobie sklep z setkami produktów. Po wgraniu feedu w Merchant Center część z nich ma ostrzeżenie o braku identyfikatora.
+Google pisze, że produkty wysłane bez GTIN lub z błędnym „mogą mieć ograniczoną widoczność”. Radzi też: „Nie zgaduj ani nie wymyślaj wartości”.
 
 Co wpisać w pustą kolumnę? Odpowiedź zależy od produktu.
 
@@ -28,8 +28,6 @@ Co wpisać w pustą kolumnę? Odpowiedź zależy od produktu.
 GTIN to unikalny, międzynarodowy numer produktu. Znajdziesz go przy kodzie kreskowym na opakowaniu. W Europie to zwykle 13 cyfr (EAN).
 
 Google wyjaśnia, że produkty bez unikalnego identyfikatora trudno zaklasyfikować. Mogą też nie kwalifikować się do części programów Google Shopping.
-
-**Wynik:** GTIN pomaga Google rozpoznać, jaki to produkt. Bez niego Twoja oferta ma mniejsze szanse na pełną widoczność.
 
 ---
 
@@ -42,8 +40,6 @@ Nie. Google pisze wprost, że część produktów nie ma numeru GTIN, więc nie 
 | Producent nadał GTIN | Podaj GTIN (najlepiej razem z MPN) |
 | Własna marka sklepu, brak GTIN | Podaj markę i MPN |
 | Wyrób na zamówienie, rękodzieło | Oznacz, że produkt nie ma identyfikatora (`identifier_exists`: `no`) |
-
-**Wynik:** brak GTIN to błąd tylko wtedy, gdy produkt ma numer od producenta, a Ty go nie podałeś.
 
 ---
 

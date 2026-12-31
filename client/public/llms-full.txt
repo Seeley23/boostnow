@@ -1047,9 +1047,9 @@ Twoim następnym klientem może być program, który porównuje oferty za człow
 
 ---
 
-Wyobraź sobie klienta, który pisze do asystenta: „Znajdź mi trzy sprawdzone firmy i porównaj ceny”. Asystent czyta strony i wraca z krótką listą.
+Dokumentacja OpenAI radzi zaczynać opis narzędzia od słów „Use this when…” i dopisać, kiedy go nie używać. Tak ChatGPT i Codex decydują, które narzędzie wywołać.
 
-Czy Twoja firma jest na tej liście? To zależy od tego, co agent znajdzie i zrozumie.
+Twoja firma też ma „opis”. Agent czyta go, zanim cokolwiek poleci.
 
 ---
 
@@ -1064,8 +1064,6 @@ Są dwa poziomy tej pracy:
 | Czytelna oferta | Dane, opisy, opinie i strona zrozumiałe dla agenta | każdy sklep i firma |
 | Własne narzędzie dla agenta | Wtyczka lub serwer MCP, z którego agent korzysta wprost | firmy z oprogramowaniem lub usługą online |
 
-**Wynik:** zacznij od pierwszego poziomu. Drugi to dodatek dla nielicznych.
-
 ---
 
 ## Jak agent wybiera, kogo polecić? {#wybor}
@@ -1078,15 +1076,13 @@ Przy narzędziach podłączonych przez MCP Claude wywołuje narzędzie, gdy pro�
 
 Wniosek dla Ciebie: **jasny opis tego, co robisz i dla kogo, wygrywa z ogólnikami.** To dotyczy też opisów na Twojej stronie.
 
-**Wynik:** agent poleca to, co potrafi opisać jednym, konkretnym zdaniem.
-
 ---
 
 ## Co mówią dane? {#dane}
 
 Salesforce opisuje Cyber Week 2026 (24–30 listopada) na danych z 18 rynków. Według firmy 1 na 5 kupujących zaczęło zakupy w narzędziu AI. Do tego 31% wypróbowało osobistego agenta.
 
-Pamiętaj o ograniczeniach. To dane dostawcy rozwiązań AI dla sklepów. Polska nie jest tam wymieniona z nazwy.
+Ograniczenie: to dane dostawcy rozwiązań AI dla sklepów. Polska nie jest tam wymieniona z nazwy.
 
 Polskie dane pochodzą z raportu „Customer Journey 2026”. Zrobiła go agencja badawcza Minds&Roses na zlecenie Allegro w kwietniu 2026, na próbie 2000 osób. Według niego 33% e-kupujących używało AI przy zakupach, ale tylko 13% kończy zakup w czacie lub aplikacji AI.
 
@@ -1105,7 +1101,13 @@ Badanie jest deklaratywne.
 
 Więcej o dwóch rodzajach agentów znajdziesz w artykule [Agenci AI w e-commerce](/blog/agenci-ai-w-e-commerce).
 
-Wolisz, żebyśmy sprawdzili to za Ciebie? **[Bezpłatny audyt →](/audyt-ai-dla-
+Wolisz, żebyśmy sprawdzili to za Ciebie? **[Bezpłatny audyt →](/audyt-ai-dla-sklepu)** Potem pracujemy od 800 zł netto miesięcznie, bez długich umów.
+
+---
+
+## Kiedy warto zrobić własną wtyczkę? {#wtyczka}
+
+Wtyczka lub serwer MCP ma sens, gdy Tw
 
 ---
 
@@ -1132,7 +1134,7 @@ Pusty kod GTIN potrafi zablokować produkt. Nie zawsze, a naprawa bywa prosta.
 
 ---
 
-Wyobraź sobie sklep z setkami produktów. Po wgraniu feedu w Merchant Center część z nich ma ostrzeżenie o braku identyfikatora.
+Google pisze, że produkty wysłane bez GTIN lub z błędnym „mogą mieć ograniczoną widoczność”. Radzi też: „Nie zgaduj ani nie wymyślaj wartości”.
 
 Co wpisać w pustą kolumnę? Odpowiedź zależy od produktu.
 
@@ -1143,8 +1145,6 @@ Co wpisać w pustą kolumnę? Odpowiedź zależy od produktu.
 GTIN to unikalny, międzynarodowy numer produktu. Znajdziesz go przy kodzie kreskowym na opakowaniu. W Europie to zwykle 13 cyfr (EAN).
 
 Google wyjaśnia, że produkty bez unikalnego identyfikatora trudno zaklasyfikować. Mogą też nie kwalifikować się do części programów Google Shopping.
-
-**Wynik:** GTIN pomaga Google rozpoznać, jaki to produkt. Bez niego Twoja oferta ma mniejsze szanse na pełną widoczność.
 
 ---
 
@@ -1157,8 +1157,6 @@ Nie. Google pisze wprost, że część produktów nie ma numeru GTIN, więc nie 
 | Producent nadał GTIN | Podaj GTIN (najlepiej razem z MPN) |
 | Własna marka sklepu, brak GTIN | Podaj markę i MPN |
 | Wyrób na zamówienie, rękodzieło | Oznacz, że produkt nie ma identyfikatora (`identifier_exists`: `no`) |
-
-**Wynik:** brak GTIN to błąd tylko wtedy, gdy produkt ma numer od producenta, a Ty go nie podałeś.
 
 ---
 
@@ -1201,7 +1199,13 @@ Nikt nie może zagwarantować, że po uzupełnieniu GTIN produkt będzie wyżej.
 To unikalny, międzynarodowy numer produktu, zwykle widoczny przy kodzie kreskowym. W Europie ma najczęściej 13 cyfr (EAN).
 
 **Czy mogę wystawić produkty w Merchant Center bez GTIN?**
-Tak, jeśli produkt nie ma numeru nadane
+Tak, jeśli produkt nie ma numeru nadanego przez producenta. Podaj wtedy markę i MPN.
+
+**Skąd wziąć GTIN?**
+Z kodu kreskowego na opakowaniu lub od producenta. Google radzi poprosić producenta o numer.
+
+**Czy mogę wymyślić GTIN?**
+Nie. Google wpro
 
 ---
 
