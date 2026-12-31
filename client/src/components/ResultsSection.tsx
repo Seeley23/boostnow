@@ -1,7 +1,6 @@
-import { motion } from "framer-motion";
-import { useInView } from "framer-motion";
-import { useRef } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { AnimatePresence, motion, useInView } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
+import { ArrowUpRight, X } from "lucide-react";
 
 /* ResultsSection Component
    Design: "Precision Strike" - Military-Grade Minimalism
@@ -52,6 +51,24 @@ const caseStudies = [
   },
 ];
 
+/* Klienci bez opisu przypadku: tylko logo w pasku (bez rozwijania). */
+const logoOnlyClients = [
+  { id: "321job", client: "321 job", dark: true, logo: { src: "/images/clients/321job.svg", width: 610, height: 249, className: "h-12 w-auto" } },
+  { id: "go2nft", client: "GO2NFT", dark: false, logo: { src: "/images/clients/go2nft.svg", width: 179, height: 64, className: "h-9 w-auto" } },
+  { id: "skey", client: "Skey Network", dark: false, logo: null },
+];
+
+type StudyId = (typeof caseStudies)[number]["id"];
+type Logo = { src: string; width: number; height: number; className: string };
+
+/* Pasek logo: najpierw klienci z przypadkiem, potem bez opisu. */
+const marqueeItems = [
+  ...caseStudies.map((s) => ({ key: `case-${s.id}`, caseId: s.id as StudyId | null, client: s.client, dark: false, logo: s.logo as Logo | null })),
+  ...logoOnlyClients.map((c) => ({ key: c.id, caseId: null as StudyId | null, client: c.client, dark: c.dark, logo: c.logo as Logo | null })),
+];
+
+const MARQUEE_COPIES = 4;
+
 const builtSites = [
   { name: "annaubiuro.pl", url: "https://www.annaubiuro.pl/" },
   { name: "kwiaciarniarose.pl", url: "https://kwiaciarniarose.pl/" },
@@ -66,6 +83,17 @@ interface ResultsSectionProps {
 export default function ResultsSection({ title, description }: ResultsSectionProps = {}) {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const [openId, setOpenId] = useState<StudyId | null>(null);
+  const openStudy = caseStudies.find((s) => s.id === openId) ?? null;
+
+  useEffect(() => {
+    if (openId === null) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpenId(null);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [openId]);
 
   return (
     <section id="results" className="py-24 lg:py-32 relative">
@@ -78,7 +106,7 @@ export default function ResultsSection({ title, description }: ResultsSectionPro
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="text-center max-w-3xl mx-auto mb-16"
+          className="text-center max-w-3xl mx-auto mb-12"
         >
           <span className="inline-block text-sm font-medium text-primary tracking-wider uppercase mb-4">
             Rezultaty
@@ -93,56 +121,112 @@ export default function ResultsSection({ title, description }: ResultsSectionPro
           </p>
         </motion.div>
 
-        {/* Case studies */}
-        <div className="space-y-8">
-          {caseStudies.map((study, index) => (
+        {/* Logo marquee: najedź, żeby zatrzymać; kliknij logo, żeby zobaczyć wyniki */}
+        <div
+          className="logo-marquee"
+          data-paused={openId !== null}
+          aria-label="Klienci BoostNow"
+        >
+          <div className="logo-marquee-track">
+            {Array.from({ length: MARQUEE_COPIES }).map((_, copy) =>
+              marqueeItems.map((item) => {
+                const selected = item.caseId !== null && item.caseId === openId;
+                const hidden = copy > 0;
+                const tileClass = [
+                  "logo-tile mr-4 h-16 px-6 rounded-xl flex items-center justify-center shrink-0 border transition-all duration-300",
+                  item.dark ? "bg-[#0b0d14] border-white/10" : "bg-white border-transparent",
+                  selected ? "is-selected ring-2 ring-primary" : "",
+                ].join(" ");
+                const inner = item.logo ? (
+                  <img
+                    src={item.logo.src}
+                    alt={hidden ? "" : `Logo ${item.client}`}
+                    width={item.logo.width}
+                    height={item.logo.height}
+                    loading="lazy"
+                    draggable={false}
+                    className={`${item.logo.className} object-contain select-none`}
+                  />
+                ) : (
+                  <span className="font-heading font-semibold text-lg tracking-tight text-[#1B1A17] whitespace-nowrap">
+                    {item.client}
+                  </span>
+                );
+                if (item.caseId === null) {
+                  return (
+                    <div key={`${copy}-${item.key}`} className={tileClass} aria-hidden={hidden || undefined}>
+                      {inner}
+                    </div>
+                  );
+                }
+                return (
+                  <button
+                    key={`${copy}-${item.key}`}
+                    type="button"
+                    className={`${tileClass} cursor-pointer`}
+                    aria-expanded={selected}
+                    aria-controls={`case-${item.caseId}`}
+                    aria-label={`${item.client}: ${selected ? "ukryj" : "pokaż"} wyniki`}
+                    aria-hidden={hidden || undefined}
+                    tabIndex={hidden ? -1 : 0}
+                    onClick={() => setOpenId(selected ? null : item.caseId)}
+                  >
+                    {inner}
+                  </button>
+                );
+              }),
+            )}
+          </div>
+        </div>
+        <p className="mt-4 text-center text-sm text-muted-foreground">
+          Kliknij logo, żeby zobaczyć, co zrobiliśmy i z jakim wynikiem.
+        </p>
+
+        {/* Szczegóły przypadku */}
+        <AnimatePresence initial={false} mode="wait">
+          {openStudy && (
             <motion.div
-              key={study.id}
-              initial={{ opacity: 0, y: 40 }}
-              animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.6, delay: 0.15 * index }}
-              className="group"
+              key={openStudy.id}
+              id={`case-${openStudy.id}`}
+              role="region"
+              aria-label={`Wyniki: ${openStudy.client}`}
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: "auto" }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.35, ease: "easeOut" }}
+              className="overflow-hidden"
             >
-              <div className="rounded-2xl bg-card border border-border hover:border-primary/30 overflow-hidden transition-all duration-300">
+              <div className="mt-8 rounded-2xl bg-card border border-primary/30 overflow-hidden">
                 <div className="grid lg:grid-cols-12 gap-0">
                   {/* Left side - Problem & Strategy */}
                   <div className="lg:col-span-7 p-6 lg:p-8">
-                    {/* Industry badge */}
-                    <div className="flex items-center gap-3 mb-6">
-                      <div className="h-14 min-w-14 px-3 rounded-lg bg-white flex items-center justify-center shrink-0">
-                        <img
-                          src={study.logo.src}
-                          alt={`Logo ${study.client}`}
-                          width={study.logo.width}
-                          height={study.logo.height}
-                          loading="lazy"
-                          className={`${study.logo.className} object-contain`}
-                        />
-                      </div>
+                    <div className="flex items-start justify-between gap-4 mb-6">
                       <div>
-                        <p className="font-heading font-semibold text-foreground">{study.client}</p>
-                        <p className="text-sm text-primary">{study.industry}</p>
+                        <p className="font-heading font-semibold text-foreground">{openStudy.client}</p>
+                        <p className="text-sm text-primary">{openStudy.industry}</p>
                       </div>
+                      <button
+                        type="button"
+                        onClick={() => setOpenId(null)}
+                        className="rounded-lg border border-border p-2 text-muted-foreground hover:text-foreground hover:border-primary transition-colors"
+                        aria-label="Zamknij"
+                      >
+                        <X className="w-4 h-4" />
+                      </button>
                     </div>
 
-                    {/* Problem */}
                     <div className="mb-6">
                       <h3 className="text-xs font-medium text-muted-foreground uppercase tracking-wider mb-2">
                         Wyzwanie
                       </h3>
-                      <p className="text-foreground leading-relaxed">
-                        {study.problem}
-                      </p>
+                      <p className="text-foreground leading-relaxed">{openStudy.problem}</p>
                     </div>
 
-                    {/* Strategy */}
                     <div>
                       <h3 className="text-xs font-medium text-muted-foreground uppercase tracking-wider mb-2">
                         Strategia BoostNow
                       </h3>
-                      <p className="text-muted-foreground leading-relaxed">
-                        {study.strategy}
-                      </p>
+                      <p className="text-muted-foreground leading-relaxed">{openStudy.strategy}</p>
                     </div>
                   </div>
 
@@ -152,10 +236,10 @@ export default function ResultsSection({ title, description }: ResultsSectionPro
                       Wyniki
                     </h3>
                     <div className="space-y-4">
-                      {study.results.map((result, idx) => (
-                        <div key={idx} className="flex items-center justify-between">
+                      {openStudy.results.map((result, idx) => (
+                        <div key={idx} className="flex items-center justify-between gap-4">
                           <span className="text-sm text-muted-foreground">{result.label}</span>
-                          <span className="font-heading font-bold text-2xl text-primary">
+                          <span className="font-heading font-bold text-2xl text-primary whitespace-nowrap shrink-0">
                             {result.value}
                           </span>
                         </div>
@@ -165,8 +249,8 @@ export default function ResultsSection({ title, description }: ResultsSectionPro
                 </div>
               </div>
             </motion.div>
-          ))}
-        </div>
+          )}
+        </AnimatePresence>
 
         {/* Built sites */}
         <div className="mt-10 text-center">
