@@ -287,3 +287,10 @@
 
 ## 29.12.2026 (GM: audyt meta)
 - Audyt wszystkich 114 meta (raport: projekt, plik audyt-meta-2026-12-29.md). Podmieniono meta w 54 miejscach: strona główna, usługi (/aio, /audyt-ai-dla-sklepu, /pozycjonowanie-geo, /olsztyn, /mateusz-nowotka, /blog, /glossary, regulamin, cookies) i 44 wpisy blogowe (articles.json, articles-metadata.json). Usunięto obietnice „TOP 1 w 2-4 tygodnie”, ceny pakietów w PLN i zbędne „KPMG”; obowiązuje „od 800 zł netto/mies.”. Meta w Airtable (pole meta_description) nie zmieniono, trzeba zsynchronizować.
+
+## 30.12.2026 – cykl 2 audytu SEO/GEO (audyt+plan)
+- Pomiar: GSC (29.09–27.12): 822 zapytania, TOP 1: 74 (start 15, głównie długie pytania), pozycje 3–10: 332; 26 kliknięć / 8889 wyświetleń. Serply 30.12: BoostNow w top 10 dla 8/85 fraz (start 1/85): local pack 1, agencja geo 2, geo b2b 2, geo skrót 2, odpowiedzi AI 5, chatgpt 7, aeo 8, cytowanie przez modele 9.
+- Crawl 116 adresów z mapy: 116×200, 1 h1, canonical, meta ≤135, JSON-LD i Twitter Card wszędzie; 12/12 przekierowań 301; www→https 301; 404 dla nieistniejących.
+- Roboty AI: bez zmian, GPTBot/ClaudeBot/PerplexityBot/CCBot nadal 403 (wymaga właściciela).
+- Nie sprawdzono: inspekcja indeksu GSC, wydajność, host mail.boostnow.pl. Zapisano: `.seoagent/audit/latest.md`, `.seoagent/roadmap.md`.
+
