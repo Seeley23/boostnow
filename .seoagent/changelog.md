@@ -302,3 +302,4 @@
 - 31.12.2026: strona główna: nowa sekcja „Rekomendacje” (TestimonialsSection) między „Blog o SEO, GEO i pozycjonowaniu w AI” a „Odpowiedzi na Twoje pytania”: 10 rekomendacji z LinkedIn o Mateuszu Nowotce, karty w stosie (przeciąganie / strzałki). Cytaty to wierne fragmenty, 3 przetłumaczone z angielskiego (oznaczone). Logo Skey Network dodane do paska logo.
 - 31.12.2026: nagłówek sekcji rekomendacji zmieniony na „Opinie o założycielu BoostNow”.
 - 31.12.2026: logo 321 job na białym kafelku (jak pozostałe).
+- 31.12.2026: pasek logo: dodane loga Kwiaciarnia Rose i Anna Uszler (zwektoryzowane ze zrzutów potrace, SVG; Anna Uszler w wersji ciemnej na biały kafelek, oryginał biały zapisany jako anna-uszler-white.svg).
