@@ -18,9 +18,9 @@ Twoim następnym klientem może być program, który porównuje oferty za człow
 
 ---
 
-Wyobraź sobie klienta, który pisze do asystenta: „Znajdź mi trzy sprawdzone firmy i porównaj ceny”. Asystent czyta strony i wraca z krótką listą.
+Dokumentacja OpenAI radzi zaczynać opis narzędzia od słów „Use this when…” i dopisać, kiedy go nie używać. Tak ChatGPT i Codex decydują, które narzędzie wywołać.
 
-Czy Twoja firma jest na tej liście? To zależy od tego, co agent znajdzie i zrozumie.
+Twoja firma też ma „opis”. Agent czyta go, zanim cokolwiek poleci.
 
 ---
 
@@ -35,8 +35,6 @@ Są dwa poziomy tej pracy:
 | Czytelna oferta | Dane, opisy, opinie i strona zrozumiałe dla agenta | każdy sklep i firma |
 | Własne narzędzie dla agenta | Wtyczka lub serwer MCP, z którego agent korzysta wprost | firmy z oprogramowaniem lub usługą online |
 
-**Wynik:** zacznij od pierwszego poziomu. Drugi to dodatek dla nielicznych.
-
 ---
 
 ## Jak agent wybiera, kogo polecić? {#wybor}
@@ -49,15 +47,13 @@ Przy narzędziach podłączonych przez MCP Claude wywołuje narzędzie, gdy pro�
 
 Wniosek dla Ciebie: **jasny opis tego, co robisz i dla kogo, wygrywa z ogólnikami.** To dotyczy też opisów na Twojej stronie.
 
-**Wynik:** agent poleca to, co potrafi opisać jednym, konkretnym zdaniem.
-
 ---
 
 ## Co mówią dane? {#dane}
 
 Salesforce opisuje Cyber Week 2026 (24–30 listopada) na danych z 18 rynków. Według firmy 1 na 5 kupujących zaczęło zakupy w narzędziu AI. Do tego 31% wypróbowało osobistego agenta.
 
-Pamiętaj o ograniczeniach. To dane dostawcy rozwiązań AI dla sklepów. Polska nie jest tam wymieniona z nazwy.
+Ograniczenie: to dane dostawcy rozwiązań AI dla sklepów. Polska nie jest tam wymieniona z nazwy.
 
 Polskie dane pochodzą z raportu „Customer Journey 2026”. Zrobiła go agencja badawcza Minds&Roses na zlecenie Allegro w kwietniu 2026, na próbie 2000 osób. Według niego 33% e-kupujących używało AI przy zakupach, ale tylko 13% kończy zakup w czacie lub aplikacji AI.
 
