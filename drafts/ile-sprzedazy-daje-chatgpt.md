@@ -26,7 +26,9 @@ W Twoich statystykach to wejście z wyszukiwarki. A pomysł zrodził się w czac
 
 ## Ile sprzedaży daje ChatGPT małemu sklepowi? {#maly-sklep}
 
-Dla polskich sklepów tego nie wiemy. Nie znaleźliśmy otwartych danych o sprzedaży z ChatGPT. Według Similarweb (wrzesień 2026) AI wysyła do sklepów internetowych 0,4% wizyt. Według SE Ranking (grudzień 2026) AI dawało 1,18% wizyt na stronach w próbie. Własną sprzedaż policzysz w Google Analytics, w kanale „Asystent AI”.
+Dla polskich sklepów tego nie wiemy. Nie znaleźliśmy otwartych danych o sprzedaży z ChatGPT.
+
+Według Similarweb (wrzesień 2026) AI wysyła do sklepów internetowych 0,4% wizyt. Według SE Ranking (grudzień 2026) AI dawało 1,18% wizyt na stronach w próbie. Własną sprzedaż policzysz w Google Analytics, w kanale „Asystent AI”.
 
 ---
 
