@@ -17,7 +17,7 @@ Pusty kod GTIN potrafi zablokować produkt. Nie zawsze, a naprawa bywa prosta.
 
 ---
 
-Wyobraź sobie sklep z 300 produktami. Po wgraniu feedu w Merchant Center część z nich ma ostrzeżenie o braku identyfikatora.
+Wyobraź sobie sklep z setkami produktów. Po wgraniu feedu w Merchant Center część z nich ma ostrzeżenie o braku identyfikatora.
 
 Co wpisać w pustą kolumnę? Odpowiedź zależy od produktu.
 
