@@ -5097,25 +5097,25 @@
   },
   {
     "id": 57,
-    "title": "Ile sprzedaży daje ChatGPT? Dane z badań i jak policzyć u siebie",
-    "seoTitle": "Ile sprzedaży daje ChatGPT? Dane z badań dla sklepu",
+    "title": "Ile sprzedaży daje ChatGPT? Liczby dla sklepu i jak policzyć u siebie",
+    "seoTitle": "Ile sprzedaży daje ChatGPT? Liczby dla sklepu i jak policzyć",
     "meta_description": "Sprawdź, ile sprzedaży daje ChatGPT: dane Similarweb, Salesforce, SE Ranking i Allegro oraz 3 kroki pomiaru w Twoim sklepie.",
     "semantic_anchors": "ile sprzedaży daje chatgpt",
     "target_industry": "General",
-    "word_count": 1061,
+    "word_count": 1125,
     "slug": "ile-sprzedazy-daje-chatgpt",
-    "date": "2026-12-28",
+    "date": "2026-12-31",
     "datePublished": "2026-12-28T08:07:46.000Z",
     "schemaJson": {
       "@context": "https://schema.org",
       "@graph": [
         {
           "@type": "Article",
-          "headline": "Ile sprzedaży daje ChatGPT? Dane z badań i jak policzyć u siebie",
+          "headline": "Ile sprzedaży daje ChatGPT? Liczby dla sklepu i jak policzyć u siebie",
           "description": "Sprawdź, ile sprzedaży daje ChatGPT: dane Similarweb, Salesforce, SE Ranking i Allegro oraz 3 kroki pomiaru w Twoim sklepie.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-12-28",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-31",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://boostnow.pl/blog/ile-sprzedazy-daje-chatgpt"
