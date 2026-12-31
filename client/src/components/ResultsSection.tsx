@@ -53,7 +53,7 @@ const caseStudies = [
 
 /* Klienci bez opisu przypadku: tylko logo w pasku (bez rozwijania). */
 const logoOnlyClients = [
-  { id: "321job", client: "321 job", dark: true, logo: { src: "/images/clients/321job.svg", width: 610, height: 249, className: "h-12 w-auto" } },
+  { id: "321job", client: "321 job", dark: false, logo: { src: "/images/clients/321job.svg", width: 610, height: 249, className: "h-12 w-auto" } },
   { id: "go2nft", client: "GO2NFT", dark: false, logo: { src: "/images/clients/go2nft.svg", width: 179, height: 64, className: "h-9 w-auto" } },
   { id: "skey", client: "Skey Network", dark: false, logo: { src: "/images/clients/skey.svg", width: 104, height: 36, className: "h-8 w-auto" } },
 ];

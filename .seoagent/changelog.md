@@ -301,3 +301,4 @@
 - 31.12.2026: sekcja „Rezultaty”: karty zastąpione paskiem logo (przewija się w lewo, pauza po najechaniu lub przy otwartym przypadku, prefers-reduced-motion: przewijanie ręczne). Klik w logo Caruma, SU-2 lub RUD rozwija use case; GO2NFT, 321 job i Skey Network (na razie tylko tekst, brak pliku logo) bez opisu. Pliki: client/public/images/clients/.
 - 31.12.2026: strona główna: nowa sekcja „Rekomendacje” (TestimonialsSection) między „Blog o SEO, GEO i pozycjonowaniu w AI” a „Odpowiedzi na Twoje pytania”: 10 rekomendacji z LinkedIn o Mateuszu Nowotce, karty w stosie (przeciąganie / strzałki). Cytaty to wierne fragmenty, 3 przetłumaczone z angielskiego (oznaczone). Logo Skey Network dodane do paska logo.
 - 31.12.2026: nagłówek sekcji rekomendacji zmieniony na „Opinie o założycielu BoostNow”.
+- 31.12.2026: logo 321 job na białym kafelku (jak pozostałe).
