@@ -17,7 +17,7 @@ Google pokazuje produkty Twojego sklepu za darmo. Pod jednym warunkiem.
 
 ---
 
-Wyobraź sobie klienta, który wpisuje w Google nazwę Twojego produktu. Widzi zdjęcie, cenę i sklep, zanim kliknie.
+Klient wpisuje w Google nazwę Twojego produktu. Widzi zdjęcie, cenę i sklep, zanim kliknie.
 
 Aby tak było, Google musi dostać dane produktu w uporządkowanej formie. Robi się to w Merchant Center.
 
@@ -38,7 +38,7 @@ Bezpłatne informacje o produktach mogą wyświetlać się w tych miejscach:
 | karta Zakupy | tak |
 | Gemini | tak |
 
-Pamiętaj o jednym. Google pisze, że stan na stronie Bezpłatne informacje daje prawo do wyświetlania, ale nie gwarantuje, że produkty zobaczą klienci.
+Ograniczenie: Google pisze, że stan na stronie Bezpłatne informacje daje prawo do wyświetlania, ale nie gwarantuje, że produkty zobaczą klienci.
 
 Przy nowym koncie bezpłatne informacje są domyślnie włączone.
 
