@@ -1,38 +1,46 @@
-# Audyt SEO / GEO boostnow.pl — 2 grudnia 2026
+# Audyt SEO / GEO boostnow.pl — 30 grudnia 2026 (cykl 2, tryb audyt+plan)
 
-Źródła: crawl 72 adresów z `sitemap.xml` (User-Agent Googlebot, bez JS, 2.12.2026), GSC zapytania×strony 1.09–29.11.2026 (404 wiersze), inspekcja GSC 72 adresów (2.12.2026), test robotów AI na /pozycjonowanie-geo (po 3 próby).
+Źródła: GSC zapytania×strony 29.09–27.12.2026 (1047 wierszy, 822 zapytania), Serply top 10 dla 85 fraz z `cluster-plan.json` (30.12.2026, 85/85 odpowiedzi), crawl 116 adresów z `sitemap.xml` (User-Agent Googlebot, bez JS, 30.12), test robotów AI na /pozycjonowanie-geo (3 próby), 12 przekierowań z `shared/blog-redirects.json`.
 
-## Liczby startowe
-| Miara | Wartość | Źródło |
-|---|---|---|
-| Zapytania z wyświetleniami (z wymiarem strony) | 323 | GSC 1.09–29.11 |
-| Zapytania na TOP 1 (najlepsza strona ≤ 1,5) | 15 (w tym 1 marka; reszta to długie pytania z 1–6 wyświetleniami) | GSC |
-| Pozycja 1,5–3 / 3–10 / 10–20 / >20 | 27 / 106 / 70 / 105 | GSC |
-| Zapytania z 2+ stronami BoostNow | 49 | GSC |
-| Długie zapytania (8+ słów) | 63 | GSC |
-| Adresy z mapy w indeksie | 60 / 72 | inspekcja GSC 2.12 |
-| BoostNow w top 10 Google na żywo | 1 / 85 fraz | Serply 1.12 (bez powtórki, dane z wczoraj) |
+## Liczby: start (2.12) → teraz (30.12)
+| Miara | 2.12 | 30.12 | Uwaga |
+|---|---|---|---|
+| Zapytania z wyświetleniami (z wymiarem strony) | 323 | 822 | okres 90 dni w obu pomiarach |
+| Zapytania na TOP 1 (najlepsza strona ≤ 1,5) | 15 | 74 | prawie wszystkie to długie pytania z kilkoma wyświetleniami; marka „boostnow.pl” to 173 wyśw. |
+| Pozycja 1,5–3 / 3–10 / 10–20 / >20 | 27 / 106 / 70 / 105 | 42 / 332 / 190 / 184 | |
+| Zapytania z 2+ stronami BoostNow | 49 | 154 | część to adresy z `www`, z `#kotwicą` i `mail.` |
+| Długie zapytania (8+ słów) | 63 | 183 | surowiec GEO |
+| Kliknięcia / wyświetlenia (90 dni) | brak | 26 / 8889 | GSC |
+| BoostNow w top 10 Google na żywo | 1 / 85 | 8 / 85 | Serply 30.12 |
+| Adresy z mapy z kodem 200 | 59/72 w crawlu (13 bez odpowiedzi) | 116 / 116 | crawl 30.12 |
+| Adresy z mapy w indeksie | 60 / 72 | nie sprawdzono | inspekcja GSC nie była uruchomiona w tym cyklu |
+
+Frazy w top 10 Google (Serply 30.12): „jak trafić do local pack” 1 (/blog/pozycjonowanie-wizytowki-google), „jaka agencja od pozycjonowania geo w polsce?” 2 (/blog/agencja-seo-ai), „geo dla firm b2b - jak zacząć” 2 (/blog/pozycjonowanie-geo), „geo skrót” 2 (strona główna), „jak pojawić się w odpowiedziach ai” 5 (strona główna), „jak pojawić się w chatgpt” 7 (strona główna), „jaka agencja od pozycjonowania aeo w polsce?” 8 (strona główna), „kto w polsce pomaga firmom być cytowanym przez modele ai?” 9 (strona główna).
 
 ## Critical
-- [ ] **critical** — Serwer odrzuca roboty AI kodem 403, choć `robots.txt` je wpuszcza. /pozycjonowanie-geo: GPTBot 403×3, ClaudeBot 403×3, PerplexityBot 000/403/000, CCBot 403/000/000. Dla porównania OAI-SearchBot 200×3, ChatGPT-User 200×3, Bingbot 200×3. W `.htaccess` nie ma takiej reguły, więc blokuje zapora hostingu (Imunify360 / ModSecurity / „bot protection”). **Naprawa:** panel Smarthost → wyłączyć blokadę botów AI albo zgłoszenie do supportu z listą User-Agentów: GPTBot, ClaudeBot, PerplexityBot, CCBot, Google-Extended, Applebot-Extended. Miara: 200 dla każdego robota w 3 próbach.
+- [ ] **critical** — Serwer nadal odrzuca roboty AI kodem 403, choć `robots.txt` je wpuszcza. /pozycjonowanie-geo, 30.12: GPTBot 403×3, ClaudeBot 403×3, PerplexityBot 403×3, CCBot 403×3. OAI-SearchBot, ChatGPT-User, Googlebot, Google-Extended, Applebot: 200×3. Bez zmian od 2.12; wymaga właściciela (panel lub wsparcie Smarthost).
 
 ## High
-- [ ] **high** — 8 adresów „zeskanowana, ale jeszcze nie zindeksowana”: /blog/ile-kosztuje-strona-internetowa (skan 12.10), /blog/pozycjonowanie-geo (6.11, dubluje /pozycjonowanie-geo), /blog/seo-dla-hoteli-… (20.08), /blog/prowadzenie-social-media-olsztyn-… (23.11), /blog/pozycjonowanie-warszawa-… (12.11, przed przepisaniem), /blog/tworzenie-stron-internetowych-barczewo-… (6.11), /blog/audyt-seo (22.07), /blog/pozycjonowanie-krakow-… (7.11, przed przepisaniem). Decyzja: Warszawa i Kraków → „Poproś o zindeksowanie” (nowa treść 1.12); /blog/pozycjonowanie-geo → rozważyć 301 na /pozycjonowanie-geo (kanibalizacja oferty); reszta czeka do 15.01.
-- [ ] **high** — 2 adresy „nieznane Google”: /o-nas, /blog/kto-robi-dobre-strony-internetowe-w-dywitach. Obie zwracają 200. → „Poproś o zindeksowanie”, dodać link do /o-nas w stopce/nawigacji bloga, jeśli go brak.
-- [ ] **high** — Kanibalizacja „agencja seo olsztyn” (180 wyśw., 5 stron BoostNow, najlepsza poz. 3 na /blog/marketing-internetowy-firm-dobre-miasto) i „pozycjonowanie olsztyn” (82 wyśw., 3 strony). Przekierowania 301 na /olsztyn wdrożone 1.12 — sprawdzić 30.12, czy GSC pokazuje już /olsztyn.
+- [ ] **high** — Strona główna rankuje na frazy o GEO i ChatGPT zamiast wyspecjalizowanych stron („jak pojawić się w chatgpt” poz. 7 to `/`, a w GSC najlepsza strona na tę frazę to /blog/jak-pojawic-sie-w-chatgpt, poz. 1,8). Sprawdzić, czy to dwie strony w tym samym wyniku, czy Google wybiera inną niż nasza docelowa; dla „jak pojawić się w chatgpt” wzmocnić linki z `/` do wpisu.
+- [ ] **high** — Kanibalizacja w GSC: 154 zapytania z 2+ stronami (49 w grudniu). Największe: „agencja geo” (575 wyśw., poz. 6,5: /blog/agencja-seo-ai, `/`, /blog/tanie-pozycjonowanie), „pozycjonowanie olsztyn” (128 wyśw., poz. 3, trzy strony), „agencja seo olsztyn” (109 wyśw., poz. 3, trzy wpisy). W Serply 30.12 BoostNow nie jest w top 10 dla „agencja seo olsztyn” ani „pozycjonowanie olsztyn”: /olsztyn jeszcze nie przejął tych fraz.
+- [ ] **high** — „seo” (598 wyśw., poz. 25,1) i „geo” (1010 wyśw., poz. 6,1) mają duży popyt. /blog/geo-co-to-jest to 1148 wyśw., 5 kliknięć; poprawa CTR (title/meta) i pozycji to najtańszy sposób na ruch.
+- [ ] **high** — Adresy z `www.boostnow.pl` i `mail.boostnow.pl` w GSC (np. „geo”, „ai mode”). `www` przekierowuje 301 na `https://boostnow.pl`; hosta `mail.` z sandboxa nie da się sprawdzić (blokada sieci).
+- [ ] **high** — Brak danych z inspekcji indeksu GSC dla 116 adresów w tym cyklu. Zadanie otwarte.
 
 ## Medium
-- [ ] **medium** — Host `mail.boostnow.pl` ma wyświetlenia w GSC (zapytanie „seo dla prawników”, URL mail.boostnow.pl/blog/seo-dla-prawnika-…). Z sandboxa host nie odpowiada (000), więc nie da się potwierdzić, co serwuje. Dodano 301 mail → boostnow.pl w `.htaccess`; sprawdzić w przeglądarce, że webmail nie jest pod tym hostem.
-- [ ] **medium** — Artykuł /blog/jak-pojawic-sie-w-google-ai-mode pisze, że Search Console nie ma osobnego raportu AI. Od czerwca 2026 jest raport funkcji generatywnej AI, od 1.12 z kliknięciami i CTR. → poprawione w tym cyklu razem z nowym wpisem.
-- [ ] **medium** — /calculator i /blog/pozycjonowanie-katowice-… mają w GSC stan „403” z sierpnia 2026 (ostatni skan 11.08 / 1.08). Dziś zwracają 200 dla Googlebota → „Poproś o zindeksowanie”.
-- [ ] **medium** — Opisy meta: nowy próg to maks. 135 znaków (skill meta-description). Do przeglądu: opisy dłuższe niż 135 i te, które są językiem narzędzi zamiast pytania czytelnika. Długości z crawla 2.12 są w `pages.json` (scratchpad); powtórzyć pomiar 30.12.
+- [ ] **medium** — Title krótszy niż 50 znaków: 33 strony (m.in. strony techniczne). Title dłuższy niż 60: /blog/case-study-caruma (62).
+- [ ] **medium** — /kontakt (130 słów w HTML), /glossary (223), /o-nas (228): mało treści w prerenderze.
+- [ ] **medium** — Pozycjonowanie Kraków (484 wyśw., poz. 32) i Poznań (poz. 12): wpisy są długie, ale daleko od top 10; linki wewnętrzne i jedna fraza na stronę.
 
 ## Low
-- [ ] **low** — Brak tagów Twitter Card na 59/59 stronach (OG jest wszędzie).
-- [ ] **low** — Title krótszy niż 50 znaków na 30 stronach (wpisy bloga 42–49 znaków, to nie szkodzi; strony techniczne /blog 15, /kontakt 18).
-- [ ] **low** — /aio-ecommerce: 91 słów w HTML z prerendera, opis 38 znaków.
+- [ ] **low** — Wydajność (LCP, rozmiar JS): niezmierzona w tym cyklu.
+
+## Poprawione od 2.12 (dowód z crawla 30.12)
+- 116/116 adresów z mapy zwraca 200; wszystkie mają 1 `<h1>`, canonical wskazujący siebie, meta description ≤ 135 znaków, dane strukturalne JSON-LD i tagi Twitter Card; `noindex` nie występuje w meta robots (wykrycie w HTML dotyczyło słowa w treści wpisu).
+- 12/12 przekierowań z `blog-redirects.json` zwraca 301; `www` → https://boostnow.pl (301); nieistniejące adresy zwracają 404.
 
 ## Nie sprawdzono
-- 13 stron nie odpowiedziało w crawlu (000 przez proxy sandboxa, przy powtórce 200). Ich h1/schema nie są w tej liczbie.
-- Wydajność (LCP, rozmiar JS) — brak pomiaru w tym cyklu.
-- Google-Extended, Applebot: wyniki 000 (zerwane połączenia), bez wniosku.
+- Inspekcja indeksu GSC (stan „zindeksowana” dla 116 adresów).
+- Wydajność strony, raport funkcji generatywnej AI w GSC (brak w API).
+- Host `mail.boostnow.pl` (blokada sieci sandboxa).
+- Typ strony na TOP 1 dla 85 fraz (w zapisanych wynikach jest tylko adres i pozycja).
