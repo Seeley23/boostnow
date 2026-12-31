@@ -294,3 +294,6 @@
 - Roboty AI: bez zmian, GPTBot/ClaudeBot/PerplexityBot/CCBot nadal 403 (wymaga właściciela).
 - Nie sprawdzono: inspekcja indeksu GSC, wydajność, host mail.boostnow.pl. Zapisano: `.seoagent/audit/latest.md`, `.seoagent/roadmap.md`.
 
+
+## 31.12.2026 (GM: loga i dane RUD)
+- Sekcja „Rezultaty” (ResultsSection): loga Caruma, SU-2 Boards Factory i RUD Studio (/images/clients/) na białych kafelkach. RUD Studio: raport GSC „Funkcje oparte na generatywnej AI” (12 mies., zrzuty): 29 stron cytowanych w AI Overview i 67 kliknięć (suma z 3 stron raportu, trzecia strona 9 wierszy). Zastąpiło „3 frazy”. industries.json (proof) zaktualizowany.
