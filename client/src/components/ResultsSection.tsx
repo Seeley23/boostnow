@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { TrendingUp, Users, ShoppingCart, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 /* ResultsSection Component
    Design: "Precision Strike" - Military-Grade Minimalism
@@ -15,7 +15,7 @@ const caseStudies = [
     id: 1,
     client: "Caruma",
     industry: "B2B · cyfrowe paszporty produktów",
-    icon: Users,
+    logo: { src: "/images/clients/caruma.svg", width: 372, height: 74, className: "h-8 w-auto" },
     problem: "Nowa strona B2B bez żadnego ruchu organicznego.",
     strategy: "SEO i GEO od zera: treści odpowiadające na pytania o regulacje UE, struktura pod cytowania w odpowiedziach AI.",
     results: [
@@ -28,7 +28,7 @@ const caseStudies = [
     id: 2,
     client: "SU-2 Kiteboards",
     industry: "E-commerce · sprzęt kitesurfingowy",
-    icon: ShoppingCart,
+    logo: { src: "/images/clients/su-2-boards-factory.png", width: 180, height: 69, className: "h-9 w-auto" },
     problem: "Sklep potrzebował widoczności na frazy zakupowe w globalnym Google.",
     strategy: "SEO pod frazy zakupowe i pod cytowania w Google AI Overviews.",
     results: [
@@ -41,11 +41,12 @@ const caseStudies = [
     id: 3,
     client: "RUD Studio",
     industry: "Moda · raportowanie CSRD",
-    icon: TrendingUp,
+    logo: { src: "/images/clients/rud-studio.png", width: 240, height: 240, className: "h-12 w-12" },
     problem: "Treści strony nie pojawiały się w odpowiedziach AI w Google.",
     strategy: "Aktualizacja treści pod pytania, na które odpowiada Google AI Overview.",
     results: [
-      { label: "Frazy z cytowaniem w AI Overview", value: "3" },
+      { label: "Strony cytowane w AI Overview (12 mies.)", value: "29" },
+      { label: "Kliknięcia z AI Overview (12 mies.)", value: "67" },
     ],
   },
 ];
@@ -107,8 +108,15 @@ export default function ResultsSection({ title, description }: ResultsSectionPro
                   <div className="lg:col-span-7 p-6 lg:p-8">
                     {/* Industry badge */}
                     <div className="flex items-center gap-3 mb-6">
-                      <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
-                        <study.icon className="w-5 h-5 text-primary" />
+                      <div className="h-14 min-w-14 px-3 rounded-lg bg-white flex items-center justify-center shrink-0">
+                        <img
+                          src={study.logo.src}
+                          alt={`Logo ${study.client}`}
+                          width={study.logo.width}
+                          height={study.logo.height}
+                          loading="lazy"
+                          className={`${study.logo.className} object-contain`}
+                        />
                       </div>
                       <div>
                         <p className="font-heading font-semibold text-foreground">{study.client}</p>
