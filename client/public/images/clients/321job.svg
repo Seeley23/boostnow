@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="610" height="249" viewBox="9 -20 610 249"
+     role="img" aria-labelledby="title desc">
+  <title id="title">321 job</title>
+  <desc id="desc">Glowing cyan seven-segment digits 321 followed by the lowercase word job on a transparent background.</desc>
+
+  <defs>
+    <!-- A single global Y-axis gradient preserves the photographed display's
+         gradual shift from pale cyan at the top to deeper cyan at the bottom. -->
+    <linearGradient id="digitCore" x1="0" y1="19" x2="0" y2="190"
+                    gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#59d9fc"/>
+      <stop offset="0.25" stop-color="#58d6fc"/>
+      <stop offset="0.48" stop-color="#43cffb"/>
+      <stop offset="0.72" stop-color="#32c8fa"/>
+      <stop offset="1" stop-color="#1ec2f5"/>
+    </linearGradient>
+
+    <linearGradient id="horizontalCore" x1="0" y1="19" x2="0" y2="190"
+                    gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5bdffd"/>
+      <stop offset="0.25" stop-color="#5ad9fd"/>
+      <stop offset="0.48" stop-color="#47d2fc"/>
+      <stop offset="0.72" stop-color="#36cbfb"/>
+      <stop offset="1" stop-color="#24c5f8"/>
+    </linearGradient>
+
+    <linearGradient id="letterCore" x1="0" y1="68" x2="0" y2="190"
+                    gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#45d2f9"/>
+      <stop offset="0.28" stop-color="#38ccf7"/>
+      <stop offset="0.72" stop-color="#20c2f2"/>
+      <stop offset="1" stop-color="#10bced"/>
+    </linearGradient>
+
+    <!-- Three measured bloom bands: a faint long tail, a blue outer bloom,
+         and a compact cyan halo. SourceGraphic remains crisp on top. -->
+    <filter id="neonGlow" filterUnits="userSpaceOnUse"
+            x="-20" y="-60" width="660" height="320"
+            color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18" result="tailBlur"/>
+      <feFlood flood-color="#0028ff" flood-opacity="0.11" result="tailColor"/>
+      <feComposite in="tailColor" in2="tailBlur" operator="in" result="tailGlow"/>
+
+      <feGaussianBlur in="SourceAlpha" stdDeviation="11" result="farBlur"/>
+      <feFlood flood-color="#0038ff" flood-opacity="0.65" result="farColor"/>
+      <feComposite in="farColor" in2="farBlur" operator="in" result="farGlow"/>
+
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.25" result="nearBlur"/>
+      <feFlood flood-color="#00a8ff" flood-opacity="0.75" result="nearColor"/>
+      <feComposite in="nearColor" in2="nearBlur" operator="in" result="nearGlow"/>
+
+      <feMerge>
+        <feMergeNode in="tailGlow"/>
+        <feMergeNode in="farGlow"/>
+        <feMergeNode in="nearGlow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#neonGlow)">
+    <!-- Brighter horizontal digit segments. -->
+    <g fill="url(#horizontalCore)">
+      <!-- 3 -->
+      <path d="M72 20h63l5 5-14 14H80L67 26Z"/>
+      <path d="M115 86 121 87l7 8-11 12H72L62 97l11-10Z"/>
+      <path d="M66 153h44l13 15-5 5H53l-4-5Z"/>
+
+      <!-- 2 -->
+      <path d="M204 20h63l4 6-14 13h-45l-13-13Z"/>
+      <path d="M205 87h47l8 10-12 10h-44l-10-11Z"/>
+      <path d="M198 153h45l13 16-4 4h-65l-4-6Z"/>
+    </g>
+
+    <!-- Slanted vertical digit segments. -->
+    <g fill="url(#digitCore)">
+      <!-- 3 -->
+      <path d="M142 30 149 35l-5 46-2 6-8 6-10-9 4-40Z"/>
+      <path d="M132 100 140 108l-7 51-6 5-12-13v-5l4-33Z"/>
+
+      <!-- 2 -->
+      <path d="M274 30 280 35l-4 38-2 13-9 7-10-11 4-36Z"/>
+      <path d="M189 100 199 110l-4 40-17 14-3-4v-10l4-33 2-11Z"/>
+
+      <!-- 1 -->
+      <path d="M373 25 377 29v11l-6 46-10 7-10-11 5-41Z"/>
+      <path d="M361 99 368 106v7l-7 50-4 4-15-18 5-37Z"/>
+    </g>
+
+    <!-- Custom traced lowercase job; no font dependency. -->
+    <g fill="url(#letterCore)">
+      <!-- j -->
+      <path d="M433 71 432 82h-8l-1-1 1-10Z"/>
+      <path d="M430 96 423 181l-8 8h-17v-5l2-3h12l4-5 6-79 1-1Z"/>
+
+      <!-- o -->
+      <path fill-rule="evenodd"
+            d="M495 96 505 107l-4 48-11 11h-34l-10-12 5-48 11-10Z
+               M460 158h28l5-5 4-43-5-6h-28l-6 6-3 43Z"/>
+
+      <!-- b, including the small V-notch at its lower-left join. -->
+      <path fill-rule="evenodd"
+            d="M528 69h8l-2 32 7-5h28l10 12-4 46-12 12h-31l-2-3-2 2-3 1-5-5Z
+               M534 158h27l6-6 4-39-4-8-26-1-8 6-4 43Z"/>
+    </g>
+  </g>
+
+</svg>
