@@ -21,3 +21,5 @@
 
 ## Przegląd redakcyjny
 - Brak gwarancji, konkurentów, telefonu. Brak wymyślonych liczb (wzór pomiaru bez przykładów liczbowych). FAQ (5) = FAQPage. Lint OK. 390 px: niesprawdzone.
+
+- Korekta 31.12 (skill seo-powerful-title, na polecenie właściciela po audycie /seoagent): serp „ile sprzedaży daje chatgpt” pokazuje wycenę OpenAI, więc intencja sklepu musi być jawna. Warianty: A „Ile sprzedaży daje ChatGPT sklepowi? Liczby i jak policzyć” (58; rozbija frazę, odrzucone 28.12), B „Ile sprzedaży daje ChatGPT? Liczby dla sklepu i jak policzyć” (60) WYBRANY, C „Ile sprzedaży daje ChatGPT? Liczby dla sklepu internetowego” (59). H1: „Ile sprzedaży daje ChatGPT? Liczby dla sklepu i jak policzyć u siebie”. Test właściciela: tak. Meta bez zmian. Dodana sekcja „Ile sprzedaży daje ChatGPT małemu sklepowi?” (liczby z już otwartych źródeł).
