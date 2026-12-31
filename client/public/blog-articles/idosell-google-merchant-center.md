@@ -18,7 +18,7 @@ Twoje towary z IdoSell mogą być w Google. Brakuje jednego pliku.
 
 ---
 
-Wyobraź sobie sklep, który ma 300 produktów i dobre ceny. W Google nie ma żadnego.
+Sklep ma dobre ceny, a w Google nie ma żadnego produktu.
 
 Najczęściej winny jest jeden przełącznik w karcie towaru albo brak danych w pliku. Poniżej pokazujemy, gdzie szukać.
 
@@ -106,7 +106,7 @@ Cena przekreślona nie zostanie przekazana jako promocyjna. Utwórz kampanię pr
 
 Większość sprzedawców dostaje ocenę po zebraniu co najmniej 100 kwalifikujących się opinii. Oceny produktów wymagają według IdoSell co najmniej 50 opinii o produktach.
 
-Pamiętaj o jednym. Wyświetlanie ocen zależy od kilku czynników i nie jest gwarantowane.
+Ograniczenie: wyświetlanie ocen zależy od kilku czynników i nie jest gwarantowane.
 
 ---
 

@@ -17,9 +17,9 @@ Co trzeci e-kupujący pyta AI o zakupy. Gdzie potem kupuje?
 
 ---
 
-Wyobraź sobie klienta, który pyta ChatGPT o dobrą suszarkę do włosów. Dostaje trzy propozycje i wybiera jedną.
+Według badania dla Allegro po poradzie AI 53% kupujących kończy zakup na platformach handlowych. Tylko 13% kupuje w czacie lub aplikacji AI.
 
-Co robi potem? Klika w Twój sklep, szuka w Google czy otwiera platformę handlową? Odpowiedź daje badanie polskich kupujących.
+Co to znaczy dla Twojego sklepu? Zobacz dane polskich kupujących.
 
 ---
 
@@ -31,11 +31,9 @@ Wyniki:
 - 33% e-kupujących korzystało w ostatnich miesiącach z AI przy zakupach;
 - w pokoleniu Z (18–30 lat) było to 47%, a w pokoleniu Y (31–44 lata) 37%.
 
-Pamiętaj o ograniczeniach. Badanie zleciła platforma handlowa, a odpowiedzi są deklaracjami. Próba obejmuje osoby, które szukały produktów w analizowanych kategoriach.
+Ograniczenia: badanie zleciła platforma handlowa, a odpowiedzi są deklaracjami. Próba obejmuje osoby, które szukały produktów w analizowanych kategoriach.
 
 Skala jest widoczna też w pomiarze ruchu. Mediapanel i Gemius mierzyli to w dniach 1–15 grudnia 2026. Z narzędzi AI korzystało ponad 16 mln internautów (54,8%), a przeciętnego dnia 5,9 mln.
-
-**Wynik:** AI używa w Polsce wiele osób, ale to nie znaczy, że kupują w czacie.
 
 ---
 
@@ -57,8 +55,6 @@ Ważniejsze jest pytanie o miejsce zakupu. Osoby używające AI wskazały takie 
 | sklepy stacjonarne | 19% |
 | aplikacje i czaty AI | 13% |
 
-**Wynik:** w tym badaniu 13% użytkowników AI kończy zakup w samym czacie lub aplikacji AI. Większość wybiera platformy handlowe.
-
 ---
 
 ## Czy AI przysyła klientów do sklepów? {#ruch}
@@ -72,7 +68,7 @@ Według raportu:
 
 Podobnie wygląda ruch na stronach. SE Ranking (22 grudnia 2026) podaje, że AI dawało w listopadzie 2026 około 1,18% wizyt na 101 574 stronach. ChatGPT dawał 95,66% z nich.
 
-Pamiętaj o ograniczeniach. Similarweb nie podaje w komunikacie próby ani tego, czy dane dotyczą Polski. SE Ranking to dane z różnych krajów.
+Ograniczenia: Similarweb nie podaje w komunikacie próby ani tego, czy dane dotyczą Polski. SE Ranking to dane z różnych krajów.
 
 **Wynik:** AI doradza, a klient często wraca do Google lub idzie na platformę. Samo AI nie wystarczy. Google nadal jest potrzebne.
 

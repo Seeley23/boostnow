@@ -17,7 +17,7 @@ WooCommerce pisze, że agent AI może już zapłacić w Twoim sklepie. Ale nie w
 
 ---
 
-Wyobraź sobie klienta, który prosi asystenta AI o plecak do 300 zł. Asystent wybiera sklep i płaci kartą.
+Według WooCommerce agent AI płaci przez Link (Stripe) w sklepach z WooPayments lub Stripe. Protokoły Google i Stripe do zakupów w czacie mają status „wkrótce”.
 
 Czy Twój sklep na WooCommerce może to obsłużyć? Sprawdzamy, co mówi o tym sam producent.
 
@@ -35,9 +35,7 @@ Strona WooCommerce o agentic commerce ma tabelę statusów. Producent pisze, że
 | UCP (protokół Google) | wkrótce | podstawą jest synchronizacja z Google Merchant Center |
 | ACP (protokół Stripe) | wkrótce | sprzedaż wprost w czacie AI przez Stripe |
 
-**Wynik:** płacenie przez agenta działa już dziś. Sprzedaż wprost w czacie jest jeszcze zapowiedzią.
-
-Pamiętaj o jednym. To informacje producenta o własnym produkcie. Nie testowaliśmy ich w polskim sklepie.
+Ograniczenie: to informacje producenta o własnym produkcie. Nie testowaliśmy ich w polskim sklepie.
 
 ---
 
