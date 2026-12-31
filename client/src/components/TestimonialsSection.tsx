@@ -137,9 +137,9 @@ export default function TestimonialsSection() {
         >
           <p className="text-lime-400 text-sm font-semibold mb-2">REKOMENDACJE</p>
           <h2 id="rekomendacje-title" className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Co mówią o pracy z{" "}
+            Opinie o założycielu{" "}
             <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">
-              Mateuszem
+              BoostNow
             </span>
           </h2>
           <p className="text-gray-400 text-lg">
