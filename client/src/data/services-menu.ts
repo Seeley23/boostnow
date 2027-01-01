@@ -1,7 +1,7 @@
 /**
  * Menu „Usługi” (nawigacja). Jedno źródło prawdy dla desktopu i mobile.
  * `href` ustawiamy WYŁĄCZNIE dla stron, które istnieją (routing w App.tsx / sitemap.xml).
- * Usługa bez `href` jest pokazana jako nielinkowana („wkrótce”), więc nie daje 404.
+ * Usługa bez `href` jest ukryta w menu (decyzja GM 1.01.2027), więc nie daje 404 ani „pustej” oferty.
  * Gdy powstanie landing page: dodaj `href` i usuń wpis z „do zbudowania” w mapie usług
  * (boostnow/mapa-uslug-i-podstron-2027-01-01.md).
  */
@@ -48,3 +48,8 @@ export const serviceGroups: ServiceGroup[] = [
     ],
   },
 ];
+
+/** Grupy do wyświetlenia: tylko pozycje z istniejącą stroną, bez pustych grup. */
+export const visibleServiceGroups: ServiceGroup[] = serviceGroups
+  .map((g) => ({ ...g, items: g.items.filter((i) => i.href) }))
+  .filter((g) => g.items.length > 0);

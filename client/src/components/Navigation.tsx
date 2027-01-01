@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
-import { serviceGroups } from "@/data/services-menu";
+import { visibleServiceGroups as serviceGroups } from "@/data/services-menu";
 
 const navItems = [
   { label: "O nas", href: "/o-nas" },
