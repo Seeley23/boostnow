@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2026-12-31
+> Generated: 2027-01-01
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -979,6 +979,8 @@ Wyobraź sobie sklep rowerowy w Olsztynie (przykład wymyślony, dla ilustracji)
 
 Sklep z niekompletnymi albo sprzecznymi danymi odpada na starcie. Właściciel tego nie widzi, bo na stronie wszystko wygląda dobrze. Dziś sprawdzisz, gdzie dane się rozjeżdżają.
 
+**Sprawdziliśmy to na własnej stronie.** 1 stycznia 2027 plik robots.txt boostnow.pl wpuszczał roboty AI, a serwer odpowiadał trzem z nich kodem 403. Test poszedł z adresu spoza firm, które robią te roboty, więc prawdziwe roboty mogą dostać inną odpowiedź.
+
 ---
 
 ## Dlaczego AI pomija część sklepów? {#dlaczego}
@@ -1015,11 +1017,7 @@ Zapisuj każde NIE. Na końcu policzysz wynik.
 
 1. **Czy ceny są aktualne?** Cena na stronie produktu ma zgadzać się z ceną w koszyku i na liście produktów ([jak to sprawdzić](#feed)).
 2. **Czy widać dostępność?** Klient i robot mają zobaczyć, czy produkt jest na stanie.
-3. **Czy każdy produkt ma parametry?** Rozmiar, materiał, zastosowanie, dla kogo. Samo „najlepszy produkt” nic nie mówi.
-4. **Czy zasady zwrotu są na stronie?** Termin, koszt i sposób, w jednym miejscu.
-5. **Czy zasady dostawy są jasne?** Cena, czas, kraje.
-6. **Czy dane firmy są pełne?** Nazwa, adres, e-mail, strona „O nas”.
-7. **Czy sklep 
+3. **Czy każdy produkt ma parametry?** Rozmiar, materiał, zastosowanie, dla kogo. Sam
 
 ---
 
