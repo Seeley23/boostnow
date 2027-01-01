@@ -1,6 +1,8 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
-import { ArrowRight, CheckCircle, TrendingUp } from "lucide-react";
+import { ArrowRight, CheckCircle, TrendingUp, CalendarDays, Clock, User, Lightbulb, CircleCheck, CircleX, Target } from "lucide-react";
+
+const I = "mr-1.5 inline-block h-4 w-4 align-[-2px] text-[#00c88a]";
 
 export default function BlogArticleKonwersja() {
   return (
@@ -37,9 +39,9 @@ export default function BlogArticleKonwersja() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 text-sm text-muted-foreground mb-12">
-              <span>📅 16 stycznia 2025</span>
-              <span>⏱️ 12 minut czytania</span>
-              <span>👤 BoostNow</span>
+              <span><CalendarDays className={I} strokeWidth={1.75} aria-hidden="true" />16 stycznia 2025</span>
+              <span><Clock className={I} strokeWidth={1.75} aria-hidden="true" />12 minut czytania</span>
+              <span><User className={I} strokeWidth={1.75} aria-hidden="true" />BoostNow</span>
             </div>
           </div>
 
@@ -152,7 +154,7 @@ export default function BlogArticleKonwersja() {
                   <p className="text-muted-foreground mb-3">
                     Pierwsza liczba, którą widzisz, wpływa na Twoją percepcję ceny. Jeśli widzisz "Była cena: 1000 zł, teraz 500 zł", zakotwiczasz się na 1000 zł i 500 zł wydaje się taniej.
                   </p>
-                  <p className="text-mint-ink font-semibold">💡 Akcja: Zawsze pokazuj "była cena" przed "teraz ceną"</p>
+                  <p className="text-mint-ink font-semibold"><Lightbulb className={I} strokeWidth={1.75} aria-hidden="true" />Akcja: Zawsze pokazuj "była cena" przed "teraz ceną"</p>
                 </div>
 
                 <div className="border-l-4 border-lime-400 pl-6">
@@ -160,7 +162,7 @@ export default function BlogArticleKonwersja() {
                   <p className="text-muted-foreground mb-3">
                     Ograniczona dostępność zwiększa poczucie pilności. "Tylko 3 sztuki w magazynie" lub "Oferta ważna do jutra" wyzwala strach przed stratą i skłania do natychmiastowego zakupu.
                   </p>
-                  <p className="text-mint-ink font-semibold">💡 Akcja: Pokaż licznik zapasu i timer oferty</p>
+                  <p className="text-mint-ink font-semibold"><Lightbulb className={I} strokeWidth={1.75} aria-hidden="true" />Akcja: Pokaż licznik zapasu i timer oferty</p>
                 </div>
 
                 <div className="border-l-4 border-lime-400 pl-6">
@@ -168,7 +170,7 @@ export default function BlogArticleKonwersja() {
                   <p className="text-muted-foreground mb-3">
                     Ludzie podejmują decyzje na podstawie tego, co robią inni. Recenzje, liczba sprzedanych produktów, liczba obserwujących - to wszystko buduje zaufanie.
                   </p>
-                  <p className="text-mint-ink font-semibold">💡 Akcja: Pokaż recenzje, liczę sprzedanych produktów, testimoniale</p>
+                  <p className="text-mint-ink font-semibold"><Lightbulb className={I} strokeWidth={1.75} aria-hidden="true" />Akcja: Pokaż recenzje, liczę sprzedanych produktów, testimoniale</p>
                 </div>
               </div>
             </section>
@@ -285,7 +287,7 @@ export default function BlogArticleKonwersja() {
 
               <div className="space-y-6">
                 <div className="border-l-4 border-red-500 pl-6 bg-red-500/10 p-4 rounded">
-                  <h3 className="text-lg font-semibold text-foreground mb-2">❌ Słaby CTA:</h3>
+                  <h3 className="text-lg font-semibold text-foreground mb-2"><CircleX className={I} strokeWidth={1.75} aria-hidden="true" />Słaby CTA:</h3>
                   <ul className="text-muted-foreground space-y-1">
                     <li>• "Submit" (zbyt ogólny)</li>
                     <li>• "Kliknij tutaj" (nudny)</li>
@@ -295,7 +297,7 @@ export default function BlogArticleKonwersja() {
                 </div>
 
                 <div className="border-l-4 border-lime-400 pl-6 bg-lime-400/10 p-4 rounded">
-                  <h3 className="text-lg font-semibold text-foreground mb-2">✅ Silny CTA:</h3>
+                  <h3 className="text-lg font-semibold text-foreground mb-2"><CircleCheck className={I} strokeWidth={1.75} aria-hidden="true" />Silny CTA:</h3>
                   <ul className="text-muted-foreground space-y-1">
                     <li>• "Kup teraz i oszczędź 30%" (konkretny benefit)</li>
                     <li>• "Zarezerwuj swoją kopię" (poczucie pilności)</li>
@@ -353,7 +355,7 @@ export default function BlogArticleKonwersja() {
               </div>
 
               <div className="mt-8 bg-lime-400/10 border border-lime-400 rounded-lg p-6">
-                <p className="text-foreground font-semibold mb-2">🎯 Oczekiwany Rezultat po 90 Dniach:</p>
+                <p className="text-foreground font-semibold mb-2"><Target className={I} strokeWidth={1.75} aria-hidden="true" />Oczekiwany Rezultat po 90 Dniach:</p>
                 <p className="text-muted-foreground">Konwersja wzrasta z 1% do 2-3% (lub więcej). To oznacza +100-200% więcej zamówień bez dodatkowego ruchu!</p>
               </div>
             </section>

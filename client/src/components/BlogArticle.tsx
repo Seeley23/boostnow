@@ -2,6 +2,7 @@ import { useState, useEffect, useMemo, useCallback } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useParams, useLocation, Link } from 'wouter';
 import { motion } from 'framer-motion';
+import { CalendarDays, FileText, Clock } from 'lucide-react';
 import articlesMetadata from '../data/blog/articles-metadata.json';
 import articleFilesMap from '../data/blog/article-files.json';
 import { renderMarkdown } from '@shared/markdown';
@@ -289,9 +290,9 @@ const BlogArticle: React.FC = () => {
               </div>
 
               <div className="flex flex-wrap items-center gap-6 text-sm text-muted-foreground border-t border-b border-border py-4">
-                <div className="flex items-center gap-2"><span>📅</span><span>{dates ? (dates.sameDay ? dates.publishedLabel : `${dates.publishedLabel} (akt. ${dates.modifiedLabel})`) : lastUpdated}</span></div>
-                <div className="flex items-center gap-2"><span>📝</span><span>{article.word_count} słów</span></div>
-                <div className="flex items-center gap-2"><span>⏱️</span><span>~{Math.ceil(article.word_count / 200)} min czytania</span></div>
+                <div className="flex items-center gap-2"><CalendarDays className="h-4 w-4 text-[#00c88a]" strokeWidth={1.75} aria-hidden="true" /><span>{dates ? (dates.sameDay ? dates.publishedLabel : `${dates.publishedLabel} (akt. ${dates.modifiedLabel})`) : lastUpdated}</span></div>
+                <div className="flex items-center gap-2"><FileText className="h-4 w-4 text-[#00c88a]" strokeWidth={1.75} aria-hidden="true" /><span>{article.word_count} słów</span></div>
+                <div className="flex items-center gap-2"><Clock className="h-4 w-4 text-[#00c88a]" strokeWidth={1.75} aria-hidden="true" /><span>~{Math.ceil(article.word_count / 200)} min czytania</span></div>
               </div>
             </div>
 

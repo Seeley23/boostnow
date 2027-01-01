@@ -6,6 +6,7 @@
  * the browser (no window access), so the static prerender stays valid.
  */
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Check } from "lucide-react";
 import { Link } from "wouter";
 import { ui } from "@/components/audit/auditUi";
 import { GEO_FORM_ID } from "@shared/geoService";
@@ -107,7 +108,7 @@ export function BenefitsSection({ id, benefits, tone = "white" }: { id: string; 
         <ul className="mt-8 grid gap-5 sm:grid-cols-2">
           {benefits.items.map((it) => (
             <li key={it.title} className="rounded-xl border border-[#dcd8cf] bg-[#f7f5f0] p-5">
-              <h3 className="font-heading text-lg font-bold"><span aria-hidden="true" className="mr-2 bg-[#00c88a] px-1">✓</span>{it.title}</h3>
+              <h3 className="font-heading text-lg font-bold"><span aria-hidden="true" className="mr-2 inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#00c88a] align-[-2px] text-black"><Check className="h-3 w-3" strokeWidth={3} /></span>{it.title}</h3>
               <p className={`mt-2 ${ui.body}`}>{it.body}</p>
             </li>
           ))}

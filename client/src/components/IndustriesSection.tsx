@@ -1,7 +1,14 @@
 import { useState } from 'react';
-import { ChevronRight } from 'lucide-react';
+import { ChevronRight, ShoppingBag, Sparkles, Building2, MapPin, type LucideIcon } from 'lucide-react';
 import { motion } from 'framer-motion';
 import industries from '@/data/industries.json';
+
+const INDUSTRY_ICONS: Record<string, LucideIcon> = {
+  'shopping-bag': ShoppingBag,
+  sparkles: Sparkles,
+  'building-2': Building2,
+  'map-pin': MapPin,
+};
 
 export default function IndustriesSection() {
   const [selectedIndustry, setSelectedIndustry] = useState(industries[0]);
@@ -34,13 +41,17 @@ export default function IndustriesSection() {
             <button
               key={industry.id}
               onClick={() => setSelectedIndustry(industry)}
-              className={`px-4 py-2 rounded-lg font-medium transition-all ${
+              className={`inline-flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all ${
                 selectedIndustry.id === industry.id
                   ? 'bg-lime-400 text-black'
                   : 'bg-card text-foreground hover:bg-card/80 border border-border'
               }`}
             >
-              {industry.icon} {industry.name}
+              {(() => {
+                const Icon = INDUSTRY_ICONS[industry.icon];
+                return Icon ? <Icon className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" /> : null;
+              })()}
+              {industry.name}
             </button>
           ))}
         </div>

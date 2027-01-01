@@ -97,7 +97,7 @@ export default function ContactSection({ title, description }: ContactSectionPro
             </span>
             <h2 id="contact-form-heading" className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4 sm:mb-6 leading-tight">
               Chcesz{" "}
-              <span className="text-gradient-lime">BOOST</span>{" "}
+              <span className="text-mint-ink">BOOST</span>{" "}
               dla swoich wyników?
             </h2>
             <p className="text-base sm:text-lg text-muted-foreground mb-6 sm:mb-8 leading-relaxed">

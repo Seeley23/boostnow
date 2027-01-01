@@ -2,6 +2,11 @@ import { useState, useMemo } from "react";
 import { motion } from "framer-motion";
 import { Slider } from "@/components/ui/slider";
 import { Card } from "@/components/ui/card";
+import { ChartColumn, TrendingUp, Wallet, TriangleAlert, Users, TrendingDown, HeartCrack, Rocket, type LucideIcon } from "lucide-react";
+
+const LabelIcon = ({ icon: Icon }: { icon: LucideIcon }) => (
+  <Icon className="mr-2 inline-block h-4 w-4 align-[-2px] text-[#00c88a]" strokeWidth={1.75} aria-hidden="true" />
+);
 
 /* LossCalculator Component
    Design: Human-centric, interactive loss estimation tool
@@ -98,7 +103,7 @@ export default function LossCalculator() {
             <Card className="p-6 bg-card border-gray-800">
               <label className="block mb-4">
                 <span className="text-foreground font-semibold mb-2 block">
-                  📊 Przychód miesięczny: {formatCurrency(monthlyRevenue)}
+                  <LabelIcon icon={ChartColumn} />Przychód miesięczny: {formatCurrency(monthlyRevenue)}
                 </span>
                 <Slider
                   value={[monthlyRevenue]}
@@ -115,7 +120,7 @@ export default function LossCalculator() {
             <Card className="p-6 bg-card border-gray-800">
               <label className="block mb-4">
                 <span className="text-foreground font-semibold mb-2 block">
-                  📈 Obecna konwersja: {conversionRate.toFixed(1)}%
+                  <LabelIcon icon={TrendingUp} />Obecna konwersja: {conversionRate.toFixed(1)}%
                 </span>
                 <Slider
                   value={[conversionRate]}
@@ -132,7 +137,7 @@ export default function LossCalculator() {
             <Card className="p-6 bg-card border-gray-800">
               <label className="block mb-4">
                 <span className="text-foreground font-semibold mb-2 block">
-                  💰 Średnia wartość zamówienia: {formatCurrency(avgOrderValue)}
+                  <LabelIcon icon={Wallet} />Średnia wartość zamówienia: {formatCurrency(avgOrderValue)}
                 </span>
                 <Slider
                   value={[avgOrderValue]}
@@ -149,7 +154,7 @@ export default function LossCalculator() {
             <Card className="p-6 bg-card border-gray-800">
               <label className="block mb-4">
                 <span className="text-foreground font-semibold mb-2 block">
-                  ⚠️ Rezygnacja klientów: {customerChurnRate.toFixed(0)}%
+                  <LabelIcon icon={TriangleAlert} />Rezygnacja klientów: {customerChurnRate.toFixed(0)}%
                 </span>
                 <Slider
                   value={[customerChurnRate]}
@@ -166,7 +171,7 @@ export default function LossCalculator() {
             <Card className="p-6 bg-card border-gray-800">
               <label className="block mb-4">
                 <span className="text-foreground font-semibold mb-2 block">
-                  👥 Wielkość zespołu: {teamSize} osób
+                  <LabelIcon icon={Users} />Wielkość zespołu: {teamSize} osób
                 </span>
                 <Slider
                   value={[teamSize]}
@@ -191,7 +196,7 @@ export default function LossCalculator() {
           >
             {/* Loss Breakdown */}
             <Card className="p-6 bg-gradient-to-br from-red-900/40 to-red-900/20 border-red-800/50">
-              <h3 className="text-foreground font-bold text-lg mb-4">📉 Rozbicie Strat</h3>
+              <h3 className="text-foreground font-bold text-lg mb-4"><LabelIcon icon={TrendingDown} />Rozbicie Strat</h3>
               <div className="space-y-3">
                 <div className="flex justify-between items-center pb-3 border-b border-red-800/30">
                   <span className="text-muted-foreground">Utrata konwersji (przeładowanie):</span>
@@ -217,7 +222,7 @@ export default function LossCalculator() {
             {/* Monthly Loss */}
             <Card className="p-6 bg-gradient-to-br from-red-900/60 to-red-900/40 border-red-700">
               <div className="text-center">
-                <p className="text-muted-foreground text-sm mb-2">💔 Całkowita strata miesięczna</p>
+                <p className="text-muted-foreground text-sm mb-2"><LabelIcon icon={HeartCrack} />Całkowita strata miesięczna</p>
                 <p className="text-4xl font-bold text-red-400 mb-2">
                   {formatCurrency(calculations.totalMonthlyLoss)}
                 </p>
@@ -230,7 +235,7 @@ export default function LossCalculator() {
             {/* Annual Loss */}
             <Card className="p-6 bg-gradient-to-br from-orange-900/60 to-orange-900/40 border-orange-700">
               <div className="text-center">
-                <p className="text-muted-foreground text-sm mb-2">📊 Całkowita strata roczna</p>
+                <p className="text-muted-foreground text-sm mb-2"><LabelIcon icon={ChartColumn} />Całkowita strata roczna</p>
                 <p className="text-4xl font-bold text-orange-400">
                   {formatCurrency(calculations.totalAnnualLoss)}
                 </p>
@@ -243,7 +248,7 @@ export default function LossCalculator() {
             {/* Recovery Potential */}
             <Card className="p-6 bg-gradient-to-br from-lime-900/40 to-lime-900/20 border-lime-800/50">
               <div className="text-center">
-                <p className="text-muted-foreground text-sm mb-2">🚀 Potencjalny zwrot z BoostNow</p>
+                <p className="text-muted-foreground text-sm mb-2"><LabelIcon icon={Rocket} />Potencjalny zwrot z BoostNow</p>
                 <p className="text-3xl font-bold text-mint-ink mb-2">
                   {formatCurrency(calculations.potentialRecovery)}/msc
                 </p>

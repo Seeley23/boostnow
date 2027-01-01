@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Check, X } from "lucide-react";
+import { Check, X, Search, ChartColumn, Handshake } from "lucide-react";
 
 export default function ComparisonSection() {
   const comparison = [
@@ -85,8 +85,11 @@ export default function ComparisonSection() {
           className="max-w-3xl mx-auto mt-16 grid grid-cols-1 md:grid-cols-3 gap-6"
         >
           <div className="bg-card border border-lime-400/20 rounded-lg p-6">
+            <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#00c88a]/15 text-[#00c88a]">
+              <Search className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
+            </div>
             <h3 className="text-xl font-bold text-mint-ink mb-3">
-              🔎 Google + AI
+              Google + AI
             </h3>
             <p className="text-muted-foreground text-sm">
               Jedna usługa: zwykłe wyniki Google, podsumowania AI Google, ChatGPT, Gemini i Perplexity.
@@ -94,8 +97,11 @@ export default function ComparisonSection() {
           </div>
 
           <div className="bg-card border border-lime-400/20 rounded-lg p-6">
+            <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#00c88a]/15 text-[#00c88a]">
+              <ChartColumn className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
+            </div>
             <h3 className="text-xl font-bold text-mint-ink mb-3">
-              📊 Dowody
+              Dowody
             </h3>
             <p className="text-muted-foreground text-sm">
               Caruma: 151 795 wyświetleń w Google w 90 dni. SU-2 Kiteboards: 4 pojawienia w jednej odpowiedzi AI Google.
@@ -103,8 +109,11 @@ export default function ComparisonSection() {
           </div>
 
           <div className="bg-card border border-lime-400/20 rounded-lg p-6">
+            <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#00c88a]/15 text-[#00c88a]">
+              <Handshake className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
+            </div>
             <h3 className="text-xl font-bold text-mint-ink mb-3">
-              🤝 Bez długich umów
+              Bez długich umów
             </h3>
             <p className="text-muted-foreground text-sm">
               Bezpłatny audyt, potem od 800 zł netto miesięcznie. Nie obiecujemy miejsc, pokazujemy liczby.

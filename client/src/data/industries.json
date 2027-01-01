@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "Sklepy internetowe",
-    "icon": "🛍️",
+    "icon": "shopping-bag",
     "description": "Sklepy na WooCommerce, Shopify, PrestaShop i innych platformach",
     "problem": "Klient pyta ChatGPT albo Google „jaki produkt wybrać?”, a odpowiedź AI poleca inne sklepy. Twojego sklepu nie ma w tej odpowiedzi, nawet gdy masz lepszą ofertę.",
     "solutions": [
@@ -23,7 +23,7 @@
   {
     "id": 2,
     "name": "Marki produktowe",
-    "icon": "✨",
+    "icon": "sparkles",
     "description": "Marki, które sprzedają we własnym sklepie i u innych sprzedawców",
     "problem": "AI opisuje Twoją markę na podstawie cudzych stron. Czasem poleca Twój produkt, ale z linkiem do innego sprzedawcy.",
     "solutions": [
@@ -44,7 +44,7 @@
   {
     "id": 3,
     "name": "Firmy B2B",
-    "icon": "🏢",
+    "icon": "building-2",
     "description": "Producenci, hurtownie, dostawcy usług dla firm",
     "problem": "Kupcy w firmach szukają dostawcy w ChatGPT i Google. Jeśli AI nie zna Twojej firmy, nie trafisz na listę do zapytania ofertowego.",
     "solutions": [
@@ -65,7 +65,7 @@
   {
     "id": 4,
     "name": "Firmy usługowe i lokalne",
-    "icon": "📍",
+    "icon": "map-pin",
     "description": "Usługi w mieście lub regionie: gabinety, warsztaty, biura, kancelarie",
     "problem": "Klient pyta AI „kto w moim mieście zrobi [usługę]?”. Odpowiedź opiera się na wizytówce Google, opiniach i stronie firmy.",
     "solutions": [
