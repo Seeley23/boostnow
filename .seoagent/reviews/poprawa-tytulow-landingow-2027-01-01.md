@@ -53,3 +53,7 @@ Odbiorca: właściciel sklepu lub firmy, nie specjalista SEO (context.md). Usuni
 - /audyt-ai-dla-sklepu (123): „Sprawdź za 0 zł, czy ChatGPT pokazuje Twój sklep klientom, którzy szukają Twoich produktów. Dostaniesz 3 rzeczy do poprawy.”
 - /pozycjonowanie-w-ai-olsztyn (117): tylko „mies.” zamienione na „miesięcznie”.
 - /aio (116): „Klient pyta ChatGPT o produkt, a Twojego sklepu nie ma w odpowiedzi? Popraw ceny i opisy. Zacznij od audytu za 0 zł.”
+
+## Poprawka 46 meta po weryfikacji ICP (1.01.2027, skill meta-description)
+Raport: `/mnt/project-files/boostnow/meta/weryfikacja-meta-icp-2027-01-01.md`. Przepisano 45 opisów (wpisy i strony: /, /calculator, /mateusz-nowotka, /glossary, jedna strona blogowa w page-meta), wszystkie do 135 znaków, bez żargonu bez objaśnienia, bez liczb bez źródła, bez dowodu z Caruma w meta. Zmiana także w schema (description) w articles.json i w client/index.html.
+Nie ruszono: wpis angielski `seo-agency-for-international-markets…` (decyzja: wyłączyć z indeksu albo przepisać po angielsku), 5 szablonów miejskich (opis poprawiony, ale decyzja o indeksie otwarta), tematy tylko dla SEO-wca (llms.txt, GEO, AEO, UCP, agentic checkout). Airtable i CMS nie sprawdzano.
