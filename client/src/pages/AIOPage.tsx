@@ -348,7 +348,7 @@ export default function AIOPage() {
   return (
     <div style={{ background: NAVY, color: "#f7f8fa" }} className="min-h-screen">
       <Helmet>
-        <title>{seo.title || 'AIO – Pozycjonowanie w AI | BoostNow'}</title>
+        <title>{seo.title || 'Sklep w ChatGPT i Gemini: dane produktów, audyt 0 zł'}</title>
         {seo.description
           ? <meta name="description" content={seo.description} />
           : <meta name="description" content="Pozycjonowanie stron w AI — ChatGPT, Perplexity, Gemini. BoostNow wdraża AIO i sprawia, że Twoja firma pojawia się w odpowiedziach AI." />

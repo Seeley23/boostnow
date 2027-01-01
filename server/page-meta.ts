@@ -531,15 +531,15 @@ function buildMetaMap(): Record<string, PageMeta> {
   // 3. Hardcoded static pages (not in Airtable)
   const staticMeta: Record<string, PageMeta> = {
     "/": {
-      title: "Agencja SEO AI: pozycjonowanie w Google i ChatGPT | BoostNow",
-      description: "Agencja SEO AI: pozycjonowanie w Google i ChatGPT. Case Caruma: 151 tys. wyświetleń w 90 dni. Zamów bezpłatną analizę.",
+      title: "Pozycjonowanie firm w Google i ChatGPT od 800 zł | BoostNow",
+      description: "Sprawdź za 0 zł, czy klienci znajdują Twoją firmę w Google i ChatGPT. Potem pozycjonowanie od 800 zł netto miesięcznie.",
       canonical: BASE + "/",
       schema: [HOME_SCHEMA],
     },
     "/aio": {
-      title: "AIO – AI Optimization dla E-commerce | BoostNow",
+      title: "Sklep w ChatGPT i Gemini: dane produktów, audyt 0 zł",
       description:
-        "AIO dla sklepu: dane produktów i treści, dzięki którym ChatGPT, Gemini i Perplexity polecają Twój sklep. Zacznij od darmowego audytu.",
+        "Klient pyta ChatGPT o produkt, a Twojego sklepu nie ma w odpowiedzi? Popraw ceny i opisy. Zacznij od audytu za 0 zł.",
       canonical: BASE + "/aio",
     },
     "/audyt-ai-dla-sklepu": {
@@ -570,21 +570,21 @@ function buildMetaMap(): Record<string, PageMeta> {
       schema: [GEO_SCHEMA],
     },
     "/calculator": {
-      title: "Kalkulator ROI Marketingowego | BoostNow",
+      title: "Kalkulator: czy reklama i pozycjonowanie się opłacą?",
       description:
-        "Oblicz zwrot z inwestycji w marketing i SEO. Bezpłatny kalkulator ROI dla e-commerce i firm usługowych.",
+        "Policz, czy reklama i pozycjonowanie się opłacą. Darmowy kalkulator dla sklepu i firmy usługowej, wynik w minutę.",
       canonical: BASE + "/calculator",
     },
     "/mateusz-nowotka": {
-      title: "Mateusz Nowotka – Ekspert GEO & SEO | BoostNow",
+      title: "Mateusz Nowotka: pozycjonowanie firm w Google i ChatGPT",
       description:
-        "Mateusz Nowotka, założyciel BoostNow: 3 lata SEO i GEO, pozycjonowanie firm w Google i ChatGPT. Certyfikaty Google i PARP.",
+        "Mateusz Nowotka, założyciel BoostNow, pomaga firmom z Olsztyna i okolic trafić do klientów w Google i ChatGPT. Poznaj autora.",
       canonical: BASE + "/mateusz-nowotka",
     },
     "/glossary": {
-      title: "Słownik AI i SEO | BoostNow",
+      title: "Słownik SEO: co znaczą słowa, które słyszysz od agencji",
       description:
-        "Słownik pojęć GEO, SEO i AI: sprawdź, co znaczą AEO, schema, Tryb AI i inne terminy, które słyszysz od agencji.",
+        "Usłyszałeś od agencji SEO, GEO lub schema? Sprawdź w prostych słowach, co znaczą i czy musisz to mieć w swojej firmie.",
       canonical: BASE + "/glossary",
     },
     "/regulamin": {
@@ -605,9 +605,9 @@ function buildMetaMap(): Record<string, PageMeta> {
       canonical: BASE + "/polityka-cookies",
     },
     "/blog/jak-zwiekszac-konwersje-ecommerce": {
-      title: "Jak Zwiększać Konwersje w E-commerce | BoostNow",
+      title: "Jak sprawić, by więcej osób kupowało w Twoim sklepie",
       description:
-        "Sprawdzone strategie zwiększania konwersji w sklepie internetowym. Psychologia decyzji, CRO, UX i AI.",
+        "Jak sprawić, żeby więcej odwiedzających kupowało w Twoim sklepie? Co wpływa na decyzję klienta i co zmienić na stronie.",
       canonical: BASE + "/blog/jak-zwiekszac-konwersje-ecommerce",
     },
   };

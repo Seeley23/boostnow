@@ -11,7 +11,7 @@ export default function AuthorPage() {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Mateusz Nowotka – Ekspert GEO & SEO | BoostNow</title>
+        <title>Mateusz Nowotka: pozycjonowanie firm w Google i ChatGPT</title>
         <meta
           name="description"
           content="Mateusz Nowotka, założyciel BoostNow: 3 lata SEO i GEO, pozycjonowanie firm w Google i ChatGPT. Certyfikaty Google i PARP."

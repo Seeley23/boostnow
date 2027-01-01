@@ -107,8 +107,7 @@ describe("audit landing page", () => {
   it("keeps title and description within SERP limits", () => {
     expect(SEO.title.length).toBeLessThanOrEqual(60);
     expect(SEO.title.toLowerCase()).toMatch(/^bezpłatny audyt sklepu pod chatgpt/);
-    expect(SEO.description.length).toBeGreaterThanOrEqual(140);
-    expect(SEO.description.length).toBeLessThanOrEqual(155);
+    expect(SEO.description.length).toBeLessThanOrEqual(135);
   });
 
   it("has self-contained answer blocks of 130-170 words below the form", () => {

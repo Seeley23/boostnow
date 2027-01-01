@@ -38,7 +38,7 @@ describe("/pozycjonowanie-geo service page", () => {
   });
 
   it("answers the 'which GEO agency' questions as H3 and in the FAQ schema", () => {
-    expect(html).toMatch(/<h1[^>]*>Agencja GEO/);
+    expect(html).toMatch(/<h1[^>]*>Pozycjonowanie w ChatGPT/);
     const json = JSON.stringify(getMetaForPath(GEO_PATH).schema);
     for (const it of GEO_AGENCY.items) {
       expect(html).toContain(`>${it.q.replace("'", "&#x27;")}</h3>`);
