@@ -47,9 +47,10 @@ export default function Home() {
       </Helmet>
       <Navigation />
       <main>
+        {/* Belka biegnie od hero do stopki. Jest nad tłami sekcji (z-30), żeby nie znikała za nimi. */}
+        <TracingBeam className="max-w-none" beamClassName="hidden xl:block left-0 top-28 z-30 pointer-events-none">
         {/* Dynamic Sections from Airtable */}
         {getSection('Hero') ? <SectionRenderer section={getSection('Hero')!} /> : <SectionRenderer section={{type: 'Hero', title: '', content: ''}} />}
-        <TracingBeam className="max-w-none" beamClassName="hidden xl:block left-0">
         {getSection('Problem') ? <SectionRenderer section={getSection('Problem')!} /> : <SectionRenderer section={{type: 'Problem', title: '', content: ''}} />}
         {getSection('Solution') ? <SectionRenderer section={getSection('Solution')!} /> : <SectionRenderer section={{type: 'Solution', title: '', content: ''}} />}
         
@@ -66,8 +67,8 @@ export default function Home() {
         <div id="contact-section">
           <ContactSection />
         </div>
-        </TracingBeam>
         <Footer />
+        </TracingBeam>
       </main>
     </div>
   );
