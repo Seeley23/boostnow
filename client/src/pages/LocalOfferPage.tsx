@@ -7,7 +7,7 @@ import { GeoForm } from "./GeoServicePage";
 import { StronaForm } from "@/components/service/StronaForm";
 import { GEO_FORM_ID } from "@shared/geoService";
 import type { LocalOffer } from "@shared/localOfferPages";
-import { CHART_AI, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, HERO_MICROCOPY, PROOF_AUDIT, PROOF_STRONY, PROOF_STRONY_DM } from "@shared/serviceBlocks";
+import { CHART_AI, CHART_AIO_CTR, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, HERO_MICROCOPY, PROOF_AUDIT, PROOF_STRONY, PROOF_STRONY_DM } from "@shared/serviceBlocks";
 import { HeroBuild, StepsTimeline, useOfferTracking } from "@/components/service/OfferMotion";
 import { BenefitsSection, CtaBand, DataChart, FormSection, GuideCards, PackageCards, PainSection, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
@@ -75,7 +75,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
   );
   const dataBlocks = (
     <>
-        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : p.id === "wizytowka-google" ? CHART_REVIEWS : p.id === "sklepy-internetowe" ? CHART_TOP10 : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
+        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : p.id === "wizytowka-google" ? CHART_REVIEWS : p.id === "sklepy-internetowe" || p.id === "pozycjonowanie-stron" ? CHART_TOP10 : p.id === "audyt-seo" ? CHART_AIO_CTR : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
 
         {p.id === "ai-olsztyn" && <DataChart id="dm-chart2" chart={CHART_REVIEWS} tone="white" />}
 
@@ -211,7 +211,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         {!showBuild && <CtaBand copy={p.cta2} />}
 
-        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "ai-olsztyn" || p.id === "wizytowka-google" || p.id === "sklepy-internetowe" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"} lead={p.priceLead} only={p.priceLead ? ["strona"] : undefined}>
+        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "audyt-seo" ? "audyt" : p.id === "ai-olsztyn" || p.id === "wizytowka-google" || p.id === "sklepy-internetowe" || p.id === "pozycjonowanie-stron" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"} lead={p.priceLead} only={p.priceLead ? ["strona"] : undefined}>
           <p className={ui.body}>{p.price.body}</p>
           <p className="mt-4">
             <Link href={p.price.more.href} className={linkCls}>{p.price.more.label}</Link>
