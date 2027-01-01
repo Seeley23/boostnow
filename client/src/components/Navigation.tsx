@@ -98,6 +98,7 @@ export default function Navigation() {
                 className="block dark:hidden h-12 sm:h-14 lg:h-[72px] w-auto hover:opacity-80 transition-opacity bg-transparent object-contain"
               />
               <img
+                loading="lazy"
                 src="/images/logo.svg"
                 alt=""
                 width="288"
