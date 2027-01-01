@@ -19,7 +19,8 @@ export interface LocalOffer {
   cta: CtaBandCopy;
   cta2: CtaBandCopy;
   services: { h2: string; items: { title: string; body: string }[] };
-  market: { h2: string; intro: string; table: { head: string[]; rows: string[][] }; body: string[]; note: string };
+  /** Optional: the regional research table (only the Olsztyn pages have it). */
+  market?: { h2: string; intro: string; table: { head: string[]; rows: string[][] }; body: string[]; note: string };
   price: { h2: string; start: string; monthly: string; body: string; more: { href: string; label: string } };
   steps: { h2: string; steps: string[] };
   form: { h2: string; body: string };
@@ -36,6 +37,8 @@ export interface LocalOffer {
   example?: { url: string; name: string; line: string; caption: string };
   /** City used in schema areaServed (default Olsztyn). */
   areaCity?: string;
+  /** Service sold to firms all over Poland (schema areaServed = Poland). */
+  nationwide?: boolean;
 }
 
 const MARKET_TABLE = {
@@ -408,6 +411,116 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
     { href: "/blog/strony-internetowe-dobre-miasto", label: "Strony internetowe w Dobrym Mieście: test na 10 minut" },
   ],
   offer: { name: "Strona internetowa dla firmy z Dobrego Miasta", minPrice: 1000, oneTime: true },
+};
+
+/**
+ * /wizytowka-google: sales landing page for Google Business Profile positioning.
+ * Facts come from two Google help pages opened on 1.01.2027 (ranking tips and
+ * business-name guidelines) and from the published review study (CHART_REVIEWS).
+ * Kept out of LOCAL_OFFERS: that list is the Olsztyn set with the GUS market block.
+ * Title, H1 and meta: .seoagent/reviews/wizytowka-google.md
+ */
+export const WIZYTOWKA_GOOGLE: LocalOffer = {
+  id: "wizytowka-google",
+  path: "/wizytowka-google",
+  seo: {
+    title: "Pozycjonowanie wizytówki Google: telefony z mapy, audyt 0 zł",
+    description: "Sprawdź za 0 zł, dlaczego Twojej wizytówki Google nie ma w mapie z 3 firmami. Potem od 800 zł netto miesięcznie.",
+    canonical: "https://boostnow.pl/wizytowka-google",
+  },
+  schemaName: "Pozycjonowanie wizytówki Google (Profilu Firmy w Google)",
+  breadcrumb: "Wizytówka Google",
+  nationwide: true,
+  hero: {
+    eyebrow: "Wizytówka Google · Mapy Google",
+    h1: "Pozycjonowanie wizytówki Google: żeby klient z mapy zadzwonił do Ciebie",
+    lead: "Klient wpisuje „hydraulik Olsztyn” i widzi mapę z trzema firmami. Dzwoni do jednej z nich. Poprawimy Twoją wizytówkę tak, żeby Google mógł ją tam pokazać.",
+    price: "Start: bezpłatny audyt. Potem od 800 zł netto miesięcznie.",
+    cta: "Sprawdź moją wizytówkę (0 zł)",
+  },
+  answer:
+    "Pozycjonowanie wizytówki Google to praca nad tym, żeby Twoja firma pojawiała się w mapie z trzema firmami i w Mapach Google, gdy klient szuka usługi w okolicy. BoostNow zaczyna od bezpłatnego audytu wizytówki. Potem poprawiamy kategorię, opis, usługi, opinie i dane firmy w sieci. Usługa kosztuje od 800 zł netto miesięcznie i obejmuje też widoczność w Google i ChatGPT. Nikt nie może kupić miejsca w mapie ani go zagwarantować: Google pisze, że firma nie może zapłacić za lepszą pozycję.",
+  pain: {
+    h2: "Dlaczego klient z mapy dzwoni do kogoś innego?",
+    intro: "Google wybiera firmy do mapy według trzech rzeczy: trafności, odległości i rozpoznawalności. Dwie z nich możesz poprawić.",
+    items: [
+      { title: "Trafność: czy wizytówka pasuje do szukania", body: "Google sprawdza, czy wizytówka odpowiada temu, czego szuka klient. Zbyt ogólna kategoria albo pusty opis utrudniają dopasowanie." },
+      { title: "Odległość: tego nie zmienisz", body: "Google liczy, jak daleko od szukającego jest Twój adres. Możesz tylko dokładnie opisać miejsce i obszar, na którym działasz." },
+      { title: "Rozpoznawalność: opinie, wzmianki, linki", body: "Liczy się, jak znana jest firma w sieci. Google pisze, że więcej opinii i dobre oceny mogą poprawić pozycję, a do rozpoznawalności wlicza też linki do strony." },
+      { title: "Błąd w nazwie firmy", body: "Dopisanie do nazwy usługi, miasta albo telefonu łamie wytyczne Google. Wizytówkę można za to zawiesić." },
+    ],
+    note: "Źródło: Google, pomoc Profilu Firmy: „Tips to improve your local ranking on Google” i „Guidelines for representing your business on Google” (otwarte 1.01.2027). Google zaznacza, że nie można zapłacić za lepszą pozycję.",
+    more: { href: "/blog/pozycjonowanie-wizytowki-google", label: "Pełny poradnik: mapa 3 firm i wizytówka Google →" },
+    bridge: "Trafność i rozpoznawalność poprawiamy za Ciebie.",
+  },
+  services: {
+    h2: "Co robimy z Twoją wizytówką Google?",
+    items: [
+      { title: "Audyt na start", body: "Sprawdzamy kategorię, opis, usługi, zdjęcia, opinie i dane firmy. Dostajesz listę tego, co blokuje wizytówkę, od najważniejszego." },
+      { title: "Kategoria, opis i usługi", body: "Wybieramy dokładną kategorię główną i wpisujemy usługi tak, jak szukają ich klienci, a nie tak, jak nazywacie je w firmie." },
+      { title: "Opinie", body: "Ustalamy, jak prosić klienta o opinię zaraz po usłudze. Piszemy odpowiedzi na opinie, także na złe." },
+      { title: "Te same dane wszędzie", body: "Nazwa, adres i telefon są takie same w wizytówce, na stronie i w katalogach. Różnice osłabiają zaufanie do firmy." },
+      { title: "Strona, do której prowadzi wizytówka", body: "Wizytówka ma prowadzić na stronę usługi w Twoim mieście, a nie na stronę główną. Jeśli takiej strony brakuje, przygotujemy ją." },
+      { title: "Raport co miesiąc", body: "Pokazujemy zmiany w wizytówce, pozycje w Mapach i to, czy ChatGPT wymienia Twoją firmę." },
+    ],
+  },
+  benefits: {
+    h2: "Co dostajesz, zamawiając wizytówkę w BoostNow?",
+    items: [
+      { title: "Bezpłatny audyt na start", body: "Wiesz, co jest nie tak z wizytówką, zanim zapłacisz złotówkę." },
+      { title: "Jasna cena", body: "Od 800 zł netto miesięcznie. Dokładną cenę podajemy po audycie, bo zależy od branży i liczby firm w Twoim mieście." },
+      { title: "Bez długich umów", body: "Nie wiążemy klientów na lata. Zostajesz, jeśli widzisz efekt." },
+      { title: "Odpowiedź w 24 godziny", body: "Odzywamy się w ciągu doby od zgłoszenia." },
+      { title: "Wizytówka, Google i ChatGPT w jednej cenie", body: "Ta sama praca poprawia wyniki w mapie, w Google i w odpowiedziach asystentów AI." },
+      { title: "Uczciwie o efekcie", body: "Nie obiecujemy miejsca w mapie, bo nikt nie może go kupić. Pokazujemy, co zmieniliśmy i co się stało." },
+    ],
+  },
+  cta: {
+    h2: "Sprawdź, czego brakuje Twojej wizytówce",
+    body: "Bezpłatny audyt wizytówki. Odpowiadamy w ciągu 24 godzin.",
+    cta: "Zamów bezpłatny audyt",
+  },
+  cta2: {
+    h2: "Niech klient z mapy znajdzie Ciebie",
+    body: "Podaj adres strony albo nazwę firmy z wizytówki. Powiemy, co poprawić najpierw.",
+    cta: "Zamów bezpłatny audyt",
+  },
+  price: {
+    h2: "Ile kosztuje pozycjonowanie wizytówki Google?",
+    start: "Bezpłatny audyt wizytówki",
+    monthly: "od 800 zł netto miesięcznie",
+    body: "Założenie wizytówki w Google nic nie kosztuje. Płacisz za naszą pracę: audyt, poprawki, opinie i raport. Pozycjonowanie wizytówki wchodzi w skład usługi GEO od 800 zł netto miesięcznie i obejmuje też widoczność w Google i ChatGPT. Dokładną cenę podajemy po audycie. Pierwsze zmiany w wynikach lokalnych zwykle widać po kilku tygodniach, zależnie od branży i konkurencji w mieście.",
+    more: { href: "/blog/ile-kosztuje-pozycjonowanie", label: "Ile kosztuje pozycjonowanie: porównanie cenników →" },
+  },
+  steps: {
+    h2: "Jak zacząć?",
+    steps: [
+      "Wypełniasz formularz. Zajmie Ci to 2 minuty.",
+      "Robimy bezpłatny audyt wizytówki i wysyłamy Ci wynik.",
+      "Rozmawiamy o planie i cenie.",
+      "Startujemy. Co miesiąc dostajesz raport.",
+    ],
+  },
+  form: {
+    h2: "Zamów bezpłatny audyt wizytówki Google",
+    body: "Podaj adres strony albo nazwę firmy z wizytówki. Odezwiemy się w ciągu 24 godzin.",
+  },
+  faq: [
+    { q: "Ile kosztuje pozycjonowanie wizytówki Google?", a: "Założenie wizytówki jest bezpłatne. W BoostNow pozycjonowanie wizytówki jest częścią usługi od 800 zł netto miesięcznie, po bezpłatnym audycie. Dokładną cenę podajemy po audycie." },
+    { q: "Jak trafić do mapy z trzema firmami w Google?", a: "Zweryfikuj wizytówkę, wybierz dokładną kategorię, uzupełnij wszystkie pola i zbieraj opinie. Dbaj o te same dane firmy na stronie i w katalogach. Google wybiera firmy według trafności, odległości i rozpoznawalności." },
+    { q: "Czy można kupić lepsze miejsce w Mapach Google?", a: "Nie. Google podaje, że firma nie może zapłacić za lepszą pozycję w wynikach lokalnych. Płacisz nam za poprawę wizytówki i raport, a nie za miejsce w mapie." },
+    { q: "Czy mogę dopisać usługę albo miasto do nazwy firmy w wizytówce?", a: "Nie. Wytyczne Google nie pozwalają dopisywać do nazwy niczego, co nie jest częścią prawdziwej nazwy firmy. Wizytówka może zostać zawieszona." },
+    { q: "Czy wizytówka Google to to samo co Google Moja Firma?", a: "Tak. Google Moja Firma to dawna nazwa, dziś używa się nazwy Profil Firmy w Google. W tym tekście piszemy o tej samej wizytówce." },
+    { q: "Po jakim czasie zobaczę efekty?", a: "Pierwsze zmiany w wynikach lokalnych zwykle widać po kilku tygodniach od uzupełnienia wizytówki. Czas zależy od branży i od tego, ilu konkurentów masz w mieście." },
+    { q: "Czy pracujecie z firmami spoza Olsztyna?", a: "Tak. Siedziba BoostNow jest w Dobrym Mieście, 20 km od Olsztyna, a firmy z innych miast obsługujemy zdalnie." },
+  ],
+  links: [
+    { href: "/blog/pozycjonowanie-wizytowki-google", label: "Poradnik: mapa 3 firm i wizytówka Google" },
+    { href: "/olsztyn", label: "Pozycjonowanie w Olsztynie" },
+    { href: "/pozycjonowanie-geo", label: "Pozycjonowanie w AI (GEO)" },
+    { href: "/blog/jak-pojawic-sie-w-chatgpt", label: "Jak pojawić się w ChatGPT" },
+  ],
+  offer: { name: "Pozycjonowanie wizytówki Google", minPrice: 800 },
 };
 
 export const LOCAL_OFFERS: LocalOffer[] = [STRONY_OLSZTYN, STRONY_DOBRE_MIASTO, AI_OLSZTYN];

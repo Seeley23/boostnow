@@ -25,7 +25,7 @@ export const serviceGroups: ServiceGroup[] = [
       { label: "Pozycjonowanie stron" },
       { label: "Pozycjonowanie lokalne w Olsztynie", href: "/olsztyn" },
       { label: "Pozycjonowanie w Dobrym Mieście", href: "/dobre-miasto" },
-      { label: "Wizytówka Google" },
+      { label: "Wizytówka Google", href: "/wizytowka-google" },
     ],
   },
   {

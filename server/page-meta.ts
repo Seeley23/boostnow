@@ -7,7 +7,7 @@ import { GEO_AGENCY, GEO_FAQ, GEO_FORM_ID, GEO_SEO } from "../shared/geoService"
 import { OLSZTYN_FAQ, OLSZTYN_SEO } from "../shared/olsztynPage";
 import { DEFAULT_OG_IMAGE } from "../shared/ogImage";
 import { DOBRE_MIASTO_FAQ, DOBRE_MIASTO_SEO } from "../shared/dobreMiastoPage";
-import { LOCAL_OFFERS, type LocalOffer } from "../shared/localOfferPages";
+import { LOCAL_OFFERS, WIZYTOWKA_GOOGLE, type LocalOffer } from "../shared/localOfferPages";
 
 const BASE = "https://boostnow.pl";
 
@@ -327,10 +327,12 @@ function localOfferSchema(o: LocalOffer) {
         url,
         description: o.seo.description,
         provider: { "@type": "ProfessionalService", name: "BoostNow", url: BASE },
-        areaServed: [
-          { "@type": "City", name: o.areaCity ?? "Olsztyn" },
-          { "@type": "AdministrativeArea", name: "Warmińsko-Mazurskie" },
-        ],
+        areaServed: o.nationwide
+          ? [{ "@type": "Country", name: "Polska" }]
+          : [
+              { "@type": "City", name: o.areaCity ?? "Olsztyn" },
+              { "@type": "AdministrativeArea", name: "Warmińsko-Mazurskie" },
+            ],
         ...(o.offer.minPrice
           ? { offers: { "@type": "Offer", name: o.offer.name, priceSpecification: { "@type": "UnitPriceSpecification", minPrice: o.offer.minPrice, priceCurrency: "PLN", ...(o.offer.oneTime ? {} : { unitText: "miesiąc" }) } } }
           : {}),
@@ -553,7 +555,7 @@ function buildMetaMap(): Record<string, PageMeta> {
       schema: [OLSZTYN_SCHEMA],
     },
     ...Object.fromEntries(
-      LOCAL_OFFERS.map((o) => [o.path, { title: o.seo.title, description: o.seo.description, canonical: o.seo.canonical, schema: [localOfferSchema(o)] }])
+      [...LOCAL_OFFERS, WIZYTOWKA_GOOGLE].map((o) => [o.path, { title: o.seo.title, description: o.seo.description, canonical: o.seo.canonical, schema: [localOfferSchema(o)] }])
     ),
     "/dobre-miasto": {
       title: DOBRE_MIASTO_SEO.title,
