@@ -8,7 +8,7 @@ export const OLSZTYN_PATH = "/olsztyn";
 export const OLSZTYN_SEO = {
   title: "Pozycjonowanie Olsztyn: klienci z Google i Map, audyt 0 zł",
   description:
-    "Sprawdź za 0 zł, dlaczego klienci z Olsztyna nie widzą Twojej firmy w Google i Mapach. Potem od 800 zł netto miesięcznie.",
+    "Klient z Olsztyna szuka Twojej usługi w Google i na Mapach. Sprawdź za 0 zł, dlaczego nie trafia do Ciebie. Potem od 800 zł netto.",
   canonical: "https://boostnow.pl" + OLSZTYN_PATH,
 };
 

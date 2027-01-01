@@ -45,3 +45,11 @@ Powód: audyt zgodności z CLAUDE.md. Tytuły i meta przez skille `seo-powerful-
 - Powód: „AIO” to żargon. Zmieniono tytuł awaryjny w kodzie. Tytuł z CMS ma pierwszeństwo, więc sprawdzić i poprawić go w CMS.
 ## Meta
 - WYBRANA (112): „Popraw ceny, opisy i dostępność produktów, żeby ChatGPT i Gemini polecały Twój sklep. Zacznij od audytu za 0 zł.”
+
+## Poprawka meta pod odbiorcę (1.01.2027, skill meta-description)
+Odbiorca: właściciel sklepu lub firmy, nie specjalista SEO (context.md). Usunięto nazwy Gemini i Perplexity (mało znane właścicielowi), dodano skutek: klient szuka usługi lub produktu i nie trafia do właściciela.
+- /pozycjonowanie-geo (122): „Sprawdź za 0 zł, czy ChatGPT poleca Twoją firmę klientom, którzy szukają Twojej usługi. Potem od 800 zł netto miesięcznie.”
+- /olsztyn (130): „Klient z Olsztyna szuka Twojej usługi w Google i na Mapach. Sprawdź za 0 zł, dlaczego nie trafia do Ciebie. Potem od 800 zł netto.”
+- /audyt-ai-dla-sklepu (123): „Sprawdź za 0 zł, czy ChatGPT pokazuje Twój sklep klientom, którzy szukają Twoich produktów. Dostaniesz 3 rzeczy do poprawy.”
+- /pozycjonowanie-w-ai-olsztyn (117): tylko „mies.” zamienione na „miesięcznie”.
+- /aio (116): „Klient pyta ChatGPT o produkt, a Twojego sklepu nie ma w odpowiedzi? Popraw ceny i opisy. Zacznij od audytu za 0 zł.”

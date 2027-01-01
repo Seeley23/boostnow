@@ -539,7 +539,7 @@ function buildMetaMap(): Record<string, PageMeta> {
     "/aio": {
       title: "Sklep w ChatGPT i Gemini: dane produktów, audyt 0 zł",
       description:
-        "Popraw ceny, opisy i dostępność produktów, żeby ChatGPT i Gemini polecały Twój sklep. Zacznij od audytu za 0 zł.",
+        "Klient pyta ChatGPT o produkt, a Twojego sklepu nie ma w odpowiedzi? Popraw ceny i opisy. Zacznij od audytu za 0 zł.",
       canonical: BASE + "/aio",
     },
     "/audyt-ai-dla-sklepu": {

@@ -16,7 +16,7 @@ export const GEO_ARTICLE_CTA = {
 export const GEO_SEO = {
   title: "Pozycjonowanie w ChatGPT od 800 zł: audyt 0 zł na start",
   description:
-    "Sprawdź za 0 zł, czy ChatGPT, Gemini i Perplexity polecają Twoją firmę. Potem od 800 zł netto miesięcznie, bez długich umów.",
+    "Sprawdź za 0 zł, czy ChatGPT poleca Twoją firmę klientom, którzy szukają Twojej usługi. Potem od 800 zł netto miesięcznie.",
   canonical: `https://boostnow.pl${GEO_PATH}`,
   datePublished: "2026-11-27",
   dateModified: "2026-12-01",

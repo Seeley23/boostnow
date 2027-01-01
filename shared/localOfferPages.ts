@@ -170,7 +170,7 @@ export const AI_OLSZTYN: LocalOffer = {
   path: "/pozycjonowanie-w-ai-olsztyn",
   seo: {
     title: "Pozycjonowanie w ChatGPT Olsztyn: czy klient znajdzie Cię?",
-    description: "Sprawdź za 0 zł, kogo ChatGPT poleca w Olsztynie zamiast Ciebie. Potem od 800 zł netto/mies., bez długich umów.",
+    description: "Sprawdź za 0 zł, kogo ChatGPT poleca w Olsztynie zamiast Ciebie. Potem od 800 zł netto miesięcznie, bez długich umów.",
     canonical: "https://boostnow.pl/pozycjonowanie-w-ai-olsztyn",
   },
   schemaName: "Pozycjonowanie w AI i ChatGPT dla firm z Olsztyna",
