@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { BackgroundGradient } from "@/components/ui/background-gradient";
 import { BackgroundBeamsWithCollision } from "@/components/ui/background-beams-with-collision";
 import { ArrowRight, TrendingUp, Target, Zap, Sparkles, Search } from "lucide-react";
 
@@ -100,7 +101,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
               <motion.div
                 animate={{ y: [0, -8, 0] }}
                 transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute -top-6 -right-4 glass-card rounded-lg p-4 z-10"
+                className="absolute -top-6 -right-4 glass-card rounded-lg p-4 z-20"
               >
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center">
@@ -113,7 +114,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
                 </div>
               </motion.div>
 
-              <div className="rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/10 via-card to-card p-1 shadow-2xl shadow-primary/5">
+              <BackgroundGradient className="rounded-[22px] bg-card p-1 shadow-2xl shadow-primary/5" containerClassName="p-[3px]">
                 <div className="rounded-xl bg-card/90 backdrop-blur-sm p-6">
                   <div className="flex items-center gap-3 rounded-lg border border-border bg-background/60 px-4 py-3 mb-5">
                     <Search className="w-4 h-4 text-muted-foreground shrink-0" />
@@ -149,7 +150,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
                     </div>
                   </div>
                 </div>
-              </div>
+              </BackgroundGradient>
             </div>
           </motion.div>
         </div>

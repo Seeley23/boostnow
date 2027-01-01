@@ -3,6 +3,7 @@ import { Helmet } from "react-helmet-async";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionRenderer from "@/components/SectionRenderer";
+import { TracingBeam } from "@/components/ui/tracing-beam";
 
 // Fallback components for sections not yet in Airtable
 import IndustriesSection from "@/components/IndustriesSection";
@@ -48,6 +49,7 @@ export default function Home() {
       <main>
         {/* Dynamic Sections from Airtable */}
         {getSection('Hero') ? <SectionRenderer section={getSection('Hero')!} /> : <SectionRenderer section={{type: 'Hero', title: '', content: ''}} />}
+        <TracingBeam className="max-w-none" beamClassName="hidden xl:block left-0">
         {getSection('Problem') ? <SectionRenderer section={getSection('Problem')!} /> : <SectionRenderer section={{type: 'Problem', title: '', content: ''}} />}
         {getSection('Solution') ? <SectionRenderer section={getSection('Solution')!} /> : <SectionRenderer section={{type: 'Solution', title: '', content: ''}} />}
         
@@ -64,6 +66,7 @@ export default function Home() {
         <div id="contact-section">
           <ContactSection />
         </div>
+        </TracingBeam>
         <Footer />
       </main>
     </div>
