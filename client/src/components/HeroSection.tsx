@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { BackgroundGradient } from "@/components/ui/background-gradient";
-import { BackgroundBeamsWithCollision } from "@/components/ui/background-beams-with-collision";
+import { TypewriterEffect } from "@/components/ui/typewriter-effect";
 import { ArrowRight, TrendingUp, Target, Zap, Sparkles, Search } from "lucide-react";
 
 interface HeroProps {
@@ -10,10 +10,19 @@ interface HeroProps {
 
 export default function HeroSection({ title, subtitle }: HeroProps) {
   const displayTitle = title || "Pozycjonowanie w Google i w ChatGPT dla sklepów";
+  // Tytuł z CMS dzielimy na stałą pierwszą część (przed dwukropkiem, ładuje się od razu)
+  // i część „pisaną” (efekt maszyny do pisania). Bez dwukropka pisany jest cały tytuł.
+  const colon = displayTitle.indexOf(": ");
+  const headStatic = colon > 0 ? displayTitle.slice(0, colon + 1) : "";
+  const typedText = colon > 0 ? displayTitle.slice(colon + 2) : displayTitle;
+  const typedWords = typedText.split(" ").map((word) => ({
+    text: word,
+    className: word.toLowerCase() === "ai" || word.toLowerCase() === "wyniki" || word.toLowerCase() === "chatgpt" ? "text-mint-ink dark:text-mint-ink" : undefined,
+  }));
   const displaySubtitle = subtitle || "Sprawdzamy, czy Google, ChatGPT, Gemini i Perplexity polecają Twój sklep, i poprawiamy to. Bezpłatny audyt, potem od 800 zł netto miesięcznie.";
 
   return (
-    <BackgroundBeamsWithCollision className="py-14 sm:py-16 lg:py-20 lg:min-h-[calc(100svh-6rem)] bg-background">
+    <section className="relative flex items-center py-14 sm:py-16 lg:py-20 lg:min-h-[calc(100svh-6rem)] bg-background overflow-hidden">
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-1/4 -left-20 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
@@ -36,11 +45,18 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
               </div>
 
               <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-bold text-foreground leading-[1.1] mb-6">
-                {displayTitle.split(' ').map((word, i) => (
-                  <span key={i} className={word.toLowerCase() === 'ai' || word.toLowerCase() === 'wyniki' ? "text-mint-ink" : ""}>
-                    {word}{' '}
+                {headStatic && (
+                  <span className="block">
+                    {headStatic.split(" ").map((word, i) => (
+                      <span key={i} className={word.toLowerCase() === "ai" ? "text-mint-ink" : ""}>{word}{" "}</span>
+                    ))}
                   </span>
-                ))}
+                )}
+                <TypewriterEffect
+                  words={typedWords}
+                  className="block min-h-[4.4em] md:min-h-[3.3em] !text-left !text-4xl sm:!text-5xl md:!text-6xl lg:!text-7xl font-heading leading-[1.1]"
+                  cursorClassName="!h-8 sm:!h-10 md:!h-12 lg:!h-16 ml-1 align-middle"
+                />
               </h1>
 
               <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed mb-8 max-w-2xl">
@@ -155,6 +171,6 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
           </motion.div>
         </div>
       </div>
-    </BackgroundBeamsWithCollision>
+    </section>
   );
 }
