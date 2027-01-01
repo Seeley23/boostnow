@@ -13,6 +13,7 @@ import AuditPreview from "@/components/audit/AuditPreview";
 import AuditScope from "@/components/audit/AuditScope";
 import AuditWhyNow from "@/components/audit/AuditWhyNow";
 import AuditLeadForm from "@/components/audit/AuditLeadForm";
+import { fireConfetti, SUCCESS_MESSAGE } from "@/lib/confetti";
 import AuditFinalCta from "@/components/audit/AuditFinalCta";
 import AuditAnswers from "@/components/audit/AuditAnswers";
 import { BOOKING_URL, CREDIBILITY, FAQ, METHOD, SEO, SUCCESS } from "@/components/audit/auditCopy";
@@ -133,6 +134,7 @@ function SuccessView({ onBooking }: { onBooking: () => void }) {
   useEffect(() => {
     ref.current?.focus();
     window.scrollTo({ top: 0 });
+    fireConfetti();
   }, []);
   return (
     <section className="px-4 sm:px-6 py-16 sm:py-24" aria-labelledby="audit-success">
@@ -144,7 +146,7 @@ function SuccessView({ onBooking }: { onBooking: () => void }) {
           tabIndex={-1}
           className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight text-[#14161c] outline-none"
         >
-          {SUCCESS.h1}
+          {SUCCESS_MESSAGE}
         </h1>
         <p className={`mt-5 ${ui.body}`}>{SUCCESS.body}</p>
 

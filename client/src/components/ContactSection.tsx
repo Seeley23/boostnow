@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import { Mail, ArrowRight, CheckCircle, Zap, Clock, Shield, AlertCircle } from "lucide-react";
 import { toast } from "sonner";
 import { submitForm } from "@/lib/submitForm";
+import { FormSuccess } from "@/components/FormSuccess";
 import { trackFormSubmit } from "@/lib/analytics";
 import { useFieldErrorSync } from "@/hooks/useFieldErrorSync";
 
@@ -60,7 +61,6 @@ export default function ContactSection({ title, description }: ContactSectionPro
         website: field("website"),
       });
       setIsSubmitted(true);
-      toast.success("Wiadomość wysłana! Skontaktujemy się wkrótce.");
       trackFormSubmit("contact_form", {
         form_location: "contact_section",
         has_company: !!company,
@@ -148,21 +148,15 @@ export default function ContactSection({ title, description }: ContactSectionPro
           >
             <div className="rounded-2xl bg-card border border-border p-4 sm:p-6 lg:p-8">
               {/* Always in the page so the change of text is announced */}
-              <p role="status" className="sr-only">
-                {isSubmitted ? "Wiadomość została wysłana. Skontaktujemy się w ciągu 24 godzin." : ""}
-              </p>
               {isSubmitted ? (
-                <div className="text-center py-12">
+                <FormSuccess className="text-center py-12" as="h3" messageClassName="font-heading font-bold text-2xl text-foreground mb-2">
                   <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-primary/10 flex items-center justify-center">
                     <CheckCircle className="w-8 h-8 text-mint-ink" />
                   </div>
-                  <h3 className="font-heading font-bold text-2xl text-foreground mb-2">
-                    Dziękujemy!
-                  </h3>
                   <p className="text-muted-foreground">
-                    Twoja wiadomość została wysłana. Skontaktujemy się w ciągu 24 godzin.
+                    Skontaktujemy się w ciągu 24 godzin.
                   </p>
-                </div>
+                </FormSuccess>
               ) : (
                 <form ref={formRef} onSubmit={handleSubmit} aria-labelledby="contact-form-heading" className="space-y-4 sm:space-y-6" data-mcp-action="request-quote" data-mcp-service="geo-audit">
                   <p className="text-xs text-muted-foreground mb-4">Pola oznaczone <span aria-hidden="true">*</span> są wymagane.</p>

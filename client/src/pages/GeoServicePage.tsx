@@ -8,6 +8,7 @@ import { useRef, useState, type FormEvent } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
 import { submitForm } from "@/lib/submitForm";
+import { FormSuccess } from "@/components/FormSuccess";
 import { trackFormSubmit } from "@/lib/analytics";
 import { PAPER, ui } from "@/components/audit/auditUi";
 import {
@@ -98,10 +99,10 @@ export function GeoForm({ location = "pozycjonowanie_geo" }: { location?: string
 
   if (status === "done") {
     return (
-      <div role="status" className="mt-8 rounded-xl border border-[#dcd8cf] bg-[#f7f5f0] p-6">
-        <p className="font-heading text-2xl font-bold text-[#14161c]">{GEO_FORM.successH}</p>
+      <FormSuccess className="mt-8 rounded-xl border border-[#dcd8cf] bg-[#f7f5f0] p-6"
+        messageClassName="font-heading text-2xl font-bold text-[#14161c]">
         <p className={`mt-3 ${ui.body}`}>{GEO_FORM.successBody}</p>
-      </div>
+      </FormSuccess>
     );
   }
 
