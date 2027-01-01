@@ -49,7 +49,7 @@ BoostNow to agencja spod Olsztyna, która łączy SEO z GEO. Pracujemy z firmami
 Co pokazujemy klientom:
 - **Caruma (B2B):** 151 795 wyświetleń w Google w 90 dni i Przegląd od AI obok KPMG;
 - **SU-2 Kiteboards (sklep z Olsztyna):** TOP 1 w Google w 120 dni, 4 razy w jednej odpowiedzi Przeglądu od AI;
-- **RudStudio (moda):** panel boczny Przeglądu od AI obok Carbonfact i Renoon.
+- **RudStudio (B2B, upcykling tekstyliów):** panel boczny Przeglądu od AI obok Carbonfact i Renoon.
 
 **Chcesz wiedzieć, kogo AI poleca w Twojej branży?** Sprawdzimy to w bezpłatnym audycie. [Zamów bezpłatny audyt GEO →](/pozycjonowanie-geo#formularz)
 

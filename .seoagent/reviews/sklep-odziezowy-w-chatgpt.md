@@ -36,3 +36,6 @@ Skille wywołane narzędziem Skill; skille dają instrukcję, warianty ułożone
 - Meta (skill meta-description, 15.12), wersje: A (114) „Sklep odzieżowy w ChatGPT: co klient zobaczy przed zakupem? Sprawdź 5 warunków, od tabeli rozmiarów po zwroty.” WYBRANA (fraza na początku, bez obietnicy skutku); B (115) „Klient przymierzy ubranie w ChatGPT, ale rozmiaru nie zagwarantuje. Sprawdź, co musi mieć Twój sklep odzieżowy.” odrzucona: fraza nie na początku; C (94) „Sprawdź, jak sklep odzieżowy wypada w ChatGPT: tabela rozmiarów, zwroty i test na 10 minut.” odrzucona: słabsza korzyść. Title i H1 bez zmian (wybór z 15.12).
 - Lint: bez błędów, 2 uwagi o długości akapitów. Test linków wewnętrznych (vitest) nie uruchomiony: brak zależności w środowisku; pliki docelowych wpisów istnieją w client/public/blog-articles.
 - Na żywo po wdrożeniu: do sprawdzenia (kod 200, title/H1, canonical, widok 390 px).
+
+## Poprawka opisu RUD Studio (1.01.2027, polecenie GM)
+- RUD Studio NIE jest marką modową. Opis wg GM: polska firma z Warszawy, od 2013 roku, upcykling odzieży roboczej, tekstyliów hotelowych, banerów i nadwyżek magazynowych z logo w nowe produkty B2B. FAQ „Czy marka modowa ma szansę…” nie używa już RUD Studio jako przykładu z branży mody, tylko jako przykład spoza mody. Liczby i źródła bez zmian (context.md). Do ręcznej poprawy w Airtable: pole FAQ/treść tego wpisu.
