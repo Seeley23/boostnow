@@ -6,12 +6,14 @@ import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react";
    Rekomendacje z LinkedIn o Mateuszu Nowotce (założyciel BoostNow).
    Karty w stosie ("shuffle cards"): przeciągnij wierzchnią kartę, żeby poszła na spód,
    albo użyj strzałek. Wszystkie cytaty są w HTML (SSR), widoczne są trzy górne karty.
-   Cytaty to wierne fragmenty rekomendacji; wpisy po angielsku są przetłumaczone. */
+   Cytaty to dosłowne fragmenty widoczne w rekomendacjach ("…" = skrót); wpisy po angielsku są przetłumaczone.
+   Zdjęcia: /images/opinie/<slug>.webp (192x192, kadr twarzy). */
 
 const LINKEDIN_URL = "https://www.linkedin.com/in/mateusz-nowotka-34aa1018a/";
 
 interface Testimonial {
   name: string;
+  slug: string; // nazwa pliku zdjęcia w /images/opinie/
   role: string;
   context: string;
   quote: string;
@@ -20,89 +22,89 @@ interface Testimonial {
 
 const testimonials: Testimonial[] = [
   {
-    name: "Izabela Zawistowska",
-    role: "Kierownik Biura Projektów Inwestycyjnych, Uniwersytet Warmińsko-Mazurski",
-    context: "Przełożona w Caruma, marzec 2026",
-    quote:
-      "Mateusz to marketing manager, który rozumie, że dzisiejszy marketing to przede wszystkim dane i technologia. … Potrafi również tworzyć treści z myślą o SEO, łącząc warsztat pisarski z technicznym pozycjonowaniem słów kluczowych.",
-  },
-  {
     name: "Maciej Bułkowski",
+    slug: "maciej-bulkowski",
     role: "Digital Transformation, Blockchain, DPP",
     context: "Bezpośredni przełożony, październik 2026",
     quote:
-      "Szczególnie cenię jego biznesowe podejście do marketingu: umiejętność optymalizacji kosztów przy jednoczesnym dbaniu o efektywność prowadzonych działań.",
+      "Mam przyjemność współpracować z Mateuszem i zdecydowanie polecam go jako profesjonalistę, który łączy samodzielność, inicjatywę i doskonałe zrozumienie marketingu cyfrowego.",
   },
   {
-    name: "Adam Piotrowski",
-    role: "General Director, Caruma",
-    context: "Wspólny zespół, luty 2026",
+    name: "Izabela Zawistowska",
+    slug: "izabela-zawistowska",
+    role: "Kierownik Biura Projektów Inwestycyjnych, Uniwersytet Warmińsko-Mazurski w Olsztynie",
+    context: "Przełożona w Caruma, marzec 2026",
     quote:
-      "Potrafi spojrzeć na każde wyzwanie z otwartym umysłem i zamiast skupiać się na trudnościach, od razu szuka praktycznych rozwiązań.",
+      "Miałam przyjemność być przełożoną Mateusza w firmie Caruma i mogę z pełnym przekonaniem powiedzieć, że to osoba, która wyróżnia się na tle innych.",
   },
   {
     name: "Kamila Gębik",
+    slug: "kamila-gebik",
     role: "Commerce Solution Director, Salesforce CEE",
     context: "Współpraca, marzec 2026",
     quote:
-      "Zdyscyplinowany, pracowity, pełen zaangażowania na każdym etapie projektu. Wspaniale śledzi wszystkie nowinki technologiczne od AI agenta po Blockchain i NFT.",
+      "Polecam bardzo mocno współpracę z Mateuszem. Zdyscyplinowany, pracowity, pełen zaangażowania na każdym etapie projektu. Wspaniale śledzi wszystkie nowinki technologiczne od AI agenta po Blockchain i NFT. …",
+  },
+  {
+    name: "Adam Piotrowski",
+    slug: "adam-piotrowski",
+    role: "General Director, Caruma",
+    context: "Wspólny zespół, luty 2026",
+    quote:
+      "Miałem przyjemność współpracować z Mateuszem w dwóch firmach. W obu przypadkach mogłem przekonać się, że jest to osoba wyjątkowa zarówno pod względem zawodowym, jak i ludzkim. …",
   },
   {
     name: "Aleksandra Włodarczyk",
-    role: "Ambasadorka European Climate Pact, Sustainable Fashion",
+    slug: "aleksandra-wlodarczyk",
+    role: "European Climate Pact Ambassador, Sustainable Fashion",
     context: "Ambasadorka marki Caruma, luty 2026",
     quote:
-      "Szczególnie cenię sobie jego umiejętność łączenia perspektywy marketingowej z myśleniem produktowym. To rzadka kombinacja, która sprawiała, że nasza współpraca przynosiła realne rezultaty.",
+      "Jako ambasador marki Caruma, miałam przyjemność współpracować z Mateuszem, który zarządzał kampaniami influencer marketingowymi. Od pierwszego spotkania było widać, że Mateusz doskonale rozumie, jak tworzyć spójną tożsamość marki i jak przełożyć ją na konkretne działania. …",
   },
   {
     name: "Jessica Nascimento",
+    slug: "jessica-nascimento",
     role: "Business Development & Strategic Partnerships, Web3",
-    context: "Bezpośrednia przełożona w Go2NFT, luty 2026",
+    context: "Bezpośrednia przełożona, luty 2026",
     quote:
-      "Bardzo starannie i profesjonalnie zarządzał partnerami i KOL-ami, a przy tym wymyślał i realizował wyróżniające się kampanie.",
+      "Mateusz jest niezwykle oddanym, kreatywnym i pracowitym profesjonalistą. Konsekwentnie wnosi innowacyjne myślenie do swojego podejścia do marketingu i zawsze szuka nowych sposobów na podniesienie jakości kampanii, treści i pozyskiwania użytkowników. …",
     translated: true,
   },
   {
     name: "Catherine Lomonaco Membré",
+    slug: "catherine-lomonaco-membre",
     role: "Founder, GO TRACE (Digital Product Passport)",
-    context: "Współpraca przy treściach Caruma, luty 2026",
+    context: "Klientka, luty 2026",
     quote:
-      "Współpraca z Mateuszem to naprawdę pozytywne doświadczenie. Jest zawsze profesjonalny, szybko odpowiada i jest zaangażowany. Konsekwentnie dostarcza dobre treści na czas i komunikuje się jasno.",
+      "Współpraca z Mateuszem to naprawdę pozytywne doświadczenie. … Konsekwentnie dostarcza dobre treści na czas i komunikuje się jasno. Prawdziwa przyjemność współpracy!",
     translated: true,
   },
   {
-    name: "Aleksandra Obrębska",
+    name: "Aleksandra O.",
+    slug: "aleksandra-o",
     role: "Communication & Content Specialist",
     context: "Wspólny zespół, luty 2026",
     quote:
-      "Jest niezwykle kreatywny i skuteczny w realizacji nawet najbardziej złożonych strategii marketingowych.",
+      "Miałam przyjemność współpracować z Mateuszem w ramach różnorodnych inicjatyw związanych z rozwojem i marketingiem. Jest niezwykle kreatywny i skuteczny w realizacji nawet najbardziej złożonych strategii marketingowych. …",
   },
   {
     name: "Marcin Kowalski",
+    slug: "marcin-kowalski",
     role: "Dyrektor ds. wdrożeń i produktów",
     context: "Wspólny zespół, październik 2024",
     quote:
-      "Na bieżąco analizował i optymalizował efektywność kampanii. Komunikacja i budowanie relacji z zespołem bardzo dobrze mu szła.",
+      "Miałem przyjemność współpracować z Mateuszem przy realizacji kampanii marketingowej Web3, i z pełnym przekonaniem polecam go jako specjalistę w tej dziedzinie. …",
   },
   {
     name: "Bartosz Jankowski",
+    slug: "bartosz-jankowski",
     role: "Twórca internetowy, Bitcoin i rynki finansowe",
     context: "Wspólny zespół, marzec 2026",
     quote:
-      "Znam Mateusza od ponad 4 lat i z pełnym przekonaniem mogę powiedzieć, że jest jednym z najbardziej wszechstronnych ekspertów od krypto i blockchaina, jakich spotkałem.",
+      "Znam Mateusza od ponad 4 lat i z pełnym przekonaniem mogę powiedzieć, że jest jednym z najbardziej wszechstronnych ekspertów od kryptowalut i blockchaina, jakich spotkałem w tym czasie. …",
     translated: true,
   },
 ];
-
-function initials(name: string) {
-  return name
-    .split(" ")
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((p) => p[0])
-    .join("")
-    .toUpperCase();
-}
 
 /* Pozycje kart w stosie: 0 = wierzch. Dalsze karty są przesunięte, obrócone i rozmyte. */
 const slots = [
@@ -148,7 +150,7 @@ export default function TestimonialsSection() {
         </motion.div>
 
         {/* Stos kart */}
-        <div className="relative mx-auto h-[400px] sm:h-[340px] w-full max-w-[420px]" aria-roledescription="karuzela" aria-label="Rekomendacje">
+        <div className="relative mx-auto h-[460px] sm:h-[390px] w-full max-w-[420px]" aria-roledescription="karuzela" aria-label="Rekomendacje">
           {testimonials.map((t, i) => {
             const depth = order.indexOf(i);
             const slot = depth < slots.length ? slots[depth] : hiddenSlot;
@@ -177,9 +179,16 @@ export default function TestimonialsSection() {
                 }`}
               >
                 <div className="flex items-center gap-3 mb-5">
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-lime-400/50 bg-lime-400/10 font-heading text-sm font-bold text-lime-300">
-                    {initials(t.name)}
-                  </div>
+                  <img
+                    src={`/images/opinie/${t.slug}.webp`}
+                    alt={t.name}
+                    width={192}
+                    height={192}
+                    loading="lazy"
+                    decoding="async"
+                    draggable={false}
+                    className="h-14 w-14 shrink-0 rounded-full border-2 border-lime-400/50 object-cover"
+                  />
                   <div className="min-w-0">
                     <figcaption className="font-heading font-semibold text-white truncate">{t.name}</figcaption>
                     <p className="text-xs text-lime-400 line-clamp-2">{t.role}</p>
