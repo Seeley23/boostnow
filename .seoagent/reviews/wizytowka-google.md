@@ -28,4 +28,4 @@
 
 ## Do sprawdzenia przez GM
 - Cena „od 800 zł” dla samej wizytówki: przyjęta za wpisem (wizytówka w usłudze GEO od 800 zł).
-- 390 px: sprawdzone zrzutem (patrz wątek).
+- 390 px: sprawdzone zrzutem.
