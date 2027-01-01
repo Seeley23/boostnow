@@ -4,6 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
 import { PAPER, ui } from "@/components/audit/auditUi";
 import { GeoForm } from "./GeoServicePage";
+import { StronaForm } from "@/components/service/StronaForm";
 import { GEO_FORM_ID } from "@shared/geoService";
 import type { LocalOffer } from "@shared/localOfferPages";
 import { CHART_AI, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, HERO_MICROCOPY, PROOF_AUDIT, PROOF_STRONY, PROOF_STRONY_DM } from "@shared/serviceBlocks";
@@ -60,6 +61,18 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
       </div>
     </section>
   );
+  const areaBlock = (
+    <section className={`${ui.section} bg-white`} aria-labelledby="dm-area">
+      <div className={ui.container}>
+        <h2 id="dm-area" className={ui.h2}>Zobacz też</h2>
+        <ul className="mt-4 space-y-2">
+          {p.links.map((l) => (
+            <li key={l.href}><Link href={l.href} className={linkCls}>{l.label}</Link></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
   const dataBlocks = (
     <>
         <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
@@ -111,7 +124,8 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
         <meta property="og:url" content={p.seo.canonical} />
       </Helmet>
 
-      <ServiceHeader cta="Bezpłatny audyt" links={[
+      {/* The website-offer page keeps the header minimal: nothing leads away from the offer. */}
+      <ServiceHeader cta={showBuild ? "Umów rozmowę" : "Bezpłatny audyt"} links={showBuild ? [] : [
         { href: "/olsztyn", label: "Olsztyn" },
         { href: "/pozycjonowanie-geo", label: "Pozycjonowanie GEO" },
         { href: "/blog", label: "Blog" },
@@ -134,7 +148,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
               </div>
               <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
             </div>
-            {showBuild && <HeroBuild />}
+            {p.example && <HeroBuild example={p.example} />}
           </div>
           <ProofStrip countUp={showBuild} items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
         </section>
@@ -175,44 +189,28 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         {!showBuild && dataBlocks}
 
-        <CtaBand copy={p.cta2} />
+        {!showBuild && <CtaBand copy={p.cta2} />}
 
-        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "ai-olsztyn" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"}>
+        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "ai-olsztyn" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"} lead={p.priceLead} only={p.priceLead ? ["strona"] : undefined}>
           <p className={ui.body}>{p.price.body}</p>
           <p className="mt-4">
             <Link href={p.price.more.href} className={linkCls}>{p.price.more.label}</Link>
           </p>
         </PackageCards>
 
-        {showBuild && (
-          <>
-            {painBlock}
-            {dataBlocks}
-          </>
-        )}
-
         {!showBuild && portfolioBlock}
 
-        <section className={`${ui.section} bg-white`} aria-labelledby="dm-area">
-          <div className={ui.container}>
-            <h2 id="dm-area" className={ui.h2}>Zobacz też</h2>
-            <ul className="mt-4 space-y-2">
-              {p.links.map((l) => (
-                <li key={l.href}><Link href={l.href} className={linkCls}>{l.label}</Link></li>
-              ))}
-            </ul>
-          </div>
-        </section>
+        {!showBuild && areaBlock}
 
         <section className={`${ui.section}`} aria-labelledby="dm-steps">
           <div className={ui.container}>
             <h2 id="dm-steps" className={ui.h2}>{p.steps.h2}</h2>
-            <StepsTimeline steps={p.steps.steps} endNote={showBuild ? "Realizacja: od 5 dni roboczych" : undefined} />
+            <StepsTimeline steps={p.steps.steps} endNote={showBuild ? "Strona gotowa od 5 dni roboczych" : undefined} />
           </div>
         </section>
 
-        <FormSection id="dm-form" h2={p.form.h2} body={p.form.body} tone="white">
-          <GeoForm location={p.id} />
+        <FormSection id="dm-form" h2={p.form.h2} body={p.form.body} tone="white" aside={p.formAside}>
+          {showBuild ? <StronaForm location={p.id} /> : <GeoForm location={p.id} />}
         </FormSection>
 
         <section className={`${ui.section}`} aria-labelledby="dm-faq">
@@ -232,7 +230,15 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           </div>
         </section>
 
-        <GuideCards id="dm-guides" tone="white" />
+        {showBuild ? (
+          <>
+            {painBlock}
+            {dataBlocks}
+            {areaBlock}
+          </>
+        ) : (
+          <GuideCards id="dm-guides" tone="white" />
+        )}
       </main>
 
       <footer className="px-4 sm:px-6 py-8">

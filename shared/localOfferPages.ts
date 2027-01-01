@@ -28,6 +28,12 @@ export interface LocalOffer {
   offer: { name: string; minPrice?: number; oneTime?: boolean };
   /** Optional portfolio block: external links to client sites (shown with consent). */
   portfolio?: { h2: string; intro: string; items: { name: string; href: string; desc: string }[] };
+  /** Overrides for the form block (default: the audit form texts). */
+  formAside?: { heading: string; points: string[] };
+  /** Lead line above the price card(s); when set, only the website pack is shown. */
+  priceLead?: string;
+  /** Real example shown in the hero mock (a local client site); data taken from the portfolio entry. */
+  example?: { url: string; name: string; line: string; caption: string };
   /** City used in schema areaServed (default Olsztyn). */
   areaCity?: string;
 }
@@ -274,21 +280,27 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
   areaCity: "Dobre Miasto",
   portfolio: {
     h2: "Jakie strony zrobiliśmy dla firm z Dobrego Miasta?",
-    intro: "Dwie strony lokalnych firm. Otwórz je na telefonie i sprawdź, czy od razu widać, czym firma się zajmuje i jak się z nią skontaktować.",
+    intro: "Dwie strony lokalnych firm, które zrobiliśmy.",
     items: [
       { name: "Biuro rachunkowe Anna Uszler", href: "https://www.annaubiuro.pl/", desc: "Księgowość dla przedsiębiorców z Dobrego Miasta, Olsztyna i okolic." },
       { name: "Kwiaciarnia Rose", href: "https://kwiaciarniarose.pl/", desc: "Rodzinna kwiaciarnia przy ul. Warszawskiej 11, od 1983 roku." },
     ],
   },
+  example: {
+    url: "kwiaciarniarose.pl",
+    name: "Kwiaciarnia Rose",
+    line: "Rodzinna kwiaciarnia, ul. Warszawska 11, od 1983 roku.",
+    caption: "Tak zaczyna się strona firmy: widać, kto to jest, gdzie jest i jaki ma telefon. Przykład: Kwiaciarnia Rose z Dobrego Miasta (uproszczony widok).",
+  },
   hero: {
     eyebrow: "Strony internetowe · Dobre Miasto",
     h1: "Strony internetowe w Dobrym Mieście od 1000 zł, gotowe od 5 dni roboczych",
-    lead: "Robimy strony internetowe dla firm z Dobrego Miasta i okolic. Klient od razu widzi, czym się zajmujesz, ile to kosztuje i jak do Ciebie zadzwonić.",
-    price: "Najpierw bezpłatna rozmowa i wycena. Stronę robimy po Twojej akceptacji.",
-    cta: "Umów bezpłatną rozmowę o stronie",
+    lead: "Nie masz strony internetowej? Zrobimy ją dla Twojej firmy. Klient wejdzie i od razu zobaczy, czym się zajmujesz, ile to kosztuje i pod jaki numer zadzwonić.",
+    price: "Rozmowa i wycena nic nie kosztują. Strony nie zaczynamy, dopóki nie zgodzisz się na cenę.",
+    cta: "Umów darmową rozmowę o stronie",
   },
   answer:
-    "BoostNow tworzy strony internetowe dla firm z Dobrego Miasta i okolic. Strona firmowa kosztuje od 1000 zł, a realizacja trwa od 5 dni roboczych. Dokładną cenę i termin podajemy po bezpłatnej rozmowie, bo zależą od liczby podstron i funkcji. Siedziba BoostNow jest w Dobrym Mieście, 20 km od Olsztyna. Strona jest od początku przygotowana pod Google, Mapy Google i odpowiedzi ChatGPT. Nikt nie może zagwarantować miejsca w Google, dlatego sama strona to dobry start, a pozycjonowanie to osobna decyzja.",
+    "Strona firmowa w BoostNow kosztuje od 1000 zł i jest gotowa od 5 dni roboczych. Najpierw rozmawiamy za darmo. Potem dostajesz wycenę z ceną i terminem. Stronę zaczynamy robić dopiero po Twojej zgodzie. Mieścimy się w Dobrym Mieście, przy ul. Marii Konopnickiej 11, 20 km od Olsztyna. Dane Twojej firmy zapisujemy na stronie tak, żeby mogły je odczytać Google, Mapy Google i ChatGPT. Miejsca w wynikach nikt nie może obiecać, dlatego pozycjonowanie to osobna decyzja na później.",
   pain: {
     h2: "Co sprawia, że klient wychodzi ze strony małej firmy?",
     intro: "Sprawdziliśmy 464 strony firm z Olsztyna i powiatu olsztyńskiego (29.12.2026). Odpowiedziało 328 stron i tylko od nich liczymy odsetki. W tej próbie:",
@@ -303,28 +315,27 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
     bridge: "Każdą z tych luk zamykamy w stronie od BoostNow.",
   },
   services: {
-    h2: "Jak wygląda strona, która nie traci klientów?",
+    h2: "Co klient zobaczy na Twojej stronie?",
     items: [
-      { title: "Cena, usługi i opinie w jednym miejscu", body: "Usługi, ceny lub widełki, dojazd, godziny i opinie, tak żeby klient nie musiał dzwonić po podstawowe informacje." },
-      { title: "Google i Mapy widzą to samo co klient", body: "Tytuły, opisy i dane firmy (nazwa, adres, telefon) takie same na stronie i w wizytówce Google." },
-      { title: "ChatGPT i Gemini mają z czego Cię opisać", body: "Krótkie odpowiedzi na pytania klientów i dane strukturalne, z których asystenci AI mogą wziąć informację o Twojej firmie." },
-      { title: "Wygodna na telefonie", body: "Większość klientów lokalnych sprawdza firmę na telefonie, więc stronę projektujemy najpierw na telefon." },
+      { title: "Od razu widać, czym się zajmujesz", body: "Usługi, ceny, godziny otwarcia i dojazd są na jednej stronie. Nikt nie musi dzwonić, żeby zapytać o podstawy." },
+      { title: "Zadzwoni jednym kliknięciem", body: "W telefonie jest przycisk „Zadzwoń”. Stronę robimy przede wszystkim pod telefon, bo tam klienci szukają firm w okolicy." },
+      { title: "Znajdzie Cię w Google i na Mapach", body: "Nazwa, adres i telefon na stronie są takie same jak w wizytówce Twojej firmy w Google. Miejsca w wynikach Google nikt nie może obiecać." },
+      { title: "Dane firmy czyta też ChatGPT", body: "Na stronie są krótkie odpowiedzi na pytania klientów i dane firmy zapisane tak, żeby ChatGPT mógł je przeczytać. Gdy ktoś zapyta go o firmę taką jak Twoja, będzie miał z czego odpowiedzieć." },
     ],
   },
   benefits: {
     h2: "Co dostajesz, zamawiając stronę w BoostNow?",
     items: [
-      { title: "Cena i termin przed startem", body: "Strona firmowa od 1000 zł, realizacja od 5 dni roboczych. Dokładną cenę i termin podajemy po bezpłatnej rozmowie." },
-      { title: "Wycena z zakresem prac", body: "Najpierw rozmowa, potem wycena. Projektujemy i uruchamiamy stronę dopiero po Twojej akceptacji." },
-      { title: "Strona gotowa pod Google, Mapy i AI", body: "Nie musisz dopłacać za to, żeby wyszukiwarki i asystenci AI rozumieli, czym się zajmujesz." },
-      { title: "Odpowiedź w 24 godziny", body: "Odzywamy się w ciągu doby od zgłoszenia, a pierwsza rozmowa jest bezpłatna." },
-      { title: "Firma z Dobrego Miasta", body: "Siedziba: ul. Marii Konopnickiej 11, Dobre Miasto. Znamy lokalny rynek, bo tu pracujemy. Firmy z innych miast obsługujemy zdalnie." },
-      { title: "Uczciwie o widoczności", body: "Sama strona to dobry start, ale nikt nie może zagwarantować miejsca w Google. Pozycjonowanie to osobna decyzja, gdy będziesz jej potrzebować." },
+      { title: "Od 1000 zł, a cenę poznasz przed startem", body: "Po darmowej rozmowie dostajesz wycenę z ceną i terminem." },
+      { title: "Strona gotowa od 5 dni roboczych", body: "Dokładny termin podamy w wycenie, bo zależy od tego, ile ma być na stronie." },
+      { title: "Nie musisz znać się na stronach", body: "Wystarczy krótka rozmowa o Twoich usługach i klientach. Projekt strony i jej publikację bierzemy na siebie." },
+      { title: "Zaczynamy dopiero po Twojej zgodzie na cenę", body: "Dopóki się nie zgodzisz, nic nie robimy. Zasady poprawek wpisujemy do wyceny." },
+      { title: "Jesteśmy z Dobrego Miasta", body: "Mieścimy się przy ul. Marii Konopnickiej 11. Niżej zobaczysz strony dwóch lokalnych firm, które zrobiliśmy." },
     ],
   },
   cta: {
-    h2: "Pokaż klientom cenę, kontakt i opinie",
-    body: "Umów bezpłatną rozmowę. Odpowiadamy w ciągu 24 godzin, a wycenę dostajesz przed startem prac.",
+    h2: "Porozmawiajmy o Twojej stronie. Rozmowa jest za darmo",
+    body: "Odpiszemy w ciągu 24 godzin. Strona kosztuje od 1000 zł, a wycenę poznasz przed startem.",
     cta: "Umów bezpłatną rozmowę",
   },
   cta2: {
@@ -353,31 +364,42 @@ export const STRONY_DOBRE_MIASTO: LocalOffer = {
   },
   price: {
     h2: "Ile kosztuje strona internetowa w Dobrym Mieście?",
-    start: "Strona firmowa, realizacja od 5 dni roboczych",
+    start: "Strona firmowa, gotowa od 5 dni roboczych",
     monthly: "od 1000 zł",
-    body: "Ostateczna cena i termin zależą od liczby podstron, sklepu lub rezerwacji online i od tego, czy potrzebujesz tekstów. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac. Dla porównania: w 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres, więc tylko orientacja.",
+    body: "Cenę zmieniają: liczba osobnych stron (na przykład Oferta, Cennik, Kontakt), sklep lub rezerwacja online i to, czy napiszemy dla Ciebie teksty. Dla porównania: w 8 publicznych cennikach z regionu (29.12.2026) strona-wizytówka kosztowała od około 900 do 1500 zł, a sklep od około 4000 zł. To ceny z ofert, w różnym zakresie. Służą tylko jako orientacja.",
     more: { href: "/blog/strony-internetowe-dobre-miasto", label: "5 pytań do wykonawcy strony i test na 10 minut →" },
   },
   steps: {
-    h2: "Jak zacząć?",
+    h2: "Jak wygląda zamówienie strony?",
     steps: [
-      "Wypełniasz formularz. Zajmie Ci to 2 minuty.",
-      "Rozmawiamy o firmie, klientach i tym, co strona ma robić.",
-      "Dostajesz wycenę z zakresem prac i terminem.",
-      "Po akceptacji projektujemy i uruchamiamy stronę.",
+      "Piszesz do nas. Formularz zajmuje 2 minuty.",
+      "Rozmawiamy o tym, czym się zajmujesz i kto jest Twoim klientem.",
+      "Dostajesz wycenę: co zrobimy, ile to kosztuje i do kiedy.",
+      "Zgadzasz się na wycenę, a my robimy i publikujemy stronę.",
     ],
   },
   form: {
     h2: "Umów bezpłatną rozmowę o stronie dla firmy z Dobrego Miasta",
     body: "Napisz, czym zajmuje się firma. Odezwiemy się w ciągu 24 godzin.",
   },
+  formAside: {
+    heading: "Co dzieje się dalej?",
+    points: [
+      "Odpiszemy w ciągu 24 godzin.",
+      "Pogadamy o Twojej firmie i o tym, co ma dawać strona.",
+      "Dostaniesz wycenę z ceną i terminem. Decyzja należy do Ciebie.",
+    ],
+  },
+  priceLead: "Cena zależy od liczby osobnych stron (na przykład Oferta, Cennik, Kontakt) i od tego, co strona ma umieć, na przykład sklep albo rezerwację online. Dokładną kwotę poznasz po rozmowie, która nic nie kosztuje.",
   faq: [
-    { q: "Ile kosztuje strona internetowa w Dobrym Mieście?", a: "Strony firmowe w BoostNow kosztują od 1000 zł. Dokładną cenę ustalamy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. W 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres." },
-    { q: "Ile trwa zrobienie strony internetowej?", a: "W BoostNow realizacja strony firmowej trwa od 5 dni roboczych. Dokładny termin podajemy w wycenie, bo zależy od liczby podstron, funkcji i tego, kiedy dostarczysz materiały." },
-    { q: "Czy strona od BoostNow będzie widoczna w Google?", a: "Przygotowujemy ją pod Google, Mapy i AI, ale nikt nie może zagwarantować miejsca w wynikach. Widoczność w czasie to osobna usługa, czyli pozycjonowanie, od 800 zł netto miesięcznie." },
-    { q: "Czy jesteście firmą z Dobrego Miasta?", a: "Tak. Siedziba BoostNow mieści się przy ul. Marii Konopnickiej 11 w Dobrym Mieście, 20 km od Olsztyna. Obsługujemy też Olsztyn i gminy wokół oraz firmy z całej Polski zdalnie." },
-    { q: "Czy dostanę wycenę, zanim zacznie się praca?", a: "Tak. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac i terminem. Projektujemy i uruchamiamy stronę dopiero po Twojej akceptacji." },
-    { q: "Czy potrzebuję strony, skoro mam profil w mediach społecznościowych?", a: "Własną stronę ma 70,7% firm w Polsce, a z mediów społecznościowych korzysta 48,6% (GUS, 2026). Strona to jedyne miejsce, nad którym masz pełną kontrolę, i z niej korzystają Google oraz asystenci AI." },
+    { q: "Ile kosztuje strona internetowa w Dobrym Mieście?", a: "Strony firmowe w BoostNow kosztują od 1000 zł. Dokładną cenę podajemy po bezpłatnej rozmowie, bo zależy od liczby osobnych stron i od tego, co strona ma umieć. W 8 publicznych cennikach z regionu (29.12.2026) strona-wizytówka kosztowała od około 900 do 1500 zł, a sklep od około 4000 zł. To ceny z ofert, w różnym zakresie." },
+    { q: "Co muszę przygotować, żeby zamówić stronę?", a: "Na start wystarczy rozmowa. Jeśli potrzeba zdjęć albo tekstów, powiemy o tym w wycenie, zanim cokolwiek zaczniemy." },
+    { q: "Czy muszę znać się na stronach internetowych?", a: "Nie. Rozmawiamy zwykłym językiem, a wycena ma cenę i termin. Decyzja należy do Ciebie." },
+    { q: "Co się dzieje, zanim zaczniecie robić stronę?", a: "Dostajesz wycenę: co zrobimy, ile to kosztuje i do kiedy. Stronę zaczynamy robić dopiero po Twojej zgodzie. Zasady poprawek są w tej samej wycenie." },
+    { q: "Ile trwa zrobienie strony internetowej?", a: "Strona firmowa jest gotowa od 5 dni roboczych. Dokładny termin podajemy w wycenie. Zależy od liczby osobnych stron i od tego, kiedy dostaniemy od Ciebie materiały, na przykład zdjęcia." },
+    { q: "Czy strona od BoostNow będzie widoczna w Google?", a: "Zapisujemy na stronie dane Twojej firmy tak, że Google, Mapy i ChatGPT mogą je odczytać. Miejsca w wynikach nikt nie może zagwarantować. Stała praca nad wyższym miejscem w Google to osobna usługa, pozycjonowanie, od 800 zł netto miesięcznie." },
+    { q: "Czy jesteście firmą z Dobrego Miasta?", a: "Tak. Mieścimy się przy ul. Marii Konopnickiej 11 w Dobrym Mieście, 20 km od Olsztyna. Pracujemy też dla firm z Olsztyna, z okolicznych gmin i z całej Polski, zdalnie." },
+    { q: "Czy wystarczy mi profil w mediach społecznościowych?", a: "Własną stronę ma 70,7% firm w Polsce, a z mediów społecznościowych korzysta 48,6% (GUS, 2026). Strona jest jedynym miejscem, które w całości należy do Ciebie. Google i ChatGPT czytają z niej dane o Twojej firmie." },
   ],
   links: [
     { href: "/dobre-miasto", label: "Pozycjonowanie w Dobrym Mieście" },

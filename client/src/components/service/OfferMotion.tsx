@@ -18,27 +18,29 @@ import { trackCTAClick, trackEvent } from "@/lib/analytics";
 const reducedMotion = () =>
   typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/** Decorative: the information is already in the page text, so it is hidden from assistive tech. */
-export function HeroBuild() {
+/** Hero mock built from a real local client (offer.example). The frame is decorative (aria-hidden); the caption is real text. */
+export function HeroBuild({ example }: { example: { url: string; name: string; line: string; caption: string } }) {
   return (
-    <div aria-hidden="true" className="hero-build mx-auto w-full max-w-sm overflow-hidden rounded-xl border border-[#dcd8cf] bg-white shadow-[0_12px_32px_rgba(11,16,32,0.10)] lg:max-w-none">
-      <div className="flex items-center gap-2 border-b border-[#eceef2] bg-[#f4f5f8] px-3 py-2">
-        <span className="h-2.5 w-2.5 rounded-full bg-[#d9dce3]" />
-        <span className="h-2.5 w-2.5 rounded-full bg-[#d9dce3]" />
-        <span className="h-2.5 w-2.5 rounded-full bg-[#d9dce3]" />
-        <span className="ml-2 flex-1 truncate rounded bg-white px-2 py-0.5 text-xs text-[#555a66]">twojafirma.pl</span>
+    <figure className="mx-auto w-full max-w-sm lg:max-w-none">
+      <div aria-hidden="true" className="hero-build overflow-hidden rounded-xl border border-[#dcd8cf] bg-white shadow-[0_12px_32px_rgba(11,16,32,0.10)]">
+        <div className="flex items-center gap-2 border-b border-[#eceef2] bg-[#f4f5f8] px-3 py-2">
+          <span className="h-2.5 w-2.5 rounded-full bg-[#d9dce3]" />
+          <span className="h-2.5 w-2.5 rounded-full bg-[#d9dce3]" />
+          <span className="h-2.5 w-2.5 rounded-full bg-[#d9dce3]" />
+          <span className="ml-2 flex-1 truncate rounded bg-white px-2 py-0.5 text-xs text-[#555a66]">{example.url}</span>
+        </div>
+        <div className="hb-load h-0.5 bg-[#c7ff4e]" />
+        <div className="space-y-3 px-4 py-4 sm:py-5">
+          <p className="hb-step font-heading text-base font-bold text-[#14161c]" style={{ "--i": 0 } as CSSProperties}>{example.name}</p>
+          <p className="hb-step text-sm leading-snug text-[#3a3e48]" style={{ "--i": 1 } as CSSProperties}>{example.line}</p>
+          <p className="hb-step flex gap-2" style={{ "--i": 2 } as CSSProperties}>
+            <span className="rounded-lg bg-[#0b1020] px-4 py-2 text-sm font-semibold text-[#c7ff4e]">Zadzwoń</span>
+            <span className="rounded-lg border border-[#d9dce3] px-4 py-2 text-sm font-semibold text-[#3a3e48]">Dojazd</span>
+          </p>
+        </div>
       </div>
-      <div className="hb-load h-0.5 bg-[#c7ff4e]" />
-      <div className="space-y-3 px-4 py-4 sm:py-5">
-        <p className="hb-step font-heading text-sm font-bold text-[#14161c]" style={{ "--i": 0 } as CSSProperties}>Nazwa Twojej firmy</p>
-        <p className="hb-step text-sm leading-snug text-[#3a3e48]" style={{ "--i": 1 } as CSSProperties}>Czym się zajmujesz, w jednym zdaniu.</p>
-        <p className="hb-step inline-block rounded bg-[#c7ff4e] px-2 py-0.5 text-sm font-semibold text-[#14161c]" style={{ "--i": 2 } as CSSProperties}>Cena od razu na stronie</p>
-        <p className="hb-step flex gap-2" style={{ "--i": 3 } as CSSProperties}>
-          <span className="rounded-lg bg-[#0b1020] px-4 py-2 text-sm font-semibold text-[#c7ff4e]">Zadzwoń</span>
-          <span className="rounded-lg border border-[#d9dce3] px-4 py-2 text-sm font-semibold text-[#3a3e48]">Dojazd i godziny</span>
-        </p>
-      </div>
-    </div>
+      <figcaption className="mt-3 text-sm leading-snug text-[#555a66]">{example.caption}</figcaption>
+    </figure>
   );
 }
 

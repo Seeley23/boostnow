@@ -41,11 +41,13 @@ export function ServiceHeader({ links, cta }: { links: { href: string; label: st
             Boost<span className="bg-[#c7ff4e] px-0.5">Now</span>
           </span>
         </Link>
-        <nav aria-label="Nawigacja" className="order-3 flex w-full gap-4 overflow-x-auto text-sm font-semibold sm:order-none sm:w-auto">
-          {links.map((l) => (
-            <Link key={l.href} href={l.href} className={`shrink-0 ${linkCls}`}>{l.label}</Link>
-          ))}
-        </nav>
+        {links.length > 0 && (
+          <nav aria-label="Nawigacja" className="order-3 flex w-full gap-4 overflow-x-auto text-sm font-semibold sm:order-none sm:w-auto">
+            {links.map((l) => (
+              <Link key={l.href} href={l.href} className={`shrink-0 ${linkCls}`}>{l.label}</Link>
+            ))}
+          </nav>
+        )}
         <a href={`#${GEO_FORM_ID}`} className={`inline-flex min-h-10 items-center rounded-lg bg-[#0b1020] px-4 py-2 text-sm font-semibold text-[#c7ff4e] hover:bg-[#1c2340] ${ui.focus}`}>
           {cta}
         </a>
@@ -268,14 +270,15 @@ function PackCard({ p, featured }: { p: Pack; featured: boolean }) {
   );
 }
 
-export function PackageCards({ id, featured, h2 = PACKS_H2, children, tone = "white" }: { id: string; featured: Pack["id"]; h2?: string; children?: ReactNode; tone?: "white" | "paper" }) {
+export function PackageCards({ id, featured, h2 = PACKS_H2, children, tone = "white", lead, only }: { id: string; featured: Pack["id"]; h2?: string; children?: ReactNode; tone?: "white" | "paper"; lead?: string; only?: Pack["id"][] }) {
+  const packs = only ? PACKS.filter((p) => only.includes(p.id)) : PACKS;
   return (
     <section className={`${ui.section} ${tone === "white" ? "bg-white" : ""}`} aria-labelledby={id}>
       <div className={ui.wide}>
         <h2 id={id} className={ui.h2}>{h2}</h2>
-        <p className={`mt-5 max-w-3xl ${ui.body}`}>{PACKS_LEAD}</p>
-        <ul className="mt-8 grid gap-5 lg:grid-cols-3">
-          {PACKS.map((p) => <PackCard key={p.id} p={p} featured={p.id === featured} />)}
+        <p className={`mt-5 max-w-3xl ${ui.body}`}>{lead ?? PACKS_LEAD}</p>
+        <ul className={packs.length === 1 ? "mt-8 max-w-md" : "mt-8 grid gap-5 lg:grid-cols-3"}>
+          {packs.map((p) => <PackCard key={p.id} p={p} featured={p.id === featured} />)}
         </ul>
         {children && <div className="mt-8 max-w-3xl">{children}</div>}
       </div>
@@ -319,12 +322,14 @@ export function FormSection({
   body,
   tone = "paper",
   children,
+  aside = FORM_ASIDE,
 }: {
   id: string;
   h2: string;
   body: string;
   tone?: "white" | "paper";
   children: ReactNode;
+  aside?: { heading: string; points: string[] };
 }) {
   return (
     <section id={GEO_FORM_ID} className={`${ui.section} scroll-mt-4 ${tone === "white" ? "bg-white" : ""}`} aria-labelledby={id}>
@@ -333,9 +338,9 @@ export function FormSection({
           <h2 id={id} className={ui.h2}>{h2}</h2>
           <p className={`mt-4 ${ui.body}`}>{body}</p>
           <div className="mt-8 rounded-xl border border-[#dcd8cf] bg-white p-5">
-            <p className="font-heading text-lg font-bold">{FORM_ASIDE.heading}</p>
+            <p className="font-heading text-lg font-bold">{aside.heading}</p>
             <ol className="mt-3 list-decimal space-y-2 pl-5 text-[#3a3e48]">
-              {FORM_ASIDE.points.map((p) => <li key={p}>{p}</li>)}
+              {aside.points.map((p) => <li key={p}>{p}</li>)}
             </ol>
           </div>
           <p className={`mt-6 ${ui.body}`}>
