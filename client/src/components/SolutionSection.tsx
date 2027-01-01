@@ -1,3 +1,4 @@
+import { BackgroundGradient } from "@/components/ui/background-gradient";
 import { motion } from "framer-motion";
 import { Scissors, Eye, TrendingUp } from "lucide-react";
 
@@ -90,8 +91,9 @@ export default function SolutionSection({ title, content }: SolutionProps) {
                 key={idx}
                 variants={cardVariants}
                 whileHover={{ y: -4, transition: { duration: 0.2 } }}
-                className="bg-card border border-gray-800 rounded-lg p-8 group cursor-pointer transition-all hover:border-lime-400/50"
+                className="group cursor-pointer"
               >
+                <BackgroundGradient className="bg-card rounded-[22px] p-8 h-full" containerClassName="p-[3px] h-full">
                 <div className="w-12 h-12 mx-auto mb-5 rounded-xl bg-lime-400/10 border border-lime-400/20 flex items-center justify-center group-hover:scale-110 transition-transform">
                   <solution.Icon className="w-6 h-6 text-mint-ink" />
                 </div>
@@ -101,6 +103,7 @@ export default function SolutionSection({ title, content }: SolutionProps) {
                 <p className="text-sm text-muted-foreground group-hover:text-muted-foreground transition-colors leading-relaxed">
                   {solution.desc}
                 </p>
+                </BackgroundGradient>
               </motion.div>
             ))}
           </motion.div>
