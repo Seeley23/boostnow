@@ -27,7 +27,8 @@ export const TracingBeam = ({
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: ref,
-    offset: ["start start", "end start"],
+    // "end end": postęp dochodzi do 1 dokładnie przy końcu strony (stopka), a nie wcześniej.
+    offset: ["start start", "end end"],
   });
   const { theme } = useOptionalTheme();
   const dark = theme === "dark";
@@ -47,7 +48,7 @@ export const TracingBeam = ({
   }, []);
 
   const y1 = useSpring(
-    useTransform(scrollYProgress, [0, 0.8], [50, svgHeight]),
+    useTransform(scrollYProgress, [0, 1], [50, svgHeight]),
     { stiffness: 500, damping: 90 },
   );
   const y2 = useSpring(
