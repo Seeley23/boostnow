@@ -3,12 +3,9 @@ import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
 import websiteCms from '../data/blog/website-cms.json';
 import { Link } from 'wouter';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import articlesMetadata from '../data/blog/articles-metadata.json';
-import BlogCover from '@/components/BlogCover';
-import { resolveArticleDates } from '@shared/articleDates';
 
 interface Article {
   id: number | string;
@@ -20,8 +17,6 @@ interface Article {
   word_count?: number;
   slug?: string;
   date: string;
-  datePublished?: string;
-  schemaJson?: any;
 }
 
 const ARTICLES_PER_PAGE = 6;
@@ -92,16 +87,10 @@ const BlogPage: React.FC = () => {
     ? `https://boostnow.pl/blog?page=${currentPage}` 
     : 'https://boostnow.pl/blog';
 
-  const readingMinutes = (a: Article) => Math.max(1, Math.ceil((a.word_count || 0) / 200));
-  const dateLabel = (a: Article) => {
-    const d = resolveArticleDates({ date: a.date, datePublished: a.datePublished, schemaJson: a.schemaJson });
-    return d ? { iso: d.publishedIso, label: d.publishedLabel } : null;
-  };
-
   return (
     <div className="min-h-screen bg-background">
       <Navigation />
-
+      
       <Helmet>
         <title>{currentPage > 1 ? `${pageTitle} — strona ${currentPage}` : pageTitle}</title>
         <meta name="robots" content="index, follow" />
@@ -116,93 +105,115 @@ const BlogPage: React.FC = () => {
         <meta property="og:type" content="website" />
       </Helmet>
 
-      <main className="px-4 sm:px-6 lg:px-8 pt-4 pb-16">
-        <div className="max-w-[800px] mx-auto">
+      <div className="px-4 sm:px-6 lg:px-8 py-4">
+        <div className="max-w-6xl mx-auto">
           <nav className="flex items-center gap-2 text-sm text-muted-foreground" aria-label="Breadcrumb">
-            <Link href="/" className="hover:text-mint-ink transition-colors">
+            <Link href="/" className="hover:text-mint-ink transition">
               Strona główna
             </Link>
-            <span aria-hidden="true">/</span>
-            <span className="text-foreground">Blog</span>
+            <span>/</span>
+            <span className="text-mint-ink">Blog</span>
           </nav>
+        </div>
+      </div>
 
-          <motion.header
-            initial={{ opacity: 0, y: 12 }}
+      <section className="py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-6xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4 }}
-            className="pt-10 pb-10 sm:pt-14 sm:pb-12"
+            transition={{ duration: 0.6 }}
+            className="text-center"
           >
-            <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-foreground mb-4">
+            <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-4">
               Blog o GEO, AEO i SEO
             </h1>
-            <p className="text-muted-foreground text-lg max-w-xl">
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto mb-6">
               Poradniki dla właścicieli sklepów i firm: jak pojawić się w ChatGPT, w Google AI Overviews i wysoko w wynikach Google.
             </p>
-          </motion.header>
+          </motion.div>
+        </div>
+      </section>
 
-          <ul className="flex flex-col gap-12 sm:gap-14">
-            {paginatedArticles.map((article, index) => {
-              const href = `/blog/${getArticleUrlPart(article)}`;
-              const d = dateLabel(article);
-              return (
-                <motion.li
-                  key={article.id}
-                  initial={{ opacity: 0, y: 16 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.35, delay: index * 0.04 }}
-                >
-                  <article className="group relative grid gap-4 sm:grid-cols-[240px_1fr] sm:gap-6 sm:items-start">
-                    <Link href={href} tabIndex={-1} aria-hidden="true" className="block">
-                      <BlogCover
-                        slug={getArticleUrlPart(article)}
-                        className="transition-colors group-hover:border-mint/60"
-                      />
-                    </Link>
-                    <div className="flex flex-col gap-3">
-                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
-                      {d && <time dateTime={d.iso}>{d.label}</time>}
-                      {d && article.word_count ? <span aria-hidden="true">·</span> : null}
-                      {article.word_count ? <span>{readingMinutes(article)} min czytania</span> : null}
-                    </div>
-                    <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-foreground leading-snug">
-                      <Link href={href} className="transition-colors group-hover:text-mint-ink after:absolute after:inset-0">
-                        {article.title}
-                      </Link>
-                    </h2>
-                    {article.meta_description && (
-                      <p className="text-muted-foreground leading-relaxed line-clamp-3">{article.meta_description}</p>
-                    )}
-                    <span className="inline-flex items-center gap-1.5 text-sm font-medium text-mint-ink">
-                      Czytaj wpis
-                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" strokeWidth={1.75} aria-hidden="true" />
+      <section className="py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {paginatedArticles.map((article, index) => (
+              <motion.article
+                key={article.id}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.4, delay: index * 0.05 }}
+                className="bg-card rounded-xl p-6 border border-border hover:border-[#00c88a]/60 transition group flex flex-col"
+              >
+                <div className="flex items-start justify-between mb-4">
+                  <span className="text-mint-ink font-bold text-sm">#{article.id}</span>
+                  {article.date && <time dateTime={article.date} className="text-xs text-muted-foreground">{article.date}</time>}
+                </div>
+
+                <Link href={`/blog/${getArticleUrlPart(article)}`} className="block group">
+                  <h2 className="text-lg font-bold text-foreground mb-3 group-hover:text-mint-ink transition line-clamp-2">
+                    {article.title}
+                  </h2>
+                </Link>
+
+                <p className="text-muted-foreground text-sm mb-4 line-clamp-2">
+                  {article.meta_description}
+                </p>
+
+                <div className="flex flex-wrap gap-2 mb-4">
+                  {(article.semantic_anchors || '')
+                    .split(', ')
+                    .filter(Boolean)
+                    .slice(0, 3)
+                    .map((anchor) => (
+                    <span
+                      key={anchor}
+                      className="text-xs bg-[#00c88a]/10 border border-[#00c88a]/20 text-mint-ink px-2 py-1 rounded"
+                    >
+                      {anchor}
                     </span>
-                    </div>
-                  </article>
-                </motion.li>
-              );
-            })}
-          </ul>
+                  ))}
+                </div>
+
+                <div className="flex items-center justify-between text-xs text-muted-foreground pt-4 border-t border-border">
+                  {article.word_count ? (
+                    <>
+                      <span>{article.word_count} słów</span>
+                      <span>~{Math.ceil(article.word_count / 200)} min czytania</span>
+                    </>
+                  ) : (
+                    <span>{article.date || ''}</span>
+                  )}
+                </div>
+
+                <Link href={`/blog/${getArticleUrlPart(article)}`} className="block mt-4 text-mint-ink font-medium text-sm hover:underline">
+                  Czytaj artykuł →
+                </Link>
+              </motion.article>
+            ))}
+          </div>
 
           {totalPages > 1 && (
-            <nav className="flex flex-wrap items-center justify-center gap-2 mt-16" aria-label="Paginacja">
+            <nav className="flex flex-wrap items-center justify-center gap-2 mt-12" aria-label="Paginacja">
               <button
-                onClick={() => { setCurrentPage(Math.max(1, currentPage - 1)); window.scrollTo({ top: 0 }); }}
+                onClick={() => setCurrentPage(Math.max(1, currentPage - 1))}
                 disabled={currentPage === 1}
-                className="inline-flex items-center gap-1.5 px-4 h-10 rounded-lg border border-border bg-card text-foreground text-sm disabled:opacity-40 disabled:cursor-not-allowed hover:border-mint/60 transition-colors"
+                className="px-4 py-2 rounded-lg bg-card text-muted-foreground disabled:opacity-50 disabled:cursor-not-allowed hover:bg-gray-700 transition"
               >
-                <ArrowLeft className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" /> Poprzednia
+                ← Poprzednia
               </button>
 
               <div className="flex flex-wrap justify-center gap-2">
                 {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
                   <button
                     key={page}
-                    onClick={() => { setCurrentPage(page); window.scrollTo({ top: 0 }); }}
+                    onClick={() => setCurrentPage(page)}
                     aria-current={currentPage === page ? 'page' : undefined}
-                    className={`shrink-0 min-w-10 h-10 rounded-lg text-sm font-medium border transition-colors ${
+                    className={`shrink-0 min-w-10 h-10 rounded-lg font-medium transition ${
                       currentPage === page
-                        ? 'bg-mint border-mint text-[#0b1020]'
-                        : 'bg-card border-border text-muted-foreground hover:border-mint/60 hover:text-foreground'
+                        ? 'bg-[#00c88a] text-[#0b1020]'
+                        : 'bg-card text-muted-foreground hover:bg-gray-700'
                     }`}
                   >
                     {page}
@@ -211,16 +222,16 @@ const BlogPage: React.FC = () => {
               </div>
 
               <button
-                onClick={() => { setCurrentPage(Math.min(totalPages, currentPage + 1)); window.scrollTo({ top: 0 }); }}
+                onClick={() => setCurrentPage(Math.min(totalPages, currentPage + 1))}
                 disabled={currentPage === totalPages}
-                className="inline-flex items-center gap-1.5 px-4 h-10 rounded-lg border border-border bg-card text-foreground text-sm disabled:opacity-40 disabled:cursor-not-allowed hover:border-mint/60 transition-colors"
+                className="px-4 py-2 rounded-lg bg-card text-muted-foreground disabled:opacity-50 disabled:cursor-not-allowed hover:bg-gray-700 transition"
               >
-                Następna <ArrowRight className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+                Następna →
               </button>
             </nav>
           )}
         </div>
-      </main>
+      </section>
       <Footer />
     </div>
   );
