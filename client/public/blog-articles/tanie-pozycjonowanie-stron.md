@@ -63,7 +63,7 @@ W pracy co miesiąc:
 
 Nie wiążemy klientów długimi umowami. Jeśli wyniki Cię nie przekonują, możesz zrezygnować.
 
-**[Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)**
+**[Zamów bezpłatny audyt →](/pozycjonowanie-stron)**
 
 ---
 
@@ -129,7 +129,7 @@ Nie. Nikt nie może zagwarantować miejsca w Google ani polecenia w ChatGPT. Co 
 
 W bezpłatnym audycie sprawdzimy Twoją stronę w Google, w Mapach i w ChatGPT. Potem powiemy, ile pracy wymaga Twoja branża i ile to kosztuje.
 
-**[Zamów bezpłatny audyt →](/pozycjonowanie-geo#formularz)**
+**[Zamów bezpłatny audyt →](/pozycjonowanie-stron)**
 
 ---
 

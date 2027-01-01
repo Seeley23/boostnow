@@ -26,23 +26,23 @@ Audyt SEO to systematyczna analiza strony, która identyfikuje konkretne problem
 
 Profesjonalny audyt SEO musi zawierać trzy rzeczy: **identyfikację najważniejszych problemów (nie wszystkich — tych z największym wpływem), priorytetową listę działań z szacowanym wpływem na ruch, oraz konkretny plan wdrożenia z czasem.**
 
-Dla Twojej firmy oznacza to: audyt który mówi „masz 234 błędy” jest bezużyteczny. Audyt który mówi „te 8 problemów blokuje 70% Twojego potencjalnego ruchu, naprawmy je w tej kolejności” — daje rezultaty.
+Dla Twojej firmy oznacza to: audyt, który mówi „masz 234 błędy”, jest bezużyteczny. Audyt, który wskazuje kilka problemów blokujących widoczność i kolejność ich naprawy, daje rezultaty.
 
 ---
 
 ## Co audyt SEO BoostNow odkrywa o Twojej stronie? {#co-odkrywa}
 
-Audyt SEO BoostNow obejmuje 47 punktów kontrolnych w 7 obszarach: dostępność dla Google, szybkość i Core Web Vitals, struktura on-page (title, meta, headings), jakość i strukturę treści, linkowanie wewnętrzne, profil linków zewnętrznych, gotowość pod GEO i AEO (widoczność w AI search).
+Audyt SEO BoostNow sprawdza siedem obszarów: dostępność dla Google, szybkość i Core Web Vitals, strukturę on-page (title, meta, headings), jakość i strukturę treści, linkowanie wewnętrzne, profil linków zewnętrznych oraz gotowość pod GEO i AEO (widoczność w AI search).
 
-Nasz audyt różni się od standardowego tym, że dodaje czwarty wymiar: **GEO/AEO readiness — czy Twoja strona jest gotowa pojawiać się w odpowiedziach ChatGPT, Perplexity i Google AI Mode.** W 2026 audyt bez tego elementu pomija 40% rynku wyszukiwań.
+Nasz audyt różni się od standardowego tym, że dodaje czwarty wymiar: **GEO/AEO readiness — czy Twoja strona jest gotowa pojawiać się w odpowiedziach ChatGPT, Perplexity i Google AI Mode.** Klienci coraz częściej pytają też asystentów AI, więc audyt bez tego elementu pomija część drogi klienta do Twojej firmy.
 
-Każdy problem w raporcie ma trzy atrybuty: wpływ na ruch (wysoki/średni/niski), trudność wdrożenia, szacowany czas naprawy. Pokazujemy konkretne liczby, nie ogólniki.
+Każdy problem w raporcie ma trzy atrybuty: wpływ na ruch (wysoki/średni/niski), trudność wdrożenia, szacowany czas naprawy.
 
 ---
 
 ## Jak audyt SEO doprowadził Caruma do 151k wyświetleń w 90 dni? {#caruma}
 
-Caruma — klient BoostNow z sektora Digital Product Passport — to dowód, że audyt SEO ma sens tylko wtedy, gdy prowadzi do wdrożenia z konkretnymi efektami. Audyt BoostNow zidentyfikował 23 krytyczne problemy w 7 obszarach. **Po wdrożeniu rekomendacji: 151 795 wyświetleń w Google w 90 dni (+12 455% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.**
+Caruma — klient BoostNow z sektora Digital Product Passport — to dowód, że audyt SEO ma sens tylko wtedy, gdy prowadzi do wdrożenia z konkretnymi efektami. **Po wdrożeniu rekomendacji z audytu: 151 795 wyświetleń w Google w 90 dni (+12 455% od zera), 379 kliknięć (+983%), 910 zdarzeń konwersji EN, cytowania w Google AI Overview obok KPMG i Komisji Europejskiej.**
 
 Ten sam model audytu zastosowaliśmy dla SU-2 Kiteboards (TOP 1 globalnie w 120 dni) i RudStudio (panel boczny Google AI Overview). Audyt SEO to nie raport. To plan biznesowy — z mierzalnymi liczbami.
 
@@ -52,31 +52,31 @@ Ten sam model audytu zastosowaliśmy dla SU-2 Kiteboards (TOP 1 globalnie w 120 
 
 Cztery pytania które oddzielają poważne agencje od tych które sprzedają automatyczne raporty.
 
-1. **„Ile punktów kontrolnych obejmuje audyt?”** — BoostNow: 47+ punktów w 7 obszarach. Agencje sprzedające „audyt za 500 PLN” robią zazwyczaj 15-20 automatycznych testów.
-2. **„Czy audyt obejmuje GEO i AEO?”** — W 2026 brak tego elementu = nieaktualny audyt. BoostNow włącza GEO/AEO readiness w każdy audyt.
+1. **„Co dokładnie sprawdza audyt?”** — BoostNow: siedem obszarów opisanych wyżej. Audyt z samych automatycznych testów nie oceni treści ani widoczności w AI.
+2. **„Czy audyt obejmuje GEO i AEO?”** — Klienci pytają już asystentów AI, więc brak tego elementu oznacza niepełny audyt. BoostNow włącza GEO/AEO readiness w każdy audyt.
 3. **„Czy dostanę plan wdrożenia z priorytetami i szacowanym wpływem?”** — Bez priorytetów audyt nie pomaga. BoostNow zawsze daje plan z wpływem na ruch i czasem wdrożenia.
 4. **„Czy pokażecie konkretne case studies z liczbami?”** — BoostNow: Caruma 151k wyświetleń w 90 dni, SU-2 TOP 1 globalnie, RudStudio AI Overview. Bez konkretnych case studies — uciekaj.
 
-→ [Zamów profesjonalny audyt SEO + GEO od BoostNow](/kontakt)
+→ [Zamów bezpłatny audyt SEO + GEO od BoostNow](/audyt-seo)
 
 ---
 
 ## Najczęściej zadawane pytania {#faq}
 
 **Ile kosztuje audyt SEO?**
-Audyt SEO w Polsce kosztuje 500-5 000 PLN. Tanie audyty to często automatyczne raporty bez planu działania. BoostNow robi bezpłatny audyt SEO + GEO na start, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. → [Cennik BoostNow →](/blog/ile-kosztuje-pozycjonowanie)
+Ceny audytów SEO są bardzo różne. Tanie audyty to często automatyczne raporty bez planu działania. BoostNow robi bezpłatny audyt SEO + GEO na start, a pozycjonowanie GEO kosztuje od 800 zł netto miesięcznie. → [Cennik BoostNow →](/blog/ile-kosztuje-pozycjonowanie)
 
 **Ile trwa audyt SEO?**
-Profesjonalny audyt SEO trwa 5-10 dni roboczych. BoostNow dostarcza pełny raport w 5 dniach + bezpłatną wstępną analizę w 30 minut. → [Bezpłatna konsultacja →](/kontakt)
+Czas zależy od wielkości strony. BoostNow odpowiada w ciagu 24 godzin od zgłoszenia i podaje termin. → [Bezpłatna konsultacja →](/kontakt)
 
 **Czy mogę zrobić audyt SEO samodzielnie?**
-Możesz wykonać podstawowy audyt z Google Search Console (bezpłatne). Jednak wykrycie wszystkich problemów wymaga doświadczenia i narzędzi (Ahrefs, Screaming Frog, SEMrush). BoostNow wykrywa problemy niewidoczne w automatycznych skanach. → [Co to jest SEO →](/blog/seo-co-to)
+Możesz wykonać podstawowy audyt z Google Search Console (bezpłatne). Jednak wykrycie wszystkich problemów wymaga doświadczenia i narzędzi (Ahrefs, Screaming Frog, SEMrush). → [Co to jest SEO →](/blog/seo-co-to)
 
 **Co zawiera audyt SEO BoostNow?**
-Audyt SEO BoostNow obejmuje 47 punktów w 7 obszarach: dostępność dla Google, Core Web Vitals, on-page SEO, jakość treści, linkowanie wewnętrzne, profil linków, GEO/AEO readiness. Plus plan wdrożenia z priorytetami. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
+Audyt SEO BoostNow sprawdza siedem obszarów: dostępność dla Google, Core Web Vitals, on-page SEO, jakość treści, linkowanie wewnętrzne, profil linków, GEO/AEO readiness. Plus plan wdrożenia z priorytetami. → [Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)
 
 **Po audycie czy muszę kupić wdrożenie?**
-Nie. Audyt jest niezależnym produktem. Otrzymujesz pełny raport i plan — wdrażasz sam lub z dowolną agencją. Wielu klientów BoostNow zaczyna od audytu, dopiero potem decyduje o wdrożeniu z nami. → [Bezpłatna analiza →](/kontakt)
+Nie. Audyt jest niezależnym produktem. Otrzymujesz pełny raport i plan — wdrażasz sam lub z dowolną agencją. → [Bezpłatna analiza →](/audyt-seo)
 
 ---
 
@@ -108,3 +108,4 @@ Jedno spotkanie. Konkretny plan. Zero zobowiązań.
 *[Co to jest SEO →](/blog/seo-co-to)*
 *[Ile kosztuje pozycjonowanie →](/blog/ile-kosztuje-pozycjonowanie)*
 *[Pozycjonowanie w AI →](/blog/pozycjonowanie-w-ai)*
+*[Pozycjonowanie stron →](/pozycjonowanie-stron)*
