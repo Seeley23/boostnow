@@ -15,7 +15,6 @@ interface Testimonial {
   name: string;
   slug: string; // nazwa pliku zdjęcia w /images/opinie/
   role: string;
-  context: string;
   quote: string;
   translated?: boolean;
 }
@@ -25,7 +24,6 @@ const testimonials: Testimonial[] = [
     name: "Maciej Bułkowski",
     slug: "maciej-bulkowski",
     role: "Digital Transformation, Blockchain, DPP",
-    context: "Bezpośredni przełożony, październik 2026",
     quote:
       "Mam przyjemność współpracować z Mateuszem i zdecydowanie polecam go jako profesjonalistę, który łączy samodzielność, inicjatywę i doskonałe zrozumienie marketingu cyfrowego.",
   },
@@ -33,7 +31,6 @@ const testimonials: Testimonial[] = [
     name: "Izabela Zawistowska",
     slug: "izabela-zawistowska",
     role: "Kierownik Biura Projektów Inwestycyjnych, Uniwersytet Warmińsko-Mazurski w Olsztynie",
-    context: "Przełożona w Caruma, marzec 2026",
     quote:
       "Miałam przyjemność być przełożoną Mateusza w firmie Caruma i mogę z pełnym przekonaniem powiedzieć, że to osoba, która wyróżnia się na tle innych.",
   },
@@ -41,7 +38,6 @@ const testimonials: Testimonial[] = [
     name: "Kamila Gębik",
     slug: "kamila-gebik",
     role: "Commerce Solution Director, Salesforce CEE",
-    context: "Współpraca, marzec 2026",
     quote:
       "Polecam bardzo mocno współpracę z Mateuszem. Zdyscyplinowany, pracowity, pełen zaangażowania na każdym etapie projektu. Wspaniale śledzi wszystkie nowinki technologiczne od AI agenta po Blockchain i NFT. …",
   },
@@ -49,7 +45,6 @@ const testimonials: Testimonial[] = [
     name: "Adam Piotrowski",
     slug: "adam-piotrowski",
     role: "General Director, Caruma",
-    context: "Wspólny zespół, luty 2026",
     quote:
       "Miałem przyjemność współpracować z Mateuszem w dwóch firmach. W obu przypadkach mogłem przekonać się, że jest to osoba wyjątkowa zarówno pod względem zawodowym, jak i ludzkim. …",
   },
@@ -57,7 +52,6 @@ const testimonials: Testimonial[] = [
     name: "Aleksandra Włodarczyk",
     slug: "aleksandra-wlodarczyk",
     role: "European Climate Pact Ambassador, Sustainable Fashion",
-    context: "Ambasadorka marki Caruma, luty 2026",
     quote:
       "Jako ambasador marki Caruma, miałam przyjemność współpracować z Mateuszem, który zarządzał kampaniami influencer marketingowymi. Od pierwszego spotkania było widać, że Mateusz doskonale rozumie, jak tworzyć spójną tożsamość marki i jak przełożyć ją na konkretne działania. …",
   },
@@ -65,7 +59,6 @@ const testimonials: Testimonial[] = [
     name: "Jessica Nascimento",
     slug: "jessica-nascimento",
     role: "Business Development & Strategic Partnerships, Web3",
-    context: "Bezpośrednia przełożona, luty 2026",
     quote:
       "Mateusz jest niezwykle oddanym, kreatywnym i pracowitym profesjonalistą. Konsekwentnie wnosi innowacyjne myślenie do swojego podejścia do marketingu i zawsze szuka nowych sposobów na podniesienie jakości kampanii, treści i pozyskiwania użytkowników. …",
     translated: true,
@@ -74,7 +67,6 @@ const testimonials: Testimonial[] = [
     name: "Catherine Lomonaco Membré",
     slug: "catherine-lomonaco-membre",
     role: "Founder, GO TRACE (Digital Product Passport)",
-    context: "Klientka, luty 2026",
     quote:
       "Współpraca z Mateuszem to naprawdę pozytywne doświadczenie. … Konsekwentnie dostarcza dobre treści na czas i komunikuje się jasno. Prawdziwa przyjemność współpracy!",
     translated: true,
@@ -83,7 +75,6 @@ const testimonials: Testimonial[] = [
     name: "Aleksandra O.",
     slug: "aleksandra-o",
     role: "Communication & Content Specialist",
-    context: "Wspólny zespół, luty 2026",
     quote:
       "Miałam przyjemność współpracować z Mateuszem w ramach różnorodnych inicjatyw związanych z rozwojem i marketingiem. Jest niezwykle kreatywny i skuteczny w realizacji nawet najbardziej złożonych strategii marketingowych. …",
   },
@@ -91,7 +82,6 @@ const testimonials: Testimonial[] = [
     name: "Marcin Kowalski",
     slug: "marcin-kowalski",
     role: "Dyrektor ds. wdrożeń i produktów",
-    context: "Wspólny zespół, październik 2024",
     quote:
       "Miałem przyjemność współpracować z Mateuszem przy realizacji kampanii marketingowej Web3, i z pełnym przekonaniem polecam go jako specjalistę w tej dziedzinie. …",
   },
@@ -99,7 +89,6 @@ const testimonials: Testimonial[] = [
     name: "Bartosz Jankowski",
     slug: "bartosz-jankowski",
     role: "Twórca internetowy, Bitcoin i rynki finansowe",
-    context: "Wspólny zespół, marzec 2026",
     quote:
       "Znam Mateusza od ponad 4 lat i z pełnym przekonaniem mogę powiedzieć, że jest jednym z najbardziej wszechstronnych ekspertów od kryptowalut i blockchaina, jakich spotkałem w tym czasie. …",
     translated: true,
@@ -197,10 +186,7 @@ export default function TestimonialsSection() {
                 <blockquote className="flex-1 text-[15px] leading-relaxed text-gray-200 italic overflow-hidden">
                   „{t.quote}”
                 </blockquote>
-                <p className="mt-4 text-xs text-gray-400">
-                  {t.context}
-                  {t.translated ? " · tłum. z angielskiego" : ""}
-                </p>
+                {t.translated && <p className="mt-4 text-xs text-gray-400">Tłum. z angielskiego</p>}
               </motion.figure>
             );
           })}
