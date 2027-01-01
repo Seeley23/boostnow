@@ -8,6 +8,7 @@ import { Link } from "wouter";
 import { submitForm } from "@/lib/submitForm";
 import { trackFormSubmit } from "@/lib/analytics";
 import { ui } from "@/components/audit/auditUi";
+import { FormSuccess } from "@/components/FormSuccess";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const PHONE_RE = /^[0-9+()\-.\s]{6,30}$/;
@@ -74,10 +75,10 @@ export function StronaForm({ location }: { location: string }) {
 
   if (status === "done") {
     return (
-      <div role="status" className="mt-8 rounded-xl border border-[#dcd8cf] bg-[#f7f5f0] p-6">
-        <p className="font-heading text-2xl font-bold text-[#14161c]">Dziękujemy! Zgłoszenie dotarło.</p>
+      <FormSuccess className="mt-8 rounded-xl border border-[#dcd8cf] bg-[#f7f5f0] p-6"
+        messageClassName="font-heading text-2xl font-bold text-[#14161c]">
         <p className={`mt-3 ${ui.body}`}>Odezwiemy się w ciągu 24 godzin, żeby umówić bezpłatną rozmowę o Twojej stronie.</p>
-      </div>
+      </FormSuccess>
     );
   }
 

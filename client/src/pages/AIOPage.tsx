@@ -5,6 +5,7 @@ import { Link } from "wouter";
 import { Search, Zap, Target, ShoppingCart, Building2, MapPin, Rocket, Check, type LucideIcon } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import { submitForm } from "@/lib/submitForm";
+import { FormSuccess } from "@/components/FormSuccess";
 import websiteCms from '../data/blog/website-cms.json';
 
 /* ─────────────────────────────────────────────
@@ -184,18 +185,17 @@ function ContactForm() {
 
   if (status === "sent") {
     return (
-      <div className="text-center py-16">
+      <FormSuccess className="text-center py-16" as="h3" messageClassName="text-2xl font-bold text-white mb-3">
         <div
           className="inline-flex w-16 h-16 rounded-full items-center justify-center mb-6 text-3xl"
           style={{ background: "rgba(0,200,138,0.15)", color: EMERALD }}
         >
           <Check className="h-8 w-8" strokeWidth={2.5} aria-hidden="true" />
         </div>
-        <h3 className="text-2xl font-bold text-white mb-3">Zgłoszenie wysłane</h3>
         <p style={{ color: "rgba(11,16,32,0.6)" }}>
           Odezwiemy się i pokażemy, jak możemy ustawić Twoją firmę w wynikach AI.
         </p>
-      </div>
+      </FormSuccess>
     );
   }
 
