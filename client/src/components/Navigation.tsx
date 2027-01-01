@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
-import { Menu, X } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
+import { serviceGroups } from "@/data/services-menu";
 
 const navItems = [
   { label: "O nas", href: "/o-nas" },
@@ -13,6 +14,36 @@ const navItems = [
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const [servicesOpen, setServicesOpen] = useState(false);
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  const servicesRef = useRef<HTMLDivElement>(null);
+  const servicesButtonRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!servicesOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setServicesOpen(false);
+        servicesButtonRef.current?.focus();
+      }
+    };
+    const onPointer = (e: MouseEvent) => {
+      if (!servicesRef.current?.contains(e.target as Node)) setServicesOpen(false);
+    };
+    const onFocusOut = (e: FocusEvent) => {
+      const next = e.relatedTarget as Node | null;
+      if (next && !servicesRef.current?.contains(next)) setServicesOpen(false);
+    };
+    const el = servicesRef.current;
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("mousedown", onPointer);
+    el?.addEventListener("focusout", onFocusOut);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("mousedown", onPointer);
+      el?.removeEventListener("focusout", onFocusOut);
+    };
+  }, [servicesOpen]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -65,7 +96,64 @@ export default function Navigation() {
               />
             </a>
 
-            <div className="hidden lg:flex items-center gap-3 lg:gap-4 flex-1 justify-center overflow-x-auto">
+            <div className="hidden lg:flex items-center gap-3 lg:gap-4 flex-1 justify-center">
+              <div ref={servicesRef}>
+                <button
+                  ref={servicesButtonRef}
+                  type="button"
+                  onClick={() => setServicesOpen((o) => !o)}
+                  aria-expanded={servicesOpen}
+                  aria-controls="services-menu"
+                  className="inline-flex items-center gap-1 text-xs lg:text-sm font-medium whitespace-nowrap text-foreground/70 hover:text-foreground transition-colors"
+                >
+                  Usługi
+                  <ChevronDown
+                    size={14}
+                    aria-hidden="true"
+                    className={`transition-transform ${servicesOpen ? "rotate-180" : ""}`}
+                  />
+                </button>
+                {servicesOpen && (
+                  <div
+                    id="services-menu"
+                    className="absolute left-0 right-0 top-full bg-background border-b border-border/50 shadow-lg"
+                  >
+                    <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-4 gap-8">
+                      {serviceGroups.map((group) => (
+                        <section key={group.title} aria-labelledby={`svc-${group.title}`}>
+                          <h3
+                            id={`svc-${group.title}`}
+                            className="font-heading font-bold text-base text-foreground pb-2 border-b border-border/50"
+                          >
+                            {group.title}
+                          </h3>
+                          <p className="text-xs text-foreground/60 mt-2 mb-2">{group.description}</p>
+                          <ul>
+                            {group.items.map((item) => (
+                              <li key={item.label} className="border-b border-border/20">
+                                {item.href ? (
+                                  <a
+                                    href={item.href}
+                                    onClick={() => setServicesOpen(false)}
+                                    className="block py-2.5 text-sm text-foreground/80 hover:text-lime-400 transition-colors"
+                                  >
+                                    {item.label}
+                                  </a>
+                                ) : (
+                                  <span className="flex items-center justify-between gap-2 py-2.5 text-sm text-foreground/40">
+                                    {item.label}
+                                    <span className="text-[10px] uppercase tracking-wide">wkrótce</span>
+                                  </span>
+                                )}
+                              </li>
+                            ))}
+                          </ul>
+                        </section>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
               {navItems.map((item) => (
                 <button
                   key={item.href}
@@ -121,6 +209,48 @@ export default function Navigation() {
             </button>
           </div>
           <div className="flex-1 overflow-y-auto py-4 space-y-2 px-4">
+            <button
+              type="button"
+              onClick={() => setMobileServicesOpen((o) => !o)}
+              aria-expanded={mobileServicesOpen}
+              aria-controls="mobile-services"
+              className="flex w-full items-center justify-between px-4 py-3 rounded-lg text-foreground/70 hover:text-foreground hover:bg-background/50"
+            >
+              Usługi
+              <ChevronDown
+                size={18}
+                aria-hidden="true"
+                className={`transition-transform ${mobileServicesOpen ? "rotate-180" : ""}`}
+              />
+            </button>
+            {mobileServicesOpen && (
+              <div id="mobile-services" className="pl-4 space-y-4 pb-2">
+                {serviceGroups.map((group) => (
+                  <section key={group.title}>
+                    <h3 className="px-4 text-sm font-bold text-foreground">{group.title}</h3>
+                    <ul>
+                      {group.items.map((item) => (
+                        <li key={item.label}>
+                          {item.href ? (
+                            <a
+                              href={item.href}
+                              className="block px-4 py-2.5 text-foreground/70 hover:text-foreground"
+                            >
+                              {item.label}
+                            </a>
+                          ) : (
+                            <span className="flex items-center justify-between px-4 py-2.5 text-foreground/40">
+                              {item.label}
+                              <span className="text-[10px] uppercase tracking-wide">wkrótce</span>
+                            </span>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </section>
+                ))}
+              </div>
+            )}
             {navItems.map((item) => (
               <button
                 key={item.href}
