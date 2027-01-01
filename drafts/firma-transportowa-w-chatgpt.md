@@ -151,5 +151,5 @@ Zadamy AI pytania Twoich klientów i pokażemy, kogo poleca zamiast Ciebie. Audy
 
 *Powiązane:*
 *[Jak pojawić się w ChatGPT →](/blog/jak-pojawic-sie-w-chatgpt)*
-*[SEO dla firm z zagranicznymi klientami →](/blog/seo-agency-for-international-markets-poland-based-global-clients-2026)*
+*[SEO dla firm z zagranicznymi klientami →](/blog/pozycjonowanie-geo)*
 *[Co to jest GEO →](/blog/geo-co-to-jest)*

@@ -62,3 +62,8 @@ Nie ruszono: wpis angielski `seo-agency-for-international-markets…` (decyzja: 
 Raport: `/mnt/project-files/boostnow/meta/weryfikacja-title-icp-ctr-2027-01-01.md`. Przepisano 58 title wpisów oraz /, /calculator, /mateusz-nowotka, /glossary i jeden wpis w page-meta. Zasady: fraza na początku, 49–60 znaków, bez „| BoostNow” (poza stroną główną), bez pauzy i Wielkich Liter, bez „2026” na końcu bez korzyści, bez liczb bez źródła (usunięto „42%”, „TOP 1 w 120 dni”, „151 795”), bez żargonu w tytule tam, gdzie klient go nie wpisuje.
 Nie ruszono: wpis angielski `seo-agency-for-international-markets…` (decyzja otwarta). H1 wpisów nie zmieniano (dalej Title Case w części starszych wpisów). Title i H1 różnią się bardziej niż wcześniej, więc warto w kolejnym kroku ujednolicić H1.
 Schemat `headline` w JSON-LD (częściowo = H1) bez zmian.
+
+## Decyzje właściciela (1.01.2027)
+- Wpis angielski `seo-agency-for-international-markets…`: zarchiwizowany z 301 na /blog/pozycjonowanie-geo (shared/blog-redirects.json, .htaccess, sitemap, article-files; linki w treści przepięte). Powód: język i adresat poza ICP, brak kanibalizacji z polskimi stronami.
+- H1 37 starszych wpisów ujednolicone z nowymi title (zdania zamiast Wielkich Liter i pauz, bez „[2026]”, bez „42%”); `headline` w JSON-LD zmieniony tak samo w plikach w repo.
+- Airtable (baza BoostNow CMS, tabela Articles 2) nadal ma STARE SEO Title, Meta Description i Title. Workflow `sync-cms.yml` po każdym pushu na main nadpisuje articles.json, articles-metadata.json i website-cms.json danymi z Airtable, więc zmiany z PR zostaną cofnięte, dopóki Airtable nie zostanie zaktualizowany. Pole Schema JSON w Airtable też ma stary `headline`.

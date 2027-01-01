@@ -34,6 +34,7 @@ RewriteRule ^blog/agencja-seo-blisko-centrum-olsztyna-strategia-dla-firm-z-serca
 RewriteRule ^blog/pozycjonowanie-sklepu-internetowego/?$ /blog/seo-dla-sklepu-internetowego [R=301,L]
 RewriteRule ^blog/agencja-seo-blisko-centrum-olsztyna/?$ /olsztyn [R=301,L]
 RewriteRule ^blog/pozycjonowanie-stron-olsztyn/?$ /olsztyn [R=301,L]
+RewriteRule ^blog/seo-agency-for-international-markets-poland-based-global-clients-2026/?$ /blog/pozycjonowanie-geo [R=301,L]
 # Pozostałe numeryczne adresy /blog/N wskazywały kolejne wpisy, które zmieniły kolejność.
 RewriteRule ^blog/[0-9]+/?$ /blog [R=301,L]
 # Strony-duplikaty z dawnego CMS (pusty szablon) -> prawdziwe odpowiedniki
