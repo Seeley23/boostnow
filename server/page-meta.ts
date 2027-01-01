@@ -537,9 +537,9 @@ function buildMetaMap(): Record<string, PageMeta> {
       schema: [HOME_SCHEMA],
     },
     "/aio": {
-      title: "AIO – AI Optimization dla E-commerce | BoostNow",
+      title: "Sklep w ChatGPT i Gemini: dane produktów, audyt 0 zł",
       description:
-        "AIO dla sklepu: dane produktów i treści, dzięki którym ChatGPT, Gemini i Perplexity polecają Twój sklep. Zacznij od darmowego audytu.",
+        "Popraw ceny, opisy i dostępność produktów, żeby ChatGPT i Gemini polecały Twój sklep. Zacznij od audytu za 0 zł.",
       canonical: BASE + "/aio",
     },
     "/audyt-ai-dla-sklepu": {

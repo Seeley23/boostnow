@@ -1,0 +1,47 @@
+# Przegląd: poprawa tytułów 5 landingów (1.01.2027)
+
+Powód: audyt zgodności z CLAUDE.md. Tytuły i meta przez skille `seo-powerful-title` i `meta-description`. Limity: title do 60, meta do 135 znaków.
+
+## /pozycjonowanie-geo
+## Tytuł (skill seo-powerful-title)
+- A „Pozycjonowanie w ChatGPT: klienci z czatu, audyt 0 zł” (53): „czat” mniej konkretny.
+- B „Pozycjonowanie w ChatGPT od 800 zł: audyt 0 zł na start” (55): WYBRANY.
+- C „Pozycjonowanie w ChatGPT: niech AI poleca Twoją firmę” (53): skrót „AI”.
+- Powód: usunięto „Agencja GEO” (angielska nazwa na początku, właściciel jej nie zna). Fraza, cena, darmowy start, bez obietnicy miejsca.
+- H1: „Pozycjonowanie w ChatGPT: żeby klient usłyszał o Twojej firmie”. Test właściciela: 1 tak, 2 tak, 3 tak.
+## Meta (skill meta-description)
+- WYBRANA (124): „Sprawdź za 0 zł, czy ChatGPT, Gemini i Perplexity polecają Twoją firmę. Potem od 800 zł netto miesięcznie, bez długich umów.”
+
+## /olsztyn
+## Tytuł
+- A „Pozycjonowanie Olsztyn: klienci z Google i Map, audyt 0 zł” (58): WYBRANY.
+- B „Pozycjonowanie w Olsztynie: klienci z Google, Map i ChatGPT” (59).
+- C „Pozycjonowanie Olsztyn od 800 zł: audyt 0 zł, bez umów” (54).
+- Powód: jedna fraza zamiast dwóch, bez „| BoostNow”, skutek (klienci). H1 bez zmian. Test właściciela: 1 tak, 2 tak, 3 tak.
+## Meta
+- WYBRANA (121): „Sprawdź za 0 zł, dlaczego klienci z Olsztyna nie widzą Twojej firmy w Google i Mapach. Potem od 800 zł netto miesięcznie.”
+
+## /audyt-ai-dla-sklepu
+## Tytuł
+- A „Bezpłatny audyt sklepu pod ChatGPT: czy klient Cię znajdzie” (59): WYBRANY.
+- B „…: co poprawić najpierw” (56). C „…: 3 rzeczy do poprawy” (55).
+- Powód: bez skrótu „AI” i bez „| BoostNow”, początek zgodny z testem w repo, skutek (klient). Inny niż /audyt-seo.
+## Meta
+- WYBRANA (111): „Sprawdź za 0 zł, czy ChatGPT, Gemini i Perplexity polecają Twój sklep. Dostaniesz 3 rzeczy do poprawy na start.”
+- Test w repo: dawniej 140–155 znaków, teraz do 135 (limit skilla).
+
+## /pozycjonowanie-w-ai-olsztyn
+## Tytuł
+- A „Pozycjonowanie w ChatGPT Olsztyn: czy klient znajdzie Cię?” (58): WYBRANY.
+- B „…: kogo polecą klientom?” (55). C „…: audyt 0 zł, od 800 zł” (55).
+- Powód: „AI” zamienione na ChatGPT (skrót uznany za niezrozumiały). Ryzyko: adres zostaje z „ai”, fraza „pozycjonowanie w AI Olsztyn” jest w tytule słabsza. Sprawdzić w GSC po 4 tygodniach.
+## Meta
+- Bez zmian (111): „Sprawdź za 0 zł, kogo ChatGPT poleca w Olsztynie zamiast Ciebie. Potem od 800 zł netto/mies., bez długich umów.”
+
+## /aio
+## Tytuł
+- A „Sklep w ChatGPT i Gemini: dane produktów, audyt 0 zł” (52): WYBRANY.
+- B „Sklep w ChatGPT i Gemini: czy AI poleca Twoje produkty?” (55). C „Pozycjonowanie sklepu w ChatGPT: dane produktów, audyt 0 zł” (59): kanibalizacja z /pozycjonowanie-sklepow-internetowych.
+- Powód: „AIO” to żargon. Zmieniono tytuł awaryjny w kodzie. Tytuł z CMS ma pierwszeństwo, więc sprawdzić i poprawić go w CMS.
+## Meta
+- WYBRANA (112): „Popraw ceny, opisy i dostępność produktów, żeby ChatGPT i Gemini polecały Twój sklep. Zacznij od audytu za 0 zł.”
