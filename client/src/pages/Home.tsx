@@ -3,7 +3,7 @@ import { Helmet } from "react-helmet-async";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionRenderer from "@/components/SectionRenderer";
-import { TracingBeam } from "@/components/ui/tracing-beam";
+import { ScrollProgress } from "@/components/core/scroll-progress";
 
 // Fallback components for sections not yet in Airtable
 import IndustriesSection from "@/components/IndustriesSection";
@@ -45,10 +45,10 @@ export default function Home() {
           </script>
         )}
       </Helmet>
+      {/* Pasek postępu przewijania całej strony, przyklejony do góry okna, nad nagłówkiem. */}
+      <ScrollProgress className="fixed z-[60] bg-primary" />
       <Navigation />
       <main>
-        {/* Belka biegnie od hero do stopki. Jest nad tłami sekcji (z-30), żeby nie znikała za nimi. */}
-        <TracingBeam className="max-w-none" beamClassName="hidden xl:block left-0 top-28 z-30 pointer-events-none">
         {/* Dynamic Sections from Airtable */}
         {getSection('Hero') ? <SectionRenderer section={getSection('Hero')!} /> : <SectionRenderer section={{type: 'Hero', title: '', content: ''}} />}
         {getSection('Problem') ? <SectionRenderer section={getSection('Problem')!} /> : <SectionRenderer section={{type: 'Problem', title: '', content: ''}} />}
@@ -68,7 +68,6 @@ export default function Home() {
           <ContactSection />
         </div>
         <Footer />
-        </TracingBeam>
       </main>
     </div>
   );

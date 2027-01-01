@@ -65,9 +65,6 @@
 :root {
   --radius: 0.5rem;
   --mint-ink: #006e4c;
-  --tb-1: #00c88a;
-  --tb-2: #007a55;
-  --tb-3: #33d9a3;
   --primary: #00c88a;
   --primary-foreground: #0b1020;
   --background: #f7f8fa;
@@ -104,9 +101,6 @@
 
 .dark {
   --mint-ink: #00c88a;
-  --tb-1: #9aa0b3;
-  --tb-2: #c9cdd6;
-  --tb-3: #6a7282;
   --primary: #00c88a;
   --primary-foreground: #0b1020;
   --background: #0b1020;
