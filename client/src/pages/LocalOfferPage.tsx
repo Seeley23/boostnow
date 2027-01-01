@@ -75,7 +75,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
   );
   const dataBlocks = (
     <>
-        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
+        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : p.id === "wizytowka-google" ? CHART_REVIEWS : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
 
         {p.id === "ai-olsztyn" && <DataChart id="dm-chart2" chart={CHART_REVIEWS} tone="white" />}
 
@@ -86,6 +86,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           </>
         )}
 
+        {p.market && (
         <section className={`${ui.section} ${p.id === "ai-olsztyn" ? "" : "bg-white"}`} aria-labelledby="dm-market">
           <div className={`${ui.container} reveal`}>
             <h2 id="dm-market" className={ui.h2}>{p.market.h2}</h2>
@@ -106,10 +107,11 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
                 </tbody>
               </table>
             </div>
-            {p.market.body.map((p) => <p key={p} className={`mt-5 ${ui.body}`}>{p}</p>)}
+            {p.market.body.map((t) => <p key={t} className={`mt-5 ${ui.body}`}>{t}</p>)}
             <p className="mt-5 text-sm text-[#555a66]">{p.market.note}</p>
           </div>
         </section>
+        )}
     </>
   );
   return (
@@ -191,7 +193,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         {!showBuild && <CtaBand copy={p.cta2} />}
 
-        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "ai-olsztyn" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"} lead={p.priceLead} only={p.priceLead ? ["strona"] : undefined}>
+        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "ai-olsztyn" || p.id === "wizytowka-google" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"} lead={p.priceLead} only={p.priceLead ? ["strona"] : undefined}>
           <p className={ui.body}>{p.price.body}</p>
           <p className="mt-4">
             <Link href={p.price.more.href} className={linkCls}>{p.price.more.label}</Link>

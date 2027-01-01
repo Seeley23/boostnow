@@ -32,6 +32,7 @@ const DobreMiastoPage = lazy(() => import("./pages/DobreMiastoPage"));
 const StronyOlsztynPage = lazy(() => import("./pages/StronyOlsztynPage"));
 const StronyDobreMiastoPage = lazy(() => import("./pages/StronyDobreMiastoPage"));
 const PozycjonowanieAiOlsztynPage = lazy(() => import("./pages/PozycjonowanieAiOlsztynPage"));
+const WizytowkaGooglePage = lazy(() => import("./pages/WizytowkaGooglePage"));
 
 function Router() {
   return (
@@ -58,6 +59,7 @@ function Router() {
       <Route path={"/strony-internetowe-olsztyn"} component={StronyOlsztynPage} />
       <Route path={"/strony-internetowe-dobre-miasto"} component={StronyDobreMiastoPage} />
       <Route path={"/pozycjonowanie-w-ai-olsztyn"} component={PozycjonowanieAiOlsztynPage} />
+      <Route path={"/wizytowka-google"} component={WizytowkaGooglePage} />
 
       <Route path={"/:slug"} component={DynamicPage} />
       
