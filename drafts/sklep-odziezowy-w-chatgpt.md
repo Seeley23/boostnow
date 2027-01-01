@@ -139,7 +139,7 @@ Według OpenAI ceny pochodzą od firm zewnętrznych, a opinie i oceny nie są we
 Nie musisz, ale możesz przejąć profil sklepu w Business Hub. ChatGPT czyta też strony sklepów w internecie.
 
 **Czy marka modowa ma szansę w ChatGPT z dużymi sklepami?**
-Ma, jeśli odpowiada konkretniej niż duży sklep: dokładna tabela rozmiarów, kroje, zwroty. Przykład z branży to RudStudio. Panel boczny Przeglądu od AI w Google pokazał go obok Carbonfact i Renoon. To firmy technologiczne dla mody, nie sklepy. Przykład dowodzi widoczności marki, nie sprzedaży ubrań.
+Ma, jeśli odpowiada konkretniej niż duży sklep: dokładna tabela rozmiarów, kroje, zwroty. Przykład spoza mody to RUD Studio, polska firma z Warszawy, która tworzy produkty B2B z odzieży roboczej. Panel boczny Przeglądu od AI w Google pokazał ją obok Carbonfact i Renoon. To firmy technologiczne dla mody, nie sklepy. Przykład dowodzi widoczności marki, nie sprzedaży ubrań.
 
 ---
 

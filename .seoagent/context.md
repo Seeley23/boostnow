@@ -12,7 +12,7 @@
 ## Dowody, których wolno używać (zweryfikowane)
 - **Caruma (B2B, DPP):** 20.02–20.05.2026: 151 795 wyświetleń i 379 kliknięć w Google; poprzednie 90 dni: 1 209 i 35. Przegląd od AI obok KPMG i Komisji Europejskiej. GA4: 41 sesji z Gemini, 9 z Perplexity, 910 zdarzeń konwersji.
 - **SU-2 Kiteboards (sklep z Olsztyna):** TOP 1 i TOP 2 w Google w 120 dni, 4 razy w jednej odpowiedzi Przeglądu od AI, TOP 1 w panelu bocznym na 4 frazach zakupowych, obecność w ChatGPT i Perplexity.
-- **RudStudio (moda):** panel boczny Przeglądu od AI obok Carbonfact i Renoon.
+- **RudStudio (B2B, upcykling tekstyliów):** panel boczny Przeglądu od AI obok Carbonfact i Renoon. Opis firmy (podał GM, 1.01.2027): RUD Studio to polska firma z Warszawy, działająca od 2013 roku, zajmująca się upcyklingiem odzieży roboczej, tekstyliów hotelowych, banerów i nadwyżek magazynowych z logo w nowe produkty B2B. To NIE jest marka modowa ani sklep odzieżowy.
 - Czas efektów z wdrożeń: cytowania w Perplexity ok. 30 dni, Przegląd od AI zwykle 60–90 dni.
 
 ## Bramka czytelnika (blokuje każdy temat i każdy tekst)

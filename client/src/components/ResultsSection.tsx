@@ -40,7 +40,7 @@ const caseStudies = [
   {
     id: 3,
     client: "RUD Studio",
-    industry: "Moda · raportowanie CSRD",
+    industry: "Upcykling tekstyliów · B2B",
     logo: { src: "/images/clients/rud-studio.png", width: 240, height: 240, className: "h-12 w-12" },
     problem: "Treści strony nie pojawiały się w odpowiedziach AI w Google.",
     strategy: "Aktualizacja treści pod pytania, na które odpowiada Google AI Overview.",
