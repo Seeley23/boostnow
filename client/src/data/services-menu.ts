@@ -33,7 +33,7 @@ export const serviceGroups: ServiceGroup[] = [
     description: "Sprawdź, co widzi klient, Google i AI",
     items: [
       { label: "Audyt sklepu pod AI", href: "/audyt-ai-dla-sklepu" },
-      { label: "Pozycjonowanie sklepów internetowych" },
+      { label: "Pozycjonowanie sklepów internetowych", href: "/pozycjonowanie-sklepow-internetowych" },
       { label: "Audyt SEO" },
       { label: "Kalkulator strat", href: "/calculator" },
     ],

@@ -39,6 +39,8 @@ export interface LocalOffer {
   areaCity?: string;
   /** Service sold to firms all over Poland (schema areaServed = Poland). */
   nationwide?: boolean;
+  /** Optional case block (numbers from our own client data, already published on /pozycjonowanie-geo). */
+  proof?: { h2: string; name: string; period: string; points: string[]; link: { href: string; label: string } };
 }
 
 const MARKET_TABLE = {
@@ -521,6 +523,128 @@ export const WIZYTOWKA_GOOGLE: LocalOffer = {
     { href: "/blog/jak-pojawic-sie-w-chatgpt", label: "Jak pojawić się w ChatGPT" },
   ],
   offer: { name: "Pozycjonowanie wizytówki Google", minPrice: 800 },
+};
+
+/**
+ * /pozycjonowanie-sklepow-internetowych: sales landing page for store SEO + GEO.
+ * Facts: two Google Search Central pages opened on 1.01.2027 (duplicate URLs / canonical,
+ * Product structured data), our own SU-2 Kiteboards case and the 568-store robots study,
+ * both already published on /pozycjonowanie-geo and /pozycjonowanie-w-ai-olsztyn.
+ * Numbers from the blog post (prices, months) are NOT used: no primary source opened.
+ * Title, H1, meta: .seoagent/reviews/pozycjonowanie-sklepow-internetowych.md
+ */
+export const SKLEPY_INTERNETOWE: LocalOffer = {
+  id: "sklepy-internetowe",
+  path: "/pozycjonowanie-sklepow-internetowych",
+  seo: {
+    title: "Pozycjonowanie sklepu internetowego: zamówienia z Google",
+    description: "Sprawdź za 0 zł, co blokuje Twój sklep w Google i ChatGPT. Potem pozycjonowanie od 800 zł netto miesięcznie.",
+    canonical: "https://boostnow.pl/pozycjonowanie-sklepow-internetowych",
+  },
+  schemaName: "Pozycjonowanie sklepów internetowych (Google i ChatGPT)",
+  breadcrumb: "Pozycjonowanie sklepów internetowych",
+  nationwide: true,
+  hero: {
+    eyebrow: "Sklepy internetowe · Google i ChatGPT",
+    h1: "Pozycjonowanie sklepu internetowego: żeby klient z Google kupił u Ciebie",
+    lead: "Klient wpisuje nazwę produktu i otwiera kilka sklepów. Kupuje w tym, który widzi na górze. Sprawimy, że Google i ChatGPT chętniej pokazują Twoje kategorie i produkty.",
+    price: "Start: bezpłatny audyt. Potem od 800 zł netto miesięcznie.",
+    cta: "Sprawdź mój sklep (0 zł)",
+  },
+  answer:
+    "Pozycjonowanie sklepu internetowego to praca nad tym, żeby Google i ChatGPT pokazywały kategorie i produkty Twojego sklepu, gdy klient szuka czegoś do kupienia. BoostNow zaczyna od bezpłatnego audytu sklepu. Potem poprawiamy opisy kategorii i produktów, dane produktu w kodzie strony, powielone adresy z filtrów i dostęp robotów do sklepu. Usługa kosztuje od 800 zł netto miesięcznie. Nikt nie może zagwarantować miejsca w Google, dlatego co miesiąc pokazujemy, co zmieniliśmy i co się stało.",
+  pain: {
+    h2: "Dlaczego klient kupuje w innym sklepie?",
+    intro: "Sklep ma setki albo tysiące adresów, więc drobny błąd powtarza się na każdym z nich. Najczęściej widzimy cztery rzeczy.",
+    items: [
+      { title: "Filtry robią kopie tej samej kategorii", body: "Każde kliknięcie w filtr lub sortowanie może tworzyć nowy adres z tymi samymi produktami. Google musi wtedy zgadywać, którą wersję pokazać. Sami wskazujemy główną wersję znacznikiem canonical. Google nazywa go silnym sygnałem i pisze, że bez wskazówki wybierze wersję sam." },
+      { title: "Opisy skopiowane od producenta", body: "Ten sam tekst ma wtedy wiele sklepów i Google nie ma powodu, żeby pokazać akurat Twój. Własny opis kategorii i produktu odpowiada na pytania klienta: do czego to jest, dla kogo, ile kosztuje." },
+      { title: "Brak danych produktu w kodzie strony", body: "Google pisze, że dane produktu (cena, dostępność, oceny, wysyłka) mogą pojawić się w wynikach wyszukiwania. Nie obiecuje, że się pojawią, ale bez tych danych nie ma takiej szansy." },
+      { title: "Roboty AI nie mają wstępu do sklepu", body: "W naszym badaniu 568 polskich sklepów (29.12.2026) 21,5% odrzucało kodem serwera co najmniej jednego z sześciu robotów AI. Taką blokadę łatwo przeoczyć, bo sklep działa normalnie dla klientów." },
+    ],
+    note: "Źródła: Google Search Central, „Consolidate duplicate URLs” i „Product structured data” (otwarte 1.01.2027). Badanie 568 sklepów to nasze dane z jednego dnia, bez testu, czy ChatGPT poleca te sklepy.",
+    more: { href: "/blog/seo-dla-sklepu-internetowego", label: "Poradnik: SEO dla sklepu internetowego i case SU-2 →" },
+    bridge: "Każdą z tych luk zamykamy w sklepie za Ciebie.",
+  },
+  services: {
+    h2: "Co robimy w Twoim sklepie?",
+    items: [
+      { title: "Audyt na start", body: "Sprawdzamy kategorie, karty produktów, filtry, dane w kodzie i dostęp robotów. Dostajesz listę, co poprawić najpierw." },
+      { title: "Kategorie", body: "Każda kategoria dostaje własny tytuł, opis i odpowiedzi na pytania klientów. To kategorie zwykle zbierają najwięcej wyszukiwań, np. „buty sportowe męskie”." },
+      { title: "Karty produktów", body: "Piszemy własne opisy zamiast tekstów producenta. Dodajemy dane produktu w kodzie: cenę, dostępność i oceny." },
+      { title: "Filtry i powielone adresy", body: "Wskazujemy główną wersję każdej kategorii i zamykamy adresy, których Google nie potrzebuje." },
+      { title: "Google i ChatGPT", body: "Zadajemy ChatGPT, Gemini i Perplexity pytania Twoich klientów i sprawdzamy, czy wymieniają Twój sklep. Poprawiamy treści tak, żeby miały z czego Cię opisać." },
+      { title: "Raport co miesiąc", body: "Pokazujemy, co zmieniliśmy, ruch z Google i z narzędzi AI oraz zapytania i zamówienia, które da się przypisać." },
+    ],
+  },
+  benefits: {
+    h2: "Co dostajesz, zamawiając pozycjonowanie sklepu w BoostNow?",
+    items: [
+      { title: "Bezpłatny audyt na start", body: "Wiesz, co blokuje sklep, zanim zapłacisz złotówkę." },
+      { title: "Jasna cena", body: "Od 800 zł netto miesięcznie. Dokładną cenę podajemy po audycie, bo zależy od liczby produktów i konkurencji w Twojej branży." },
+      { title: "Google i ChatGPT w jednej usłudze", body: "Ta sama praca nad treścią i danymi poprawia wyniki w Google i w odpowiedziach asystentów AI." },
+      { title: "Bez długich umów", body: "Nie wiążemy klientów na lata. Zostajesz, jeśli widzisz efekt." },
+      { title: "Odpowiedź w 24 godziny", body: "Odzywamy się w ciągu doby od zgłoszenia." },
+      { title: "Uczciwie o efekcie", body: "Nie obiecujemy miejsca w Google ani w ChatGPT. Pokazujemy wyniki z Google Search Console i Google Analytics, z datami." },
+    ],
+  },
+  proof: {
+    h2: "Jakie wyniki dało to sklepowi SU-2 Kiteboards?",
+    name: "SU-2 Kiteboards (sklep ze sprzętem do kitesurfingu)",
+    period: "120 dni",
+    points: [
+      "TOP 1 i TOP 2 w Google na świecie na frazy zakupowe",
+      "4 razy w jednej odpowiedzi Przeglądu od AI Google",
+      "widoczność w ChatGPT i Perplexity",
+    ],
+    link: { href: "/blog/seo-dla-sklepu-internetowego", label: "Co dokładnie zrobiliśmy w tym sklepie →" },
+  },
+  cta: {
+    h2: "Sprawdź, co blokuje Twój sklep",
+    body: "Bezpłatny audyt sklepu. Odpowiadamy w ciągu 24 godzin.",
+    cta: "Zamów bezpłatny audyt",
+  },
+  cta2: {
+    h2: "Niech klient z Google trafi do Twojego sklepu",
+    body: "Podaj adres sklepu. Powiemy, co poprawić najpierw.",
+    cta: "Zamów bezpłatny audyt",
+  },
+  price: {
+    h2: "Ile kosztuje pozycjonowanie sklepu internetowego?",
+    start: "Bezpłatny audyt sklepu",
+    monthly: "od 800 zł netto miesięcznie",
+    body: "Pozycjonowanie sklepu wchodzi w skład usługi GEO od 800 zł netto miesięcznie i obejmuje Google oraz ChatGPT. Dokładną cenę podajemy po audycie, bo zależy od liczby produktów, platformy sklepu i konkurencji w branży. Nie wiążemy klientów długimi umowami.",
+    more: { href: "/blog/ile-kosztuje-pozycjonowanie", label: "Ile kosztuje pozycjonowanie: porównanie cenników →" },
+  },
+  steps: {
+    h2: "Jak zacząć?",
+    steps: [
+      "Wypełniasz formularz. Zajmie Ci to 2 minuty.",
+      "Robimy bezpłatny audyt sklepu i wysyłamy Ci wynik.",
+      "Rozmawiamy o planie i cenie.",
+      "Startujemy. Co miesiąc dostajesz raport.",
+    ],
+  },
+  form: {
+    h2: "Zamów bezpłatny audyt sklepu internetowego",
+    body: "Podaj adres sklepu. Odezwiemy się w ciągu 24 godzin.",
+  },
+  faq: [
+    { q: "Ile kosztuje pozycjonowanie sklepu internetowego?", a: "Audyt na start jest bezpłatny. Potem pozycjonowanie sklepu w BoostNow kosztuje od 800 zł netto miesięcznie i obejmuje Google oraz ChatGPT. Dokładną cenę podajemy po audycie, bo zależy od liczby produktów i konkurencji." },
+    { q: "Od czego zacząć pozycjonowanie sklepu internetowego?", a: "Od kategorii: własny tytuł, opis i odpowiedzi na pytania klientów. Potem własne opisy produktów i dane produktu w kodzie. Na końcu filtry i szybkość sklepu na telefonie." },
+    { q: "Czy możecie zagwarantować TOP 1 w Google?", a: "Nie. Nikt nie może zagwarantować miejsca w Google ani w ChatGPT. Pokazujemy wyniki z Google Search Console i Google Analytics, z datami, oraz to, co zmieniliśmy." },
+    { q: "Czy pracujecie ze sklepami na WooCommerce, Shoper, PrestaShop i IdoSell?", a: "Tak. Pozycjonowanie opiera się na treści, danych produktu i ustawieniach adresów, które da się poprawić na każdej z tych platform. Szczegóły sprawdzamy w audycie." },
+    { q: "Czy SEO zastąpi reklamy Google Ads w sklepie?", a: "Zwykle nie od razu. Wyniki z pozycjonowania rosną wolniej niż z reklam, więc przez pewien czas warto prowadzić oba kanały. Decyzję podejmujemy razem po audycie." },
+    { q: "Czy pozycjonowanie obejmuje też ChatGPT?", a: "Tak. Ta sama praca nad treścią i danymi sklepu poprawia szansę, że asystenci AI znają sklep i mogą go polecić. Co miesiąc sprawdzamy, czy wymieniają Twój sklep." },
+    { q: "Czy pracujecie ze sklepami spoza Olsztyna?", a: "Tak. Siedziba BoostNow jest w Dobrym Mieście, 20 km od Olsztyna, a sklepy z całej Polski obsługujemy zdalnie." },
+  ],
+  links: [
+    { href: "/blog/seo-dla-sklepu-internetowego", label: "Poradnik: SEO dla sklepu internetowego" },
+    { href: "/audyt-ai-dla-sklepu", label: "Bezpłatny audyt sklepu pod AI" },
+    { href: "/pozycjonowanie-geo", label: "Pozycjonowanie w AI (GEO)" },
+    { href: "/blog/chatgpt-nie-widzi-sklepu", label: "ChatGPT nie widzi mojego sklepu?" },
+  ],
+  offer: { name: "Pozycjonowanie sklepu internetowego", minPrice: 800 },
 };
 
 export const LOCAL_OFFERS: LocalOffer[] = [STRONY_OLSZTYN, STRONY_DOBRE_MIASTO, AI_OLSZTYN];

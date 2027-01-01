@@ -75,7 +75,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
   );
   const dataBlocks = (
     <>
-        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : p.id === "wizytowka-google" ? CHART_REVIEWS : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
+        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : p.id === "wizytowka-google" ? CHART_REVIEWS : p.id === "sklepy-internetowe" ? CHART_TOP10 : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
 
         {p.id === "ai-olsztyn" && <DataChart id="dm-chart2" chart={CHART_REVIEWS} tone="white" />}
 
@@ -183,6 +183,24 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         <BenefitsSection id="dm-benefits" benefits={p.benefits} tone="paper" />
 
+        {p.proof && (
+          <section className={`${ui.section} bg-white`} aria-labelledby="dm-proof">
+            <div className={`${ui.container} reveal`}>
+              <h2 id="dm-proof" className={ui.h2}>{p.proof.h2}</h2>
+              <div className="mt-6 rounded-xl border border-[#dcd8cf] p-6">
+                <h3 className="font-heading text-xl font-bold">{p.proof.name}</h3>
+                <p className={ui.muted}>W {p.proof.period} od wdrożenia:</p>
+                <ul className="mt-3 list-disc space-y-1 pl-5 text-[#3a3e48]">
+                  {p.proof.points.map((pt) => <li key={pt}>{pt}</li>)}
+                </ul>
+              </div>
+              <p className="mt-6">
+                <Link href={p.proof.link.href} className={linkCls}>{p.proof.link.label}</Link>
+              </p>
+            </div>
+          </section>
+        )}
+
         <CtaBand copy={p.cta} />
 
         {showBuild && portfolioBlock}
@@ -193,7 +211,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         {!showBuild && <CtaBand copy={p.cta2} />}
 
-        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "ai-olsztyn" || p.id === "wizytowka-google" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"} lead={p.priceLead} only={p.priceLead ? ["strona"] : undefined}>
+        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "ai-olsztyn" || p.id === "wizytowka-google" || p.id === "sklepy-internetowe" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"} lead={p.priceLead} only={p.priceLead ? ["strona"] : undefined}>
           <p className={ui.body}>{p.price.body}</p>
           <p className="mt-4">
             <Link href={p.price.more.href} className={linkCls}>{p.price.more.label}</Link>

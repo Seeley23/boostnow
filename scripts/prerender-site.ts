@@ -66,6 +66,7 @@ const NAV = [
   ["/strony-internetowe-dobre-miasto", "Strony internetowe Dobre Miasto"],
   ["/pozycjonowanie-w-ai-olsztyn", "Pozycjonowanie w AI Olsztyn"],
   ["/wizytowka-google", "Wizytówka Google"],
+  ["/pozycjonowanie-sklepow-internetowych", "Pozycjonowanie sklepów internetowych"],
   ["/calculator", "Oblicz straty"],
   ["/blog", "Blog"],
   ["/glossary", "Słownik"],
