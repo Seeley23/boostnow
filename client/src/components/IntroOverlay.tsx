@@ -126,7 +126,7 @@ export default function IntroOverlay({ onComplete }: IntroOverlayProps) {
           >
             <button
               onClick={handleClick}
-              className="group relative inline-flex items-center gap-3 px-8 py-4 bg-primary text-primary-foreground font-heading font-semibold text-lg rounded-lg transition-all duration-300 hover:scale-105 glow-lime hover:glow-lime-strong"
+              className="group relative inline-flex items-center gap-3 px-8 py-4 bg-primary text-mint-ink-foreground font-heading font-semibold text-lg rounded-lg transition-all duration-300 hover:scale-105 glow-lime hover:glow-lime-strong"
             >
               <span>Kliknij i przejdź dalej</span>
               <motion.div

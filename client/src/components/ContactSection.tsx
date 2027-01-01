@@ -92,7 +92,7 @@ export default function ContactSection({ title, description }: ContactSectionPro
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.6 }}
           >
-            <span className="inline-block text-sm font-medium text-primary tracking-wider uppercase mb-4">
+            <span className="inline-block text-sm font-medium text-mint-ink tracking-wider uppercase mb-4">
               Kontakt
             </span>
             <h2 id="contact-form-heading" className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4 sm:mb-6 leading-tight">
@@ -116,7 +116,7 @@ export default function ContactSection({ title, description }: ContactSectionPro
                   className="flex items-center gap-3"
                 >
                   <div className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center">
-                    <benefit.icon className="w-4 h-4 text-primary" />
+                    <benefit.icon className="w-4 h-4 text-mint-ink" />
                   </div>
                   <span className="text-muted-foreground">{benefit.text}</span>
                 </motion.div>
@@ -126,13 +126,13 @@ export default function ContactSection({ title, description }: ContactSectionPro
             {/* Direct email */}
             <div className="flex items-center gap-3 p-4 rounded-xl bg-card border border-border">
               <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
-                <Mail className="w-5 h-5 text-primary" />
+                <Mail className="w-5 h-5 text-mint-ink" />
               </div>
               <div>
                 <p className="text-xs text-muted-foreground">Napisz bezpośrednio</p>
                 <a 
                   href="mailto:kontakt@boostnow.pl" 
-                  className="font-heading font-semibold text-foreground hover:text-primary transition-colors"
+                  className="font-heading font-semibold text-foreground hover:text-mint-ink transition-colors"
                 >
                   kontakt@boostnow.pl
                 </a>
@@ -154,7 +154,7 @@ export default function ContactSection({ title, description }: ContactSectionPro
               {isSubmitted ? (
                 <div className="text-center py-12">
                   <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-primary/10 flex items-center justify-center">
-                    <CheckCircle className="w-8 h-8 text-primary" />
+                    <CheckCircle className="w-8 h-8 text-mint-ink" />
                   </div>
                   <h3 className="font-heading font-bold text-2xl text-foreground mb-2">
                     Dziękujemy!
@@ -168,7 +168,7 @@ export default function ContactSection({ title, description }: ContactSectionPro
                   <p className="text-xs text-muted-foreground mb-4">Pola oznaczone <span aria-hidden="true">*</span> są wymagane.</p>
                   <div>
                     <label htmlFor="name" className="block text-sm font-medium text-foreground mb-2">
-                      Imię i nazwisko<span aria-hidden="true" className="text-primary"> *</span>
+                      Imię i nazwisko<span aria-hidden="true" className="text-mint-ink"> *</span>
                     </label>
                     <input
                       type="text"
@@ -190,7 +190,7 @@ export default function ContactSection({ title, description }: ContactSectionPro
 
                   <div>
                     <label htmlFor="email" className="block text-sm font-medium text-foreground mb-2">
-                      Email<span aria-hidden="true" className="text-primary"> *</span>
+                      Email<span aria-hidden="true" className="text-mint-ink"> *</span>
                     </label>
                     <input
                       type="email"
@@ -239,7 +239,7 @@ export default function ContactSection({ title, description }: ContactSectionPro
 
                   <div>
                     <label htmlFor="message" className="block text-sm font-medium text-foreground mb-2">
-                      Jak możemy Ci pomóc?<span aria-hidden="true" className="text-primary"> *</span>
+                      Jak możemy Ci pomóc?<span aria-hidden="true" className="text-mint-ink"> *</span>
                     </label>
                     <textarea
                       id="message"
@@ -267,7 +267,7 @@ export default function ContactSection({ title, description }: ContactSectionPro
                     data-mcp-action="request-quote"
                     data-mcp-input="contact-form"
                     data-mcp-service="geo-audit"
-                    className="w-full group inline-flex items-center justify-center gap-2 px-6 py-3 sm:px-8 sm:py-4 bg-primary text-primary-foreground font-heading font-semibold text-base sm:text-lg rounded-lg transition-all duration-300 hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 glow-lime hover:glow-lime-strong disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 min-h-12"
+                    className="w-full group inline-flex items-center justify-center gap-2 px-6 py-3 sm:px-8 sm:py-4 bg-primary text-mint-ink-foreground font-heading font-semibold text-base sm:text-lg rounded-lg transition-all duration-300 hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 glow-lime hover:glow-lime-strong disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 min-h-12"
                   >
                     {isSubmitting ? (
                       <>

@@ -7,6 +7,13 @@
 /* BoostNow Design System: "Precision Strike" - Military-Grade Minimalism */
 
 @theme inline {
+  --color-mint: #00c88a;
+  --color-mint-ink: #007a55;
+  --color-lime-300: #33d9a3;
+  --color-lime-400: #00c88a;
+  --color-lime-500: #00b07a;
+  --color-lime-600: #009a6a;
+
   --font-heading: 'Poppins', sans-serif;
   --font-body: 'Inter', sans-serif;
   
@@ -57,38 +64,38 @@
 
 :root {
   --radius: 0.5rem;
-  --primary: oklch(0.89 0.23 128);
-  --primary-foreground: oklch(0.12 0.01 260);
-  --background: oklch(0.10 0.01 260);
-  --foreground: oklch(0.95 0.01 260);
-  --card: oklch(0.14 0.015 260);
-  --card-foreground: oklch(0.92 0.01 260);
-  --popover: oklch(0.16 0.015 260);
-  --popover-foreground: oklch(0.92 0.01 260);
-  --secondary: oklch(0.20 0.015 260);
-  --secondary-foreground: oklch(0.85 0.01 260);
-  --muted: oklch(0.22 0.01 260);
-  --muted-foreground: oklch(0.66 0.01 260);
-  --accent: oklch(0.82 0.18 168);
-  --accent-foreground: oklch(0.12 0.01 260);
-  --destructive: oklch(0.65 0.25 25);
+  --primary: #00c88a;
+  --primary-foreground: #0b1020;
+  --background: #f7f8fa;
+  --foreground: #0b1020;
+  --card: #ffffff;
+  --card-foreground: #0b1020;
+  --popover: #ffffff;
+  --popover-foreground: #14161c;
+  --secondary: #e3f3ed;
+  --secondary-foreground: #14161c;
+  --muted: #eceef3;
+  --muted-foreground: #5b6176;
+  --accent: #007a55;
+  --accent-foreground: #ffffff;
+  --destructive: oklch(0.55 0.22 25);
   --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(0.25 0.01 260);
-  --input: oklch(0.20 0.01 260);
-  --ring: oklch(0.89 0.23 128);
-  --chart-1: oklch(0.89 0.23 128);
-  --chart-2: oklch(0.82 0.18 168);
-  --chart-3: oklch(0.75 0.15 200);
-  --chart-4: oklch(0.65 0.12 230);
-  --chart-5: oklch(0.55 0.10 260);
-  --sidebar: oklch(0.12 0.01 260);
-  --sidebar-foreground: oklch(0.90 0.01 260);
-  --sidebar-primary: oklch(0.89 0.23 128);
-  --sidebar-primary-foreground: oklch(0.12 0.01 260);
-  --sidebar-accent: oklch(0.20 0.015 260);
-  --sidebar-accent-foreground: oklch(0.90 0.01 260);
-  --sidebar-border: oklch(0.25 0.01 260);
-  --sidebar-ring: oklch(0.89 0.23 128);
+  --border: #dfe2ea;
+  --input: #dfe2ea;
+  --ring: #0b1020;
+  --chart-1: #00c88a;
+  --chart-2: #007a55;
+  --chart-3: #33d9a3;
+  --chart-4: #0b1020;
+  --chart-5: #9aa0b3;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #14161c;
+  --sidebar-primary: #0b1020;
+  --sidebar-primary-foreground: #00c88a;
+  --sidebar-accent: #eceef3;
+  --sidebar-accent-foreground: #14161c;
+  --sidebar-border: #dfe2ea;
+  --sidebar-ring: #0b1020;
 }
 
 .dark {
@@ -197,9 +204,9 @@
   }
   
   .glass-card {
-    background: oklch(0.14 0.015 260 / 0.8);
+    background: rgb(255 255 255 / 0.85);
     backdrop-filter: blur(12px);
-    border: 1px solid oklch(0.30 0.01 260 / 0.5);
+    border: 1px solid #dfe2ea;
   }
   
   .cv-auto {

@@ -44,13 +44,13 @@ export default function RecentArticlesSection() {
           transition={{ duration: 0.6 }}
           className="max-w-3xl mx-auto text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground text-center">
             Blog o SEO, GEO i <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">pozycjonowaniu w AI</span>
           </h2>
-          <p className="text-xl text-gray-300 mb-4">
+          <p className="text-xl text-muted-foreground mb-4">
             Poradniki: jak pojawić się w ChatGPT, w Google AI Overviews i w wynikach Google
           </p>
-          <p className="text-lg text-lime-400 font-semibold">
+          <p className="text-lg text-mint-ink font-semibold">
             Ponad 50 artykułów dla e-commerce, B2B i firm usługowych
           </p>
         </motion.div>
@@ -64,10 +64,10 @@ export default function RecentArticlesSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="group relative bg-white/5 border border-white/10 rounded-lg overflow-hidden hover:border-lime-400/50 hover:bg-white/10 transition-all duration-300 cursor-pointer"
+                className="group relative bg-card border border-border rounded-lg overflow-hidden hover:border-lime-400/50 hover:bg-card transition-all duration-300 cursor-pointer"
               >
                 {/* Article Number */}
-                <div className="absolute top-4 right-4 text-lime-400 font-bold text-2xl opacity-20">
+                <div className="absolute top-4 right-4 text-mint-ink font-bold text-2xl opacity-20">
                   {article.category}
                 </div>
 
@@ -75,7 +75,7 @@ export default function RecentArticlesSection() {
                 <div className="p-6 h-full flex flex-col">
                   {/* Category & Date */}
                   <div className="flex items-center gap-2 mb-4">
-                    <span className="px-2 py-1 bg-lime-400/10 text-lime-400 text-xs font-semibold rounded">
+                    <span className="px-2 py-1 bg-lime-400/10 text-mint-ink text-xs font-semibold rounded">
                       {article.category}
                     </span>
                     <span className="text-xs text-gray-500 flex items-center gap-1">
@@ -85,12 +85,12 @@ export default function RecentArticlesSection() {
                   </div>
 
                   {/* Title */}
-                  <h3 className="text-lg font-bold text-white mb-3 line-clamp-3 group-hover:text-lime-400 transition-colors">
+                  <h3 className="text-lg font-bold text-foreground mb-3 line-clamp-3 group-hover:text-mint-ink transition-colors">
                     {article.title}
                   </h3>
 
                   {/* Description */}
-                  <p className="text-gray-400 text-sm mb-4 line-clamp-2 flex-grow">
+                  <p className="text-muted-foreground text-sm mb-4 line-clamp-2 flex-grow">
                     {article.description}
                   </p>
 
@@ -113,7 +113,7 @@ export default function RecentArticlesSection() {
                   </div>
 
                   {/* Read More Link */}
-                  <div className="inline-flex items-center gap-2 text-lime-400 font-semibold hover:text-lime-300 transition-colors group/link">
+                  <div className="inline-flex items-center gap-2 text-mint-ink font-semibold hover:text-mint-ink transition-colors group/link">
                     <span>Czytaj artykuł</span>
                     <ChevronRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
                   </div>
@@ -137,7 +137,7 @@ export default function RecentArticlesSection() {
               <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </button>
           </Link>
-          <p className="text-gray-400 text-sm">
+          <p className="text-muted-foreground text-sm">
             Poradniki o pozycjonowaniu w Google, ChatGPT i Google AI dla właścicieli sklepów i firm
           </p>
         </motion.div>

@@ -85,7 +85,7 @@ export default function Navigation() {
               className="flex-shrink-0 flex items-center justify-center gap-0 group bg-transparent p-0 py-0"
             >
               <img
-                src="/images/logo.svg"
+                src="/images/logo-dark.svg"
                 alt="BoostNow Logo"
                 width="288"
                 height="72"
@@ -135,7 +135,7 @@ export default function Navigation() {
                                   <a
                                     href={item.href}
                                     onClick={() => setServicesOpen(false)}
-                                    className="block py-2.5 text-sm text-foreground/80 hover:text-lime-400 transition-colors"
+                                    className="block py-2.5 text-sm text-foreground/80 hover:text-mint-ink transition-colors"
                                   >
                                     {item.label}
                                   </a>
@@ -160,7 +160,7 @@ export default function Navigation() {
                   onClick={() => scrollToSection(item.href)}
                   className={`text-xs lg:text-sm font-medium transition-colors whitespace-nowrap ${
                     (item as any).highlight
-                      ? "text-lime-400 hover:text-lime-300 font-semibold"
+                      ? "text-mint-ink hover:text-mint-ink font-semibold"
                       : "text-foreground/70 hover:text-foreground"
                   }`}
                 >
@@ -257,7 +257,7 @@ export default function Navigation() {
                 onClick={() => scrollToSection(item.href)}
                 className={`block w-full text-left px-4 py-3 rounded-lg transition-colors ${
                   (item as any).highlight
-                    ? "text-lime-400 hover:text-lime-300 font-semibold hover:bg-lime-400/10"
+                    ? "text-mint-ink hover:text-mint-ink font-semibold hover:bg-lime-400/10"
                     : "text-foreground/70 hover:text-foreground hover:bg-background/50"
                 }`}
               >

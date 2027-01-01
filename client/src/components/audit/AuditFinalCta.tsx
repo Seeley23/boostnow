@@ -15,7 +15,7 @@ export default function AuditFinalCta({ onCtaClick }: { onCtaClick: () => void }
         <a
           href="#audyt-formularz"
           onClick={onCtaClick}
-          className="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-[#c7ff4e] px-7 py-3.5 text-base font-semibold text-[#0b1020] transition-colors hover:bg-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[#c7ff4e]"
+          className="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-[#00c88a] px-7 py-3.5 text-base font-semibold text-[#0b1020] transition-colors hover:bg-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[#00c88a]"
         >
           {FINAL_CTA.cta}
         </a>

@@ -9,7 +9,7 @@ import NotFound from './NotFound';
 import LeadFirst from '../components/LeadFirst';
 import websiteData from '../data/blog/website-cms.json';
 
-const LIME = "#c7ff4e";
+const LIME = "#00c88a";
 const NAVY = "#0b1020";
 
 const LOCAL_SEO: Record<string, { title: string; description: string; city: string }> = {
@@ -73,7 +73,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
       onClick={() => setOpen(!open)}
     >
       <div className="flex justify-between items-center py-5 gap-4">
-        <span className="font-semibold text-white text-base md:text-lg">{q}</span>
+        <span className="font-semibold text-foreground text-base md:text-lg">{q}</span>
         <span
           className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-lg font-bold transition-transform duration-300"
           style={{
@@ -236,7 +236,7 @@ const DynamicPage: React.FC = () => {
             <section key={idx} className="py-24 border-t" style={{ borderColor: "rgba(247,248,250,0.05)" }}>
               <div className="container max-w-4xl mx-auto px-6">
                 <FadeIn>
-                  <h2 className="text-3xl md:text-5xl font-black mb-6 text-white leading-tight">
+                  <h2 className="text-3xl md:text-5xl font-black mb-6 text-foreground leading-tight">
                     {section.title}
                   </h2>
                   <LeadFirst>
@@ -251,19 +251,19 @@ const DynamicPage: React.FC = () => {
                     <div className="mt-8 overflow-x-auto">
                       <table className="w-full text-left text-sm border-collapse">
                         <thead>
-                          <tr className="border-b border-white/20">
-                            <th className="py-3 pr-4 font-semibold text-white">Element</th>
-                            <th className="py-3 pr-4 font-semibold text-white">Co dostajesz</th>
-                            <th className="py-3 font-semibold text-white">Czas</th>
+                          <tr className="border-b border-border">
+                            <th className="py-3 pr-4 font-semibold text-foreground">Element</th>
+                            <th className="py-3 pr-4 font-semibold text-foreground">Co dostajesz</th>
+                            <th className="py-3 font-semibold text-foreground">Czas</th>
                           </tr>
                         </thead>
                         <tbody>
-                          <tr className="border-b border-white/10">
+                          <tr className="border-b border-border">
                             <td className="py-3 pr-4">Audyt cytowalności AI</td>
                             <td className="py-3 pr-4">Raport z lukami i rekomendacjami</td>
                             <td className="py-3">7 dni</td>
                           </tr>
-                          <tr className="border-b border-white/10">
+                          <tr className="border-b border-border">
                             <td className="py-3 pr-4">Lead-First + schema</td>
                             <td className="py-3 pr-4">Treści zoptymalizowane pod RAG</td>
                             <td className="py-3">14–21 dni</td>
@@ -286,7 +286,7 @@ const DynamicPage: React.FC = () => {
             <section className="py-24 border-t" style={{ borderColor: "rgba(247,248,250,0.05)" }}>
               <div className="container max-w-3xl mx-auto px-6">
                 <FadeIn>
-                  <h2 className="text-3xl md:text-5xl font-black mb-12 text-white text-center">FAQ</h2>
+                  <h2 className="text-3xl md:text-5xl font-black mb-12 text-foreground text-center">FAQ</h2>
                   <div className="flex flex-col">
                     {faqs.map((faq: any, i: number) => (
                       <FAQItem key={i} q={faq.question} a={faq.answer} />
@@ -299,9 +299,9 @@ const DynamicPage: React.FC = () => {
 
           <section className="py-24 border-t" style={{ borderColor: "rgba(247,248,250,0.05)" }}>
             <div className="container max-w-4xl mx-auto px-6">
-              <div className="bg-white/5 p-8 md:p-12 rounded-3xl border border-white/10">
+              <div className="bg-card p-8 md:p-12 rounded-3xl border border-border">
                 <FadeIn>
-                  <h2 className="text-3xl md:text-5xl font-black mb-6 text-white">
+                  <h2 className="text-3xl md:text-5xl font-black mb-6 text-foreground">
                     {page?.sections?.find((s: any) => s.type === 'Contact')?.title || 'Zacznijmy współpracę'}
                   </h2>
                   <LeadFirst>

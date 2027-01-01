@@ -413,14 +413,14 @@ export default function Glossary() {
         </Helmet>
 
         <main>
-          <section className="py-20 bg-black">
+          <section className="py-20 bg-background">
             <div className="container max-w-4xl">
               {/* Header */}
               <div className="text-center mb-12">
-                <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+                <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
                   Słownik: SEO, GEO i AI w wyszukiwaniu
                 </h1>
-                <p className="text-gray-400 text-lg">
+                <p className="text-muted-foreground text-lg">
                   Pojęcia z pozycjonowania w Google, ChatGPT i Google AI, wyjaśnione prosto dla właścicieli sklepów i firm
                 </p>
               </div>
@@ -433,7 +433,7 @@ export default function Glossary() {
                   placeholder="Szukaj pojęcia..."
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
-                  className="w-full pl-12 pr-4 py-3 bg-gray-900 text-white rounded-lg border border-gray-800 focus:border-lime-400 focus:outline-none"
+                  className="w-full pl-12 pr-4 py-3 bg-card text-foreground rounded-lg border border-gray-800 focus:border-lime-400 focus:outline-none"
                 />
               </div>
 
@@ -446,7 +446,7 @@ export default function Glossary() {
                     className={`px-4 py-2 rounded-lg font-semibold transition-all ${
                       activeCategory === cat.id
                         ? "bg-lime-400 text-black"
-                        : "bg-gray-900 text-gray-300 hover:bg-gray-800"
+                        : "bg-card text-muted-foreground hover:bg-card"
                     }`}
                   >
                     {cat.label}
@@ -459,15 +459,15 @@ export default function Glossary() {
                 {filteredItems.map(item => (
                   <div
                     key={item.id}
-                    className="bg-gray-900 rounded-lg border border-gray-800 overflow-hidden"
+                    className="bg-card rounded-lg border border-gray-800 overflow-hidden"
                   >
                     <button
                       onClick={() => setExpandedId(expandedId === item.id ? null : item.id)}
-                      className="w-full px-6 py-4 flex items-center justify-between hover:bg-gray-800 transition-colors"
+                      className="w-full px-6 py-4 flex items-center justify-between hover:bg-card transition-colors"
                     >
                       <div className="text-left">
-                        <h3 className="text-lg font-semibold text-white">{item.term}</h3>
-                        <span className="text-sm text-lime-400">
+                        <h3 className="text-lg font-semibold text-foreground">{item.term}</h3>
+                        <span className="text-sm text-mint-ink">
                           {categories.find(c => c.id === item.category)?.label}
                         </span>
                       </div>
@@ -481,12 +481,12 @@ export default function Glossary() {
 
                     {expandedId === item.id && (
                       <div className="px-6 py-4 bg-gray-950 border-t border-gray-800">
-                        <p className="text-gray-300 mb-4">{item.definition}</p>
+                        <p className="text-muted-foreground mb-4">{item.definition}</p>
                         
                         {/* Related Articles Section */}
                         {item.relatedArticles && item.relatedArticles.length > 0 && (
                           <div className="mb-6 pb-6 border-b border-gray-800">
-                            <p className="text-sm font-semibold text-white mb-3 flex items-center gap-2">
+                            <p className="text-sm font-semibold text-foreground mb-3 flex items-center gap-2">
                               <span>📚</span> Powiązane Artykuły
                             </p>
                             <div className="grid md:grid-cols-2 gap-3">
@@ -496,11 +496,11 @@ export default function Glossary() {
                                   href={article.url}
                                   className="group block"
                                 >
-                                  <div className="bg-gray-800 rounded p-3 hover:bg-gray-700 transition-colors border border-gray-700 hover:border-lime-400">
-                                    <h4 className="text-sm font-semibold text-lime-400 group-hover:text-lime-300 mb-1 line-clamp-2">
+                                  <div className="bg-card rounded p-3 hover:bg-gray-700 transition-colors border border-border hover:border-lime-400">
+                                    <h4 className="text-sm font-semibold text-mint-ink group-hover:text-mint-ink mb-1 line-clamp-2">
                                       {article.title}
                                     </h4>
-                                    <p className="text-xs text-gray-400 line-clamp-2">{article.description}</p>
+                                    <p className="text-xs text-muted-foreground line-clamp-2">{article.description}</p>
                                   </div>
                                 </a>
                               ))}
@@ -510,7 +510,7 @@ export default function Glossary() {
                         
                         {item.relatedTerms && item.relatedTerms.length > 0 && (
                           <div>
-                            <p className="text-sm text-gray-400 mb-2">Powiązane terminy:</p>
+                            <p className="text-sm text-muted-foreground mb-2">Powiązane terminy:</p>
                             <div className="flex flex-wrap gap-2">
                               {item.relatedTerms.map(term => (
                                 <button
@@ -522,7 +522,7 @@ export default function Glossary() {
                                       setExpandedId(term);
                                     }
                                   }}
-                                  className="text-sm px-3 py-1 bg-gray-800 text-lime-400 rounded hover:bg-gray-700 transition-colors"
+                                  className="text-sm px-3 py-1 bg-card text-mint-ink rounded hover:bg-gray-700 transition-colors"
                                 >
                                   {glossaryItems.find(i => i.id === term)?.term}
                                 </button>
@@ -538,7 +538,7 @@ export default function Glossary() {
 
               {filteredItems.length === 0 && (
                 <div className="text-center py-12">
-                  <p className="text-gray-400">Brak wyników dla '{searchTerm}'</p>
+                  <p className="text-muted-foreground">Brak wyników dla '{searchTerm}'</p>
                 </div>
               )}
             </div>

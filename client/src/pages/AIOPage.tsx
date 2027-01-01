@@ -9,10 +9,10 @@ import websiteCms from '../data/blog/website-cms.json';
 /* ─────────────────────────────────────────────
    AIO PAGE – AI Optimization for E-commerce
    BoostNow | Premium B2B Performance Landing
-   Colors: #0b1020 | #c7ff4e | #00c88a | #f7f8fa
+   Colors: #0b1020 | #00c88a | #00c88a | #f7f8fa
    ───────────────────────────────────────────── */
 
-const LIME = "#c7ff4e";
+const LIME = "#00c88a";
 const EMERALD = "#00c88a";
 const NAVY = "#0b1020";
 

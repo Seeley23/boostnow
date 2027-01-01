@@ -17,7 +17,7 @@ export default function IndustriesSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground text-center">
             Pozycjonowanie w Google i w AI dla <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">Twojej branży</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
@@ -111,7 +111,7 @@ export default function IndustriesSection() {
               {selectedIndustry.proof && (
                 <div className="p-4 bg-lime-400/10 rounded-lg border border-lime-400/20">
                   <p className="text-sm text-muted-foreground mb-1">Przykład: {selectedIndustry.proof.client}</p>
-                  <p className="text-base font-semibold text-lime-400">
+                  <p className="text-base font-semibold text-mint-ink">
                     {selectedIndustry.proof.text}
                   </p>
                 </div>

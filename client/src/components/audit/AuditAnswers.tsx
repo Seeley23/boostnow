@@ -25,7 +25,7 @@ export default function AuditAnswers() {
             ))}
           </ol>
           <p className={`mt-5 ${ui.body}`}>{check.promptLabel}</p>
-          <blockquote className="mt-3 rounded border-l-4 border-[#c7ff4e] bg-white p-4 text-[#14161c]">
+          <blockquote className="mt-3 rounded border-l-4 border-[#00c88a] bg-white p-4 text-[#14161c]">
             {check.prompt}
           </blockquote>
           <p className={`mt-5 ${ui.body}`}>{check.outro}</p>

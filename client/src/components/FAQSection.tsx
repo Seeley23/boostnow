@@ -129,7 +129,7 @@ export default function FAQSection({ title, description }: FAQSectionProps = {})
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       
-      <section className="py-20 bg-black">
+      <section className="py-20 bg-background">
         <div className="container max-w-4xl">
           {/* Header */}
           <motion.div
@@ -139,11 +139,11 @@ export default function FAQSection({ title, description }: FAQSectionProps = {})
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <p className="text-lime-400 text-sm font-semibold mb-2">NAJCZĘSTSZE PYTANIA</p>
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 text-center">
+            <p className="text-mint-ink text-sm font-semibold mb-2">NAJCZĘSTSZE PYTANIA</p>
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6 text-center">
               Odpowiedzi na Twoje <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">pytania</span>
             </h2>
-            <p className="text-gray-400 text-lg">
+            <p className="text-muted-foreground text-lg">
               Pozycjonowanie w Google, ChatGPT i Google AI Overviews: co robimy, ile to trwa i ile kosztuje.
             </p>
           </motion.div>
@@ -160,7 +160,7 @@ export default function FAQSection({ title, description }: FAQSectionProps = {})
                 className={`px-6 py-3 rounded-lg font-semibold transition-all ${
                   activeCategory === cat
                     ? "bg-lime-400 text-black"
-                    : "bg-gray-900 text-gray-300 hover:bg-gray-800"
+                    : "bg-card text-muted-foreground hover:bg-card"
                 }`}
               >
                 {cat === "services" && "Usługi"}
@@ -179,19 +179,19 @@ export default function FAQSection({ title, description }: FAQSectionProps = {})
               >
                 <button
                   onClick={() => setExpandedId(expandedId === item.id ? null : item.id)}
-                  className="w-full px-6 py-4 flex items-center justify-between bg-gray-900/50 hover:bg-gray-900 transition-colors"
+                  className="w-full px-6 py-4 flex items-center justify-between bg-card hover:bg-card transition-colors"
                 >
-                  <h3 className="text-left text-white font-semibold text-lg">{item.question}</h3>
+                  <h3 className="text-left text-foreground font-semibold text-lg">{item.question}</h3>
                   <ChevronDown
-                    className={`w-6 h-6 text-lime-400 flex-shrink-0 transition-transform ${
+                    className={`w-6 h-6 text-mint-ink flex-shrink-0 transition-transform ${
                       expandedId === item.id ? "rotate-180" : ""
                     }`}
                   />
                 </button>
 
                 {expandedId === item.id && (
-                  <div className="px-6 py-4 bg-black border-t border-gray-800">
-                    <p className="text-gray-300 leading-relaxed">{item.answer}</p>
+                  <div className="px-6 py-4 bg-background border-t border-gray-800">
+                    <p className="text-muted-foreground leading-relaxed">{item.answer}</p>
                   </div>
                 )}
               </div>
@@ -200,7 +200,7 @@ export default function FAQSection({ title, description }: FAQSectionProps = {})
 
           {/* CTA */}
           <div className="mt-16 text-center">
-            <p className="text-gray-400 mb-6">Nie ma tu Twojego pytania? Napisz: kontakt@boostnow.pl</p>
+            <p className="text-muted-foreground mb-6">Nie ma tu Twojego pytania? Napisz: kontakt@boostnow.pl</p>
             <a href="/audyt-ai-dla-sklepu" className="inline-block px-8 py-4 bg-lime-400 text-black font-bold rounded-lg hover:bg-lime-300 transition-colors">
               Zamów bezpłatny audyt
             </a>

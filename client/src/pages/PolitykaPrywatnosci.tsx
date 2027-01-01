@@ -3,7 +3,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 
 export default function PolitykaPrywatnosci() {
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-background text-foreground">
       <Helmet>
         <title>Polityka Prywatności | BoostNow - RODO & Ochrona Danych</title>
         <meta name="robots" content="index, follow" />
@@ -179,7 +179,7 @@ export default function PolitykaPrywatnosci() {
             </p>
           </section>
 
-          <p className="text-sm text-gray-400 mt-8">
+          <p className="text-sm text-muted-foreground mt-8">
             Ostatnia aktualizacja: 2 grudnia 2026
           </p>
         </div>

@@ -58,7 +58,7 @@ export default function VideoAnimationSection() {
   ];
 
   return (
-    <section className="relative py-24 overflow-hidden bg-black">
+    <section className="relative py-24 overflow-hidden bg-background">
       <div className="container">
         <motion.div
           initial="hidden"
@@ -70,7 +70,7 @@ export default function VideoAnimationSection() {
           {/* Main Heading */}
           <motion.h2 
             variants={itemVariants}
-            className="text-4xl md:text-5xl font-bold mb-12 leading-tight max-w-4xl text-white text-center"
+            className="text-4xl md:text-5xl font-bold mb-12 leading-tight max-w-4xl text-foreground text-center"
           >
             Pozycjonowanie w Google, ChatGPT i <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">Google AI</span>
           </motion.h2>
@@ -86,17 +86,17 @@ export default function VideoAnimationSection() {
                 href={service.href}
                 variants={cardVariants}
                 whileHover={{ y: -4, transition: { duration: 0.2 } }}
-                className="bg-gray-900/50 border border-gray-800 rounded-lg p-8 group cursor-pointer block text-left transition-all hover:border-lime-400/50"
+                className="bg-card border border-gray-800 rounded-lg p-8 group cursor-pointer block text-left transition-all hover:border-lime-400/50"
               >
                 <div className="flex items-start gap-4 mb-4">
                   <div className="w-10 h-10 rounded-lg bg-lime-400/20 flex items-center justify-center flex-shrink-0">
-                    <span className="text-lg font-bold text-lime-400">{service.number}</span>
+                    <span className="text-lg font-bold text-mint-ink">{service.number}</span>
                   </div>
-                  <h3 className="text-lg font-semibold text-lime-400 group-hover:text-lime-300 transition-colors">
+                  <h3 className="text-lg font-semibold text-mint-ink group-hover:text-mint-ink transition-colors">
                     {service.title}
                   </h3>
                 </div>
-                <p className="text-sm text-gray-400 group-hover:text-gray-300 transition-colors leading-relaxed">
+                <p className="text-sm text-muted-foreground group-hover:text-muted-foreground transition-colors leading-relaxed">
                   {service.desc}
                 </p>
               </motion.a>

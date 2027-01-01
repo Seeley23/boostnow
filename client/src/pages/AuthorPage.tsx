@@ -28,7 +28,7 @@ export default function AuthorPage() {
       <Navigation />
       <main className="container py-16 lg:py-24 max-w-3xl">
         <div className="mb-8">
-          <Link href="/" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+          <Link href="/" className="text-sm text-muted-foreground hover:text-mint-ink transition-colors">
             ← Strona główna
           </Link>
         </div>
@@ -45,7 +45,7 @@ export default function AuthorPage() {
               />
               <div>
                 <h1 className="text-3xl font-heading font-bold text-foreground">{AUTHOR.name}</h1>
-                <p className="text-primary font-medium mt-1">{AUTHOR.role}</p>
+                <p className="text-mint-ink font-medium mt-1">{AUTHOR.role}</p>
               </div>
             </div>
 
@@ -53,7 +53,7 @@ export default function AuthorPage() {
               href={AUTHOR.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary text-sm text-muted-foreground hover:text-primary transition-colors"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary text-sm text-muted-foreground hover:text-mint-ink transition-colors"
             >
               LinkedIn →
             </a>
@@ -111,22 +111,22 @@ export default function AuthorPage() {
               </p>
               <ul className="space-y-2 text-muted-foreground">
                 <li>
-                  <Link href="/blog/pozycjonowanie-geo" className="text-primary hover:underline">
+                  <Link href="/blog/pozycjonowanie-geo" className="text-mint-ink hover:underline">
                     Pozycjonowanie GEO – kompletny przewodnik
                   </Link>
                 </li>
                 <li>
-                  <Link href="/blog/jak-pojawic-sie-w-chatgpt" className="text-primary hover:underline">
+                  <Link href="/blog/jak-pojawic-sie-w-chatgpt" className="text-mint-ink hover:underline">
                     Jak zwiększyć widoczność w ChatGPT
                   </Link>
                 </li>
                 <li>
-                  <Link href="/blog/jak-zwiekszac-konwersje-ecommerce" className="text-primary hover:underline">
+                  <Link href="/blog/jak-zwiekszac-konwersje-ecommerce" className="text-mint-ink hover:underline">
                     Jak zwiększać konwersje w e-commerce
                   </Link>
                 </li>
                 <li>
-                  <Link href="/blog" className="text-primary hover:underline">
+                  <Link href="/blog" className="text-mint-ink hover:underline">
                     Wszystkie artykuły →
                   </Link>
                 </li>

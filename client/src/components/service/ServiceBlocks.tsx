@@ -38,7 +38,7 @@ export function ServiceHeader({ links, cta }: { links: { href: string; label: st
       <div className={`${ui.wide} flex flex-wrap items-center justify-between gap-x-4 gap-y-3`}>
         <Link href="/" className={`inline-flex rounded ${ui.focus}`} aria-label="BoostNow, strona główna">
           <span className="font-heading text-xl font-bold tracking-tight text-[#14161c]">
-            Boost<span className="bg-[#c7ff4e] px-0.5">Now</span>
+            Boost<span className="bg-[#00c88a] px-0.5">Now</span>
           </span>
         </Link>
         {links.length > 0 && (
@@ -48,7 +48,7 @@ export function ServiceHeader({ links, cta }: { links: { href: string; label: st
             ))}
           </nav>
         )}
-        <a href={`#${GEO_FORM_ID}`} className={`inline-flex min-h-10 items-center rounded-lg bg-[#0b1020] px-4 py-2 text-sm font-semibold text-[#c7ff4e] hover:bg-[#1c2340] ${ui.focus}`}>
+        <a href={`#${GEO_FORM_ID}`} className={`inline-flex min-h-10 items-center rounded-lg bg-[#0b1020] px-4 py-2 text-sm font-semibold text-[#00c88a] hover:bg-[#1c2340] ${ui.focus}`}>
           {cta}
         </a>
       </div>
@@ -103,7 +103,7 @@ export function BenefitsSection({ id, benefits, tone = "white" }: { id: string; 
         <ul className="mt-8 grid gap-5 sm:grid-cols-2">
           {benefits.items.map((it) => (
             <li key={it.title} className="rounded-xl border border-[#dcd8cf] bg-[#f7f5f0] p-5">
-              <h3 className="font-heading text-lg font-bold"><span aria-hidden="true" className="mr-2 bg-[#c7ff4e] px-1">✓</span>{it.title}</h3>
+              <h3 className="font-heading text-lg font-bold"><span aria-hidden="true" className="mr-2 bg-[#00c88a] px-1">✓</span>{it.title}</h3>
               <p className={`mt-2 ${ui.body}`}>{it.body}</p>
             </li>
           ))}
@@ -119,7 +119,7 @@ export function CtaBand({ copy }: { copy: CtaBandCopy }) {
       <div className={`${ui.wide} rounded-2xl bg-[#0b1020] px-6 py-8 text-[#f7f5f0] sm:px-10 sm:py-10`}>
         <p className="font-heading text-2xl font-bold leading-tight sm:text-3xl">{copy.h2}</p>
         <p className="mt-3 max-w-2xl text-[1.0625rem] leading-relaxed text-[#d9dce3]">{copy.body}</p>
-        <a href={`#${GEO_FORM_ID}`} className={`mt-6 inline-flex min-h-12 items-center justify-center rounded-lg bg-[#c7ff4e] px-7 py-3.5 text-base font-semibold text-[#0b1020] hover:bg-[#d8ff7d] ${ui.focus}`}>
+        <a href={`#${GEO_FORM_ID}`} className={`mt-6 inline-flex min-h-12 items-center justify-center rounded-lg bg-[#00c88a] px-7 py-3.5 text-base font-semibold text-[#0b1020] hover:bg-[#d8ff7d] ${ui.focus}`}>
           {copy.cta}
         </a>
       </div>
@@ -217,7 +217,7 @@ export function SampleAudit({ id, onlyCity, place = "w Olsztynie", tone = "paper
               aria-pressed={s.id === sample.id}
               onClick={() => setActive(s.id)}
               className={`min-h-11 rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${ui.focus} ${
-                s.id === sample.id ? "border-[#0b1020] bg-[#0b1020] text-[#c7ff4e]" : "border-[#bdb8ad] bg-white text-[#14161c] hover:border-[#0b1020]"
+                s.id === sample.id ? "border-[#0b1020] bg-[#0b1020] text-[#00c88a]" : "border-[#bdb8ad] bg-white text-[#14161c] hover:border-[#0b1020]"
               }`}
             >
               {s.label}
@@ -258,7 +258,7 @@ function PackCard({ p, featured }: { p: Pack; featured: boolean }) {
     <li className={`flex flex-col rounded-xl p-6 ${featured ? "border-2 border-[#0b1020] bg-white shadow-sm" : "border border-[#dcd8cf] bg-white"}`}>
       <h3 className="font-heading text-xl font-bold">{p.name}</h3>
       <p className="mt-3 font-heading text-3xl font-bold">
-        <mark className="bg-[#c7ff4e] px-1 text-[#14161c]">{p.price}</mark>
+        <mark className="bg-[#00c88a] px-1 text-[#14161c]">{p.price}</mark>
       </p>
       <p className={`mt-1 ${ui.muted}`}>{p.priceNote}</p>
       <p className="mt-4 text-[#3a3e48]">{p.body}</p>

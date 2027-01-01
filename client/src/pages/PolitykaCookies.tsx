@@ -3,7 +3,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 
 export default function PolitykaCookies() {
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-background text-foreground">
       <Helmet>
         <title>Polityka Cookies | BoostNow - Pliki cookies & Zgody</title>
         <meta name="robots" content="index, follow" />
@@ -62,7 +62,7 @@ export default function PolitykaCookies() {
               <li><strong>Manus Analytics:</strong> analiza ruchu na Stronie, liczba odwiedzin, źródła ruchu</li>
               <li><strong>Google Analytics:</strong> analiza zachowań użytkowników, najpopularniejsze strony</li>
             </ul>
-            <p className="text-sm text-gray-400">
+            <p className="text-sm text-muted-foreground">
               Dane zbierane przez cookies analityczne są anonimowe i nie identyfikują użytkownika.
             </p>
 
@@ -151,7 +151,7 @@ export default function PolitykaCookies() {
             </p>
           </section>
 
-          <p className="text-sm text-gray-400 mt-8">
+          <p className="text-sm text-muted-foreground mt-8">
             Ostatnia aktualizacja: {new Date().toLocaleDateString('pl-PL')}
           </p>
         </div>

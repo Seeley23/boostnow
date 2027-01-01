@@ -137,14 +137,14 @@ export default function TestimonialsSection() {
           transition={{ duration: 0.6 }}
           className="text-center max-w-3xl mx-auto mb-14"
         >
-          <p className="text-lime-400 text-sm font-semibold mb-2">REKOMENDACJE</p>
-          <h2 id="rekomendacje-title" className="text-4xl md:text-5xl font-bold text-white mb-6">
+          <p className="text-mint-ink text-sm font-semibold mb-2">REKOMENDACJE</p>
+          <h2 id="rekomendacje-title" className="text-4xl md:text-5xl font-bold text-foreground mb-6">
             Opinie o założycielu{" "}
             <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">
               BoostNow
             </span>
           </h2>
-          <p className="text-gray-400 text-lg">
+          <p className="text-muted-foreground text-lg">
             Rekomendacje z LinkedIn od przełożonych, współpracowników i partnerów.
           </p>
         </motion.div>
@@ -174,7 +174,7 @@ export default function TestimonialsSection() {
                 transition={{ type: "spring", stiffness: 260, damping: 26 }}
                 style={{ zIndex: testimonials.length - depth, touchAction: "pan-y" }}
                 aria-hidden={isTop ? undefined : true}
-                className={`absolute inset-0 m-0 flex flex-col rounded-2xl border border-white/15 bg-gradient-to-br from-[#161d30] to-[#0b0f1a] p-6 shadow-[0_20px_50px_-15px_rgba(0,0,0,0.8)] ${
+                className={`absolute inset-0 m-0 flex flex-col rounded-2xl border border-border bg-gradient-to-br from-[#161d30] to-[#0b0f1a] p-6 shadow-[0_20px_50px_-15px_rgba(0,0,0,0.8)] ${
                   isTop ? "cursor-grab" : "pointer-events-none"
                 }`}
               >
@@ -190,8 +190,8 @@ export default function TestimonialsSection() {
                     className="h-14 w-14 shrink-0 rounded-full border-2 border-lime-400/50 object-cover"
                   />
                   <div className="min-w-0">
-                    <figcaption className="font-heading font-semibold text-white truncate">{t.name}</figcaption>
-                    <p className="text-xs text-lime-400 line-clamp-2">{t.role}</p>
+                    <figcaption className="font-heading font-semibold text-foreground truncate">{t.name}</figcaption>
+                    <p className="text-xs text-mint-ink line-clamp-2">{t.role}</p>
                   </div>
                 </div>
                 <blockquote className="flex-1 text-[15px] leading-relaxed text-gray-200 italic overflow-hidden">
@@ -211,18 +211,18 @@ export default function TestimonialsSection() {
           <button
             type="button"
             onClick={bringLastToFront}
-            className="rounded-lg border border-border p-2.5 text-gray-300 hover:text-white hover:border-lime-400 transition-colors"
+            className="rounded-lg border border-border p-2.5 text-muted-foreground hover:text-foreground hover:border-lime-400 transition-colors"
             aria-label="Poprzednia rekomendacja"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
-          <p className="text-sm text-gray-400 tabular-nums" aria-live="polite">
+          <p className="text-sm text-muted-foreground tabular-nums" aria-live="polite">
             {top + 1} / {testimonials.length}
           </p>
           <button
             type="button"
             onClick={sendTopToBack}
-            className="rounded-lg border border-border p-2.5 text-gray-300 hover:text-white hover:border-lime-400 transition-colors"
+            className="rounded-lg border border-border p-2.5 text-muted-foreground hover:text-foreground hover:border-lime-400 transition-colors"
             aria-label="Następna rekomendacja"
           >
             <ArrowRight className="w-4 h-4" />
@@ -235,7 +235,7 @@ export default function TestimonialsSection() {
             href={LINKEDIN_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm text-lime-400 hover:text-lime-300 transition-colors"
+            className="inline-flex items-center gap-2 text-sm text-mint-ink hover:text-mint-ink transition-colors"
           >
             Zobacz wszystkie rekomendacje na LinkedIn
             <ExternalLink className="w-4 h-4" />
