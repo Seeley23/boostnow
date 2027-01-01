@@ -26,7 +26,7 @@ Wyobraź sobie sklep rowerowy w Olsztynie (przykład wymyślony, dla ilustracji)
 
 Sklep z niekompletnymi albo sprzecznymi danymi odpada na starcie. Właściciel tego nie widzi, bo na stronie wszystko wygląda dobrze. Dziś sprawdzisz, gdzie dane się rozjeżdżają.
 
-<!-- BRAK (autor): 1–2 zdania w pierwszej osobie z datą: jaki test na własnym lub klienckim sklepie pokazał rozjazd między stroną a listą produktów (zrzut ekranu z datą). Bez faktu nie piszemy anegdoty. -->
+**Sprawdziliśmy to na własnej stronie.** 1 stycznia 2027 plik robots.txt boostnow.pl wpuszczał roboty AI, a serwer odpowiadał trzem z nich kodem 403. Test poszedł z adresu spoza firm, które robią te roboty, więc prawdziwe roboty mogą dostać inną odpowiedź.
 
 ---
 
