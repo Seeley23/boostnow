@@ -188,11 +188,9 @@
     }
   }
   
+  /* Miętowy akcent w nagłówkach (dawniej gradient z limonką). Tekst używa --mint-ink, żeby miał kontrast na jasnym tle. */
   .text-gradient-lime {
-    background: linear-gradient(135deg, oklch(0.89 0.23 128) 0%, oklch(0.82 0.18 168) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: var(--mint-ink);
   }
   
   .bg-gradient-dark {
