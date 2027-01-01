@@ -11,6 +11,7 @@ import websiteData from '../data/blog/website-cms.json';
 
 const LIME = "#00c88a";
 const NAVY = "#0b1020";
+const MINT_INK = "#006e4c";
 
 const LOCAL_SEO: Record<string, { title: string; description: string; city: string }> = {
   olsztyn: {
@@ -69,7 +70,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
   return (
     <div
       className="border-b cursor-pointer"
-      style={{ borderColor: "rgba(247,248,250,0.1)" }}
+      style={{ borderColor: "rgba(11,16,32,0.1)" }}
       onClick={() => setOpen(!open)}
     >
       <div className="flex justify-between items-center py-5 gap-4">
@@ -77,8 +78,8 @@ function FAQItem({ q, a }: { q: string; a: string }) {
         <span
           className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-lg font-bold transition-transform duration-300"
           style={{
-            background: "rgba(199,255,78,0.12)",
-            color: LIME,
+            background: "rgba(0,200,138,0.12)",
+            color: MINT_INK,
             transform: open ? "rotate(45deg)" : "rotate(0deg)",
           }}
         >
@@ -91,7 +92,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
         transition={{ duration: 0.3 }}
         className="overflow-hidden"
       >
-        <p className="pb-5 text-sm leading-relaxed" style={{ color: "rgba(247,248,250,0.6)" }}>
+        <p className="pb-5 text-sm leading-relaxed" style={{ color: "rgba(11,16,32,0.6)" }}>
           {a}
         </p>
       </motion.div>
@@ -162,7 +163,7 @@ const DynamicPage: React.FC = () => {
   const isHome = page?.slug === 'home';
 
   return (
-    <div style={{ background: NAVY, color: "#f7f8fa" }} className="min-h-screen">
+    <div style={{ background: "#f7f8fa", color: NAVY }} className="min-h-screen">
       <Helmet>
         <title>{seoTitle}</title>
         <meta name="robots" content="index, follow" />
@@ -200,7 +201,7 @@ const DynamicPage: React.FC = () => {
           <section className="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden">
             <div
               className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] rounded-full blur-[120px] pointer-events-none"
-              style={{ background: "rgba(199,255,78,0.07)" }}
+              style={{ background: "rgba(0,200,138,0.07)" }}
             />
             <div className="container max-w-5xl mx-auto px-6 relative z-10">
               <FadeIn>
@@ -208,9 +209,9 @@ const DynamicPage: React.FC = () => {
                   <span
                     className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold tracking-widest uppercase"
                     style={{
-                      background: "rgba(199,255,78,0.1)",
-                      border: "1px solid rgba(199,255,78,0.3)",
-                      color: LIME,
+                      background: "rgba(0,200,138,0.1)",
+                      border: "1px solid rgba(0,200,138,0.3)",
+                      color: MINT_INK,
                     }}
                   >
                     {pageName}
@@ -233,7 +234,7 @@ const DynamicPage: React.FC = () => {
           </section>
 
           {page?.sections?.filter((s: any) => s.type !== 'Hero' && s.type !== 'FAQ' && s.type !== 'Contact').map((section: any, idx: number) => (
-            <section key={idx} className="py-24 border-t" style={{ borderColor: "rgba(247,248,250,0.05)" }}>
+            <section key={idx} className="py-24 border-t" style={{ borderColor: "rgba(11,16,32,0.05)" }}>
               <div className="container max-w-4xl mx-auto px-6">
                 <FadeIn>
                   <h2 className="text-3xl md:text-5xl font-black mb-6 text-foreground leading-tight">
@@ -243,8 +244,8 @@ const DynamicPage: React.FC = () => {
                     {section.content || 'To kluczowy element strategii GEO i SEO, który zwiększa cytowalność Twojej marki w ChatGPT, Perplexity i Google AI Overviews.'}
                   </LeadFirst>
                   {section.stats && (
-                    <div className="mt-10 p-8 rounded-2xl border" style={{ background: "rgba(199,255,78,0.04)", borderColor: "rgba(199,255,78,0.18)" }}>
-                      <span className="text-4xl font-black block mb-2" style={{ color: LIME }}>{section.stats}</span>
+                    <div className="mt-10 p-8 rounded-2xl border" style={{ background: "rgba(0,200,138,0.04)", borderColor: "rgba(0,200,138,0.18)" }}>
+                      <span className="text-4xl font-black block mb-2" style={{ color: MINT_INK }}>{section.stats}</span>
                     </div>
                   )}
                   {(slug === 'olsztyn' || slug?.includes('seo') || slug === 'aio') && idx === 0 && (
@@ -283,7 +284,7 @@ const DynamicPage: React.FC = () => {
           ))}
 
           {faqs.length > 0 && (
-            <section className="py-24 border-t" style={{ borderColor: "rgba(247,248,250,0.05)" }}>
+            <section className="py-24 border-t" style={{ borderColor: "rgba(11,16,32,0.05)" }}>
               <div className="container max-w-3xl mx-auto px-6">
                 <FadeIn>
                   <h2 className="text-3xl md:text-5xl font-black mb-12 text-foreground text-center">FAQ</h2>
@@ -297,7 +298,7 @@ const DynamicPage: React.FC = () => {
             </section>
           )}
 
-          <section className="py-24 border-t" style={{ borderColor: "rgba(247,248,250,0.05)" }}>
+          <section className="py-24 border-t" style={{ borderColor: "rgba(11,16,32,0.05)" }}>
             <div className="container max-w-4xl mx-auto px-6">
               <div className="bg-card p-8 md:p-12 rounded-3xl border border-border">
                 <FadeIn>

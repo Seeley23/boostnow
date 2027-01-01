@@ -108,11 +108,11 @@ const BlogPage: React.FC = () => {
       <div className="px-4 sm:px-6 lg:px-8 py-4">
         <div className="max-w-6xl mx-auto">
           <nav className="flex items-center gap-2 text-sm text-muted-foreground" aria-label="Breadcrumb">
-            <Link href="/" className="hover:text-[#00c88a] transition">
+            <Link href="/" className="hover:text-mint-ink transition">
               Strona główna
             </Link>
             <span>/</span>
-            <span className="text-[#00c88a]">Blog</span>
+            <span className="text-mint-ink">Blog</span>
           </nav>
         </div>
       </div>
@@ -147,12 +147,12 @@ const BlogPage: React.FC = () => {
                 className="bg-card rounded-xl p-6 border border-border hover:border-[#00c88a]/60 transition group flex flex-col"
               >
                 <div className="flex items-start justify-between mb-4">
-                  <span className="text-[#00c88a] font-bold text-sm">#{article.id}</span>
+                  <span className="text-mint-ink font-bold text-sm">#{article.id}</span>
                   {article.date && <time dateTime={article.date} className="text-xs text-muted-foreground">{article.date}</time>}
                 </div>
 
                 <Link href={`/blog/${getArticleUrlPart(article)}`} className="block group">
-                  <h2 className="text-lg font-bold text-foreground mb-3 group-hover:text-[#00c88a] transition line-clamp-2">
+                  <h2 className="text-lg font-bold text-foreground mb-3 group-hover:text-mint-ink transition line-clamp-2">
                     {article.title}
                   </h2>
                 </Link>
@@ -169,7 +169,7 @@ const BlogPage: React.FC = () => {
                     .map((anchor) => (
                     <span
                       key={anchor}
-                      className="text-xs bg-[#00c88a]/10 border border-[#00c88a]/20 text-[#00c88a] px-2 py-1 rounded"
+                      className="text-xs bg-[#00c88a]/10 border border-[#00c88a]/20 text-mint-ink px-2 py-1 rounded"
                     >
                       {anchor}
                     </span>
@@ -187,7 +187,7 @@ const BlogPage: React.FC = () => {
                   )}
                 </div>
 
-                <Link href={`/blog/${getArticleUrlPart(article)}`} className="block mt-4 text-[#00c88a] font-medium text-sm hover:underline">
+                <Link href={`/blog/${getArticleUrlPart(article)}`} className="block mt-4 text-mint-ink font-medium text-sm hover:underline">
                   Czytaj artykuł →
                 </Link>
               </motion.article>

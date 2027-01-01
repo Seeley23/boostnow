@@ -60,7 +60,7 @@ export function BlogRating({ articleId }: BlogRatingProps) {
         aria-label={`${star} gwiazdek`}
       >
         {(hoverRating >= star || selectedRating >= star) ? (
-          <span className="text-[#00c88a]">★</span>
+          <span className="text-mint-ink">★</span>
         ) : (
           <span className="text-gray-600">☆</span>
         )}
@@ -71,7 +71,7 @@ export function BlogRating({ articleId }: BlogRatingProps) {
   if (submitted) {
     return (
       <div className="bg-card border border-[#00c88a]/20 rounded-lg p-6 text-center">
-        <div className="text-[#00c88a] text-5xl mb-3">✓</div>
+        <div className="text-mint-ink text-5xl mb-3">✓</div>
         <h3 className="text-xl font-bold text-foreground mb-2">Dziękujemy za ocenę!</h3>
         <p className="text-muted-foreground">
           Twoja opinia pomaga nam tworzyć lepsze treści.
@@ -79,7 +79,7 @@ export function BlogRating({ articleId }: BlogRatingProps) {
         {stats && stats.totalRatings > 0 && (
           <div className="mt-4 pt-4 border-t border-gray-800">
             <p className="text-sm text-muted-foreground">
-              Średnia ocena: <span className="text-[#00c88a] font-bold">{stats.averageRating}/5</span> ({stats.totalRatings} {stats.totalRatings === 1 ? 'ocena' : 'ocen'})
+              Średnia ocena: <span className="text-mint-ink font-bold">{stats.averageRating}/5</span> ({stats.totalRatings} {stats.totalRatings === 1 ? 'ocena' : 'ocen'})
             </p>
           </div>
         )}
@@ -97,7 +97,7 @@ export function BlogRating({ articleId }: BlogRatingProps) {
       {stats && stats.totalRatings > 0 && (
         <div className="mb-4 pb-4 border-b border-gray-800">
           <p className="text-sm text-muted-foreground">
-            Średnia ocena: <span className="text-[#00c88a] font-bold">{stats.averageRating}/5</span> ({stats.totalRatings} {stats.totalRatings === 1 ? 'ocena' : stats.totalRatings < 5 ? 'oceny' : 'ocen'})
+            Średnia ocena: <span className="text-mint-ink font-bold">{stats.averageRating}/5</span> ({stats.totalRatings} {stats.totalRatings === 1 ? 'ocena' : stats.totalRatings < 5 ? 'oceny' : 'ocen'})
           </p>
         </div>
       )}
