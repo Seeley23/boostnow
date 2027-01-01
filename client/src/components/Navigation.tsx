@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { ChevronDown, Menu, Moon, Sun, X } from "lucide-react";
 import { useOptionalTheme } from "@/contexts/ThemeContext";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import { visibleServiceGroups as serviceGroups } from "@/data/services-menu";
 
 const navItems = [
@@ -15,7 +16,6 @@ const navItems = [
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
   const { theme, toggleTheme } = useOptionalTheme();
-  const themeLabel = theme === "dark" ? "Włącz jasny motyw" : "Włącz ciemny motyw";
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [servicesOpen, setServicesOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
@@ -186,17 +186,7 @@ export default function Navigation() {
               ))}
             </div>
 
-            {toggleTheme && (
-              <button
-                type="button"
-                onClick={toggleTheme}
-                aria-label={themeLabel}
-                title={themeLabel}
-                className="hidden lg:inline-flex flex-shrink-0 h-10 w-10 items-center justify-center rounded-lg border border-border text-foreground/70 hover:text-foreground hover:bg-muted transition-colors"
-              >
-                {theme === "dark" ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}
-              </button>
-            )}
+            <ThemeToggle className="hidden lg:inline-flex" />
             <button
               onClick={() => scrollToSection("#contact")}
               className="hidden lg:inline-flex flex-shrink-0 px-6 py-2 bg-gradient-to-r from-lime-400 to-lime-300 text-black rounded-lg font-medium hover:opacity-90 transition-opacity whitespace-nowrap"
