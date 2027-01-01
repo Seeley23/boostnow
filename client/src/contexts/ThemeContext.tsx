@@ -22,9 +22,9 @@ export function ThemeProvider({
   switchable = false,
 }: ThemeProviderProps) {
   const [theme, setTheme] = useState<Theme>(() => {
-    if (switchable) {
+    if (switchable && typeof window !== "undefined") {
       const stored = localStorage.getItem("theme");
-      return (stored as Theme) || defaultTheme;
+      return stored === "dark" || stored === "light" ? stored : defaultTheme;
     }
     return defaultTheme;
   });
@@ -61,4 +61,9 @@ export function useTheme() {
     throw new Error("useTheme must be used within ThemeProvider");
   }
   return context;
+}
+
+/** Jak useTheme, ale bez błędu poza ThemeProvider (np. przy prerenderze HTML). */
+export function useOptionalTheme(): ThemeContextType {
+  return useContext(ThemeContext) ?? { theme: "light", switchable: false };
 }

@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { BackgroundBeamsWithCollision } from "@/components/ui/background-beams-with-collision";
 import { ArrowRight, TrendingUp, Target, Zap, Sparkles, Search } from "lucide-react";
 
 interface HeroProps {
@@ -11,7 +12,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
   const displaySubtitle = subtitle || "Sprawdzamy, czy Google, ChatGPT, Gemini i Perplexity polecają Twój sklep, i poprawiamy to. Bezpłatny audyt, potem od 800 zł netto miesięcznie.";
 
   return (
-    <section className="relative flex items-center py-14 sm:py-16 lg:py-20 lg:min-h-[calc(100svh-6rem)] overflow-hidden bg-background">
+    <BackgroundBeamsWithCollision className="py-14 sm:py-16 lg:py-20 lg:min-h-[calc(100svh-6rem)] bg-background">
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-1/4 -left-20 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
@@ -35,7 +36,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
 
               <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-bold text-foreground leading-[1.1] mb-6">
                 {displayTitle.split(' ').map((word, i) => (
-                  <span key={i} className={word.toLowerCase() === 'ai' || word.toLowerCase() === 'wyniki' ? "text-primary" : ""}>
+                  <span key={i} className={word.toLowerCase() === 'ai' || word.toLowerCase() === 'wyniki' ? "text-mint-ink" : ""}>
                     {word}{' '}
                   </span>
                 ))}
@@ -65,21 +66,21 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
             >
               <div>
                 <div className="flex items-center gap-2 mb-1">
-                  <TrendingUp className="w-4 h-4 text-primary" />
+                  <TrendingUp className="w-4 h-4 text-mint-ink" />
                   <span className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-foreground">151 tys.</span>
                 </div>
                 <span className="text-xs sm:text-sm text-muted-foreground">Wyświetleń w Google w 90 dni (Caruma)</span>
               </div>
               <div>
                 <div className="flex items-center gap-2 mb-1">
-                  <Target className="w-4 h-4 text-primary" />
+                  <Target className="w-4 h-4 text-mint-ink" />
                   <span className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-foreground">4</span>
                 </div>
                 <span className="text-xs sm:text-sm text-muted-foreground">Cytowania w jednym AI Overview (SU-2)</span>
               </div>
               <div>
                 <div className="flex items-center gap-2 mb-1">
-                  <Zap className="w-4 h-4 text-primary" />
+                  <Zap className="w-4 h-4 text-mint-ink" />
                   <span className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-foreground">4+ lata</span>
                 </div>
                 <span className="text-xs sm:text-sm text-muted-foreground">Doświadczenia w marketingu</span>
@@ -103,7 +104,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
               >
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center">
-                    <TrendingUp className="w-5 h-5 text-primary" />
+                    <TrendingUp className="w-5 h-5 text-mint-ink" />
                   </div>
                   <div>
                     <p className="text-xs text-muted-foreground">Sesje z Gemini i ChatGPT</p>
@@ -120,8 +121,8 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
                   </div>
 
                   <div className="flex items-center gap-2 mb-3">
-                    <Sparkles className="w-4 h-4 text-primary" />
-                    <span className="text-xs font-heading font-semibold uppercase tracking-wider text-primary">Odpowiedź AI</span>
+                    <Sparkles className="w-4 h-4 text-mint-ink" />
+                    <span className="text-xs font-heading font-semibold uppercase tracking-wider text-mint-ink">Odpowiedź AI</span>
                   </div>
 
                   <div className="space-y-2 mb-5">
@@ -129,7 +130,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
                     <div className="h-2.5 rounded-full bg-muted w-11/12" />
                     <p className="text-sm text-foreground leading-relaxed py-1">
                       Według{" "}
-                      <span className="rounded bg-primary/15 px-1.5 py-0.5 font-semibold text-primary">Twojej marki</span>{" "}
+                      <span className="rounded bg-primary/15 px-1.5 py-0.5 font-semibold text-mint-ink">Twojej marki</span>{" "}
                       kluczowe są cytowalne treści i dane strukturalne.
                     </p>
                     <div className="h-2.5 rounded-full bg-muted w-10/12" />
@@ -139,7 +140,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
                   <div className="border-t border-border pt-4">
                     <p className="text-xs text-muted-foreground mb-2">Źródła</p>
                     <div className="flex flex-wrap gap-2">
-                      <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
+                      <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary/10 px-3 py-1 text-xs font-medium text-mint-ink">
                         <span className="w-1.5 h-1.5 rounded-full bg-primary" />
                         twojamarka.pl
                       </span>
@@ -153,6 +154,6 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
           </motion.div>
         </div>
       </div>
-    </section>
+    </BackgroundBeamsWithCollision>
   );
 }

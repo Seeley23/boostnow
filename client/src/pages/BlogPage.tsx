@@ -107,12 +107,12 @@ const BlogPage: React.FC = () => {
 
       <div className="px-4 sm:px-6 lg:px-8 py-4">
         <div className="max-w-6xl mx-auto">
-          <nav className="flex items-center gap-2 text-sm text-gray-400" aria-label="Breadcrumb">
-            <Link href="/" className="hover:text-[#c7ff4e] transition">
+          <nav className="flex items-center gap-2 text-sm text-muted-foreground" aria-label="Breadcrumb">
+            <Link href="/" className="hover:text-mint-ink transition">
               Strona główna
             </Link>
             <span>/</span>
-            <span className="text-[#c7ff4e]">Blog</span>
+            <span className="text-mint-ink">Blog</span>
           </nav>
         </div>
       </div>
@@ -125,10 +125,10 @@ const BlogPage: React.FC = () => {
             transition={{ duration: 0.6 }}
             className="text-center"
           >
-            <h1 className="text-4xl sm:text-5xl font-bold text-white mb-4">
+            <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-4">
               Blog o GEO, AEO i SEO
             </h1>
-            <p className="text-gray-400 text-lg max-w-2xl mx-auto mb-6">
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto mb-6">
               Poradniki dla właścicieli sklepów i firm: jak pojawić się w ChatGPT, w Google AI Overviews i wysoko w wynikach Google.
             </p>
           </motion.div>
@@ -144,20 +144,20 @@ const BlogPage: React.FC = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: index * 0.05 }}
-                className="bg-card rounded-xl p-6 border border-border hover:border-[#c7ff4e]/60 transition group flex flex-col"
+                className="bg-card rounded-xl p-6 border border-border hover:border-[#00c88a]/60 transition group flex flex-col"
               >
                 <div className="flex items-start justify-between mb-4">
-                  <span className="text-[#c7ff4e] font-bold text-sm">#{article.id}</span>
-                  {article.date && <time dateTime={article.date} className="text-xs text-gray-400">{article.date}</time>}
+                  <span className="text-mint-ink font-bold text-sm">#{article.id}</span>
+                  {article.date && <time dateTime={article.date} className="text-xs text-muted-foreground">{article.date}</time>}
                 </div>
 
                 <Link href={`/blog/${getArticleUrlPart(article)}`} className="block group">
-                  <h2 className="text-lg font-bold text-white mb-3 group-hover:text-[#c7ff4e] transition line-clamp-2">
+                  <h2 className="text-lg font-bold text-foreground mb-3 group-hover:text-mint-ink transition line-clamp-2">
                     {article.title}
                   </h2>
                 </Link>
 
-                <p className="text-gray-400 text-sm mb-4 line-clamp-2">
+                <p className="text-muted-foreground text-sm mb-4 line-clamp-2">
                   {article.meta_description}
                 </p>
 
@@ -169,14 +169,14 @@ const BlogPage: React.FC = () => {
                     .map((anchor) => (
                     <span
                       key={anchor}
-                      className="text-xs bg-[#c7ff4e]/10 border border-[#c7ff4e]/20 text-[#c7ff4e] px-2 py-1 rounded"
+                      className="text-xs bg-[#00c88a]/10 border border-[#00c88a]/20 text-mint-ink px-2 py-1 rounded"
                     >
                       {anchor}
                     </span>
                   ))}
                 </div>
 
-                <div className="flex items-center justify-between text-xs text-gray-400 pt-4 border-t border-gray-700">
+                <div className="flex items-center justify-between text-xs text-muted-foreground pt-4 border-t border-border">
                   {article.word_count ? (
                     <>
                       <span>{article.word_count} słów</span>
@@ -187,7 +187,7 @@ const BlogPage: React.FC = () => {
                   )}
                 </div>
 
-                <Link href={`/blog/${getArticleUrlPart(article)}`} className="block mt-4 text-[#c7ff4e] font-medium text-sm hover:underline">
+                <Link href={`/blog/${getArticleUrlPart(article)}`} className="block mt-4 text-mint-ink font-medium text-sm hover:underline">
                   Czytaj artykuł →
                 </Link>
               </motion.article>
@@ -199,7 +199,7 @@ const BlogPage: React.FC = () => {
               <button
                 onClick={() => setCurrentPage(Math.max(1, currentPage - 1))}
                 disabled={currentPage === 1}
-                className="px-4 py-2 rounded-lg bg-gray-800 text-gray-300 disabled:opacity-50 disabled:cursor-not-allowed hover:bg-gray-700 transition"
+                className="px-4 py-2 rounded-lg bg-card text-muted-foreground disabled:opacity-50 disabled:cursor-not-allowed hover:bg-gray-700 transition"
               >
                 ← Poprzednia
               </button>
@@ -212,8 +212,8 @@ const BlogPage: React.FC = () => {
                     aria-current={currentPage === page ? 'page' : undefined}
                     className={`shrink-0 min-w-10 h-10 rounded-lg font-medium transition ${
                       currentPage === page
-                        ? 'bg-[#c7ff4e] text-[#0b1020]'
-                        : 'bg-gray-800 text-gray-300 hover:bg-gray-700'
+                        ? 'bg-[#00c88a] text-[#0b1020]'
+                        : 'bg-card text-muted-foreground hover:bg-gray-700'
                     }`}
                   >
                     {page}
@@ -224,7 +224,7 @@ const BlogPage: React.FC = () => {
               <button
                 onClick={() => setCurrentPage(Math.min(totalPages, currentPage + 1))}
                 disabled={currentPage === totalPages}
-                className="px-4 py-2 rounded-lg bg-gray-800 text-gray-300 disabled:opacity-50 disabled:cursor-not-allowed hover:bg-gray-700 transition"
+                className="px-4 py-2 rounded-lg bg-card text-muted-foreground disabled:opacity-50 disabled:cursor-not-allowed hover:bg-gray-700 transition"
               >
                 Następna →
               </button>

@@ -36,7 +36,7 @@ export default function AuditPreview() {
             <div className={`mt-6 pt-5 ${ui.rule}`}>
               <p className={ui.eyebrow}>{PREVIEW.priorityLabel}</p>
               <p className="mt-2 text-[#14161c]">
-                <span className="bg-[#c7ff4e] px-1 box-decoration-clone">{PREVIEW.priority}</span>
+                <span className="bg-[#00c88a] px-1 box-decoration-clone">{PREVIEW.priority}</span>
               </p>
             </div>
           </div>

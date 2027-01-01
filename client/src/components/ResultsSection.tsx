@@ -110,7 +110,7 @@ export default function ResultsSection({ title, description }: ResultsSectionPro
           transition={{ duration: 0.6 }}
           className="text-center max-w-3xl mx-auto mb-12"
         >
-          <span className="inline-block text-sm font-medium text-primary tracking-wider uppercase mb-4">
+          <span className="inline-block text-sm font-medium text-mint-ink tracking-wider uppercase mb-4">
             Rezultaty
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
@@ -136,7 +136,7 @@ export default function ResultsSection({ title, description }: ResultsSectionPro
                 const hidden = copy > 0;
                 const tileClass = [
                   "logo-tile mr-4 h-16 px-6 rounded-xl flex items-center justify-center shrink-0 border transition-all duration-300",
-                  item.dark ? "bg-[#0b0d14] border-white/10" : "bg-white border-transparent",
+                  item.dark ? "bg-[#0b0d14] border-border" : "bg-white border-transparent",
                   selected ? "is-selected ring-2 ring-primary" : "",
                 ].join(" ");
                 const inner = item.logo ? (
@@ -205,7 +205,7 @@ export default function ResultsSection({ title, description }: ResultsSectionPro
                     <div className="flex items-start justify-between gap-4 mb-6">
                       <div>
                         <p className="font-heading font-semibold text-foreground">{openStudy.client}</p>
-                        <p className="text-sm text-primary">{openStudy.industry}</p>
+                        <p className="text-sm text-mint-ink">{openStudy.industry}</p>
                       </div>
                       <button
                         type="button"
@@ -234,14 +234,14 @@ export default function ResultsSection({ title, description }: ResultsSectionPro
 
                   {/* Right side - Results */}
                   <div className="lg:col-span-5 bg-secondary/30 p-6 lg:p-8 flex flex-col justify-center">
-                    <h3 className="text-xs font-medium text-primary uppercase tracking-wider mb-6">
+                    <h3 className="text-xs font-medium text-mint-ink uppercase tracking-wider mb-6">
                       Wyniki
                     </h3>
                     <div className="space-y-4">
                       {openStudy.results.map((result, idx) => (
                         <div key={idx} className="flex items-center justify-between gap-4">
                           <span className="text-sm text-muted-foreground">{result.label}</span>
-                          <span className="font-heading font-bold text-2xl text-primary whitespace-nowrap shrink-0">
+                          <span className="font-heading font-bold text-2xl text-mint-ink whitespace-nowrap shrink-0">
                             {result.value}
                           </span>
                         </div>
@@ -264,7 +264,7 @@ export default function ResultsSection({ title, description }: ResultsSectionPro
                 href={site.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-full border border-border px-4 py-2 text-sm text-foreground hover:border-primary hover:text-primary transition-colors"
+                className="rounded-full border border-border px-4 py-2 text-sm text-foreground hover:border-primary hover:text-mint-ink transition-colors"
               >
                 {site.name}
               </a>

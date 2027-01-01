@@ -105,11 +105,11 @@ export default function CookieBanner() {
           <div className="relative bg-card/95 backdrop-blur-md border border-border rounded-xl shadow-2xl p-4 md:px-5 md:py-4">
             <div className="flex flex-col md:flex-row md:items-center gap-3 md:gap-5">
               <div className="flex items-start gap-3 flex-1 pr-6 md:pr-0">
-                <Cookie className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                <Cookie className="w-5 h-5 text-mint-ink shrink-0 mt-0.5" />
                 <p className="text-sm text-muted-foreground leading-snug">
                   <span className="font-semibold text-foreground">Używamy plików cookies</span>{" "}
                   do działania strony i analizy ruchu. Niezbędne są zawsze aktywne.{" "}
-                  <Link href="/polityka-cookies" className="text-primary underline underline-offset-2 hover:no-underline">
+                  <Link href="/polityka-cookies" className="text-mint-ink underline underline-offset-2 hover:no-underline">
                     Polityka cookies
                   </Link>
                 </p>

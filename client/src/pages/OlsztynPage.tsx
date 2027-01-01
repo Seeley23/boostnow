@@ -54,7 +54,7 @@ export default function OlsztynPage() {
             </h1>
             <p className={`mt-5 ${ui.body}`}>{OLSZTYN_HERO.lead}</p>
             <p className="mt-5 text-lg font-semibold">
-              <mark className="bg-[#c7ff4e] px-1 text-[#14161c]">{OLSZTYN_HERO.price}</mark>
+              <mark className="bg-[#00c88a] px-1 text-[#14161c]">{OLSZTYN_HERO.price}</mark>
             </p>
             <div className="mt-8">
               <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{OLSZTYN_HERO.cta}</a>

@@ -11,7 +11,7 @@ interface LeadFirstProps {
  */
 export function LeadFirst({ children, className = '' }: LeadFirstProps) {
   return (
-    <p className={`text-lg md:text-xl leading-relaxed mb-6 ${className}`} style={{ color: 'rgba(247,248,250,0.75)' }}>
+    <p className={`text-lg md:text-xl leading-relaxed mb-6 ${className}`} style={{ color: 'color-mix(in srgb, var(--foreground) 75%, transparent)' }}>
       {children}
     </p>
   );

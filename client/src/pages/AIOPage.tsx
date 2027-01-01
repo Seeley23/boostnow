@@ -9,10 +9,10 @@ import websiteCms from '../data/blog/website-cms.json';
 /* ─────────────────────────────────────────────
    AIO PAGE – AI Optimization for E-commerce
    BoostNow | Premium B2B Performance Landing
-   Colors: #0b1020 | #c7ff4e | #00c88a | #f7f8fa
+   Colors: #0b1020 | #00c88a | #00c88a | #f7f8fa
    ───────────────────────────────────────────── */
 
-const LIME = "#c7ff4e";
+const LIME = "#00c88a";
 const EMERALD = "#00c88a";
 const NAVY = "#0b1020";
 
@@ -67,7 +67,7 @@ function StatCard({
       </span>
       <span className="text-lg font-semibold text-white">{label}</span>
       {sub && (
-        <span className="text-sm" style={{ color: "rgba(247,248,250,0.5)" }}>
+        <span className="text-sm" style={{ color: "rgba(11,16,32,0.5)" }}>
           {sub}
         </span>
       )}
@@ -95,7 +95,7 @@ function StepCard({
       </div>
       <div>
         <p className="font-bold text-white text-lg mb-1">{title}</p>
-        <p style={{ color: "rgba(247,248,250,0.6)" }} className="text-sm leading-relaxed">
+        <p style={{ color: "rgba(11,16,32,0.6)" }} className="text-sm leading-relaxed">
           {desc}
         </p>
       </div>
@@ -109,7 +109,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
   return (
     <div
       className="border-b cursor-pointer"
-      style={{ borderColor: "rgba(247,248,250,0.1)" }}
+      style={{ borderColor: "rgba(11,16,32,0.1)" }}
       onClick={() => setOpen(!open)}
     >
       <div className="flex justify-between items-center py-5 gap-4">
@@ -133,7 +133,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
       >
         <p
           className="pb-5 text-sm leading-relaxed"
-          style={{ color: "rgba(247,248,250,0.6)" }}
+          style={{ color: "rgba(11,16,32,0.6)" }}
         >
           {a}
         </p>
@@ -153,13 +153,13 @@ function ContactForm() {
   const [website, setWebsite] = useState(""); // honeypot
 
   const inputStyle = {
-    background: "rgba(247,248,250,0.06)",
-    border: "1px solid rgba(247,248,250,0.12)",
+    background: "rgba(11,16,32,0.06)",
+    border: "1px solid rgba(11,16,32,0.12)",
   };
   const focusStyle = (e: React.FocusEvent<HTMLInputElement>) =>
     (e.target.style.borderColor = LIME);
   const blurStyle = (e: React.FocusEvent<HTMLInputElement>) =>
-    (e.target.style.borderColor = "rgba(247,248,250,0.12)");
+    (e.target.style.borderColor = "rgba(11,16,32,0.12)");
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -191,7 +191,7 @@ function ContactForm() {
           ✓
         </div>
         <h3 className="text-2xl font-bold text-white mb-3">Zgłoszenie wysłane</h3>
-        <p style={{ color: "rgba(247,248,250,0.6)" }}>
+        <p style={{ color: "rgba(11,16,32,0.6)" }}>
           Odezwiemy się i pokażemy, jak możemy ustawić Twoją firmę w wynikach AI.
         </p>
       </div>
@@ -202,7 +202,7 @@ function ContactForm() {
     <form onSubmit={handleSubmit} className="flex flex-col gap-4">
       <div className="grid md:grid-cols-2 gap-4">
         <div className="flex flex-col gap-2">
-          <label className="text-sm font-medium" style={{ color: "rgba(247,248,250,0.7)" }}>
+          <label className="text-sm font-medium" style={{ color: "rgba(11,16,32,0.7)" }}>
             Imię *
           </label>
           <input
@@ -218,7 +218,7 @@ function ContactForm() {
           />
         </div>
         <div className="flex flex-col gap-2">
-          <label className="text-sm font-medium" style={{ color: "rgba(247,248,250,0.7)" }}>
+          <label className="text-sm font-medium" style={{ color: "rgba(11,16,32,0.7)" }}>
             E-mail *
           </label>
           <input
@@ -235,7 +235,7 @@ function ContactForm() {
         </div>
       </div>
       <div className="flex flex-col gap-2">
-        <label className="text-sm font-medium" style={{ color: "rgba(247,248,250,0.7)" }}>
+        <label className="text-sm font-medium" style={{ color: "rgba(11,16,32,0.7)" }}>
           Adres strony / domena *
         </label>
         <input
@@ -251,7 +251,7 @@ function ContactForm() {
         />
       </div>
       <div className="flex flex-col gap-2">
-        <label className="text-sm font-medium" style={{ color: "rgba(247,248,250,0.7)" }}>
+        <label className="text-sm font-medium" style={{ color: "rgba(11,16,32,0.7)" }}>
           Branża (opcjonalnie)
         </label>
         <input
@@ -275,12 +275,12 @@ function ContactForm() {
           onClick={() => { setRegulamin(!regulamin); setRegulaminError(false); }}
           className="mt-0.5 w-5 h-5 rounded flex-shrink-0 flex items-center justify-center transition-all"
           style={{
-            background: regulamin ? LIME : "rgba(247,248,250,0.06)",
+            background: regulamin ? LIME : "rgba(11,16,32,0.06)",
             border: regulaminError
               ? "1.5px solid #ff4e4e"
               : regulamin
               ? `1.5px solid ${LIME}`
-              : "1.5px solid rgba(247,248,250,0.25)",
+              : "1.5px solid rgba(11,16,32,0.25)",
           }}
         >
           {regulamin && (
@@ -289,7 +289,7 @@ function ContactForm() {
             </svg>
           )}
         </button>
-        <p className="text-xs leading-relaxed" style={{ color: regulaminError ? "#ff6b6b" : "rgba(247,248,250,0.5)" }}>
+        <p className="text-xs leading-relaxed" style={{ color: regulaminError ? "#ff6b6b" : "rgba(11,16,32,0.5)" }}>
           Akceptuję{" "}
           <Link href="/regulamin" className="underline hover:text-white transition-colors">
             Regulamin
@@ -324,7 +324,7 @@ function ContactForm() {
       >
         {status === "sending" ? "Wysyłanie..." : "Zgłoś firmę do AIO →"}
       </button>
-      <p className="text-xs text-center" style={{ color: "rgba(247,248,250,0.4)" }}>
+      <p className="text-xs text-center" style={{ color: "rgba(11,16,32,0.4)" }}>
         Odezwiemy się i pokażemy, jak możemy ustawić Twoją firmę w wynikach AI.
       </p>
     </form>
@@ -416,7 +416,7 @@ export default function AIOPage() {
           <FadeIn delay={0.2}>
             <p
               className="text-xl md:text-2xl text-center max-w-2xl mx-auto mb-10 leading-relaxed"
-              style={{ color: "rgba(247,248,250,0.65)" }}
+              style={{ color: "rgba(11,16,32,0.65)" }}
             >
               Pytanie brzmi: czy Twoja firma — czy{" "}
               <span className="text-white font-semibold">konkurencji?</span>
@@ -441,7 +441,7 @@ export default function AIOPage() {
               </button>
               <span
                 className="text-sm font-medium"
-                style={{ color: "rgba(247,248,250,0.45)" }}
+                style={{ color: "rgba(11,16,32,0.45)" }}
               >
                 Pierwsze efekty nawet w 10 dni
               </span>
@@ -463,7 +463,7 @@ export default function AIOPage() {
             <h2 className="text-4xl md:text-6xl font-black text-center leading-tight mb-12">
               Klient już nie scrolluje.
               <br />
-              <span style={{ color: "rgba(247,248,250,0.4)" }}>Pyta AI.</span>
+              <span style={{ color: "rgba(11,16,32,0.4)" }}>Pyta AI.</span>
             </h2>
           </FadeIn>
 
@@ -493,11 +493,11 @@ export default function AIOPage() {
                   className="p-7 rounded-2xl h-full"
                   style={{
                     background: item.muted
-                      ? "rgba(247,248,250,0.03)"
+                      ? "rgba(11,16,32,0.03)"
                       : "rgba(199,255,78,0.05)",
                     border: `1px solid ${
                       item.muted
-                        ? "rgba(247,248,250,0.08)"
+                        ? "rgba(11,16,32,0.08)"
                         : "rgba(199,255,78,0.15)"
                     }`,
                   }}
@@ -506,7 +506,7 @@ export default function AIOPage() {
                   <p
                     className="text-xs font-bold tracking-widest uppercase mb-3"
                     style={{
-                      color: item.muted ? "rgba(247,248,250,0.3)" : LIME,
+                      color: item.muted ? "rgba(11,16,32,0.3)" : LIME,
                     }}
                   >
                     {item.title}
@@ -515,8 +515,8 @@ export default function AIOPage() {
                     className="text-sm leading-relaxed"
                     style={{
                       color: item.muted
-                        ? "rgba(247,248,250,0.35)"
-                        : "rgba(247,248,250,0.75)",
+                        ? "rgba(11,16,32,0.35)"
+                        : "rgba(11,16,32,0.75)",
                     }}
                   >
                     {item.desc}
@@ -553,14 +553,14 @@ export default function AIOPage() {
               </h2>
               <p
                 className="text-base leading-relaxed mb-8"
-                style={{ color: "rgba(247,248,250,0.6)" }}
+                style={{ color: "rgba(11,16,32,0.6)" }}
               >
                 SEO optymalizuje pod Google. AIO optymalizuje pod AI — ChatGPT, Perplexity, 
                 Gemini, Copilot i asystentów, którzy coraz częściej są pierwszym punktem kontaktu klienta z marką.
               </p>
               <p
                 className="text-base leading-relaxed"
-                style={{ color: "rgba(247,248,250,0.6)" }}
+                style={{ color: "rgba(11,16,32,0.6)" }}
               >
                 InPost uruchomił asystenta AI. Allegro testuje rekomendacje AI. 
                 Klienci pytają AI o firmy, usługi, specjalistów i produkty — zanim wejdą na stronę.
@@ -589,11 +589,11 @@ export default function AIOPage() {
                     style={{
                       background: item.active
                         ? "rgba(199,255,78,0.07)"
-                        : "rgba(247,248,250,0.03)",
+                        : "rgba(11,16,32,0.03)",
                       border: `1px solid ${
                         item.active
                           ? "rgba(199,255,78,0.25)"
-                          : "rgba(247,248,250,0.08)"
+                          : "rgba(11,16,32,0.08)"
                       }`,
                     }}
                   >
@@ -601,8 +601,8 @@ export default function AIOPage() {
                       <span
                         className="px-3 py-1 rounded-full text-xs font-black"
                         style={{
-                          background: item.active ? LIME : "rgba(247,248,250,0.08)",
-                          color: item.active ? NAVY : "rgba(247,248,250,0.4)",
+                          background: item.active ? LIME : "rgba(11,16,32,0.08)",
+                          color: item.active ? NAVY : "rgba(11,16,32,0.4)",
                         }}
                       >
                         {item.label}
@@ -620,8 +620,8 @@ export default function AIOPage() {
                       className="text-sm"
                       style={{
                         color: item.active
-                          ? "rgba(247,248,250,0.75)"
-                          : "rgba(247,248,250,0.35)",
+                          ? "rgba(11,16,32,0.75)"
+                          : "rgba(11,16,32,0.35)",
                       }}
                     >
                       {item.desc}
@@ -641,7 +641,7 @@ export default function AIOPage() {
                   </p>
                   <p
                     className="text-xs mt-1"
-                    style={{ color: "rgba(247,248,250,0.5)" }}
+                    style={{ color: "rgba(11,16,32,0.5)" }}
                   >
                     Kto wdroży AIO jako pierwszy w swojej branży, zbuduje pozycję, 
                     której konkurencja nie odbierze przez lata.
@@ -668,7 +668,7 @@ export default function AIOPage() {
             </h2>
             <p
               className="text-center text-lg mb-16 max-w-xl mx-auto"
-              style={{ color: "rgba(247,248,250,0.5)" }}
+              style={{ color: "rgba(11,16,32,0.5)" }}
             >
               Nie dajesz nam narzędzia i sam analizujesz. My wdrażamy. Ty zbierasz wyniki.
             </p>
@@ -701,8 +701,8 @@ export default function AIOPage() {
                 <div
                   className="p-7 rounded-2xl h-full"
                   style={{
-                    background: "rgba(247,248,250,0.03)",
-                    border: "1px solid rgba(247,248,250,0.08)",
+                    background: "rgba(11,16,32,0.03)",
+                    border: "1px solid rgba(11,16,32,0.08)",
                   }}
                 >
                   <span
@@ -714,7 +714,7 @@ export default function AIOPage() {
                   <h3 className="text-xl font-bold text-white mb-3">{item.title}</h3>
                   <p
                     className="text-sm leading-relaxed"
-                    style={{ color: "rgba(247,248,250,0.55)" }}
+                    style={{ color: "rgba(11,16,32,0.55)" }}
                   >
                     {item.desc}
                   </p>
@@ -776,7 +776,7 @@ export default function AIOPage() {
                 "Nasza firma zaczęła pojawiać się w odpowiedziach ChatGPT. 
                 Klienci piszą, że znaleźli nas przez AI."
               </p>
-              <p className="text-sm" style={{ color: "rgba(247,248,250,0.4)" }}>
+              <p className="text-sm" style={{ color: "rgba(11,16,32,0.4)" }}>
                 — Klient BoostNow, branża usługowa
               </p>
             </div>
@@ -807,7 +807,7 @@ export default function AIOPage() {
             <h2 className="text-4xl md:text-6xl font-black text-center leading-tight mb-8">
               Dlaczego działać teraz,
               <br />
-              <span style={{ color: "rgba(247,248,250,0.35)" }}>nie za rok?</span>
+              <span style={{ color: "rgba(11,16,32,0.35)" }}>nie za rok?</span>
             </h2>
           </FadeIn>
 
@@ -821,7 +821,7 @@ export default function AIOPage() {
               {
                 title: "Za rok: tłok i wyższe koszty",
                 desc: "Gdy AIO stanie się standardem, wejście będzie droższe, trudniejsze i mniej skuteczne.",
-                color: "rgba(247,248,250,0.3)",
+                color: "rgba(11,16,32,0.3)",
               },
               {
                 title: "AI uczy się na danych",
@@ -831,15 +831,15 @@ export default function AIOPage() {
               {
                 title: "Konkurencja nie śpi",
                 desc: "Twój największy konkurent może już testować AIO. Każdy dzień zwłoki to jego przewaga.",
-                color: "rgba(247,248,250,0.3)",
+                color: "rgba(11,16,32,0.3)",
               },
             ].map((item, i) => (
               <FadeIn key={i} delay={i * 0.08}>
                 <div
                   className="p-6 rounded-2xl h-full"
                   style={{
-                    background: "rgba(247,248,250,0.03)",
-                    border: `1px solid rgba(247,248,250,0.08)`,
+                    background: "rgba(11,16,32,0.03)",
+                    border: `1px solid rgba(11,16,32,0.08)`,
                   }}
                 >
                   <div
@@ -849,7 +849,7 @@ export default function AIOPage() {
                   <h3 className="text-lg font-bold text-white mb-2">{item.title}</h3>
                   <p
                     className="text-sm leading-relaxed"
-                    style={{ color: "rgba(247,248,250,0.55)" }}
+                    style={{ color: "rgba(11,16,32,0.55)" }}
                   >
                     {item.desc}
                   </p>
@@ -902,15 +902,15 @@ export default function AIOPage() {
                 <div
                   className="p-6 rounded-2xl text-center h-full"
                   style={{
-                    background: "rgba(247,248,250,0.03)",
-                    border: "1px solid rgba(247,248,250,0.08)",
+                    background: "rgba(11,16,32,0.03)",
+                    border: "1px solid rgba(11,16,32,0.08)",
                   }}
                 >
                   <div className="text-4xl mb-4">{item.icon}</div>
                   <h3 className="font-bold text-white mb-2">{item.title}</h3>
                   <p
                     className="text-sm leading-relaxed"
-                    style={{ color: "rgba(247,248,250,0.5)" }}
+                    style={{ color: "rgba(11,16,32,0.5)" }}
                   >
                     {item.desc}
                   </p>
@@ -1029,12 +1029,12 @@ export default function AIOPage() {
             </h2>
             <p
               className="text-center mb-12"
-              style={{ color: "rgba(247,248,250,0.5)" }}
+              style={{ color: "rgba(11,16,32,0.5)" }}
             >
               Wypełnij formularz. Odezwiemy się w ciągu 24h.
             </p>
             <ContactForm />
-            <p className="mt-10 text-center text-sm" style={{ color: "rgba(247,248,250,0.7)" }}>
+            <p className="mt-10 text-center text-sm" style={{ color: "rgba(11,16,32,0.7)" }}>
               Prowadzisz sklep internetowy? Zacznij od{" "}
               <Link href="/audyt-ai-dla-sklepu" className="font-semibold underline underline-offset-2" style={{ color: LIME }}>
                 bezpłatnego audytu sklepu pod ChatGPT i AI
@@ -1096,7 +1096,7 @@ export default function AIOPage() {
         className="py-10 border-t"
         style={{
           background: NAVY,
-          borderColor: "rgba(247,248,250,0.08)",
+          borderColor: "rgba(11,16,32,0.08)",
         }}
       >
         <div className="container max-w-5xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
@@ -1107,13 +1107,13 @@ export default function AIOPage() {
               className="h-8 w-auto opacity-90"
             />
           </Link>
-          <p className="text-sm" style={{ color: "rgba(247,248,250,0.35)" }}>
+          <p className="text-sm" style={{ color: "rgba(11,16,32,0.35)" }}>
             © 2025 BoostNow Agencja marketingowa · NIP: 7393776527
           </p>
           <a
             href="mailto:kontakt@boostnow.pl"
             className="text-sm transition-colors hover:text-white"
-            style={{ color: "rgba(247,248,250,0.45)" }}
+            style={{ color: "rgba(11,16,32,0.45)" }}
           >
             kontakt@boostnow.pl
           </a>

@@ -77,10 +77,10 @@ export default function LossCalculator() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Kalkulator Strat
           </h1>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Oszacuj, ile pieniędzy tracisz każdego miesiąca przez błędy marketingowe.
             Wprowadź dane swojej firmy poniżej.
           </p>
@@ -95,9 +95,9 @@ export default function LossCalculator() {
             viewport={{ once: true }}
             className="space-y-8"
           >
-            <Card className="p-6 bg-gray-900/80 border-gray-800">
+            <Card className="p-6 bg-card border-gray-800">
               <label className="block mb-4">
-                <span className="text-white font-semibold mb-2 block">
+                <span className="text-foreground font-semibold mb-2 block">
                   📊 Przychód miesięczny: {formatCurrency(monthlyRevenue)}
                 </span>
                 <Slider
@@ -108,13 +108,13 @@ export default function LossCalculator() {
                   step={10000}
                   className="w-full"
                 />
-                <p className="text-gray-500 text-sm mt-2">10k - 500k PLN</p>
+                <p className="text-muted-foreground text-sm mt-2">10k - 500k PLN</p>
               </label>
             </Card>
 
-            <Card className="p-6 bg-gray-900/80 border-gray-800">
+            <Card className="p-6 bg-card border-gray-800">
               <label className="block mb-4">
-                <span className="text-white font-semibold mb-2 block">
+                <span className="text-foreground font-semibold mb-2 block">
                   📈 Obecna konwersja: {conversionRate.toFixed(1)}%
                 </span>
                 <Slider
@@ -125,13 +125,13 @@ export default function LossCalculator() {
                   step={0.5}
                   className="w-full"
                 />
-                <p className="text-gray-500 text-sm mt-2">0.5% - 10%</p>
+                <p className="text-muted-foreground text-sm mt-2">0.5% - 10%</p>
               </label>
             </Card>
 
-            <Card className="p-6 bg-gray-900/80 border-gray-800">
+            <Card className="p-6 bg-card border-gray-800">
               <label className="block mb-4">
-                <span className="text-white font-semibold mb-2 block">
+                <span className="text-foreground font-semibold mb-2 block">
                   💰 Średnia wartość zamówienia: {formatCurrency(avgOrderValue)}
                 </span>
                 <Slider
@@ -142,13 +142,13 @@ export default function LossCalculator() {
                   step={50}
                   className="w-full"
                 />
-                <p className="text-gray-500 text-sm mt-2">50 - 5000 PLN</p>
+                <p className="text-muted-foreground text-sm mt-2">50 - 5000 PLN</p>
               </label>
             </Card>
 
-            <Card className="p-6 bg-gray-900/80 border-gray-800">
+            <Card className="p-6 bg-card border-gray-800">
               <label className="block mb-4">
-                <span className="text-white font-semibold mb-2 block">
+                <span className="text-foreground font-semibold mb-2 block">
                   ⚠️ Rezygnacja klientów: {customerChurnRate.toFixed(0)}%
                 </span>
                 <Slider
@@ -159,13 +159,13 @@ export default function LossCalculator() {
                   step={1}
                   className="w-full"
                 />
-                <p className="text-gray-500 text-sm mt-2">5% - 50%</p>
+                <p className="text-muted-foreground text-sm mt-2">5% - 50%</p>
               </label>
             </Card>
 
-            <Card className="p-6 bg-gray-900/80 border-gray-800">
+            <Card className="p-6 bg-card border-gray-800">
               <label className="block mb-4">
-                <span className="text-white font-semibold mb-2 block">
+                <span className="text-foreground font-semibold mb-2 block">
                   👥 Wielkość zespołu: {teamSize} osób
                 </span>
                 <Slider
@@ -176,7 +176,7 @@ export default function LossCalculator() {
                   step={1}
                   className="w-full"
                 />
-                <p className="text-gray-500 text-sm mt-2">1 - 50 osób</p>
+                <p className="text-muted-foreground text-sm mt-2">1 - 50 osób</p>
               </label>
             </Card>
           </motion.div>
@@ -191,22 +191,22 @@ export default function LossCalculator() {
           >
             {/* Loss Breakdown */}
             <Card className="p-6 bg-gradient-to-br from-red-900/40 to-red-900/20 border-red-800/50">
-              <h3 className="text-white font-bold text-lg mb-4">📉 Rozbicie Strat</h3>
+              <h3 className="text-foreground font-bold text-lg mb-4">📉 Rozbicie Strat</h3>
               <div className="space-y-3">
                 <div className="flex justify-between items-center pb-3 border-b border-red-800/30">
-                  <span className="text-gray-300">Utrata konwersji (przeładowanie):</span>
+                  <span className="text-muted-foreground">Utrata konwersji (przeładowanie):</span>
                   <span className="text-red-400 font-bold">
                     {formatCurrency(calculations.conversionLossMonthly)}/msc
                   </span>
                 </div>
                 <div className="flex justify-between items-center pb-3 border-b border-red-800/30">
-                  <span className="text-gray-300">Rezygnacja klientów (brak priorytetów):</span>
+                  <span className="text-muted-foreground">Rezygnacja klientów (brak priorytetów):</span>
                   <span className="text-red-400 font-bold">
                     {formatCurrency(calculations.churnLossMonthly)}/msc
                   </span>
                 </div>
                 <div className="flex justify-between items-center">
-                  <span className="text-gray-300">Strata czasu zespołu (wysiłek):</span>
+                  <span className="text-muted-foreground">Strata czasu zespołu (wysiłek):</span>
                   <span className="text-red-400 font-bold">
                     {formatCurrency(calculations.timeWasteMonthly)}/msc
                   </span>
@@ -217,11 +217,11 @@ export default function LossCalculator() {
             {/* Monthly Loss */}
             <Card className="p-6 bg-gradient-to-br from-red-900/60 to-red-900/40 border-red-700">
               <div className="text-center">
-                <p className="text-gray-300 text-sm mb-2">💔 Całkowita strata miesięczna</p>
+                <p className="text-muted-foreground text-sm mb-2">💔 Całkowita strata miesięczna</p>
                 <p className="text-4xl font-bold text-red-400 mb-2">
                   {formatCurrency(calculations.totalMonthlyLoss)}
                 </p>
-                <p className="text-gray-400 text-sm">
+                <p className="text-muted-foreground text-sm">
                   To {Math.round(calculations.totalMonthlyLoss / 30)} PLN dziennie
                 </p>
               </div>
@@ -230,11 +230,11 @@ export default function LossCalculator() {
             {/* Annual Loss */}
             <Card className="p-6 bg-gradient-to-br from-orange-900/60 to-orange-900/40 border-orange-700">
               <div className="text-center">
-                <p className="text-gray-300 text-sm mb-2">📊 Całkowita strata roczna</p>
+                <p className="text-muted-foreground text-sm mb-2">📊 Całkowita strata roczna</p>
                 <p className="text-4xl font-bold text-orange-400">
                   {formatCurrency(calculations.totalAnnualLoss)}
                 </p>
-                <p className="text-gray-400 text-sm mt-2">
+                <p className="text-muted-foreground text-sm mt-2">
                   Równowartość {Math.round(calculations.totalAnnualLoss / 50000)} pełnych miesięcy przychodu
                 </p>
               </div>
@@ -243,11 +243,11 @@ export default function LossCalculator() {
             {/* Recovery Potential */}
             <Card className="p-6 bg-gradient-to-br from-lime-900/40 to-lime-900/20 border-lime-800/50">
               <div className="text-center">
-                <p className="text-gray-300 text-sm mb-2">🚀 Potencjalny zwrot z BoostNow</p>
-                <p className="text-3xl font-bold text-lime-400 mb-2">
+                <p className="text-muted-foreground text-sm mb-2">🚀 Potencjalny zwrot z BoostNow</p>
+                <p className="text-3xl font-bold text-mint-ink mb-2">
                   {formatCurrency(calculations.potentialRecovery)}/msc
                 </p>
-                <p className="text-gray-400 text-sm">
+                <p className="text-muted-foreground text-sm">
                   Średni wzrost konwersji +380% = {formatCurrency(calculations.potentialRecovery * 12)} rocznie
                 </p>
               </div>
@@ -293,7 +293,7 @@ export default function LossCalculator() {
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.3 }}
           viewport={{ once: true }}
-          className="text-center text-gray-500 text-sm mt-12"
+          className="text-center text-muted-foreground text-sm mt-12"
         >
           * Kalkulator bazuje na średnich branżowych i danych z 47 klientów BoostNow.
           Rzeczywiste straty mogą się różnić w zależności od branży i modelu biznesu.

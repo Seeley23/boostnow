@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Menu, Moon, Sun, X } from "lucide-react";
+import { useOptionalTheme } from "@/contexts/ThemeContext";
 import { visibleServiceGroups as serviceGroups } from "@/data/services-menu";
 
 const navItems = [
@@ -13,6 +14,8 @@ const navItems = [
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
+  const { theme, toggleTheme } = useOptionalTheme();
+  const themeLabel = theme === "dark" ? "Włącz jasny motyw" : "Włącz ciemny motyw";
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [servicesOpen, setServicesOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
@@ -85,14 +88,25 @@ export default function Navigation() {
               className="flex-shrink-0 flex items-center justify-center gap-0 group bg-transparent p-0 py-0"
             >
               <img
-                src="/images/logo.svg"
+                src="/images/logo-dark.svg"
                 alt="BoostNow Logo"
                 width="288"
                 height="72"
                 fetchPriority="high"
                 decoding="async"
-                style={{ display: "block", margin: "0" }}
-                className="h-12 sm:h-14 lg:h-[72px] w-auto hover:opacity-80 transition-opacity bg-transparent object-contain"
+                
+                className="block dark:hidden h-12 sm:h-14 lg:h-[72px] w-auto hover:opacity-80 transition-opacity bg-transparent object-contain"
+              />
+              <img
+                loading="lazy"
+                src="/images/logo.svg"
+                alt=""
+                width="288"
+                height="72"
+                
+                decoding="async"
+                
+                className="hidden dark:block h-12 sm:h-14 lg:h-[72px] w-auto hover:opacity-80 transition-opacity bg-transparent object-contain"
               />
             </a>
 
@@ -135,7 +149,7 @@ export default function Navigation() {
                                   <a
                                     href={item.href}
                                     onClick={() => setServicesOpen(false)}
-                                    className="block py-2.5 text-sm text-foreground/80 hover:text-lime-400 transition-colors"
+                                    className="block py-2.5 text-sm text-foreground/80 hover:text-mint-ink transition-colors"
                                   >
                                     {item.label}
                                   </a>
@@ -160,7 +174,7 @@ export default function Navigation() {
                   onClick={() => scrollToSection(item.href)}
                   className={`text-xs lg:text-sm font-medium transition-colors whitespace-nowrap ${
                     (item as any).highlight
-                      ? "text-lime-400 hover:text-lime-300 font-semibold"
+                      ? "text-mint-ink hover:text-mint-ink font-semibold"
                       : "text-foreground/70 hover:text-foreground"
                   }`}
                 >
@@ -172,6 +186,17 @@ export default function Navigation() {
               ))}
             </div>
 
+            {toggleTheme && (
+              <button
+                type="button"
+                onClick={toggleTheme}
+                aria-label={themeLabel}
+                title={themeLabel}
+                className="hidden lg:inline-flex flex-shrink-0 h-10 w-10 items-center justify-center rounded-lg border border-border text-foreground/70 hover:text-foreground hover:bg-muted transition-colors"
+              >
+                {theme === "dark" ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}
+              </button>
+            )}
             <button
               onClick={() => scrollToSection("#contact")}
               className="hidden lg:inline-flex flex-shrink-0 px-6 py-2 bg-gradient-to-r from-lime-400 to-lime-300 text-black rounded-lg font-medium hover:opacity-90 transition-opacity whitespace-nowrap"
@@ -257,7 +282,7 @@ export default function Navigation() {
                 onClick={() => scrollToSection(item.href)}
                 className={`block w-full text-left px-4 py-3 rounded-lg transition-colors ${
                   (item as any).highlight
-                    ? "text-lime-400 hover:text-lime-300 font-semibold hover:bg-lime-400/10"
+                    ? "text-mint-ink hover:text-mint-ink font-semibold hover:bg-lime-400/10"
                     : "text-foreground/70 hover:text-foreground hover:bg-background/50"
                 }`}
               >
@@ -267,6 +292,16 @@ export default function Navigation() {
                 )}
               </button>
             ))}
+            {toggleTheme && (
+              <button
+                type="button"
+                onClick={toggleTheme}
+                className="flex w-full items-center gap-2 px-4 py-3 rounded-lg text-foreground/70 hover:text-foreground hover:bg-muted"
+              >
+                {theme === "dark" ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}
+                {theme === "dark" ? "Jasny motyw" : "Ciemny motyw"}
+              </button>
+            )}
             <button
               onClick={() => scrollToSection("#contact")}
               className="block w-full px-4 py-3 bg-gradient-to-r from-lime-400 to-lime-300 text-black rounded-lg font-medium hover:opacity-90 transition-opacity mt-4"

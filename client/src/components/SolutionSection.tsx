@@ -58,7 +58,7 @@ export default function SolutionSection({ title, content }: SolutionProps) {
   ];
 
   return (
-    <section className="relative py-24 overflow-hidden bg-black">
+    <section className="relative py-24 overflow-hidden bg-background">
       <div className="container">
         <motion.div
           initial="hidden"
@@ -69,14 +69,14 @@ export default function SolutionSection({ title, content }: SolutionProps) {
         >
           <motion.h2 
             variants={itemVariants}
-            className="text-4xl md:text-5xl font-bold mb-6 leading-tight max-w-4xl mx-auto text-white text-center"
+            className="text-4xl md:text-5xl font-bold mb-6 leading-tight max-w-4xl mx-auto text-foreground text-center"
           >
             {displayTitle}
           </motion.h2>
           
           <motion.p 
             variants={itemVariants}
-            className="text-lg text-gray-400 mb-12 leading-relaxed max-w-3xl mx-auto"
+            className="text-lg text-muted-foreground mb-12 leading-relaxed max-w-3xl mx-auto"
           >
             {displayContent}
           </motion.p>
@@ -90,15 +90,15 @@ export default function SolutionSection({ title, content }: SolutionProps) {
                 key={idx}
                 variants={cardVariants}
                 whileHover={{ y: -4, transition: { duration: 0.2 } }}
-                className="bg-gray-900/50 border border-gray-800 rounded-lg p-8 group cursor-pointer transition-all hover:border-lime-400/50"
+                className="bg-card border border-gray-800 rounded-lg p-8 group cursor-pointer transition-all hover:border-lime-400/50"
               >
                 <div className="w-12 h-12 mx-auto mb-5 rounded-xl bg-lime-400/10 border border-lime-400/20 flex items-center justify-center group-hover:scale-110 transition-transform">
-                  <solution.Icon className="w-6 h-6 text-lime-400" />
+                  <solution.Icon className="w-6 h-6 text-mint-ink" />
                 </div>
-                <h3 className="text-lg font-semibold text-lime-400 mb-3 group-hover:text-lime-300 transition-colors">
+                <h3 className="text-lg font-semibold text-mint-ink mb-3 group-hover:text-mint-ink transition-colors">
                   {solution.title}
                 </h3>
-                <p className="text-sm text-gray-400 group-hover:text-gray-300 transition-colors leading-relaxed">
+                <p className="text-sm text-muted-foreground group-hover:text-muted-foreground transition-colors leading-relaxed">
                   {solution.desc}
                 </p>
               </motion.div>

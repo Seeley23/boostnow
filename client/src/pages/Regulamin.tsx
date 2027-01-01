@@ -3,7 +3,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 
 export default function Regulamin() {
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-background text-foreground">
       <Helmet>
         <title>Regulamin | BoostNow - Warunki korzystania</title>
         <meta name="robots" content="index, follow" />
@@ -142,7 +142,7 @@ export default function Regulamin() {
             </p>
           </section>
 
-          <p className="text-sm text-gray-400 mt-8">
+          <p className="text-sm text-muted-foreground mt-8">
             Ostatnia aktualizacja: 2 grudnia 2026
           </p>
         </div>

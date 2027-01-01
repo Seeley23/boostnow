@@ -30,7 +30,7 @@ function StickyCta({ price, cta }: { price: string; cta: string }) {
     <div
       data-cta-zone="sticky"
       aria-hidden={!show}
-      className={`fixed inset-x-0 bottom-0 z-40 border-t border-[#d9dce3] bg-white/95 px-4 py-3 shadow-[0_-4px_16px_rgba(11,16,32,0.08)] backdrop-blur transition-transform duration-300 sm:hidden ${show ? "translate-y-0" : "translate-y-full"}`}
+      className={`fixed inset-x-0 bottom-0 z-40 border-t border-[#d9dce3] bg-card px-4 py-3 shadow-[0_-4px_16px_rgba(11,16,32,0.08)] backdrop-blur transition-transform duration-300 sm:hidden ${show ? "translate-y-0" : "translate-y-full"}`}
     >
       <div className="flex items-center justify-between gap-3">
         <p className="text-sm font-semibold leading-tight">{price}</p>
@@ -141,7 +141,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
               </h1>
               <p className={`mt-5 ${ui.body}`}>{p.hero.lead}</p>
               <p className="mt-5 text-lg font-semibold">
-                <mark className="bg-[#c7ff4e] px-1 text-[#14161c]">{p.hero.price}</mark>
+                <mark className="bg-[#00c88a] px-1 text-[#14161c]">{p.hero.price}</mark>
               </p>
               <div className="mt-8" data-cta-zone="hero">
                 <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{p.hero.cta}</a>

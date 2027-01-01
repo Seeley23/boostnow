@@ -30,7 +30,7 @@ export default function ProblemSection({ title, content }: ProblemSectionProps) 
   const displayContent = content || "Coraz więcej klientów pyta ChatGPT albo Google AI, co kupić. Jeśli Twojego sklepu nie ma w odpowiedzi, klient może go w ogóle nie zobaczyć.";
 
   return (
-    <section className="relative py-24 overflow-hidden bg-black">
+    <section className="relative py-24 overflow-hidden bg-background">
       <div className="container">
         <motion.div
           initial="hidden"
@@ -41,7 +41,7 @@ export default function ProblemSection({ title, content }: ProblemSectionProps) 
           {/* Main Heading */}
           <motion.h2 
             variants={itemVariants}
-            className="text-4xl md:text-5xl font-bold mb-6 leading-tight max-w-4xl text-white"
+            className="text-4xl md:text-5xl font-bold mb-6 leading-tight max-w-4xl text-foreground"
           >
             {displayTitle}
           </motion.h2>
@@ -49,7 +49,7 @@ export default function ProblemSection({ title, content }: ProblemSectionProps) 
           {/* Description */}
           <motion.p 
             variants={itemVariants}
-            className="text-lg text-gray-400 mb-12 leading-relaxed max-w-3xl"
+            className="text-lg text-muted-foreground mb-12 leading-relaxed max-w-3xl"
           >
             {displayContent}
           </motion.p>
@@ -59,7 +59,7 @@ export default function ProblemSection({ title, content }: ProblemSectionProps) 
             variants={itemVariants}
             className="mb-12"
           >
-            <h3 className="text-xl font-semibold text-lime-400 mb-8">Najczęstsze powody, dla których AI pomija sklep:</h3>
+            <h3 className="text-xl font-semibold text-mint-ink mb-8">Najczęstsze powody, dla których AI pomija sklep:</h3>
             <div className="grid md:grid-cols-3 gap-8">
               {[
                 { title: "AI nie ma dostępu do strony", desc: "Ustawienia strony albo zapora hostingu blokują roboty ChatGPT, Perplexity czy Google." },
@@ -70,10 +70,10 @@ export default function ProblemSection({ title, content }: ProblemSectionProps) 
                   key={idx}
                   variants={itemVariants}
                   whileHover={{ y: -4, transition: { duration: 0.2 } }}
-                  className="bg-gray-900/50 border border-gray-800 rounded-lg p-6 cursor-pointer transition-all hover:border-lime-400/50"
+                  className="bg-card border border-gray-800 rounded-lg p-6 cursor-pointer transition-all hover:border-lime-400/50"
                 >
-                  <h4 className="text-base font-semibold mb-3 text-white">{error.title}</h4>
-                  <p className="text-sm text-gray-400 leading-relaxed">{error.desc}</p>
+                  <h4 className="text-base font-semibold mb-3 text-foreground">{error.title}</h4>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{error.desc}</p>
                 </motion.div>
               ))}
             </div>
@@ -82,9 +82,9 @@ export default function ProblemSection({ title, content }: ProblemSectionProps) 
           {/* Final Statement */}
           <motion.p 
             variants={itemVariants}
-            className="text-xl font-bold text-lime-400 mt-12"
+            className="text-xl font-bold text-mint-ink mt-12"
           >
-            Dobra wiadomość? <span className="text-white">Każdy z tych powodów da się sprawdzić i poprawić.</span>
+            Dobra wiadomość? <span className="text-foreground">Każdy z tych powodów da się sprawdzić i poprawić.</span>
           </motion.p>
         </motion.div>
       </div>

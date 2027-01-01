@@ -193,7 +193,7 @@ export default function GeoServicePage() {
             </h1>
             <p className={`mt-5 ${ui.body}`}>{GEO_HERO.lead}</p>
             <p className="mt-5 text-lg font-semibold">
-              <mark className="bg-[#c7ff4e] px-1 text-[#14161c]">{GEO_HERO.price}</mark>
+              <mark className="bg-[#00c88a] px-1 text-[#14161c]">{GEO_HERO.price}</mark>
             </p>
             <div className="mt-8">
               <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>

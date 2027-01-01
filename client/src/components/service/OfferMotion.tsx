@@ -29,12 +29,12 @@ export function HeroBuild({ example }: { example: { url: string; name: string; l
           <span className="h-2.5 w-2.5 rounded-full bg-[#d9dce3]" />
           <span className="ml-2 flex-1 truncate rounded bg-white px-2 py-0.5 text-xs text-[#555a66]">{example.url}</span>
         </div>
-        <div className="hb-load h-0.5 bg-[#c7ff4e]" />
+        <div className="hb-load h-0.5 bg-[#00c88a]" />
         <div className="space-y-3 px-4 py-4 sm:py-5">
           <p className="hb-step font-heading text-base font-bold text-[#14161c]" style={{ "--i": 0 } as CSSProperties}>{example.name}</p>
           <p className="hb-step text-sm leading-snug text-[#3a3e48]" style={{ "--i": 1 } as CSSProperties}>{example.line}</p>
           <p className="hb-step flex gap-2" style={{ "--i": 2 } as CSSProperties}>
-            <span className="rounded-lg bg-[#0b1020] px-4 py-2 text-sm font-semibold text-[#c7ff4e]">Zadzwoń</span>
+            <span className="rounded-lg bg-[#0b1020] px-4 py-2 text-sm font-semibold text-[#00c88a]">Zadzwoń</span>
             <span className="rounded-lg border border-[#d9dce3] px-4 py-2 text-sm font-semibold text-[#3a3e48]">Dojazd</span>
           </p>
         </div>
@@ -50,14 +50,14 @@ export function StepsTimeline({ steps, endNote }: { steps: string[]; endNote?: s
       <ol className="steps-tl mt-8 text-[1.0625rem] text-[#3a3e48]">
         {steps.map((s, i) => (
           <li key={s} className="steps-tl-item relative pb-7 pl-12 last:pb-0">
-            <span className="steps-tl-dot absolute left-0 top-0 flex h-8 w-8 items-center justify-center rounded-full bg-[#14161c] text-sm font-bold text-[#c7ff4e]">{i + 1}</span>
+            <span className="steps-tl-dot absolute left-0 top-0 flex h-8 w-8 items-center justify-center rounded-full bg-[#14161c] text-sm font-bold text-[#00c88a]">{i + 1}</span>
             <span className="block pt-0.5">{s}</span>
           </li>
         ))}
       </ol>
       {endNote && (
         <p className="mt-6 text-lg font-semibold">
-          <mark className="bg-[#c7ff4e] px-1 text-[#14161c]">{endNote}</mark>
+          <mark className="bg-[#00c88a] px-1 text-[#14161c]">{endNote}</mark>
         </p>
       )}
     </>

@@ -50,7 +50,7 @@ const SectionRenderer: React.FC<SectionProps> = ({ section }) => {
       default:
         return (
           <div className="py-10 text-center border-2 border-dashed border-gray-300 rounded-lg">
-            <p className="text-gray-500">Sekcja typu "{type}" nie jest jeszcze obsługiwana.</p>
+            <p className="text-muted-foreground">Sekcja typu "{type}" nie jest jeszcze obsługiwana.</p>
           </div>
         );
     }

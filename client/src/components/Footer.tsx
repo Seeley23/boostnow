@@ -55,13 +55,22 @@ export default function Footer() {
           <div className="lg:col-span-3">
             <a href="/" className="inline-flex items-center gap-2 mb-4 bg-transparent">
               <img
-                src="/images/logo.svg"
+                src="/images/logo-dark.svg"
                 alt="BoostNow Logo"
                 width="320"
                 height="40"
                 loading="lazy"
                 decoding="async"
-                className="w-80 h-auto bg-transparent object-contain"
+                className="block dark:hidden w-80 h-auto bg-transparent object-contain"
+              />
+              <img
+                src="/images/logo.svg"
+                alt=""
+                width="320"
+                height="40"
+                loading="lazy"
+                decoding="async"
+                className="hidden dark:block w-80 h-auto bg-transparent object-contain"
               />
             </a>
             <p className="text-sm text-muted-foreground mb-6 max-w-xs">
@@ -75,7 +84,7 @@ export default function Footer() {
                   key={social.label}
                   href={social.href}
                   aria-label={social.label}
-                  className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-colors"
+                  className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:text-mint-ink hover:bg-primary/10 transition-colors"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -93,12 +102,12 @@ export default function Footer() {
                   {link.href.startsWith('#') ? (
                     <button
                       onClick={() => scrollToSection(link.href)}
-                      className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                      className="text-sm text-muted-foreground hover:text-mint-ink transition-colors"
                     >
                       {link.label}
                     </button>
                   ) : (
-                    <Link href={link.href} className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                    <Link href={link.href} className="text-sm text-muted-foreground hover:text-mint-ink transition-colors">
                       {link.label}
                     </Link>
                   )}
@@ -116,8 +125,8 @@ export default function Footer() {
                     href={link.href}
                     className={`text-sm transition-colors inline-flex items-center gap-1.5 ${
                       (link as any).highlight
-                        ? "text-lime-400 hover:text-lime-300 font-semibold"
-                        : "text-muted-foreground hover:text-primary"
+                        ? "text-mint-ink hover:text-mint-ink font-semibold"
+                        : "text-muted-foreground hover:text-mint-ink"
                     }`}
                   >
                     {link.label}
@@ -135,7 +144,7 @@ export default function Footer() {
             <div className="space-y-4">
               <a
                 href="mailto:kontakt@boostnow.pl"
-                className="flex items-center gap-3 text-sm text-muted-foreground hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-2 py-1"
+                className="flex items-center gap-3 text-sm text-muted-foreground hover:text-mint-ink transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-2 py-1"
               >
                 <Mail className="w-4 h-4" />
                 kontakt@boostnow.pl
@@ -180,11 +189,11 @@ export default function Footer() {
           </div>
 
           <div className="flex flex-wrap justify-center gap-4 text-xs text-muted-foreground">
-            <Link href="/regulamin" className="hover:text-primary transition-colors">Regulamin</Link>
+            <Link href="/regulamin" className="hover:text-mint-ink transition-colors">Regulamin</Link>
             <span>•</span>
-            <Link href="/polityka-prywatnosci" className="hover:text-primary transition-colors">Polityka Prywatności</Link>
+            <Link href="/polityka-prywatnosci" className="hover:text-mint-ink transition-colors">Polityka Prywatności</Link>
             <span>•</span>
-            <Link href="/polityka-cookies" className="hover:text-primary transition-colors">Polityka Cookies</Link>
+            <Link href="/polityka-cookies" className="hover:text-mint-ink transition-colors">Polityka Cookies</Link>
           </div>
         </div>
       </div>

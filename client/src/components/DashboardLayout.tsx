@@ -191,7 +191,7 @@ function DashboardLayoutContent({
                       className={`h-10 transition-all font-normal`}
                     >
                       <item.icon
-                        className={`h-4 w-4 ${isActive ? "text-primary" : ""}`}
+                        className={`h-4 w-4 ${isActive ? "text-mint-ink" : ""}`}
                       />
                       <span>{item.label}</span>
                     </SidebarMenuButton>
