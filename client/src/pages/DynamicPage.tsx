@@ -11,7 +11,7 @@ import websiteData from '../data/blog/website-cms.json';
 
 const LIME = "#00c88a";
 const NAVY = "#0b1020";
-const MINT_INK = "#006e4c";
+const MINT_INK = "var(--mint-ink)";
 
 const LOCAL_SEO: Record<string, { title: string; description: string; city: string }> = {
   olsztyn: {
@@ -70,7 +70,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
   return (
     <div
       className="border-b cursor-pointer"
-      style={{ borderColor: "rgba(11,16,32,0.1)" }}
+      style={{ borderColor: "color-mix(in srgb, var(--foreground) 10%, transparent)" }}
       onClick={() => setOpen(!open)}
     >
       <div className="flex justify-between items-center py-5 gap-4">
@@ -92,7 +92,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
         transition={{ duration: 0.3 }}
         className="overflow-hidden"
       >
-        <p className="pb-5 text-sm leading-relaxed" style={{ color: "rgba(11,16,32,0.6)" }}>
+        <p className="pb-5 text-sm leading-relaxed" style={{ color: "color-mix(in srgb, var(--foreground) 60%, transparent)" }}>
           {a}
         </p>
       </motion.div>
@@ -163,7 +163,7 @@ const DynamicPage: React.FC = () => {
   const isHome = page?.slug === 'home';
 
   return (
-    <div style={{ background: "#f7f8fa", color: NAVY }} className="min-h-screen">
+    <div style={{ background: "var(--background)", color: "var(--foreground)" }} className="min-h-screen">
       <Helmet>
         <title>{seoTitle}</title>
         <meta name="robots" content="index, follow" />
@@ -234,7 +234,7 @@ const DynamicPage: React.FC = () => {
           </section>
 
           {page?.sections?.filter((s: any) => s.type !== 'Hero' && s.type !== 'FAQ' && s.type !== 'Contact').map((section: any, idx: number) => (
-            <section key={idx} className="py-24 border-t" style={{ borderColor: "rgba(11,16,32,0.05)" }}>
+            <section key={idx} className="py-24 border-t" style={{ borderColor: "color-mix(in srgb, var(--foreground) 5%, transparent)" }}>
               <div className="container max-w-4xl mx-auto px-6">
                 <FadeIn>
                   <h2 className="text-3xl md:text-5xl font-black mb-6 text-foreground leading-tight">
@@ -284,7 +284,7 @@ const DynamicPage: React.FC = () => {
           ))}
 
           {faqs.length > 0 && (
-            <section className="py-24 border-t" style={{ borderColor: "rgba(11,16,32,0.05)" }}>
+            <section className="py-24 border-t" style={{ borderColor: "color-mix(in srgb, var(--foreground) 5%, transparent)" }}>
               <div className="container max-w-3xl mx-auto px-6">
                 <FadeIn>
                   <h2 className="text-3xl md:text-5xl font-black mb-12 text-foreground text-center">FAQ</h2>
@@ -298,7 +298,7 @@ const DynamicPage: React.FC = () => {
             </section>
           )}
 
-          <section className="py-24 border-t" style={{ borderColor: "rgba(11,16,32,0.05)" }}>
+          <section className="py-24 border-t" style={{ borderColor: "color-mix(in srgb, var(--foreground) 5%, transparent)" }}>
             <div className="container max-w-4xl mx-auto px-6">
               <div className="bg-card p-8 md:p-12 rounded-3xl border border-border">
                 <FadeIn>

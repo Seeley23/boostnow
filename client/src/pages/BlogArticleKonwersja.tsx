@@ -36,7 +36,7 @@ export default function BlogArticleKonwersja() {
               Przewodnik 2025: Strategie CRO, psychologia klienta i optymalizacja UX.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 text-sm text-gray-500 mb-12">
+            <div className="flex flex-col sm:flex-row gap-4 text-sm text-muted-foreground mb-12">
               <span>📅 16 stycznia 2025</span>
               <span>⏱️ 12 minut czytania</span>
               <span>👤 BoostNow</span>
@@ -106,22 +106,22 @@ export default function BlogArticleKonwersja() {
                     <p className="text-mint-ink font-bold">1,000 osób</p>
                     <p className="text-muted-foreground text-sm">Klikają na Twoją reklamę</p>
                   </div>
-                  <div className="text-center text-gray-500">↓ 30% bounce rate</div>
+                  <div className="text-center text-muted-foreground">↓ 30% bounce rate</div>
                   <div className="bg-card rounded p-4 text-center">
                     <p className="text-mint-ink font-bold">700 osób</p>
                     <p className="text-muted-foreground text-sm">Przeglądają stronę</p>
                   </div>
-                  <div className="text-center text-gray-500">↓ 60% opuszczają bez akcji</div>
+                  <div className="text-center text-muted-foreground">↓ 60% opuszczają bez akcji</div>
                   <div className="bg-card rounded p-4 text-center">
                     <p className="text-mint-ink font-bold">280 osób</p>
                     <p className="text-muted-foreground text-sm">Klikają na produkt</p>
                   </div>
-                  <div className="text-center text-gray-500">↓ 70% porzuca koszyk</div>
+                  <div className="text-center text-muted-foreground">↓ 70% porzuca koszyk</div>
                   <div className="bg-card rounded p-4 text-center">
                     <p className="text-mint-ink font-bold">84 osoby</p>
                     <p className="text-muted-foreground text-sm">Dodają do koszyka</p>
                   </div>
-                  <div className="text-center text-gray-500">↓ 50% nie kończy checkout</div>
+                  <div className="text-center text-muted-foreground">↓ 50% nie kończy checkout</div>
                   <div className="bg-lime-400/20 border border-lime-400 rounded p-4 text-center">
                     <p className="text-mint-ink font-bold">42 zamówienia</p>
                     <p className="text-muted-foreground text-sm">Konwersja 4.2%</p>

@@ -108,7 +108,7 @@ export default function LossCalculator() {
                   step={10000}
                   className="w-full"
                 />
-                <p className="text-gray-500 text-sm mt-2">10k - 500k PLN</p>
+                <p className="text-muted-foreground text-sm mt-2">10k - 500k PLN</p>
               </label>
             </Card>
 
@@ -125,7 +125,7 @@ export default function LossCalculator() {
                   step={0.5}
                   className="w-full"
                 />
-                <p className="text-gray-500 text-sm mt-2">0.5% - 10%</p>
+                <p className="text-muted-foreground text-sm mt-2">0.5% - 10%</p>
               </label>
             </Card>
 
@@ -142,7 +142,7 @@ export default function LossCalculator() {
                   step={50}
                   className="w-full"
                 />
-                <p className="text-gray-500 text-sm mt-2">50 - 5000 PLN</p>
+                <p className="text-muted-foreground text-sm mt-2">50 - 5000 PLN</p>
               </label>
             </Card>
 
@@ -159,7 +159,7 @@ export default function LossCalculator() {
                   step={1}
                   className="w-full"
                 />
-                <p className="text-gray-500 text-sm mt-2">5% - 50%</p>
+                <p className="text-muted-foreground text-sm mt-2">5% - 50%</p>
               </label>
             </Card>
 
@@ -176,7 +176,7 @@ export default function LossCalculator() {
                   step={1}
                   className="w-full"
                 />
-                <p className="text-gray-500 text-sm mt-2">1 - 50 osób</p>
+                <p className="text-muted-foreground text-sm mt-2">1 - 50 osób</p>
               </label>
             </Card>
           </motion.div>
@@ -293,7 +293,7 @@ export default function LossCalculator() {
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.3 }}
           viewport={{ once: true }}
-          className="text-center text-gray-500 text-sm mt-12"
+          className="text-center text-muted-foreground text-sm mt-12"
         >
           * Kalkulator bazuje na średnich branżowych i danych z 47 klientów BoostNow.
           Rzeczywiste straty mogą się różnić w zależności od branży i modelu biznesu.

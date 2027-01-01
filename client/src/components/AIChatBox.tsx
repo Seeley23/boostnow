@@ -256,7 +256,7 @@ export function AIChatBox({
                       className={cn(
                         "max-w-[80%] rounded-lg px-4 py-2.5",
                         message.role === "user"
-                          ? "bg-primary text-mint-ink-foreground"
+                          ? "bg-primary text-primary-foreground"
                           : "bg-muted text-foreground"
                       )}
                     >

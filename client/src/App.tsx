@@ -72,7 +72,7 @@ function App() {
   return (
     <ErrorBoundary>
       <HelmetProvider>
-        <ThemeProvider defaultTheme="light">
+        <ThemeProvider defaultTheme="light" switchable>
           <TooltipProvider>
             <OrganizationSchema />
             <Suspense fallback={null}>

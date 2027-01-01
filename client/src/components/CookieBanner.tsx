@@ -124,7 +124,7 @@ export default function CookieBanner() {
                 </button>
                 <button
                   onClick={handleAccept} aria-label="Akceptuj wszystkie pliki cookies"
-                  className="flex-1 md:flex-none px-4 py-2.5 bg-primary text-mint-ink-foreground font-heading font-semibold text-sm rounded-lg transition-opacity hover:opacity-90 whitespace-nowrap"
+                  className="flex-1 md:flex-none px-4 py-2.5 bg-primary text-primary-foreground font-heading font-semibold text-sm rounded-lg transition-opacity hover:opacity-90 whitespace-nowrap"
                 >
                   Akceptuj wszystkie
                 </button>

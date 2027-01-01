@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { BackgroundBeamsWithCollision } from "@/components/ui/background-beams-with-collision";
 import { ArrowRight, TrendingUp, Target, Zap, Sparkles, Search } from "lucide-react";
 
 interface HeroProps {
@@ -11,7 +12,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
   const displaySubtitle = subtitle || "Sprawdzamy, czy Google, ChatGPT, Gemini i Perplexity polecają Twój sklep, i poprawiamy to. Bezpłatny audyt, potem od 800 zł netto miesięcznie.";
 
   return (
-    <section className="relative flex items-center py-14 sm:py-16 lg:py-20 lg:min-h-[calc(100svh-6rem)] overflow-hidden bg-background">
+    <BackgroundBeamsWithCollision className="py-14 sm:py-16 lg:py-20 lg:min-h-[calc(100svh-6rem)] bg-background">
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-1/4 -left-20 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
@@ -46,7 +47,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 mb-12">
-                <button onClick={() => document.getElementById('contact-section')?.scrollIntoView({ behavior: 'smooth' })} className="group inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-mint-ink-foreground font-heading font-semibold text-lg rounded-lg transition-all duration-300 hover:scale-105 glow-lime hover:glow-lime-strong">
+                <button onClick={() => document.getElementById('contact-section')?.scrollIntoView({ behavior: 'smooth' })} className="group inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-heading font-semibold text-lg rounded-lg transition-all duration-300 hover:scale-105 glow-lime hover:glow-lime-strong">
                   Zboostuj wyniki TERAZ
                   <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
                 </button>
@@ -153,6 +154,6 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
           </motion.div>
         </div>
       </div>
-    </section>
+    </BackgroundBeamsWithCollision>
   );
 }

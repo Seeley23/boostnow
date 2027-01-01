@@ -78,7 +78,7 @@ export default function RecentArticlesSection() {
                     <span className="px-2 py-1 bg-lime-400/10 text-mint-ink text-xs font-semibold rounded">
                       {article.category}
                     </span>
-                    <span className="text-xs text-gray-500 flex items-center gap-1">
+                    <span className="text-xs text-muted-foreground flex items-center gap-1">
                       <Calendar className="w-3 h-3" />
                       {article.date}
                     </span>
@@ -107,7 +107,7 @@ export default function RecentArticlesSection() {
                   </div>
 
                   {/* Read Time */}
-                  <div className="flex items-center gap-2 text-xs text-gray-500 mb-4">
+                  <div className="flex items-center gap-2 text-xs text-muted-foreground mb-4">
                     <Clock className="w-3 h-3" />
                     {article.readTime} czytania
                   </div>

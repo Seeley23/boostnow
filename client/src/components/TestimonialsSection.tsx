@@ -197,7 +197,7 @@ export default function TestimonialsSection() {
                 <blockquote className="flex-1 text-[15px] leading-relaxed text-gray-200 italic overflow-hidden">
                   „{t.quote}”
                 </blockquote>
-                <p className="mt-4 text-xs text-gray-500">
+                <p className="mt-4 text-xs text-muted-foreground">
                   {t.context}
                   {t.translated ? " · tłum. z angielskiego" : ""}
                 </p>
@@ -228,7 +228,7 @@ export default function TestimonialsSection() {
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>
-        <p className="mt-3 text-center text-xs text-gray-500">Przeciągnij kartę albo użyj strzałek.</p>
+        <p className="mt-3 text-center text-xs text-muted-foreground">Przeciągnij kartę albo użyj strzałek.</p>
 
         <div className="mt-8 text-center">
           <a

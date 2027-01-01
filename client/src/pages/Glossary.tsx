@@ -427,7 +427,7 @@ export default function Glossary() {
 
               {/* Search Bar */}
               <div className="relative mb-12">
-                <Search className="absolute left-4 top-3 text-gray-500" size={20} />
+                <Search className="absolute left-4 top-3 text-muted-foreground" size={20} />
                 <input
                   type="text"
                   placeholder="Szukaj pojęcia..."
@@ -473,7 +473,7 @@ export default function Glossary() {
                       </div>
                       <ChevronDown
                         size={20}
-                        className={`text-gray-500 transition-transform ${
+                        className={`text-muted-foreground transition-transform ${
                           expandedId === item.id ? "rotate-180" : ""
                         }`}
                       />

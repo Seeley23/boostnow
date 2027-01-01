@@ -60,14 +60,14 @@ export default function ComparisonSection() {
                     {item.boostnow ? (
                       <Check className="w-5 h-5 text-mint-ink mx-auto" />
                     ) : (
-                      <X className="w-5 h-5 text-gray-500 mx-auto" />
+                      <X className="w-5 h-5 text-muted-foreground mx-auto" />
                     )}
                   </td>
                   <td className="py-4 px-4 text-center">
                     {item.competitors ? (
-                      <Check className="w-5 h-5 text-gray-500 mx-auto" />
+                      <Check className="w-5 h-5 text-muted-foreground mx-auto" />
                     ) : (
-                      <X className="w-5 h-5 text-gray-500 mx-auto" />
+                      <X className="w-5 h-5 text-muted-foreground mx-auto" />
                     )}
                   </td>
                 </tr>

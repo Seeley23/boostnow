@@ -62,7 +62,7 @@ export function BlogRating({ articleId }: BlogRatingProps) {
         {(hoverRating >= star || selectedRating >= star) ? (
           <span className="text-mint-ink">★</span>
         ) : (
-          <span className="text-gray-600">☆</span>
+          <span className="text-muted-foreground">☆</span>
         )}
       </button>
     ));
@@ -122,7 +122,7 @@ export function BlogRating({ articleId }: BlogRatingProps) {
             className="w-full bg-card border border-border rounded-lg px-4 py-3 text-foreground placeholder-gray-500 focus:outline-none focus:border-[#00c88a] transition-colors resize-none"
             rows={4}
           />
-          <p className="text-xs text-gray-500 mt-1">{feedback.length}/500 znaków</p>
+          <p className="text-xs text-muted-foreground mt-1">{feedback.length}/500 znaków</p>
         </div>
 
         <button

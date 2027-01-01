@@ -43,7 +43,7 @@ class ErrorBoundary extends Component<Props, State> {
               onClick={() => window.location.reload()}
               className={cn(
                 "flex items-center gap-2 px-4 py-2 rounded-lg",
-                "bg-primary text-mint-ink-foreground",
+                "bg-primary text-primary-foreground",
                 "hover:opacity-90 cursor-pointer"
               )}
             >

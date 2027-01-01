@@ -61,7 +61,16 @@ export default function Footer() {
                 height="40"
                 loading="lazy"
                 decoding="async"
-                className="w-80 h-auto bg-transparent object-contain"
+                className="block dark:hidden w-80 h-auto bg-transparent object-contain"
+              />
+              <img
+                src="/images/logo.svg"
+                alt=""
+                width="320"
+                height="40"
+                loading="lazy"
+                decoding="async"
+                className="hidden dark:block w-80 h-auto bg-transparent object-contain"
               />
             </a>
             <p className="text-sm text-muted-foreground mb-6 max-w-xs">
@@ -145,7 +154,7 @@ export default function Footer() {
                 <button
                   onClick={() => scrollToSection("#contact")}
                   aria-label="Zboostuj wyniki - przejdź do formularza"
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-mint-ink-foreground font-heading font-semibold text-sm rounded-lg transition-all duration-300 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 glow-lime"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-heading font-semibold text-sm rounded-lg transition-all duration-300 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 glow-lime"
                 >
                   Zboostuj wyniki
                 </button>
