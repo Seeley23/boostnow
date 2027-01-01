@@ -45,7 +45,7 @@ export default function RecentArticlesSection() {
           className="max-w-3xl mx-auto text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground text-center">
-            Blog o SEO, GEO i <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">pozycjonowaniu w AI</span>
+            Blog o SEO, GEO i <span className="text-mint-ink">pozycjonowaniu w AI</span>
           </h2>
           <p className="text-xl text-muted-foreground mb-4">
             Poradniki: jak pojawić się w ChatGPT, w Google AI Overviews i w wynikach Google

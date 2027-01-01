@@ -72,7 +72,7 @@ export default function VideoAnimationSection() {
             variants={itemVariants}
             className="text-4xl md:text-5xl font-bold mb-12 leading-tight max-w-4xl text-foreground text-center"
           >
-            Pozycjonowanie w Google, ChatGPT i <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">Google AI</span>
+            Pozycjonowanie w Google, ChatGPT i <span className="text-mint-ink">Google AI</span>
           </motion.h2>
 
           {/* Services Grid */}

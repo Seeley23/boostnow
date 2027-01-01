@@ -141,7 +141,7 @@ export default function FAQSection({ title, description }: FAQSectionProps = {})
           >
             <p className="text-mint-ink text-sm font-semibold mb-2">NAJCZĘSTSZE PYTANIA</p>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6 text-center">
-              Odpowiedzi na Twoje <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">pytania</span>
+              Odpowiedzi na Twoje <span className="text-mint-ink">pytania</span>
             </h2>
             <p className="text-muted-foreground text-lg">
               Pozycjonowanie w Google, ChatGPT i Google AI Overviews: co robimy, ile to trwa i ile kosztuje.

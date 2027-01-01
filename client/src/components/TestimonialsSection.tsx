@@ -140,7 +140,7 @@ export default function TestimonialsSection() {
           <p className="text-mint-ink text-sm font-semibold mb-2">REKOMENDACJE</p>
           <h2 id="rekomendacje-title" className="text-4xl md:text-5xl font-bold text-foreground mb-6">
             Opinie o założycielu{" "}
-            <span className="bg-gradient-to-r from-lime-400 to-lime-300 bg-clip-text text-transparent">
+            <span className="text-mint-ink">
               BoostNow
             </span>
           </h2>
