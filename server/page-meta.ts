@@ -531,7 +531,7 @@ function buildMetaMap(): Record<string, PageMeta> {
   // 3. Hardcoded static pages (not in Airtable)
   const staticMeta: Record<string, PageMeta> = {
     "/": {
-      title: "Agencja SEO AI: pozycjonowanie w Google i ChatGPT | BoostNow",
+      title: "Pozycjonowanie firm w Google i ChatGPT od 800 zł | BoostNow",
       description: "Sprawdź za 0 zł, czy klienci znajdują Twoją firmę w Google i ChatGPT. Potem pozycjonowanie od 800 zł netto miesięcznie.",
       canonical: BASE + "/",
       schema: [HOME_SCHEMA],
@@ -570,19 +570,19 @@ function buildMetaMap(): Record<string, PageMeta> {
       schema: [GEO_SCHEMA],
     },
     "/calculator": {
-      title: "Kalkulator ROI Marketingowego | BoostNow",
+      title: "Kalkulator: czy reklama i pozycjonowanie się opłacą?",
       description:
         "Policz, czy reklama i pozycjonowanie się opłacą. Darmowy kalkulator dla sklepu i firmy usługowej, wynik w minutę.",
       canonical: BASE + "/calculator",
     },
     "/mateusz-nowotka": {
-      title: "Mateusz Nowotka – Ekspert GEO & SEO | BoostNow",
+      title: "Mateusz Nowotka: pozycjonowanie firm w Google i ChatGPT",
       description:
         "Mateusz Nowotka, założyciel BoostNow, pomaga firmom z Olsztyna i okolic trafić do klientów w Google i ChatGPT. Poznaj autora.",
       canonical: BASE + "/mateusz-nowotka",
     },
     "/glossary": {
-      title: "Słownik AI i SEO | BoostNow",
+      title: "Słownik SEO: co znaczą słowa, które słyszysz od agencji",
       description:
         "Usłyszałeś od agencji SEO, GEO lub schema? Sprawdź w prostych słowach, co znaczą i czy musisz to mieć w swojej firmie.",
       canonical: BASE + "/glossary",
@@ -605,7 +605,7 @@ function buildMetaMap(): Record<string, PageMeta> {
       canonical: BASE + "/polityka-cookies",
     },
     "/blog/jak-zwiekszac-konwersje-ecommerce": {
-      title: "Jak Zwiększać Konwersje w E-commerce | BoostNow",
+      title: "Jak sprawić, by więcej osób kupowało w Twoim sklepie",
       description:
         "Jak sprawić, żeby więcej odwiedzających kupowało w Twoim sklepie? Co wpływa na decyzję klienta i co zmienić na stronie.",
       canonical: BASE + "/blog/jak-zwiekszac-konwersje-ecommerce",
