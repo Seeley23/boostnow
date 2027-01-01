@@ -24,10 +24,14 @@ function Header() {
     <header className="px-4 sm:px-6 pt-5">
       <div className={`${ui.wide} flex items-center justify-between`}>
         <Link href="/" className={`inline-flex rounded ${ui.focus}`} aria-label="BoostNow, strona główna">
-          {/* Dark wordmark on paper; the site logo is light-on-dark. */}
-          <span className="font-heading text-xl font-bold tracking-tight text-[#14161c]">
-            Boost<span className="bg-[#00c88a] px-0.5">Now</span>
-          </span>
+          {/* Dark logo on the light paper background. */}
+          <img
+            src="/images/logo-dark.svg"
+            alt="BoostNow"
+            width="288"
+            height="72"
+            className="h-12 w-auto sm:h-14 lg:h-16"
+          />
         </Link>
       </div>
     </header>

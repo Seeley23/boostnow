@@ -37,9 +37,13 @@ export function ServiceHeader({ links, cta }: { links: { href: string; label: st
     <header className="px-4 sm:px-6 pt-5">
       <div className={`${ui.wide} flex flex-wrap items-center justify-between gap-x-4 gap-y-3`}>
         <Link href="/" className={`inline-flex rounded ${ui.focus}`} aria-label="BoostNow, strona główna">
-          <span className="font-heading text-xl font-bold tracking-tight text-[#14161c]">
-            Boost<span className="bg-[#00c88a] px-0.5">Now</span>
-          </span>
+          <img
+            src="/images/logo-dark.svg"
+            alt="BoostNow"
+            width="288"
+            height="72"
+            className="h-12 w-auto sm:h-14 lg:h-16"
+          />
         </Link>
         {links.length > 0 && (
           <nav aria-label="Nawigacja" className="order-3 flex w-full gap-4 overflow-x-auto text-sm font-semibold sm:order-none sm:w-auto">
