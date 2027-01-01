@@ -7,7 +7,7 @@ import { GEO_AGENCY, GEO_FAQ, GEO_FORM_ID, GEO_SEO } from "../shared/geoService"
 import { OLSZTYN_FAQ, OLSZTYN_SEO } from "../shared/olsztynPage";
 import { DEFAULT_OG_IMAGE } from "../shared/ogImage";
 import { DOBRE_MIASTO_FAQ, DOBRE_MIASTO_SEO } from "../shared/dobreMiastoPage";
-import { LOCAL_OFFERS, WIZYTOWKA_GOOGLE, SKLEPY_INTERNETOWE, type LocalOffer } from "../shared/localOfferPages";
+import { LOCAL_OFFERS, WIZYTOWKA_GOOGLE, SKLEPY_INTERNETOWE, AUDYT_SEO, TWORZENIE_STRON, POZYCJONOWANIE_STRON, type LocalOffer } from "../shared/localOfferPages";
 
 const BASE = "https://boostnow.pl";
 
@@ -555,7 +555,7 @@ function buildMetaMap(): Record<string, PageMeta> {
       schema: [OLSZTYN_SCHEMA],
     },
     ...Object.fromEntries(
-      [...LOCAL_OFFERS, WIZYTOWKA_GOOGLE, SKLEPY_INTERNETOWE].map((o) => [o.path, { title: o.seo.title, description: o.seo.description, canonical: o.seo.canonical, schema: [localOfferSchema(o)] }])
+      [...LOCAL_OFFERS, WIZYTOWKA_GOOGLE, SKLEPY_INTERNETOWE, AUDYT_SEO, TWORZENIE_STRON, POZYCJONOWANIE_STRON].map((o) => [o.path, { title: o.seo.title, description: o.seo.description, canonical: o.seo.canonical, schema: [localOfferSchema(o)] }])
     ),
     "/dobre-miasto": {
       title: DOBRE_MIASTO_SEO.title,

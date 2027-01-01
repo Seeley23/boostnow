@@ -22,7 +22,7 @@ export const serviceGroups: ServiceGroup[] = [
     title: "SEO i pozycjonowanie",
     description: "Widoczność w Google dla firm i sklepów",
     items: [
-      { label: "Pozycjonowanie stron" },
+      { label: "Pozycjonowanie stron", href: "/pozycjonowanie-stron" },
       { label: "Pozycjonowanie lokalne w Olsztynie", href: "/olsztyn" },
       { label: "Pozycjonowanie w Dobrym Mieście", href: "/dobre-miasto" },
       { label: "Wizytówka Google", href: "/wizytowka-google" },
@@ -34,7 +34,7 @@ export const serviceGroups: ServiceGroup[] = [
     items: [
       { label: "Audyt sklepu pod AI", href: "/audyt-ai-dla-sklepu" },
       { label: "Pozycjonowanie sklepów internetowych", href: "/pozycjonowanie-sklepow-internetowych" },
-      { label: "Audyt SEO" },
+      { label: "Audyt SEO", href: "/audyt-seo" },
       { label: "Kalkulator strat", href: "/calculator" },
     ],
   },
@@ -42,7 +42,7 @@ export const serviceGroups: ServiceGroup[] = [
     title: "Strony internetowe",
     description: "Strony zbudowane pod Google i AI od pierwszego dnia",
     items: [
-      { label: "Tworzenie stron internetowych" },
+      { label: "Tworzenie stron internetowych", href: "/tworzenie-stron-internetowych" },
       { label: "Strony internetowe w Olsztynie", href: "/strony-internetowe-olsztyn" },
       { label: "Strony internetowe w Dobrym Mieście", href: "/strony-internetowe-dobre-miasto" },
     ],

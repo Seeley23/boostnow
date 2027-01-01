@@ -7,7 +7,10 @@ import { HelmetProvider } from "react-helmet-async";
 import { Router } from "wouter";
 import WizytowkaGooglePage from "../client/src/pages/WizytowkaGooglePage";
 import PozycjonowanieSklepowPage from "../client/src/pages/PozycjonowanieSklepowPage";
-import { WIZYTOWKA_GOOGLE, SKLEPY_INTERNETOWE } from "../shared/localOfferPages";
+import AudytSeoPage from "../client/src/pages/AudytSeoPage";
+import TworzenieStronPage from "../client/src/pages/TworzenieStronPage";
+import PozycjonowanieStronPage from "../client/src/pages/PozycjonowanieStronPage";
+import { WIZYTOWKA_GOOGLE, SKLEPY_INTERNETOWE, AUDYT_SEO, TWORZENIE_STRON, POZYCJONOWANIE_STRON } from "../shared/localOfferPages";
 import { getMetaForPath } from "./page-meta";
 
 const root = path.resolve(import.meta.dirname, "..");
@@ -16,6 +19,9 @@ const read = (p: string) => fs.readFileSync(path.join(root, p), "utf8");
 const cases = [
   { o: WIZYTOWKA_GOOGLE, Page: WizytowkaGooglePage, phrase: "pozycjonowanie wizytówki google" },
   { o: SKLEPY_INTERNETOWE, Page: PozycjonowanieSklepowPage, phrase: "pozycjonowanie sklepu internetowego" },
+  { o: AUDYT_SEO, Page: AudytSeoPage, phrase: "audyt seo" },
+  { o: TWORZENIE_STRON, Page: TworzenieStronPage, phrase: "tworzenie stron internetowych" },
+  { o: POZYCJONOWANIE_STRON, Page: PozycjonowanieStronPage, phrase: "pozycjonowanie stron" },
 ] as const;
 
 for (const { o, Page, phrase } of cases) describe(`${o.path} landing page`, () => {

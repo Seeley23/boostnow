@@ -104,6 +104,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://boostnow.pl/audyt-seo</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://boostnow.pl/tworzenie-stron-internetowych</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://boostnow.pl/pozycjonowanie-stron</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://boostnow.pl/regulamin</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>yearly</changefreq>

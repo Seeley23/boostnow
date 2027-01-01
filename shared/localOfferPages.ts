@@ -647,4 +647,344 @@ export const SKLEPY_INTERNETOWE: LocalOffer = {
   offer: { name: "Pozycjonowanie sklepu internetowego", minPrice: 800 },
 };
 
+const STEPS_AUDIT = [
+  "Wypełniasz formularz. Zajmie Ci to 2 minuty.",
+  "Robimy bezpłatny audyt i wysyłamy Ci wynik mailem.",
+  "Rozmawiamy o tym, co poprawić najpierw.",
+  "Ty decydujesz, czy wdrażamy poprawki sami, czy z nami.",
+];
+
+/**
+ * /audyt-seo: one page for the free SEO + AI visibility audit (decision GM 1.01.2027:
+ * "audyt SEO połączony z GEO"). Facts: Google Search Central "AI features and your website"
+ * and "Do you need an SEO expert?" (opened 1.01.2027), own 568-store study, own Caruma case.
+ * Proof of title/meta: .seoagent/reviews/audyt-seo.md
+ */
+export const AUDYT_SEO: LocalOffer = {
+  id: "audyt-seo",
+  path: "/audyt-seo",
+  seo: {
+    title: "Audyt SEO za 0 zł: co blokuje klientów z Google i ChatGPT",
+    description: "Bezpłatny audyt SEO: sprawdzimy, co blokuje Twoją stronę w Google i ChatGPT. Dostaniesz listę poprawek.",
+    canonical: "https://boostnow.pl/audyt-seo",
+  },
+  schemaName: "Bezpłatny audyt SEO i widoczności w AI",
+  breadcrumb: "Audyt SEO",
+  nationwide: true,
+  hero: {
+    eyebrow: "Audyt SEO · Google i ChatGPT",
+    h1: "Audyt SEO: sprawdzimy, co blokuje Twoją stronę w Google i ChatGPT",
+    lead: "Klient szuka Twojej usługi w Google albo pyta o nią ChatGPT. Sprawdzimy, czy trafia do Ciebie, i dostaniesz krótką listę poprawek od najważniejszej.",
+    price: "Audyt jest bezpłatny i nie zobowiązuje do niczego.",
+    cta: "Zamów bezpłatny audyt SEO",
+  },
+  answer:
+    "Audyt SEO to sprawdzenie strony pod kątem tego, co ogranicza jej widoczność w Google, z listą poprawek ułożoną według ważności. Bezpłatny audyt BoostNow obejmuje też widoczność w ChatGPT, Gemini i Perplexity: zadajemy te same pytania, które zadaje Twój klient. Dostajesz krótką listę tego, co poprawić najpierw, a nie setki błędów z narzędzia. Nikt nie może zagwarantować miejsca w Google, więc audyt pokazuje to, co jest w Twoich rękach.",
+  pain: {
+    h2: "Dlaczego zwykły audyt SEO niczego nie zmienia?",
+    intro: "Audyt ma sens, gdy po jego przeczytaniu wiesz, co zrobić w poniedziałek. Najczęściej tego brakuje z czterech powodów.",
+    items: [
+      { title: "Raport z narzędzia to nie plan", body: "Lista setek błędów bez kolejności nie mówi, co naprawić najpierw. My wybieramy te problemy, które najbardziej ograniczają widoczność, i ustawiamy je od najważniejszego." },
+      { title: "Strona musi być w Google i móc pokazać fragment", body: "Google pisze, że żeby strona pojawiła się w jego odpowiedziach z AI, musi być zaindeksowana i mieć prawo pokazać fragment w wynikach. Google dodaje, że spełnienie tych warunków niczego nie gwarantuje. Audyt sprawdza te podstawy." },
+      { title: "Nie ma specjalnych plików dla AI", body: "Google pisze, że nie trzeba tworzyć specjalnych plików ani znaczników pod AI, w tym llms.txt. Dlatego w audycie nie sprzedajemy dodatków, tylko sprawdzamy to, co naprawdę działa: dostęp, treść i dane firmy." },
+      { title: "Roboty AI nie mają wstępu na stronę", body: "W naszym badaniu 568 polskich sklepów (29.12.2026) 21,5% odrzucało kodem serwera co najmniej jednego z sześciu robotów AI. Taką blokadę łatwo przeoczyć, bo dla klientów strona działa normalnie." },
+    ],
+    note: "Źródła: Google Search Central, „AI features and your website” (otwarte 1.01.2027). Badanie 568 sklepów to nasze dane z jednego dnia; dotyczy sklepów, nie wszystkich firm.",
+    more: { href: "/blog/audyt-seo", label: "Poradnik: co musi zawierać audyt SEO →" },
+    bridge: "W audycie sprawdzamy to wszystko i mówimy, co zrobić najpierw.",
+  },
+  services: {
+    h2: "Co sprawdzamy w audycie SEO i GEO?",
+    items: [
+      { title: "Czy Google widzi Twoją stronę", body: "Sprawdzamy, czy strona jest w Google i czy żadne ustawienie nie blokuje robotów, także robotów AI." },
+      { title: "Tytuły, opisy i nagłówki", body: "To pierwsze, co klient widzi w wynikach. Sprawdzamy, czy mówią, co robisz, i czy nie powtarzają się na wielu stronach." },
+      { title: "Treść i pytania klientów", body: "Sprawdzamy, czy strona odpowiada na to, o co pytają klienci: co robisz, dla kogo, gdzie i za ile." },
+      { title: "Szybkość i telefon", body: "Większość klientów lokalnych sprawdza firmę na telefonie, więc sprawdzamy, jak strona ładuje się i wygląda na małym ekranie." },
+      { title: "Linki i dane firmy", body: "Linki wewnętrzne, wzmianki o firmie i to, czy nazwa, adres i telefon są takie same na stronie i w sieci." },
+      { title: "Widoczność w ChatGPT, Gemini i Perplexity", body: "Zadajemy asystentom pytania Twoich klientów i zapisujemy z datą, czy wymieniają Twoją firmę i kogo polecają zamiast niej." },
+    ],
+  },
+  benefits: {
+    h2: "Co dostajesz po audycie?",
+    items: [
+      { title: "Lista poprawek od najważniejszej", body: "Krótka lista z kolejnością, a nie raport na 150 stron." },
+      { title: "Wynik prostym językiem", body: "Piszemy tak, żeby właściciel firmy zrozumiał go bez wiedzy o stronach i marketingu." },
+      { title: "Bez zobowiązań", body: "Audyt jest bezpłatny. Poprawki możesz wdrożyć sam, ze swoim wykonawcą albo z nami." },
+      { title: "Odpowiedź w 24 godziny", body: "Odzywamy się w ciągu doby od zgłoszenia, a wynik wysyłamy mailem." },
+      { title: "Google i ChatGPT w jednym audycie", body: "Nie musisz zamawiać osobno audytu SEO i sprawdzenia widoczności w AI." },
+      { title: "Uczciwie o efekcie", body: "Nie obiecujemy miejsca w Google ani w ChatGPT. Mówimy, co jest w Twoich rękach i co to może dać." },
+    ],
+  },
+  proof: {
+    h2: "Jakie wyniki dały poprawki z audytu firmie Caruma?",
+    name: "Caruma (cyfrowe paszporty produktów, B2B)",
+    period: "90 dni",
+    points: [
+      "cytowania w Przeglądzie od AI Google obok KPMG i Komisji Europejskiej",
+      "41 sesji z Gemini i 9 z Perplexity (Google Analytics 4)",
+      "151 795 wyświetleń w Google (wcześniej 1 209 w 90 dni)",
+    ],
+    link: { href: "/blog/case-study-caruma", label: "Pełne case study z danymi z Search Console →" },
+  },
+  cta: {
+    h2: "Dowiedz się, co blokuje Twoją stronę",
+    body: "Bezpłatny audyt SEO i widoczności w AI. Odpowiadamy w ciągu 24 godzin.",
+    cta: "Zamów bezpłatny audyt SEO",
+  },
+  cta2: {
+    h2: "Zacznij od listy poprawek",
+    body: "Podaj adres strony. Wynik dostaniesz mailem.",
+    cta: "Zamów bezpłatny audyt SEO",
+  },
+  price: {
+    h2: "Ile kosztuje audyt SEO?",
+    start: "Bezpłatny audyt SEO",
+    monthly: "0 zł",
+    body: "Audyt jest bezpłatny i do niczego nie zobowiązuje. Jeśli po audycie zechcesz, żebyśmy wdrożyli poprawki, pozycjonowanie w BoostNow kosztuje od 800 zł netto miesięcznie i obejmuje Google oraz ChatGPT. Dokładną cenę podajemy po audycie.",
+    more: { href: "/pozycjonowanie-stron", label: "Pozycjonowanie stron: co obejmuje i ile kosztuje →" },
+  },
+  steps: { h2: "Jak zamówić audyt?", steps: STEPS_AUDIT },
+  form: {
+    h2: "Zamów bezpłatny audyt SEO",
+    body: "Podaj adres strony. Odezwiemy się w ciągu 24 godzin.",
+  },
+  faq: [
+    { q: "Ile kosztuje audyt SEO w BoostNow?", a: "Nic. Audyt na start jest bezpłatny i do niczego nie zobowiązuje. Wynik wysyłamy mailem, a o dalszych krokach rozmawiamy dopiero, jeśli Cię to interesuje." },
+    { q: "Co dostanę po audycie SEO?", a: "Krótką listę poprawek ułożoną od najważniejszej, napisaną prostym językiem. Dostajesz też wynik testu, czy ChatGPT, Gemini i Perplexity wymieniają Twoją firmę." },
+    { q: "Czy audyt obejmuje ChatGPT i Google AI?", a: "Tak. Poza klasycznym SEO sprawdzamy, czy asystenci AI znają Twoją firmę i czy roboty AI mają wstęp na stronę. Google pisze, że pod AI nie trzeba specjalnych plików ani znaczników, więc skupiamy się na dostępie, treści i danych firmy." },
+    { q: "Czy muszę zamówić pozycjonowanie po audycie?", a: "Nie. Poprawki możesz wdrożyć sam albo z własnym wykonawcą. Pozycjonowanie to osobna decyzja, od 800 zł netto miesięcznie." },
+    { q: "Czy po audycie możecie zagwarantować TOP 1?", a: "Nie. Google pisze wprost, że nikt nie może zagwarantować pierwszego miejsca, i radzi szukać kogoś innego, gdy ktoś to obiecuje. Mówimy, co jest w Twoich rękach i jak to zmierzyć." },
+    { q: "Czym audyt SEO różni się od audytu sklepu pod AI?", a: "Audyt SEO jest dla każdej strony firmowej. Audyt sklepu pod AI jest przygotowany dla sklepów internetowych i sprawdza m.in. dane produktów." },
+  ],
+  links: [
+    { href: "/blog/audyt-seo", label: "Poradnik: co musi zawierać audyt SEO" },
+    { href: "/audyt-ai-dla-sklepu", label: "Bezpłatny audyt sklepu pod AI" },
+    { href: "/pozycjonowanie-stron", label: "Pozycjonowanie stron" },
+    { href: "/pozycjonowanie-geo", label: "Pozycjonowanie w AI (GEO)" },
+  ],
+  offer: { name: "Audyt SEO i widoczności w AI", minPrice: 0, oneTime: true },
+};
+
+/**
+ * /tworzenie-stron-internetowych: national website-building offer (Olsztyn and Dobre Miasto have own pages).
+ * Facts reused from the local pages: 464-site study (scope stated), GUS 2026, price from 1000 PLN, from 5 working days.
+ * Proof of title/meta: .seoagent/reviews/tworzenie-stron-internetowych.md
+ */
+export const TWORZENIE_STRON: LocalOffer = {
+  id: "tworzenie-stron",
+  path: "/tworzenie-stron-internetowych",
+  seo: {
+    title: "Tworzenie stron internetowych od 1000 zł: cena przed startem",
+    description: "Tworzenie stron internetowych: strona firmowa od 1000 zł, gotowa od 5 dni roboczych. Wycena z zakresem prac przed startem.",
+    canonical: "https://boostnow.pl/tworzenie-stron-internetowych",
+  },
+  schemaName: "Tworzenie stron internetowych dla firm",
+  breadcrumb: "Tworzenie stron internetowych",
+  nationwide: true,
+  hero: {
+    eyebrow: "Tworzenie stron internetowych · dla firm z całej Polski",
+    h1: "Tworzenie stron internetowych: strona, na której klient od razu znajdzie cenę i kontakt",
+    lead: "Klient szuka usługi i otwiera kilka stron. Zostaje na tej, która mówi, co robisz, ile to kosztuje i jak się skontaktować. Zrobimy taką stronę dla Twojej firmy.",
+    price: "Strona firmowa od 1000 zł, gotowa od 5 dni roboczych. Start: bezpłatna rozmowa.",
+    cta: "Umów bezpłatną rozmowę o stronie",
+  },
+  answer:
+    "BoostNow tworzy strony internetowe dla firm z całej Polski. Strona firmowa kosztuje od 1000 zł i jest gotowa od 5 dni roboczych. Najpierw rozmawiamy za darmo, potem dostajesz wycenę z zakresem prac i terminem, a pracę zaczynamy dopiero po Twojej zgodzie. Strona od początku jest przygotowana pod Google, Mapy Google i odpowiedzi ChatGPT: z krótką odpowiedzią na pytania klientów, cennikiem i danymi firmy. Nikt nie może zagwarantować miejsca w Google, więc sama strona to dobry start, a pozycjonowanie to osobna decyzja.",
+  pain: {
+    h2: "Co sprawia, że klient wychodzi ze strony firmy?",
+    intro: "Sprawdziliśmy 464 strony firm z Olsztyna i powiatu (29.12.2026). Odpowiedziało 328 stron i tylko od nich liczymy odsetki. W tej próbie:",
+    items: [
+      { title: "60,7% stron nie pokazuje ceny", body: "Klient, który nie widzi ceny, musi zadzwonić albo napisać, żeby dowiedzieć się podstaw. Strona z ceną odpowiada na to pytanie od razu." },
+      { title: "51,2% nie ma przycisku „zadzwoń”", body: "Na telefonie klient musi przepisywać numer. Przycisk dzwoni jednym dotknięciem." },
+      { title: "92,4% nie ma zapisu online", body: "Klient, który szuka po godzinach, nie ma jak się umówić. Ten wynik jest mniej pewny niż pozostałe (opis w badaniu)." },
+      { title: "57,3% nie ma danych firmy w kodzie strony", body: "Z tych danych korzystają Google i asystenci AI, kiedy mają powiedzieć, czym zajmuje się firma." },
+    ],
+    note: "To jedna próba z jednego dnia, firmy z regionu Olsztyna, adresy z OpenStreetMap, wynik robi automat. Brak ceny na stronie nie znaczy, że firma jej nie podaje: może robić to przez telefon.",
+    more: { href: "/olsztyn", label: "Pełne badanie, metoda i ograniczenia →" },
+    bridge: "Każdą z tych luk zamykamy w stronie od BoostNow.",
+  },
+  services: STRONY_OLSZTYN.services,
+  benefits: {
+    h2: "Co dostajesz, zamawiając stronę w BoostNow?",
+    items: [
+      { title: "Jasna cena startowa", body: "Strona firmowa od 1000 zł. Dokładną cenę podajemy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji." },
+      { title: "Wycena z zakresem prac przed startem", body: "Najpierw rozmowa, potem wycena z ceną i terminem. Projektujemy i uruchamiamy stronę dopiero po Twojej akceptacji." },
+      { title: "Strona gotowa od 5 dni roboczych", body: "Dokładny termin podajemy w wycenie, bo zależy od tego, ile ma być na stronie i kiedy dostaniemy od Ciebie materiały." },
+      { title: "Strona gotowa pod Google, Mapy i AI", body: "Nie musisz dopłacać za to, żeby wyszukiwarki i asystenci AI rozumieli, czym się zajmujesz." },
+      { title: "Odpowiedź w 24 godziny", body: "Odzywamy się w ciągu doby od zgłoszenia, a pierwsza rozmowa jest bezpłatna." },
+      { title: "Uczciwie o widoczności", body: "Sama strona to dobry start, ale nikt nie może zagwarantować miejsca w Google. Pozycjonowanie to osobna decyzja, gdy będziesz jej potrzebować." },
+    ],
+  },
+  cta: {
+    h2: "Pokaż klientom cenę, kontakt i opinie",
+    body: "Umów bezpłatną rozmowę. Odpowiadamy w ciągu 24 godzin, a wycenę dostajesz przed startem prac.",
+    cta: "Umów bezpłatną rozmowę",
+  },
+  cta2: {
+    h2: "Zamień odwiedzających w zapytania",
+    body: "Podaj adres obecnej strony albo nazwę firmy. Powiemy, co zmienić.",
+    cta: "Umów bezpłatną rozmowę",
+  },
+  portfolio: STRONY_DOBRE_MIASTO.portfolio && {
+    h2: "Jakie strony zrobiliśmy dla firm?",
+    intro: "Dwie strony firm, które zrobiliśmy.",
+    items: STRONY_DOBRE_MIASTO.portfolio.items,
+  },
+  priceLead: "Strona firmowa od 1000 zł. Najpierw bezpłatna rozmowa, potem wycena.",
+  price: {
+    h2: "Ile kosztuje tworzenie strony internetowej?",
+    start: "Strona firmowa",
+    monthly: "od 1000 zł",
+    body: "Ostateczna cena zależy od liczby podstron, sklepu lub rezerwacji online i od tego, czy potrzebujesz tekstów. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac i terminem.",
+    more: { href: "/blog/ile-kosztuje-strona-internetowa", label: "Ile kosztuje strona internetowa: cennik i ukryte koszty →" },
+  },
+  steps: {
+    h2: "Jak zacząć?",
+    steps: [
+      "Wypełniasz formularz. Zajmie Ci to 2 minuty.",
+      "Rozmawiamy o firmie, klientach i tym, co strona ma robić.",
+      "Dostajesz wycenę z zakresem prac i terminem.",
+      "Po akceptacji projektujemy i uruchamiamy stronę.",
+    ],
+  },
+  form: {
+    h2: "Umów bezpłatną rozmowę o stronie dla firmy",
+    body: "Podaj adres obecnej strony lub nazwę firmy. Odezwiemy się w ciągu 24 godzin.",
+  },
+  faq: [
+    { q: "Ile kosztuje tworzenie stron internetowych w BoostNow?", a: "Strony firmowe kosztują od 1000 zł. Dokładną cenę ustalamy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. Wycenę z zakresem prac dostajesz przed startem." },
+    { q: "Ile trwa zrobienie strony internetowej?", a: "Strona firmowa jest gotowa od 5 dni roboczych. Dokładny termin podajemy w wycenie. Zależy od liczby podstron i od tego, kiedy dostaniemy od Ciebie materiały, na przykład zdjęcia." },
+    { q: "Czy strona od BoostNow będzie widoczna w Google?", a: "Przygotowujemy ją pod Google, Mapy i AI, ale nikt nie może zagwarantować miejsca w wynikach. Widoczność w czasie to osobna usługa, czyli pozycjonowanie." },
+    { q: "Czy pracujecie z firmami spoza Olsztyna?", a: "Tak. Siedziba BoostNow jest w Dobrym Mieście, 20 km od Olsztyna, a firmy z całej Polski obsługujemy zdalnie." },
+    { q: "Czy dostanę wycenę, zanim zacznie się praca?", a: "Tak. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac. Projektujemy i uruchamiamy stronę dopiero po Twojej akceptacji." },
+    { q: "Czy potrzebuję strony, skoro mam profil w mediach społecznościowych?", a: "Własną stronę ma 70,7% firm w Polsce, a z mediów społecznościowych korzysta 48,6% (GUS, 2026). Strona to jedyne miejsce, nad którym masz pełną kontrolę, i z niej korzystają Google oraz asystenci AI." },
+  ],
+  links: [
+    { href: "/strony-internetowe-olsztyn", label: "Strony internetowe w Olsztynie" },
+    { href: "/strony-internetowe-dobre-miasto", label: "Strony internetowe w Dobrym Mieście" },
+    { href: "/pozycjonowanie-stron", label: "Pozycjonowanie stron" },
+    { href: "/blog/ile-kosztuje-strona-internetowa", label: "Ile kosztuje strona internetowa" },
+  ],
+  offer: { name: "Strona internetowa dla firmy", minPrice: 1000, oneTime: true },
+};
+
+/**
+ * /pozycjonowanie-stron: national SEO + GEO service page (price from 800 PLN).
+ * Facts: Google Search Central "Do you need an SEO expert?" (opened 1.01.2027), own Caruma case,
+ * own 568-store study. Proof of title/meta: .seoagent/reviews/pozycjonowanie-stron.md
+ */
+export const POZYCJONOWANIE_STRON: LocalOffer = {
+  id: "pozycjonowanie-stron",
+  path: "/pozycjonowanie-stron",
+  seo: {
+    title: "Pozycjonowanie stron: klienci z Google, audyt 0 zł",
+    description: "Pozycjonowanie stron od 800 zł netto miesięcznie: Google i ChatGPT w jednej cenie. Audyt 0 zł, bez długich umów.",
+    canonical: "https://boostnow.pl/pozycjonowanie-stron",
+  },
+  schemaName: "Pozycjonowanie stron internetowych (Google i ChatGPT)",
+  breadcrumb: "Pozycjonowanie stron",
+  nationwide: true,
+  hero: {
+    eyebrow: "Pozycjonowanie stron · Google i ChatGPT",
+    h1: "Pozycjonowanie stron: żeby klient z Google trafił do Twojej firmy",
+    lead: "Klient wpisuje w Google to, czego szuka, i otwiera pierwsze strony. Coraz częściej pyta też ChatGPT. Poprawimy Twoją stronę tak, żeby mogła się tam pokazać.",
+    price: "Start: bezpłatny audyt. Potem od 800 zł netto miesięcznie.",
+    cta: "Zamów bezpłatny audyt",
+  },
+  answer:
+    "Pozycjonowanie stron (SEO) to praca nad tym, żeby Twoja strona pojawiała się w Google, gdy klient szuka usługi lub produktu, a coraz częściej także w odpowiedziach ChatGPT. BoostNow zaczyna od bezpłatnego audytu. Potem poprawiamy stronę, treści i dane firmy w sieci. Pozycjonowanie kosztuje od 800 zł netto miesięcznie i obejmuje Google oraz ChatGPT. Google pisze wprost, że nikt nie może zagwarantować pierwszego miejsca, dlatego co miesiąc pokazujemy, co zmieniliśmy i co się stało.",
+  pain: {
+    h2: "Dlaczego dobra strona nie ma klientów z Google?",
+    intro: "Strona może być ładna i mieć dobrą ofertę, a klient i tak do niej nie trafia. Najczęstsze powody są cztery.",
+    items: [
+      { title: "Google jej nie widzi albo nie rozumie", body: "Google pisze, że strona musi być zaindeksowana i móc pokazać fragment w wynikach. Jeśli ustawienia strony na to nie pozwalają, klient jej nie znajdzie, choć ona istnieje." },
+      { title: "Treść nie odpowiada na pytania klientów", body: "Strona opisuje firmę, a klient pyta o usługę, cenę i miejsce. Gdy nie ma na nią odpowiedzi, Google i ChatGPT pokażą tę, która ją ma." },
+      { title: "Obietnica pierwszego miejsca to sygnał ostrzegawczy", body: "Google pisze: nikt nie może zagwarantować pierwszego miejsca, a jeśli ktoś to obiecuje, szukaj kogoś innego. Google dodaje, że odpowiadasz za działania firm, które zatrudniasz." },
+      { title: "Roboty AI nie mają wstępu na stronę", body: "W naszym badaniu 568 polskich sklepów (29.12.2026) 21,5% odrzucało kodem serwera co najmniej jednego z sześciu robotów AI. Taką blokadę łatwo przeoczyć, bo dla klientów strona działa normalnie." },
+    ],
+    note: "Źródło: Google Search Central, „Do you need an SEO expert?” (otwarte 1.01.2027). Badanie 568 sklepów to nasze dane z jednego dnia i dotyczy sklepów.",
+    more: { href: "/blog/ile-kosztuje-pozycjonowanie", label: "Ile kosztuje pozycjonowanie: porównanie cenników →" },
+    bridge: "Każdą z tych przyczyn sprawdzamy w bezpłatnym audycie.",
+  },
+  services: {
+    h2: "Co robimy w ramach pozycjonowania strony?",
+    items: [
+      { title: "Bezpłatny audyt na start", body: "Sprawdzamy stronę, treści i dane firmy. Dostajesz listę poprawek od najważniejszej." },
+      { title: "Poprawki na stronie", body: "Ustawienia, dzięki którym Google widzi stronę, tytuły i opisy, szybkość na telefonie, dostęp robotów, także AI." },
+      { title: "Treści pod pytania klientów", body: "Piszemy lub poprawiamy strony usług tak, żeby odpowiadały na to, o co pytają klienci: co, dla kogo, gdzie i za ile." },
+      { title: "Wizytówka Google i wzmianki o firmie", body: "Te same dane firmy w wizytówce, na stronie i w katalogach. Opinie i odpowiedzi na nie." },
+      { title: "Google i ChatGPT", body: "Co miesiąc zadajemy ChatGPT, Gemini i Perplexity pytania Twoich klientów i zapisujemy z datą, czy wymieniają Twoją firmę." },
+      { title: "Raport co miesiąc", body: "Co zmieniliśmy, wyświetlenia i kliknięcia z Google Search Console, ruch z Google Analytics i zapytania z formularza." },
+    ],
+  },
+  benefits: {
+    h2: "Co dostajesz, zamawiając pozycjonowanie w BoostNow?",
+    items: [
+      { title: "Bezpłatny audyt na start", body: "Wiesz, co blokuje stronę, zanim zapłacisz złotówkę." },
+      { title: "Jasna cena", body: "Od 800 zł netto miesięcznie. Dokładną cenę podajemy po audycie, bo zależy od branży, liczby usług i konkurencji." },
+      { title: "Google i ChatGPT w jednej cenie", body: "Ta sama praca poprawia wyniki w Google i w odpowiedziach asystentów AI." },
+      { title: "Bez długich umów", body: "Nie wiążemy klientów na lata. Zostajesz, jeśli widzisz efekt." },
+      { title: "Dostęp do danych", body: "Widzisz to samo, co my: Google Search Console i Google Analytics. Raport z datami co miesiąc." },
+      { title: "Uczciwie o efekcie", body: "Nie obiecujemy miejsca w Google ani w ChatGPT. Pokazujemy, co zmieniliśmy i co się stało." },
+    ],
+  },
+  proof: {
+    h2: "Jakie wyniki dało pozycjonowanie firmie Caruma?",
+    name: "Caruma (cyfrowe paszporty produktów, B2B)",
+    period: "90 dni",
+    points: [
+      "cytowania w Przeglądzie od AI Google obok KPMG i Komisji Europejskiej",
+      "41 sesji z Gemini i 9 z Perplexity (Google Analytics 4)",
+      "151 795 wyświetleń w Google (wcześniej 1 209 w 90 dni)",
+    ],
+    link: { href: "/blog/case-study-caruma", label: "Pełne case study z danymi z Search Console →" },
+  },
+  cta: {
+    h2: "Sprawdź, co blokuje Twoją stronę",
+    body: "Bezpłatny audyt. Odpowiadamy w ciągu 24 godzin.",
+    cta: "Zamów bezpłatny audyt",
+  },
+  cta2: {
+    h2: "Niech klient z Google trafi do Ciebie",
+    body: "Podaj adres strony. Powiemy, co poprawić najpierw.",
+    cta: "Zamów bezpłatny audyt",
+  },
+  price: {
+    h2: "Ile kosztuje pozycjonowanie stron?",
+    start: "Bezpłatny audyt na start",
+    monthly: "od 800 zł netto miesięcznie",
+    body: "Pozycjonowanie w BoostNow kosztuje od 800 zł netto miesięcznie i obejmuje Google oraz ChatGPT. Dokładną cenę podajemy po audycie, bo zależy od branży, liczby usług i konkurencji. Nie wiążemy klientów długimi umowami. Przy ofertach za kilkaset złotych zapytaj, co dokładnie robią co miesiąc i czy dają wgląd w Google Search Console.",
+    more: { href: "/blog/tanie-pozycjonowanie-stron", label: "Tanie pozycjonowanie: kiedy się opłaca, a kiedy szkodzi →" },
+  },
+  steps: {
+    h2: "Jak zacząć?",
+    steps: [
+      "Wypełniasz formularz. Zajmie Ci to 2 minuty.",
+      "Robimy bezpłatny audyt i wysyłamy Ci wynik.",
+      "Rozmawiamy o planie i cenie.",
+      "Startujemy. Co miesiąc dostajesz raport.",
+    ],
+  },
+  form: {
+    h2: "Zamów bezpłatny audyt przed pozycjonowaniem",
+    body: "Podaj adres strony. Odezwiemy się w ciągu 24 godzin.",
+  },
+  faq: [
+    { q: "Ile kosztuje pozycjonowanie stron?", a: "Audyt na start jest bezpłatny. Potem pozycjonowanie w BoostNow kosztuje od 800 zł netto miesięcznie i obejmuje Google oraz ChatGPT. Dokładną cenę podajemy po audycie." },
+    { q: "Czy możecie zagwarantować TOP 1 w Google?", a: "Nie. Google pisze wprost, że nikt nie może zagwarantować pierwszego miejsca. Pokazujemy wyniki z Google Search Console i Google Analytics, z datami, oraz to, co zmieniliśmy." },
+    { q: "Po jakim czasie zobaczę efekty pozycjonowania?", a: "To zależy od branży, konkurencji i stanu strony. Google nie podaje terminu i radzi zapytać agencji o spodziewane efekty i czas. My podajemy swoje oczekiwania po audycie i co miesiąc pokazujemy postęp." },
+    { q: "Jak wybrać agencję pozycjonowania?", a: "Google radzi zapytać o przykłady poprzednich prac, o sposób mierzenia sukcesu i o to, czy agencja pokaże wszystkie zmiany na stronie. U nas każda zmiana jest w raporcie, a dostęp do Search Console masz Ty." },
+    { q: "Czy pozycjonowanie obejmuje ChatGPT?", a: "Tak. Ta sama praca nad treścią i danymi firmy poprawia szansę, że asystenci AI znają Twoją firmę. Co miesiąc sprawdzamy, czy ją wymieniają." },
+    { q: "Czy wiążecie klientów długą umową?", a: "Nie. Nie wiążemy klientów na lata." },
+    { q: "Czy pracujecie z firmami spoza Olsztyna?", a: "Tak. Siedziba BoostNow jest w Dobrym Mieście, 20 km od Olsztyna, a firmy z całej Polski obsługujemy zdalnie." },
+  ],
+  links: [
+    { href: "/blog/ile-kosztuje-pozycjonowanie", label: "Ile kosztuje pozycjonowanie" },
+    { href: "/blog/tanie-pozycjonowanie-stron", label: "Tanie pozycjonowanie stron" },
+    { href: "/audyt-seo", label: "Bezpłatny audyt SEO" },
+    { href: "/pozycjonowanie-geo", label: "Pozycjonowanie w AI (GEO)" },
+  ],
+  offer: { name: "Pozycjonowanie stron internetowych", minPrice: 800 },
+};
+
 export const LOCAL_OFFERS: LocalOffer[] = [STRONY_OLSZTYN, STRONY_DOBRE_MIASTO, AI_OLSZTYN];
