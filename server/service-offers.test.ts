@@ -39,6 +39,8 @@ for (const { o, Page, phrase } of cases) describe(`${o.path} landing page`, () =
     expect(read("client/src/App.tsx")).toContain(`"${o.path}"`);
     expect(read("client/src/prerender-entry.tsx")).toContain(`"${o.path}"`);
     expect(read("client/public/sitemap.xml")).toContain(`https://boostnow.pl${o.path}`);
+    // The Airtable sync regenerates sitemap.xml from this script, so the page must be listed there too.
+    expect(read("scripts/generate-sitemap.cjs")).toContain(`https://boostnow.pl${o.path}`);
     expect(read("client/src/data/services-menu.ts")).toContain(`href: "${o.path}"`);
   });
 });
