@@ -1,7 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { useState } from "react";
 import websiteCms from '../data/blog/website-cms.json';
-import { Search, ChevronDown } from "lucide-react";
+import { Search, ChevronDown, BookOpen } from "lucide-react";
 
 interface Article {
   id: string;
@@ -487,7 +487,7 @@ export default function Glossary() {
                         {item.relatedArticles && item.relatedArticles.length > 0 && (
                           <div className="mb-6 pb-6 border-b border-gray-800">
                             <p className="text-sm font-semibold text-foreground mb-3 flex items-center gap-2">
-                              <span>📚</span> Powiązane Artykuły
+                              <BookOpen className="h-4 w-4 text-[#00c88a]" strokeWidth={1.75} aria-hidden="true" /> Powiązane Artykuły
                             </p>
                             <div className="grid md:grid-cols-2 gap-3">
                               {item.relatedArticles.map(article => (

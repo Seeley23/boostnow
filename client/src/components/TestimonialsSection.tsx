@@ -190,14 +190,14 @@ export default function TestimonialsSection() {
                     className="h-14 w-14 shrink-0 rounded-full border-2 border-lime-400/50 object-cover"
                   />
                   <div className="min-w-0">
-                    <figcaption className="font-heading font-semibold text-foreground truncate">{t.name}</figcaption>
-                    <p className="text-xs text-mint-ink line-clamp-2">{t.role}</p>
+                    <figcaption className="font-heading font-semibold text-white truncate">{t.name}</figcaption>
+                    <p className="text-xs text-[#00c88a] line-clamp-2">{t.role}</p>
                   </div>
                 </div>
                 <blockquote className="flex-1 text-[15px] leading-relaxed text-gray-200 italic overflow-hidden">
                   „{t.quote}”
                 </blockquote>
-                <p className="mt-4 text-xs text-muted-foreground">
+                <p className="mt-4 text-xs text-gray-400">
                   {t.context}
                   {t.translated ? " · tłum. z angielskiego" : ""}
                 </p>

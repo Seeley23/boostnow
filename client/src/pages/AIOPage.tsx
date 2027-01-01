@@ -2,6 +2,7 @@ import { useState, useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
+import { Search, Zap, Target, ShoppingCart, Building2, MapPin, Rocket, Check, type LucideIcon } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import { submitForm } from "@/lib/submitForm";
 import websiteCms from '../data/blog/website-cms.json';
@@ -55,8 +56,8 @@ function StatCard({
     <div
       className="flex flex-col gap-2 p-8 rounded-2xl border"
       style={{
-        background: "rgba(199,255,78,0.04)",
-        borderColor: "rgba(199,255,78,0.18)",
+        background: "rgba(0,200,138,0.04)",
+        borderColor: "rgba(0,200,138,0.18)",
       }}
     >
       <span
@@ -117,7 +118,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
         <span
           className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-lg font-bold transition-transform duration-300"
           style={{
-            background: "rgba(199,255,78,0.12)",
+            background: "rgba(0,200,138,0.12)",
             color: LIME,
             transform: open ? "rotate(45deg)" : "rotate(0deg)",
           }}
@@ -188,7 +189,7 @@ function ContactForm() {
           className="inline-flex w-16 h-16 rounded-full items-center justify-center mb-6 text-3xl"
           style={{ background: "rgba(0,200,138,0.15)", color: EMERALD }}
         >
-          ✓
+          <Check className="h-8 w-8" strokeWidth={2.5} aria-hidden="true" />
         </div>
         <h3 className="text-2xl font-bold text-white mb-3">Zgłoszenie wysłane</h3>
         <p style={{ color: "rgba(11,16,32,0.6)" }}>
@@ -366,7 +367,7 @@ export default function AIOPage() {
         {/* Background glow */}
         <div
           className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] rounded-full blur-[120px] pointer-events-none"
-          style={{ background: "rgba(199,255,78,0.07)" }}
+          style={{ background: "rgba(0,200,138,0.07)" }}
         />
         <div
           className="absolute bottom-0 right-0 w-[400px] h-[400px] rounded-full blur-[100px] pointer-events-none"
@@ -380,8 +381,8 @@ export default function AIOPage() {
               <span
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold tracking-widest uppercase"
                 style={{
-                  background: "rgba(199,255,78,0.1)",
-                  border: "1px solid rgba(199,255,78,0.3)",
+                  background: "rgba(0,200,138,0.1)",
+                  border: "1px solid rgba(0,200,138,0.3)",
                   color: LIME,
                 }}
               >
@@ -434,7 +435,7 @@ export default function AIOPage() {
                 style={{
                   background: LIME,
                   color: NAVY,
-                  boxShadow: `0 0 40px rgba(199,255,78,0.25)`,
+                  boxShadow: `0 0 40px rgba(0,200,138,0.25)`,
                 }}
               >
                 Chcę być widoczny w AI →
@@ -470,19 +471,19 @@ export default function AIOPage() {
           <div className="grid md:grid-cols-3 gap-6">
             {[
               {
-                icon: "🔍",
+                icon: Search,
                 title: "Kiedyś",
                 desc: "Klient wpisywał frazę w Google i scrollował wyniki. Twoja reklama mogła go złapać.",
                 muted: true,
               },
               {
-                icon: "⚡",
+                icon: Zap,
                 title: "Dziś",
                 desc: "Klient pyta ChatGPT, Perplexity lub Gemini: \"Jaka firma to robi?\" — i dostaje gotową rekomendację.",
                 muted: false,
               },
               {
-                icon: "🎯",
+                icon: Target,
                 title: "Jutro",
                 desc: "AI będzie filtrować 30–50% zapytań przed Google. Kto nie jest zoptymalizowany pod AI, nie istnieje.",
                 muted: false,
@@ -494,15 +495,15 @@ export default function AIOPage() {
                   style={{
                     background: item.muted
                       ? "rgba(11,16,32,0.03)"
-                      : "rgba(199,255,78,0.05)",
+                      : "rgba(0,200,138,0.05)",
                     border: `1px solid ${
                       item.muted
                         ? "rgba(11,16,32,0.08)"
-                        : "rgba(199,255,78,0.15)"
+                        : "rgba(0,200,138,0.15)"
                     }`,
                   }}
                 >
-                  <div className="text-3xl mb-4">{item.icon}</div>
+                  <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl" style={{ background: "rgba(0,200,138,0.12)", color: item.muted ? "rgba(11,16,32,0.35)" : EMERALD }}><item.icon className="h-6 w-6" strokeWidth={1.75} aria-hidden="true" /></div>
                   <p
                     className="text-xs font-bold tracking-widest uppercase mb-3"
                     style={{
@@ -588,11 +589,11 @@ export default function AIOPage() {
                     className="p-6 rounded-2xl"
                     style={{
                       background: item.active
-                        ? "rgba(199,255,78,0.07)"
+                        ? "rgba(0,200,138,0.07)"
                         : "rgba(11,16,32,0.03)",
                       border: `1px solid ${
                         item.active
-                          ? "rgba(199,255,78,0.25)"
+                          ? "rgba(0,200,138,0.25)"
                           : "rgba(11,16,32,0.08)"
                       }`,
                     }}
@@ -637,7 +638,7 @@ export default function AIOPage() {
                   }}
                 >
                   <p className="text-sm font-semibold" style={{ color: EMERALD }}>
-                    ⚡ Okno przewagi jest teraz.
+                    <Zap className="mr-1.5 inline-block h-4 w-4 align-[-3px]" strokeWidth={1.75} aria-hidden="true" />Okno przewagi jest teraz.
                   </p>
                   <p
                     className="text-xs mt-1"
@@ -707,7 +708,7 @@ export default function AIOPage() {
                 >
                   <span
                     className="text-xs font-black tracking-widest mb-4 block"
-                    style={{ color: "rgba(199,255,78,0.5)" }}
+                    style={{ color: "rgba(0,200,138,0.5)" }}
                   >
                     {item.num}
                   </span>
@@ -793,7 +794,7 @@ export default function AIOPage() {
           className="absolute inset-0 pointer-events-none"
           style={{
             background:
-              "radial-gradient(ellipse 60% 50% at 50% 50%, rgba(199,255,78,0.05) 0%, transparent 70%)",
+              "radial-gradient(ellipse 60% 50% at 50% 50%, rgba(0,200,138,0.05) 0%, transparent 70%)",
           }}
         />
         <div className="container max-w-4xl mx-auto px-6 relative z-10">
@@ -878,22 +879,22 @@ export default function AIOPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
               {
-                icon: "🛒",
+                icon: ShoppingCart,
                 title: "Sklep e-commerce",
                 desc: "Sprzedajesz produkty online i chcesz, żeby AI je rekomendowała zanim klient trafi na stronę.",
               },
               {
-                icon: "🏢",
+                icon: Building2,
                 title: "Marka DTC",
                 desc: "Budujesz markę bezpośrednio do klienta i chcesz być tam, gdzie klient szuka.",
               },
               {
-                icon: "📍",
+                icon: MapPin,
                 title: "Biznes lokalny",
                 desc: "Działasz lokalnie i chcesz, żeby AI wskazywała Cię klientom szukającym w Twoim mieście.",
               },
               {
-                icon: "🚀",
+                icon: Rocket,
                 title: "Founder / Manager",
                 desc: "Chcesz przejąć ruch z AI, zanim zrobi to konkurencja — niezależnie od branży.",
               },
@@ -906,7 +907,7 @@ export default function AIOPage() {
                     border: "1px solid rgba(11,16,32,0.08)",
                   }}
                 >
-                  <div className="text-4xl mb-4">{item.icon}</div>
+                  <div className="mx-auto mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl" style={{ background: "rgba(0,200,138,0.12)", color: EMERALD }}><item.icon className="h-6 w-6" strokeWidth={1.75} aria-hidden="true" /></div>
                   <h3 className="font-bold text-white mb-2">{item.title}</h3>
                   <p
                     className="text-sm leading-relaxed"
@@ -947,7 +948,7 @@ export default function AIOPage() {
             <FadeIn delay={0.1}>
               <div
                 className="w-px h-8 ml-6"
-                style={{ background: "rgba(199,255,78,0.2)" }}
+                style={{ background: "rgba(0,200,138,0.2)" }}
               />
               <StepCard
                 num="2"
@@ -958,7 +959,7 @@ export default function AIOPage() {
             <FadeIn delay={0.2}>
               <div
                 className="w-px h-8 ml-6"
-                style={{ background: "rgba(199,255,78,0.2)" }}
+                style={{ background: "rgba(0,200,138,0.2)" }}
               />
               <StepCard
                 num="3"

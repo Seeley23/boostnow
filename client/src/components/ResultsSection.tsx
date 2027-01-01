@@ -115,7 +115,7 @@ export default function ResultsSection({ title, description }: ResultsSectionPro
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
             Mierzalne{" "}
-            <span className="text-gradient-lime">dowody</span>
+            <span className="text-mint-ink">dowody</span>
           </h2>
           <p className="text-lg text-muted-foreground">
             Wyniki naszych klientów z Google Search Console i Google Analytics,
