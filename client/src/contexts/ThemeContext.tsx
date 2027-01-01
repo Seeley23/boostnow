@@ -62,3 +62,8 @@ export function useTheme() {
   }
   return context;
 }
+
+/** Jak useTheme, ale bez błędu poza ThemeProvider (np. przy prerenderze HTML). */
+export function useOptionalTheme(): ThemeContextType {
+  return useContext(ThemeContext) ?? { theme: "light", switchable: false };
+}

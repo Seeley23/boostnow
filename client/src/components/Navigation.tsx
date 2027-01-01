@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { ChevronDown, Menu, Moon, Sun, X } from "lucide-react";
-import { useTheme } from "@/contexts/ThemeContext";
+import { useOptionalTheme } from "@/contexts/ThemeContext";
 import { serviceGroups } from "@/data/services-menu";
 
 const navItems = [
@@ -14,7 +14,7 @@ const navItems = [
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
-  const { theme, toggleTheme } = useTheme();
+  const { theme, toggleTheme } = useOptionalTheme();
   const themeLabel = theme === "dark" ? "Włącz jasny motyw" : "Włącz ciemny motyw";
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [servicesOpen, setServicesOpen] = useState(false);
