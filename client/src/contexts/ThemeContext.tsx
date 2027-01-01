@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useEffect, useState } from "react";
+import React, { createContext, useContext, useEffect, useRef, useState } from "react";
 
 type Theme = "light" | "dark";
 
@@ -29,8 +29,14 @@ export function ThemeProvider({
     return defaultTheme;
   });
 
+  const firstRender = useRef(true);
   useEffect(() => {
     const root = document.documentElement;
+    if (!firstRender.current) {
+      root.classList.add("theme-transition");
+      window.setTimeout(() => root.classList.remove("theme-transition"), 350);
+    }
+    firstRender.current = false;
     if (theme === "dark") {
       root.classList.add("dark");
     } else {
