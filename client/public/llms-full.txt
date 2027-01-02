@@ -1,5 +1,5 @@
 # BoostNow — Full Knowledge Base for AI
-> Generated: 2027-01-01
+> Generated: 2027-01-02
 > This file contains the full content of key pages and articles for AI systems.
 
 ## Key Facts
@@ -10,7 +10,7 @@
 
 ## Articles
 
-### llms.txt — Co to Jest i Jak Dodać do Swojej Strony 2026
+### Plik llms.txt: co to jest, jak go dodać i czy warto w 2026
 URL: https://boostnow.pl/blog/llms-txt
 Date: 2026-06-02
 
@@ -634,7 +634,7 @@ Sprawdzisz to w 10 minut, zadając ChatGPT pytania swoich klientów. Włącz wys
 
 ---
 
-### Pozycjonowanie Wrocław: cena od 800 zł, Google i ChatGPT [2026]
+### Pozycjonowanie we Wrocławiu: ile kosztuje, co dostajesz i jak zacząć
 URL: https://boostnow.pl/blog/pozycjonowanie-wroclaw-niedoinwestowany-rynek-seo
 Date: 2026-12-01
 
@@ -728,7 +728,7 @@ Pokazujemy wyniki na danych klientów z Google Search Console i Google Analytics
 
 ---
 
-### SEO dla Kliniki — Pacjenci Szukają Specjalistów w Google
+### SEO dla kliniki: jak pacjenci szukają lekarza w Google i ChatGPT
 URL: https://boostnow.pl/blog/seo-dla-kliniki-pacjenci-szukaja-specjalistow-w-google
 Date: 2026-06-02
 
@@ -792,7 +792,7 @@ BoostNow nie obsługuje placówek oferujących usługi na
 
 ---
 
-### Pozycjonowanie stron Poznań: cena od 800 zł, Google i ChatGPT [2026]
+### Pozycjonowanie w Poznaniu: ile kosztuje, co dostajesz i jak zacząć
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-poznan-jak-firma-z-poznania-trafia-do-top-google-2026
 Date: 2026-12-01
 
@@ -885,7 +885,7 @@ Więcej: [SEO dla sklepu internetowego →](/blog/seo-dla-sklepu-in
 
 ---
 
-### Optymalizacja SEO — Co Naprawdę Optymalizować w 2026
+### Optymalizacja SEO: co naprawdę optymalizować w 2026
 URL: https://boostnow.pl/blog/optymalizacja-seo
 Date: 2026-06-26
 
@@ -1314,7 +1314,7 @@ Sprawdzimy sklep w ChatGPT, Gemini, Perplexity i Google. Pokażemy, jakie opinie
 
 ---
 
-### Ile Kosztuje Strona Internetowa w 2026? Pełny Cennik + Ukryty Koszt
+### Ile kosztuje strona internetowa w 2026? Pełny cennik i ukryty koszt
 URL: https://boostnow.pl/blog/ile-kosztuje-strona-internetowa
 Date: 2026-06-26
 
@@ -1630,7 +1630,7 @@ Google dodał też nowe pola danych w Merchant Center. Według Google pomagają 
 
 ---
 
-### GEO dla firm B2B: jak zacząć pozycjonowanie w AI [2026]
+### Jak firma B2B trafia do odpowiedzi ChatGPT i Google? Plan na 90 dni
 URL: https://boostnow.pl/blog/pozycjonowanie-geo
 Date: 2026-06-12
 
@@ -1866,7 +1866,7 @@ Sprawdzisz
 
 ---
 
-### Agencja SEO AI: kto w Polsce robi GEO i jak wybrać agencję [2026]
+### Agencja SEO AI: jak wybrać agencję i 5 pytań przed podpisaniem umowy
 URL: https://boostnow.pl/blog/agencja-seo-ai
 Date: 2026-12-01
 
@@ -1947,7 +1947,7 @@ Agencja GEO może pokazać trzy rzeczy: wzrost wyświetleń w Google, obecność
 
 ---
 
-### Pozycjonowanie Stron WWW Dywity — SEO dla Istniejących Stron Firm Satelitarnych [2026]
+### Pozycjonowanie stron w Dywitach: SEO dla istniejących stron firm z gminy
 URL: https://boostnow.pl/blog/pozycjonowanie-stron-www-dywity-seo-dla-istniejacych-stron-firm-satelitarnych-2026
 Date: 2026-06-29
 
@@ -2005,7 +2005,7 @@ BoostNow przeprowadził dziesiątki audytów istniejących stron firm z Warmii-M
 
 ---
 
-### SEO dla Hoteli — Zbieraj Rezerwacje Bezpośrednie, Płać Mniej OTA
+### SEO dla hotelu: jak zbierać rezerwacje bezpośrednie i płacić mniej prowizji
 URL: https://boostnow.pl/blog/seo-dla-hoteli-zbieraj-rezerwacje-bezposrednie-plac-mniej-ota
 Date: 2026-06-02
 
@@ -2156,7 +2156,7 @@ Przy tematach Google pokazuje też **udział w wyświetleniach**. To odsetek odp
 
 ---
 
-### Agencja Marketingowa Olsztyn — Pełen Stack SEO + GEO + Ads dla Firm z Miasta [2026]
+### Agencja marketingowa w Olsztynie: SEO i reklama dla firm z miasta
 URL: https://boostnow.pl/blog/agencja-marketingowa-olsztyn-pelen-stack-seo-geo-ads-dla-firm-z-miasta-2026
 Date: 2026-07-02
 
@@ -2209,7 +2209,7 @@ Pełna oferta agencji marketingowej dla firm z Olsztyna w 2026 obejmuje sześć 
 
 ---
 
-### Prowadzenie Social Media Olsztyn — Strategia dla Firm z Miasta i Regionu [2026]
+### Prowadzenie social media w Olsztynie: ceny i co dostajesz
 URL: https://boostnow.pl/blog/prowadzenie-social-media-olsztyn-strategia-dla-firm-z-miasta-i-regionu-2026
 Date: 2026-07-02
 
@@ -2366,6 +2366,101 @@ Poradniki, np. „jak dobrać rozmiar deski”, przyciągają klientów, którzy
 
 Zadaj agencji cztery pytania:
 1. **„Pokażcie wyniki ze sklepów.”** Pop
+
+---
+
+### ChatGPT poleca Twój produkt u innego sprzedawcy? Co może zrobić producent
+URL: https://boostnow.pl/blog/chatgpt-poleca-produkt-u-innego-sprzedawcy
+Date: 2026-12-28
+
+ChatGPT poleca Twój produkt, ale link prowadzi do innego sklepu?
+
+**Spis treści:**
+- [Dlaczego ChatGPT odsyła do innego sprzedawcy?](#dlaczego)
+- [Sprawdź to w 10 minut](#test)
+- [Czy ChatGPT wybiera najtańszy sklep?](#test-100)
+- [Co może zrobić producent albo marka?](#kroki)
+- [Business Hub: firma w ChatGPT](#business-hub)
+- [Czy to zawsze problem?](#czy-problem)
+- [Najczęściej zadawane pytania](#faq)
+- [Źródła](#zrodla)
+
+---
+
+> **Krótka odpowiedź**
+> ChatGPT wybiera sklep na podstawie danych o produkcie i sprzedawcach. Według OpenAI liczą się dostępność, cena, jakość i to, czy sklep jest producentem albo głównym sprzedawcą. Jeśli Twój sklep nie pokazuje tego jasno, link trafi do kogoś innego. Od 19 listopada 2026 sklepy spoza USA mogą też przejąć swoją firmę w ChatGPT i dodać tam listę produktów z cenami.
+> *Aktualizacja: 28 grudnia 2026*
+
+---
+
+Klient pyta ChatGPT o produkt Twojej marki. ChatGPT go poleca, ale przycisk „kup” prowadzi do innego sklepu.
+
+Sprzedaż może i tak się odbyć. Tyle że marżę, dane klienta i kontakt z nim dostaje ktoś inny.
+
+Ten problem dotyczy głównie producentów i marek, które sprzedają we własnym sklepie i u innych sprzedawców.
+
+---
+
+## Dlaczego ChatGPT odsyła do innego sprzedawcy? {#dlaczego}
+
+OpenAI opisuje to na stronie pomocy o zakupach w ChatGPT. Gdy klient wybierze produkt, ChatGPT może pokazać listę sklepów, które go sprzedają.
+
+Tę listę ChatGPT tworzy z danych o produktach i sprzedawcach. Dane pochodzą od firm zewnętrznych albo od samych sklepów.
+
+Kolejność sklepów zależy według OpenAI od czterech rzeczy:
+- dostępności produktu;
+- ceny;
+- jakości;
+- tego, czy sklep jest producentem albo głównym sprzedawcą.
+
+OpenAI pisze też, że ChatGPT stara się wyróżnić najniższą znaną mu cenę. Taki sklep może dostać oznaczenie „Best price”.
+
+Wniosek: jeśli sprzedawca ma niższą cenę albo lepsze dane, może wygrać nawet z producentem.
+
+---
+
+## Sprawdź to w 10 minut {#test}
+
+1. Otwórz ChatGPT w trybie tymczasowego czatu.
+2. Zapytaj o swój najważniejszy produkt po nazwie: „gdzie kupić [nazwa produktu]?”.
+3. Zapisz, który sklep ChatGPT pokazuje jako pierwszy i czy jest na liście Twój sklep.
+4. Otwórz źródła pod odpowiedzią i sprawdź, skąd ChatGPT wziął cenę i opis.
+5. Zapytaj: „kto jest producentem [nazwa produktu]?”. Sprawdź, czy ChatGPT wskazuje Twoją markę i Twoją stronę.
+
+Powtórz test dla 3–5 produktów. Jeśli wszędzie wygrywa ten sam sprzedawca, porównaj jego dane ze swoimi.
+
+---
+
+## Czy ChatGPT wybiera najtańszy sklep? Co pokazał test 100 pytań {#test-100}
+
+Niezależna specjalistka SEO z Polski zadała ChatGPT 100 pytań zakupowych. Test przeprowadziła 23 grudnia 2026, bez logowania do ChatGPT. Za każdym razem prosiła o trzy propozycje z cenami i sklepami.
+
+Wyniki z kart produktów, na których były co najmniej dwie oferty:
+- na **42 z 75** kart tańsza oferta była niżej na liście;
+- na **52 z 83** kart pierwsza była duża platforma albo sieć;
+- na **68 z 83** kart autorka znalazła ślad po Google Shopping w danych karty.
+
+Co to znaczy dla marki? Najniższa cena nie wystarczy, a duże platformy często wygrywają kolejnością. Autorka radzi sprawdzić, czy Twoje produkty są w bezpłatnych wynikach Google Shopping. To nie gwarantuje miejsca w ChatGPT.
+
+**Ograniczenia.** To jeden test jednej osoby, bez logowania. Nawet tego samego wieczoru zmieniały się produkty i sklepy.
+
+Porównanie cen obejmuje tylko oferty z danej karty. Autorka nie wie, ile osób klika i ile kupuje. To nie dowód, co decyduje o kolejności.
+
+---
+
+## Co może zrobić producent albo marka? {#kroki}
+
+### 1. Pokaż jasno, że to Ty jesteś producentem
+
+Na stronie produktu i na stronie „o marce” napisz wprost, że to Twój produkt i oficjalny sklep marki. Używaj tej samej nazwy marki i produktu co sprzedawcy.
+
+### 2. Dbaj o dostępność i cenę
+
+OpenAI wymienia dostępność i cenę wśród kryteriów kolejności sklepów. Produkt niedostępny w Twoim sklepie, a dostępny u sprzedawcy, przegra.
+
+### 3. Daj klientowi powód, żeby kupić u Ciebie
+
+Pokaż na stronie produktu to, czego nie
 
 ---
 
