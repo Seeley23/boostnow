@@ -38,11 +38,13 @@ export const GEO_NAMES = {
   h2: "GEO, AEO, LLMO, AI SEO: czym się różnią?",
   intro:
     "To różne nazwy tej samej pracy: żeby asystenci AI znali Twoją firmę i ją polecali. Agencja GEO, agencja AEO i agencja AI SEO robią to samo, różnią się nazwą.",
+  /** Rows of the comparison table. `focus` is what the name stresses. */
+  head: { name: "Nazwa", full: "Pełna nazwa", focus: "Na czym się skupia" },
   items: [
-    { term: "GEO (Generative Engine Optimization)", body: "pozycjonowanie w odpowiedziach ChatGPT, Gemini, Perplexity i Trybu AI Google." },
-    { term: "AEO (Answer Engine Optimization)", body: "nacisk na krótkie odpowiedzi, które AI i Google cytują wprost, np. w Przeglądzie od AI." },
-    { term: "LLMO (Large Language Model Optimization)", body: "inna nazwa GEO, częstsza w materiałach anglojęzycznych." },
-    { term: "AI SEO / pozycjonowanie w AI", body: "potoczna nazwa całości: SEO plus widoczność w asystentach AI." },
+    { abbr: "GEO", full: "Generative Engine Optimization", focus: "pozycjonowanie w odpowiedziach ChatGPT, Gemini, Perplexity i Trybu AI Google." },
+    { abbr: "AEO", full: "Answer Engine Optimization", focus: "nacisk na krótkie odpowiedzi, które AI i Google cytują wprost, np. w Przeglądzie od AI." },
+    { abbr: "LLMO", full: "Large Language Model Optimization", focus: "inna nazwa GEO, częstsza w materiałach anglojęzycznych." },
+    { abbr: "AI SEO", full: "pozycjonowanie w AI", focus: "potoczna nazwa całości: SEO plus widoczność w asystentach AI." },
   ],
   outro: "W BoostNow wszystkie te elementy są w jednej usłudze, bez dopłat za kolejne skróty.",
 };
