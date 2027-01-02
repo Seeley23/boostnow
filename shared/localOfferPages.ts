@@ -26,7 +26,7 @@ export interface LocalOffer {
   form: { h2: string; body: string };
   faq: { q: string; a: string }[];
   links: { href: string; label: string }[];
-  offer: { name: string; minPrice?: number; oneTime?: boolean };
+  offer: { name: string; minPrice?: number; oneTime?: boolean; net?: boolean };
   /** Optional portfolio block: external links to client sites (shown with consent). */
   portfolio?: { h2: string; intro: string; items: { name: string; href: string; desc: string }[] };
   /** Overrides for the form block (default: the audit form texts). */
@@ -73,11 +73,11 @@ export const STRONY_OLSZTYN: LocalOffer = {
     eyebrow: "Strony internetowe · Olsztyn",
     h1: "Strona firmowa w Olsztynie, na której klient od razu znajdzie cenę i kontakt",
     lead: "Klient szuka usługi w Olsztynie i otwiera kilka stron. Zostaje na tej, która mówi, co robisz, ile to kosztuje i jak się skontaktować. Czy to jest Twoja?",
-    price: "Strona firmowa od 1000 zł, gotowa od 5 dni roboczych. Start: bezpłatna rozmowa.",
+    price: "Strona firmowa od 1000 zł netto, gotowa od 5 dni roboczych. Start: bezpłatna rozmowa.",
     cta: "Umów bezpłatną rozmowę o stronie",
   },
   answer:
-    "BoostNow tworzy strony internetowe dla firm z Olsztyna i okolic. Strona firmowa kosztuje od 1000 zł i jest gotowa od 5 dni roboczych. Strony od początku przygotowujemy pod Google, Mapy Google i odpowiedzi ChatGPT: z krótką odpowiedzią na pytania klientów, cennikiem, danymi firmy i opiniami. Najpierw bezpłatna rozmowa, potem wycena z ceną i terminem, a pracę zaczynamy dopiero po Twojej zgodzie. Cena od 1000 zł to sama praca nad stroną: domena, hosting, certyfikat SSL i kopie zapasowe nie są w cenie. Cena zależy od liczby podstron i funkcji. Mieścimy się w Dobrym Mieście, przy ul. Marii Konopnickiej 11, 20 km od Olsztyna. Nikt nie może zagwarantować miejsca w Google, dlatego sama strona to dobry start, a pozycjonowanie to osobna decyzja.",
+    "BoostNow tworzy strony internetowe dla firm z Olsztyna i okolic. Strona firmowa kosztuje od 1000 zł netto i jest gotowa od 5 dni roboczych. Strony od początku przygotowujemy pod Google, Mapy Google i odpowiedzi ChatGPT: z krótką odpowiedzią na pytania klientów, cennikiem, danymi firmy i opiniami. Najpierw bezpłatna rozmowa, potem wycena z ceną i terminem, a pracę zaczynamy dopiero po Twojej zgodzie. Cena od 1000 zł netto to sama praca nad stroną: domena, hosting, certyfikat SSL i kopie zapasowe nie są w cenie. Cena zależy od liczby podstron i funkcji. Mieścimy się w Dobrym Mieście, przy ul. Marii Konopnickiej 11, 20 km od Olsztyna. Nikt nie może zagwarantować miejsca w Google, dlatego sama strona to dobry start, a pozycjonowanie to osobna decyzja.",
   pain: {
     h2: "Co sprawia, że klient wychodzi ze strony firmy z Olsztyna?",
     intro: "Sprawdziliśmy 464 strony firm z Olsztyna i powiatu (29.12.2026). Odpowiedziało 328 stron i tylko od nich liczymy odsetki. W tej próbie:",
@@ -103,7 +103,7 @@ export const STRONY_OLSZTYN: LocalOffer = {
   benefits: {
     h2: "Co dostajesz, zamawiając stronę w BoostNow?",
     items: [
-      { title: "Jasna cena startowa", body: "Strona firmowa od 1000 zł. Dokładną cenę podajemy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji." },
+      { title: "Jasna cena startowa", body: "Strona firmowa od 1000 zł netto. Dokładną cenę podajemy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji." },
       { title: "Wycena z zakresem prac przed startem", body: "Najpierw rozmowa, potem wycena. Projektujemy i uruchamiamy stronę dopiero po Twojej akceptacji." },
       { title: "Strona gotowa pod Google, Mapy i AI", body: "Nie musisz dopłacać za to, żeby wyszukiwarki i asystenci AI rozumieli, czym się zajmujesz." },
       { title: "Odpowiedź w 24 godziny", body: "Odzywamy się w ciągu doby od zgłoszenia, a pierwsza rozmowa jest bezpłatna." },
@@ -140,7 +140,7 @@ export const STRONY_OLSZTYN: LocalOffer = {
       { title: "5. Ile kosztuje strona po starcie?", body: "Zapytaj o miesięczną opłatę za utrzymanie, aktualizacje i pomoc. Porównuj cenę za cały rok, nie tylko za wykonanie." },
       { title: "6. Ile trwa wykonanie i kiedy płacisz?", body: "Poproś o termin i cenę na piśmie, przed startem prac. Unikaj wykonawcy, który nie podaje żadnej kwoty do rozmowy." },
     ],
-    note: "To lista pytań, nie opis cudzych ofert. W BoostNow cena od 1000 zł to sama praca nad stroną: domena, hosting, SSL i kopie zapasowe nie są w cenie. Pozostałe warunki ustalamy w wycenie, przed startem prac.",
+    note: "To lista pytań, nie opis cudzych ofert. W BoostNow cena od 1000 zł netto to sama praca nad stroną: domena, hosting, SSL i kopie zapasowe nie są w cenie. Pozostałe warunki ustalamy w wycenie, przed startem prac.",
   },
   market: {
     h2: "Rynek lokalny w liczbach: ilu masz konkurentów w Olsztynie i czy mają stronę?",
@@ -155,8 +155,8 @@ export const STRONY_OLSZTYN: LocalOffer = {
   price: {
     h2: "Ile kosztuje strona internetowa w Olsztynie?",
     start: "Strona firmowa, gotowa od 5 dni roboczych",
-    monthly: "od 1000 zł",
-    body: "Cena od 1000 zł obejmuje samą pracę nad stroną (robociznę). Domena, hosting, certyfikat SSL i kopie zapasowe nie są w cenie. Ostateczna cena zależy od liczby podstron, sklepu lub rezerwacji online i od tego, czy potrzebujesz tekstów. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac. Dla porównania: w 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres, więc tylko orientacja.",
+    monthly: "od 1000 zł netto",
+    body: "Cena od 1000 zł netto obejmuje samą pracę nad stroną (robociznę). Domena, hosting, certyfikat SSL i kopie zapasowe nie są w cenie. Ostateczna cena zależy od liczby podstron, sklepu lub rezerwacji online i od tego, czy potrzebujesz tekstów. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac. Dla porównania: w 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres, więc tylko orientacja.",
     more: { href: "/blog/ile-kosztuje-pozycjonowanie", label: "Ile kosztuje pozycjonowanie: porównanie cenników →" },
   },
   steps: {
@@ -173,9 +173,9 @@ export const STRONY_OLSZTYN: LocalOffer = {
     body: "Podaj adres obecnej strony lub nazwę firmy. Odezwiemy się w ciągu 24 godzin.",
   },
   faq: [
-    { q: "Ile kosztuje strona internetowa w Olsztynie?", a: "Strony firmowe w BoostNow kosztują od 1000 zł. To cena samej pracy nad stroną: domena, hosting, certyfikat SSL i kopie zapasowe nie są w cenie. Dokładną cenę ustalamy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. W 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres." },
+    { q: "Ile kosztuje strona internetowa w Olsztynie?", a: "Strony firmowe w BoostNow kosztują od 1000 zł netto. To cena samej pracy nad stroną: domena, hosting, certyfikat SSL i kopie zapasowe nie są w cenie. Dokładną cenę ustalamy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. W 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres." },
     { q: "Ile trwa zrobienie strony internetowej w Olsztynie?", a: "Strona firmowa w BoostNow jest gotowa od 5 dni roboczych. Dokładny termin podajemy w wycenie, przed startem prac. Zależy od liczby podstron i od tego, kiedy dostaniemy od Ciebie materiały, na przykład zdjęcia i teksty." },
-    { q: "Czy w cenie 1000 zł jest domena, hosting, SSL i kopie zapasowe?", a: "Nie. Cena od 1000 zł to sama praca nad stroną. Domena, hosting, certyfikat SSL i kopie zapasowe nie są w cenie. Zasady ich zakupu i utrzymania ustalamy w wycenie, przed startem prac." },
+    { q: "Czy w cenie 1000 zł netto jest domena, hosting, SSL i kopie zapasowe?", a: "Nie. Cena od 1000 zł netto to sama praca nad stroną. Domena, hosting, certyfikat SSL i kopie zapasowe nie są w cenie. Zasady ich zakupu i utrzymania ustalamy w wycenie, przed startem prac." },
     { q: "Na co uważać, wybierając wykonawcę strony w Olsztynie?", a: "Zapytaj, na kogo będą zarejestrowane domena i hosting, czy w cenie jest certyfikat SSL (kłódka przy adresie), kto robi kopie zapasowe i ile kosztuje utrzymanie po starcie. Poproś o cenę i termin na piśmie przed startem prac." },
     { q: "Czy strona od BoostNow będzie widoczna w Google?", a: "Przygotowujemy ją pod Google, Mapy i AI, ale nikt nie może zagwarantować miejsca w wynikach. Widoczność w czasie to osobna usługa, czyli pozycjonowanie." },
     { q: "Gdzie mieści się BoostNow i czy pracujecie z firmami spoza Olsztyna?", a: "Mieścimy się w Dobrym Mieście, przy ul. Marii Konopnickiej 11, 20 km od Olsztyna. Spotkasz się z nami na miejscu albo online. Firmy z innych miast obsługujemy zdalnie." },
@@ -188,7 +188,8 @@ export const STRONY_OLSZTYN: LocalOffer = {
     { href: "/dobre-miasto", label: "SEO w Dobrym Mieście" },
     { href: "/strony-internetowe-dobre-miasto", label: "Strony internetowe w Dobrym Mieście" },
   ],
-  offer: { name: "Strona internetowa dla firmy z Olsztyna", minPrice: 1000, oneTime: true },
+  priceLead: "Strona firmowa od 1000 zł netto. To cena samej pracy nad stroną: domena, hosting, certyfikat SSL i kopie zapasowe nie są w cenie. Najpierw bezpłatna rozmowa, potem wycena.",
+  offer: { name: "Strona internetowa dla firmy z Olsztyna", minPrice: 1000, oneTime: true, net: true },
 };
 
 export const AI_OLSZTYN: LocalOffer = {

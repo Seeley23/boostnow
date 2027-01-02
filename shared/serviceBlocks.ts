@@ -44,6 +44,13 @@ export const PROOF_STRONY: ProofItem[] = [
   { value: "Telefon najpierw", label: "stronę projektujemy na telefon" },
 ];
 
+export const PROOF_STRONY_OLSZTYN: ProofItem[] = [
+  { value: "od 1000 zł netto", label: "strona firmowa" },
+  { value: "od 5 dni roboczych", label: "tyle zajmuje zrobienie strony" },
+  { value: "0 zł", label: "rozmowa i wycena przed startem" },
+  { value: "24 h", label: "odpowiadamy na zgłoszenie" },
+];
+
 export const PROOF_STRONY_DM: ProofItem[] = [
   { value: "od 1000 zł", label: "strona firmowa" },
   { value: "od 5 dni roboczych", label: "tyle zajmuje zrobienie strony" },
