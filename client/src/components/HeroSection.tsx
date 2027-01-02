@@ -79,21 +79,37 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.6 }}
-              className="grid grid-cols-3 gap-4 sm:gap-8 border-t border-border pt-8"
+              className="border-t border-border pt-6"
             >
+              <a href="/mateusz-nowotka" className="inline-flex items-center gap-3 mb-6 group">
+                <img
+                  src="/images/mateusz-nowotka-160.webp"
+                  alt="Założyciel BoostNow"
+                  width={56}
+                  height={56}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-14 h-14 rounded-full object-cover border-2 border-primary/40 ring-2 ring-background shadow-sm"
+                />
+                <span className="text-sm text-muted-foreground leading-snug">
+                  <span className="block font-heading font-semibold text-foreground group-hover:text-mint-ink transition-colors">Mateusz Nowotka</span>
+                  Założyciel BoostNow
+                </span>
+              </a>
+              <div className="grid grid-cols-3 gap-4 sm:gap-8">
               <div>
                 <div className="flex items-center gap-2 mb-1">
                   <TrendingUp className="w-4 h-4 text-mint-ink" />
-                  <span className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-foreground">151 tys.</span>
+                  <span className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-foreground">125×</span>
                 </div>
-                <span className="text-xs sm:text-sm text-muted-foreground">Wyświetleń w Google w 90 dni (Caruma)</span>
+                <span className="text-xs sm:text-sm text-muted-foreground">Więcej wyświetleń w Google w 90 dni (Caruma)</span>
               </div>
               <div>
                 <div className="flex items-center gap-2 mb-1">
                   <Target className="w-4 h-4 text-mint-ink" />
-                  <span className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-foreground">4</span>
+                  <span className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-foreground">3</span>
                 </div>
-                <span className="text-xs sm:text-sm text-muted-foreground">Cytowania w jednym AI Overview (SU-2)</span>
+                <span className="text-xs sm:text-sm text-muted-foreground">Frazy zakupowe na 1. miejscu w Google (SU-2)</span>
               </div>
               <div>
                 <div className="flex items-center gap-2 mb-1">
@@ -101,6 +117,7 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
                   <span className="font-heading text-xl sm:text-2xl md:text-3xl font-bold text-foreground">4+ lata</span>
                 </div>
                 <span className="text-xs sm:text-sm text-muted-foreground">Doświadczenia w marketingu</span>
+              </div>
               </div>
             </motion.div>
           </div>
