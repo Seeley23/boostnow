@@ -2,7 +2,10 @@
 import { useEffect, useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
-import { PAPER, ui } from "@/components/audit/auditUi";
+import { ui } from "@/components/audit/auditUi";
+import ResultsSection from "@/components/ResultsSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import { Globe } from "@/components/ui/globe";
 import { GeoForm } from "./GeoServicePage";
 import { StronaForm } from "@/components/service/StronaForm";
 import { GEO_FORM_ID } from "@shared/geoService";
@@ -75,7 +78,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
   );
   const dataBlocks = (
     <>
-        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : p.id === "wizytowka-google" ? CHART_REVIEWS : p.id === "sklepy-internetowe" || p.id === "pozycjonowanie-stron" ? CHART_TOP10 : p.id === "audyt-seo" ? CHART_AIO_CTR : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
+        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : p.id === "wizytowka-google" ? CHART_REVIEWS : p.id === "sklepy-internetowe" || p.id === "pozycjonowanie-stron" || p.id === "agencja-seo-barczewo" ? CHART_TOP10 : p.id === "audyt-seo" ? CHART_AIO_CTR : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
 
         {p.id === "ai-olsztyn" && <DataChart id="dm-chart2" chart={CHART_REVIEWS} tone="white" />}
 
@@ -115,7 +118,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
     </>
   );
   return (
-    <div style={{ background: PAPER, colorScheme: "light" }} className="min-h-screen font-body text-[#14161c]">
+    <div className="svc-page min-h-screen font-body text-[#14161c]">
       <Helmet>
         <title>{p.seo.title}</title>
         <meta name="description" content={p.seo.description} />
@@ -135,7 +138,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
       <main>
         <section className="px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20">
-          <div className={showBuild ? `${ui.wide} grid gap-10 lg:grid-cols-[minmax(0,1fr)_21rem] lg:items-center` : ui.container}>
+          <div className={showBuild ? `${ui.wide} grid gap-10 lg:grid-cols-[minmax(0,1fr)_21rem] lg:items-center` : `${ui.wide} grid gap-10 md:grid-cols-[minmax(0,1fr)_16rem] md:items-center lg:grid-cols-[minmax(0,1fr)_22rem]`}>
             <div className={showBuild ? "max-w-3xl" : undefined}>
               <p className={ui.eyebrow}>{p.hero.eyebrow}</p>
               <h1 className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight">
@@ -151,6 +154,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
               <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
             </div>
             {p.example && <HeroBuild example={p.example} />}
+            {!showBuild && <Globe />}
           </div>
           <ProofStrip countUp={showBuild} items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
         </section>
@@ -183,6 +187,24 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         <BenefitsSection id="dm-benefits" benefits={p.benefits} tone="paper" />
 
+        {p.criteria && (
+          <section className={`${ui.section} bg-white`} aria-labelledby="dm-criteria">
+            <div className={ui.container}>
+              <h2 id="dm-criteria" className={ui.h2}>{p.criteria.h2}</h2>
+              <p className={`mt-3 ${ui.body}`}>{p.criteria.intro}</p>
+              <ol className="mt-6 space-y-5">
+                {p.criteria.items.map((it) => (
+                  <li key={it.title} className="reveal">
+                    <h3 className="font-heading text-xl font-bold">{it.title}</h3>
+                    <p className={`mt-1 ${ui.body}`}>{it.body}</p>
+                  </li>
+                ))}
+              </ol>
+              {p.criteria.note && <p className="mt-5 text-sm text-[#555a66]">{p.criteria.note}</p>}
+            </div>
+          </section>
+        )}
+
         {p.proof && (
           <section className={`${ui.section} bg-white`} aria-labelledby="dm-proof">
             <div className={`${ui.container} reveal`}>
@@ -211,7 +233,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         {!showBuild && <CtaBand copy={p.cta2} />}
 
-        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "audyt-seo" ? "audyt" : p.id === "ai-olsztyn" || p.id === "wizytowka-google" || p.id === "sklepy-internetowe" || p.id === "pozycjonowanie-stron" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"} lead={p.priceLead} only={p.priceLead ? ["strona"] : undefined}>
+        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "audyt-seo" ? "audyt" : p.id === "ai-olsztyn" || p.id === "wizytowka-google" || p.id === "sklepy-internetowe" || p.id === "pozycjonowanie-stron" || p.id === "agencja-seo-barczewo" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"} lead={p.priceLead} only={p.priceLead ? ["strona"] : undefined}>
           <p className={ui.body}>{p.price.body}</p>
           <p className="mt-4">
             <Link href={p.price.more.href} className={linkCls}>{p.price.more.label}</Link>
@@ -221,6 +243,9 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
         {!showBuild && portfolioBlock}
 
         {!showBuild && areaBlock}
+
+        <ResultsSection />
+        <TestimonialsSection />
 
         <section className={`${ui.section}`} aria-labelledby="dm-steps">
           <div className={ui.container}>

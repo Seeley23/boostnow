@@ -70,6 +70,7 @@ const NAV = [
   ["/audyt-seo", "Audyt SEO"],
   ["/tworzenie-stron-internetowych", "Tworzenie stron internetowych"],
   ["/pozycjonowanie-stron", "Pozycjonowanie stron"],
+  ["/agencja-seo-barczewo", "Agencja SEO Barczewo"],
   ["/calculator", "Oblicz straty"],
   ["/blog", "Blog"],
   ["/glossary", "Słownik"],

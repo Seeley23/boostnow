@@ -496,3 +496,59 @@ html.theme-transition *::after {
     transition: none !important;
   }
 }
+
+/* ---------------------------------------------------------------------------
+ * Service pages (/olsztyn, /pozycjonowanie-*, landing pages): light by default,
+ * dark when <html class="dark"> (ThemeToggle in the header). The pages use fixed
+ * hex utility classes, so the dark theme remaps them here instead of touching
+ * every component. Keep this list in step with the colours in auditUi.ts.
+ * ------------------------------------------------------------------------ */
+.svc-page { background: #f7f8fa; color-scheme: light; }
+.dark .svc-page { background: #0b1020; color-scheme: dark; color: #f7f8fa; }
+.dark .svc-page .text-\[\#14161c\],
+.dark .svc-page .marker\:text-\[\#14161c\]::marker { color: #f7f8fa; }
+.dark .svc-page .text-\[\#3a3e48\], .dark .svc-page .text-\[\#c9cdd6\], .dark .svc-page .text-\[\#d9dce3\] { color: #c9cdd6; }
+.dark .svc-page .text-\[\#555a66\] { color: #9aa0b3; }
+.dark .svc-page .text-\[\#f7f5f0\] { color: #f7f8fa; }
+.dark .svc-page .text-\[\#b42318\] { color: #ff8a7f; }
+.dark .svc-page .border-\[\#b42318\] { border-color: #ff8a7f; }
+.dark .svc-page .bg-\[\#fef3f2\] { background-color: #3b1a1f; }
+.dark .svc-page .border-\[\#dcd8cf\], .dark .svc-page .divide-\[\#dcd8cf\] > :not(:last-child),
+.dark .svc-page .border-\[\#d9dce3\], .dark .svc-page .border-\[\#ece9e2\], .dark .svc-page .border-\[\#eceef2\] { border-color: #252b45; }
+.dark .svc-page .border-\[\#bdb8ad\] { border-color: #4a5275; }
+.dark .svc-page .bg-white, .dark .svc-page .bg-card, .dark .svc-page .bg-\[\#f7f5f0\] { background-color: #121833; }
+.dark .svc-page .bg-\[\#f4f5f8\] { background-color: #1a2142; }
+.dark .svc-page .bg-\[\#dcd8cf\], .dark .svc-page .bg-\[\#d9dce3\], .dark .svc-page .bg-\[\#e8e5dd\], .dark .svc-page .bg-\[\#ece9e2\] { background-color: #252b45; }
+.dark .svc-page .bg-\[\#b7b9c2\] { background-color: #4a5275; }
+.dark .svc-page .bg-\[\#14161c\] { background-color: #1a2142; }
+.dark .svc-page .placeholder\:text-\[\#7a7f8a\]::placeholder { color: #8a90a6; }
+.dark .svc-page .accent-\[\#0b1020\] { accent-color: #00c88a; }
+.dark .svc-page .focus-visible\:outline-\[\#0b1020\]:focus-visible { outline-color: #00c88a; }
+.dark .svc-page mark { color: #0b1020; }
+/* dark buttons become green, dark panels become a lighter navy card */
+.dark .svc-page a.bg-\[\#0b1020\], .dark .svc-page button.bg-\[\#0b1020\] { background-color: #00c88a; color: #0b1020; }
+.dark .svc-page a.bg-\[\#0b1020\]:hover, .dark .svc-page button.bg-\[\#0b1020\]:hover { background-color: #33d9a3; }
+.dark .svc-page .bg-\[\#0b1020\].rounded-2xl { background-color: #1a2142; border: 1px solid #252b45; }
+.dark .svc-page .bg-\[\#0b1020\].rounded-sm { background-color: #00c88a; }
+.dark .svc-page .bg-\[\#0b1020\]:not(a):not(button):not(.rounded-2xl):not(.rounded-sm) { background-color: #1a2142; }
+.dark .svc-page a.bg-\[\#00c88a\] { color: #0b1020; }
+.dark .svc-page .border-\[\#14161c\] { border-color: #f7f8fa; }
+.dark .svc-page a.border-\[\#14161c\]:hover { background-color: #f7f8fa; color: #0b1020; }
+.dark .svc-page .hover\:text-\[\#f7f5f0\]:hover { color: #0b1020; }
+
+/* Orbiting circles (OrbitCheck) */
+.orbit-ring { border-color: #cfd3dc; }
+.orbit-bubble { background: #fff; border-color: #dcd8cf; }
+.orbit-core { background: #0b1020; color: #00c88a; }
+.dark .orbit-ring { border-color: #2e3557; }
+.dark .orbit-bubble { background: #1a2142; border-color: #2e3557; }
+.dark .orbit-core { background: #00c88a; color: #0b1020; }
+@keyframes orbit {
+  from { transform: rotate(0deg) translateY(calc(var(--radius) * 1px)) rotate(0deg); }
+  to { transform: rotate(360deg) translateY(calc(var(--radius) * 1px)) rotate(-360deg); }
+}
+.orbit-item { animation: orbit var(--duration) linear infinite; }
+@media (prefers-reduced-motion: reduce) { .orbit-item { animation: none; } }
+
+/* Kafelki z logo klientów zostają jasne w ciemnym motywie (logo są ciemne). */
+.dark .svc-page .logo-tile.bg-white { background-color: #fff; }

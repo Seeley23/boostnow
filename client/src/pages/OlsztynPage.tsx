@@ -4,7 +4,11 @@
  */
 import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
-import { PAPER, ui } from "@/components/audit/auditUi";
+import { ui } from "@/components/audit/auditUi";
+import ResultsSection from "@/components/ResultsSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import { OrbitCheck } from "@/components/service/OrbitCheck";
+import { Globe } from "@/components/ui/globe";
 import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
 import { CHART_AI, CHART_AIO_CTR, CHART_REVIEWS, PROOF_AUDIT } from "@shared/serviceBlocks";
@@ -29,7 +33,7 @@ const linkCls = `underline underline-offset-2 ${ui.focus}`;
 
 export default function OlsztynPage() {
   return (
-    <div style={{ background: PAPER, colorScheme: "light" }} className="min-h-screen font-body text-[#14161c]">
+    <div className="svc-page min-h-screen font-body text-[#14161c]">
       <Helmet>
         <title>{OLSZTYN_SEO.title}</title>
         <meta name="description" content={OLSZTYN_SEO.description} />
@@ -47,18 +51,21 @@ export default function OlsztynPage() {
 
       <main>
         <section className="px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20">
-          <div className={ui.container}>
-            <p className={ui.eyebrow}>{OLSZTYN_HERO.eyebrow}</p>
-            <h1 className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight">
-              {OLSZTYN_HERO.h1}
-            </h1>
-            <p className={`mt-5 ${ui.body}`}>{OLSZTYN_HERO.lead}</p>
-            <p className="mt-5 text-lg font-semibold">
-              <mark className="bg-[#00c88a] px-1 text-[#14161c]">{OLSZTYN_HERO.price}</mark>
-            </p>
-            <div className="mt-8">
-              <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{OLSZTYN_HERO.cta}</a>
+          <div className={`${ui.wide} grid gap-10 md:grid-cols-[minmax(0,1fr)_16rem] md:items-center lg:grid-cols-[minmax(0,1fr)_22rem]`}>
+            <div>
+              <p className={ui.eyebrow}>{OLSZTYN_HERO.eyebrow}</p>
+              <h1 className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight">
+                {OLSZTYN_HERO.h1}
+              </h1>
+              <p className={`mt-5 ${ui.body}`}>{OLSZTYN_HERO.lead}</p>
+              <p className="mt-5 text-lg font-semibold">
+                <mark className="bg-[#00c88a] px-1 text-[#14161c]">{OLSZTYN_HERO.price}</mark>
+              </p>
+              <div className="mt-8">
+                <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{OLSZTYN_HERO.cta}</a>
+              </div>
             </div>
+            <Globe />
           </div>
           <ProofStrip items={PROOF_AUDIT} />
         </section>
@@ -94,9 +101,12 @@ export default function OlsztynPage() {
         <DataChart id="ol-chart2" chart={CHART_REVIEWS} tone="white" />
 
         <section className={`${ui.section} bg-white`} aria-labelledby="ol-measure">
-          <div className={ui.container}>
-            <h2 id="ol-measure" className={ui.h2}>{OLSZTYN_MEASURE.h2}</h2>
-            {OLSZTYN_MEASURE.body.map((p) => <p key={p} className={`mt-5 ${ui.body}`}>{p}</p>)}
+          <div className={`${ui.wide} grid gap-10 md:grid-cols-[minmax(0,1fr)_24rem] md:items-center`}>
+            <div>
+              <h2 id="ol-measure" className={ui.h2}>{OLSZTYN_MEASURE.h2}</h2>
+              {OLSZTYN_MEASURE.body.map((p) => <p key={p} className={`mt-5 ${ui.body}`}>{p}</p>)}
+            </div>
+            <OrbitCheck />
           </div>
         </section>
 
@@ -161,6 +171,9 @@ export default function OlsztynPage() {
             </ul>
           </div>
         </section>
+
+        <ResultsSection />
+        <TestimonialsSection />
 
         <section className={`${ui.section} bg-white`} aria-labelledby="ol-steps">
           <div className={ui.container}>

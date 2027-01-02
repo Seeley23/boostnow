@@ -4,7 +4,10 @@
  */
 import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
-import { PAPER, ui } from "@/components/audit/auditUi";
+import { ui } from "@/components/audit/auditUi";
+import ResultsSection from "@/components/ResultsSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import { Globe } from "@/components/ui/globe";
 import { GeoForm } from "./GeoServicePage";
 import { GEO_FORM_ID } from "@shared/geoService";
 import { CHART_AI, CHART_REVIEWS, HERO_MICROCOPY, PROOF_AUDIT } from "@shared/serviceBlocks";
@@ -35,7 +38,7 @@ const linkCls = `underline underline-offset-2 ${ui.focus}`;
 
 export default function DobreMiastoPage() {
   return (
-    <div style={{ background: PAPER, colorScheme: "light" }} className="min-h-screen font-body text-[#14161c]">
+    <div className="svc-page min-h-screen font-body text-[#14161c]">
       <Helmet>
         <title>{DOBRE_MIASTO_SEO.title}</title>
         <meta name="description" content={DOBRE_MIASTO_SEO.description} />
@@ -54,19 +57,22 @@ export default function DobreMiastoPage() {
 
       <main>
         <section className="px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20">
-          <div className={ui.container}>
-            <p className={ui.eyebrow}>{DOBRE_MIASTO_HERO.eyebrow}</p>
-            <h1 className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight">
-              {DOBRE_MIASTO_HERO.h1}
-            </h1>
-            <p className={`mt-5 ${ui.body}`}>{DOBRE_MIASTO_HERO.lead}</p>
-            <p className="mt-5 text-lg font-semibold">
-              <mark className="bg-[#00c88a] px-1 text-[#14161c]">{DOBRE_MIASTO_HERO.price}</mark>
-            </p>
-            <div className="mt-8">
-              <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{DOBRE_MIASTO_HERO.cta}</a>
+          <div className={`${ui.wide} grid gap-10 md:grid-cols-[minmax(0,1fr)_16rem] md:items-center lg:grid-cols-[minmax(0,1fr)_22rem]`}>
+            <div>
+              <p className={ui.eyebrow}>{DOBRE_MIASTO_HERO.eyebrow}</p>
+              <h1 className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight">
+                {DOBRE_MIASTO_HERO.h1}
+              </h1>
+              <p className={`mt-5 ${ui.body}`}>{DOBRE_MIASTO_HERO.lead}</p>
+              <p className="mt-5 text-lg font-semibold">
+                <mark className="bg-[#00c88a] px-1 text-[#14161c]">{DOBRE_MIASTO_HERO.price}</mark>
+              </p>
+              <div className="mt-8">
+                <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>{DOBRE_MIASTO_HERO.cta}</a>
+              </div>
+              <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
             </div>
-            <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
+            <Globe />
           </div>
           <ProofStrip items={PROOF_AUDIT} />
         </section>
@@ -195,6 +201,9 @@ export default function DobreMiastoPage() {
             </ul>
           </div>
         </section>
+
+        <ResultsSection />
+        <TestimonialsSection />
 
         <section className={`${ui.section} bg-white`} aria-labelledby="dm-steps">
           <div className={ui.container}>

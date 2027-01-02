@@ -37,6 +37,7 @@ const PozycjonowanieSklepowPage = lazy(() => import("./pages/PozycjonowanieSklep
 const AudytSeoPage = lazy(() => import("./pages/AudytSeoPage"));
 const TworzenieStronPage = lazy(() => import("./pages/TworzenieStronPage"));
 const PozycjonowanieStronPage = lazy(() => import("./pages/PozycjonowanieStronPage"));
+const AgencjaSeoBarczewoPage = lazy(() => import("./pages/AgencjaSeoBarczewoPage"));
 
 function Router() {
   return (
@@ -68,6 +69,7 @@ function Router() {
       <Route path={"/audyt-seo"} component={AudytSeoPage} />
       <Route path={"/tworzenie-stron-internetowych"} component={TworzenieStronPage} />
       <Route path={"/pozycjonowanie-stron"} component={PozycjonowanieStronPage} />
+      <Route path={"/agencja-seo-barczewo"} component={AgencjaSeoBarczewoPage} />
 
       <Route path={"/:slug"} component={DynamicPage} />
       
