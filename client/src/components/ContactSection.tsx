@@ -285,7 +285,7 @@ export default function ContactSection({ title, description }: ContactSectionPro
               )}
               <BorderBeam
                 size={160}
-                duration={10}
+                duration={20}
                 initialOffset={20}
                 borderWidth={2}
                 className="from-transparent via-primary to-transparent"
