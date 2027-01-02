@@ -2,6 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { useState } from "react";
 import websiteCms from '../data/blog/website-cms.json';
 import { Search, ChevronDown, BookOpen } from "lucide-react";
+import Footer from "@/components/Footer";
 
 interface Article {
   id: string;
@@ -544,6 +545,7 @@ export default function Glossary() {
             </div>
           </section>
         </main>
+        <Footer />
       </div>
     </>
   );

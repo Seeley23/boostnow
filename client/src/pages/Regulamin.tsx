@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import Footer from "@/components/Footer";
 
 export default function Regulamin() {
   return (
@@ -147,6 +148,7 @@ export default function Regulamin() {
           </p>
         </div>
       </div>
+      <Footer />
     </div>
   );
 }

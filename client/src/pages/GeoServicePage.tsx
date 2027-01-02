@@ -33,6 +33,7 @@ import {
 } from "@shared/geoService";
 import { CHART_AI, CHART_AIO_CTR, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, PROOF_AUDIT } from "@shared/serviceBlocks";
 import { DataChart, FormSection, GuideCards, PackageCards, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
+import Footer from "@/components/Footer";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const inputClass =
@@ -416,13 +417,7 @@ export default function GeoServicePage() {
         <GuideCards id="geo-guides" tone="paper" />
       </main>
 
-      <footer className="px-4 sm:px-6 py-8">
-        <div className={`${ui.wide} flex flex-wrap gap-x-6 gap-y-2 text-sm text-[#555a66]`}>
-          <span>© BoostNow</span>
-          <Link href="/polityka-prywatnosci" className={`underline underline-offset-2 ${ui.focus}`}>Polityka prywatności</Link>
-          <Link href="/regulamin" className={`underline underline-offset-2 ${ui.focus}`}>Regulamin</Link>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

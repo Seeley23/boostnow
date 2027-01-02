@@ -28,6 +28,7 @@ import {
   OLSZTYN_SERVICES,
   OLSZTYN_STEPS,
 } from "@shared/olsztynPage";
+import Footer from "@/components/Footer";
 
 const linkCls = `underline underline-offset-2 ${ui.focus}`;
 
@@ -207,13 +208,7 @@ export default function OlsztynPage() {
         <GuideCards id="ol-guides" tone="paper" />
       </main>
 
-      <footer className="px-4 sm:px-6 py-8">
-        <div className={`${ui.wide} flex flex-wrap gap-x-6 gap-y-2 text-sm text-[#555a66]`}>
-          <span>© BoostNow · ul. Marii Konopnickiej 11, 11-040 Dobre Miasto</span>
-          <Link href="/polityka-prywatnosci" className={linkCls}>Polityka prywatności</Link>
-          <Link href="/regulamin" className={linkCls}>Regulamin</Link>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

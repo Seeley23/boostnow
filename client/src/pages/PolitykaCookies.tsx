@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import Footer from "@/components/Footer";
 
 export default function PolitykaCookies() {
   return (
@@ -156,6 +157,7 @@ export default function PolitykaCookies() {
           </p>
         </div>
       </div>
+      <Footer />
     </div>
   );
 }
