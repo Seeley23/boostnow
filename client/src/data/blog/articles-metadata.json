@@ -195,12 +195,12 @@
     "id": 3,
     "title": "Jak pojawić się w ChatGPT? Test w 10 minut i 6 kroków dla firmy",
     "seoTitle": "Jak pojawić się w ChatGPT? Test w 10 minut i 6 kroków",
-    "meta_description": "Jak pojawić się w ChatGPT? Sprawdź w 10 minut, czy Cię poleca, i zrób 6 kroków: od wizytówki Google po dostęp dla robota OpenAI.",
+    "meta_description": "Jak pojawić się w ChatGPT i sprawić, by polecał Twoją firmę? Test w 10 minut, gotowe pytania i 6 kroków.",
     "semantic_anchors": "jak pojawić się w chatgpt",
     "target_industry": "General",
-    "word_count": 1567,
+    "word_count": 2564,
     "slug": "jak-pojawic-sie-w-chatgpt",
-    "date": "2026-12-28",
+    "date": "2027-01-02",
     "datePublished": "2026-06-02T19:26:06.000Z",
     "schemaJson": {
       "@context": "https://schema.org",
@@ -211,7 +211,7 @@
           "description": "Jak pojawić się w ChatGPT? Wpuść robota OAI-SearchBot, opisz ofertę i zdobądź wzmianki. Zrób test w 10 minut i poznaj 6 kroków dla firmy.",
           "inLanguage": "pl-PL",
           "datePublished": "2026-06-02",
-          "dateModified": "2026-12-28",
+          "dateModified": "2027-01-02",
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt"
@@ -254,6 +254,14 @@
           "mainEntity": [
             {
               "@type": "Question",
+              "name": "Jak sprawić, żeby ChatGPT polecał moją firmę?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Miejsca w odpowiedzi nikt nie gwarantuje, ale możesz zwiększyć szanse. Zrób test na 20 pytań bez nazwy firmy. Potem popraw to, co test pokaże: wizytówkę i opinie w Google, opis usługi na stronie i dostęp robotów OpenAI."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "Jak pojawić się w ChatGPT?",
               "acceptedAnswer": {
                 "@type": "Answer",
@@ -294,10 +302,18 @@
             },
             {
               "@type": "Question",
+              "name": "Jak być widocznym w ChatGPT, gdy mam małą firmę lokalną?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Skup się na Mapach Google, opiniach i opisie usługi z nazwą miasta na stronie. W badaniu z listopada 2026 polecone firmy miały typowo 232 opinie w Google, a pozostałe z czołówki Map 102. To związek, a nie dowód przyczyny."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "Jak sprawdzić, czy ChatGPT poleca moją firmę?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Otwórz czat tymczasowy i zadaj pytanie klienta, bez nazwy swojej firmy, np. „Polecasz firmę od [usługa] w [miasto]?”. Powtórz pytanie kilka razy i zapisz wynik."
+                "text": "Otwórz czat tymczasowy i zadaj pytanie klienta, bez nazwy swojej firmy, np. „Polecasz firmę od [usługa] w [miasto]?”. Powtórz pytanie kilka razy i zapisz wynik. Gotowe pytania są w sekcji z testem."
               }
             }
           ]

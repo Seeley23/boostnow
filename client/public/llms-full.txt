@@ -172,7 +172,7 @@ Zaczynamy od bezpłatnego audytu. Potem pracujemy od 800 zł netto
 
 ### Jak pojawić się w ChatGPT? Test w 10 minut i 6 kroków dla firmy
 URL: https://boostnow.pl/blog/jak-pojawic-sie-w-chatgpt
-Date: 2026-12-28
+Date: 2027-01-02
 
 Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 
@@ -180,9 +180,12 @@ Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 - [Jak ChatGPT wybiera firmy, które poleca?](#jak-wybiera)
 - [Czym różnią się firmy, które poleca AI?](#roznice)
 - [Test: czy ChatGPT poleca Twoją firmę (10 minut)](#test)
+- [Dlaczego ChatGPT pomija moją firmę?](#diagnoza)
 - [6 kroków, żeby pojawić się w ChatGPT](#kroki)
 - [Za co nie płacić?](#nie-placic)
+- [Co można kupić, a co trzeba zbudować?](#kupic-czy-zbudowac)
 - [Ile klientów to da i jak mierzyć efekt?](#pomiar)
+- [Co robimy za Ciebie?](#co-robimy)
 - [Jak pojawić się w ChatGPT w Twojej branży?](#branze)
 - [Najczęściej zadawane pytania](#faq)
 - [Źródła](#zrodla)
@@ -190,8 +193,8 @@ Klient pyta ChatGPT o firmę z Twojej branży. Czy słyszy Twoją nazwę?
 ---
 
 > **Krótka odpowiedź**
-> Miejsca w odpowiedzi ChatGPT nie da się kupić ani zagwarantować. OpenAI pisze, że układa wyniki według wielu czynników. W badaniu 324 odpowiedzi polecone firmy miały ponad dwa razy więcej opinii w Google niż pozostałe firmy z czołówki Map. Zacznij od wizytówki Google i opinii, potem sprawdź, czy serwer wpuszcza roboty OpenAI.
-> *Aktualizacja: 28 grudnia 2026*
+> Miejsca w odpowiedzi ChatGPT nie da się kupić ani zagwarantować. OpenAI pisze, że układa wyniki według wielu czynników. W badaniu 324 odpowiedzi polecone firmy miały ponad dwa razy więcej opinii w Google niż pozostałe firmy z czołówki Map (typowo 232 wobec 102). Zacznij od testu na 20 pytań, potem popraw wizytówkę Google i opinie. Na końcu sprawdź, czy serwer wpuszcza roboty OpenAI.
+> *Aktualizacja: 2 stycznia 2027*
 
 ---
 
@@ -200,6 +203,8 @@ Klient nie przegląda już 10 linków. Pyta ChatGPT: „Polecasz firmę od [usł
 ChatGPT odpowiada dwiema, trzema nazwami. Jeśli Twojej nie ma, klient o Tobie nie usłyszy.
 
 Co decyduje, czyje nazwy padną? Kilka rzeczy, które sprawdzisz sam. I jedna przeszkoda, której nie widać w żadnym panelu. Znaleźliśmy ją na własnej stronie.
+
+Znajdziesz tu test do skopiowania, listę przyczyn braku polecenia i tabelę: co kupić, a co zbudować.
 
 ---
 
@@ -225,8 +230,9 @@ W listopadzie 2026 polska agencja zadała ChatGPT, trybowi AI Google i Perplexit
 | Typowa pozostała firma z czołówki Map | 102 opinie |
 | Polecone firmy w pierwszej dwudziestce Map | 59% |
 | Firmy, które powtórzyły się przy drugim pytaniu | 53% |
+| Odpowiedzi Perplexity, w których padł jeden katalog firm (Oferteo) | 72% |
 
-Czytaj te liczby ostrożnie. To próba z jednego dnia, nie całej Polski, a mniejszych miast nie sprawdzono. Pokazuje, co występuje razem, a nie co jest przyczyną.
+Czytaj te liczby ostrożnie. To próba z jednego dnia, nie całej Polski, a mniejszych miast nie sprawdzono. Pokazuje, co występuje razem, a nie co jest przyczyną. Dane Perplexity pochodzą z API, a nie z aplikacji. Pytania zadano 16 listopada, a Mapy Google sprawdzono dzień później.
 
 Kierunek jest jednak jasny: liczy się to samo, co od lat pomaga w lokalnym Google.
 
@@ -244,27 +250,17 @@ Ten test pokazuje, czy ChatGPT poleca Cię klientom, którzy jeszcze Cię nie zn
 6. Powtórz każde pytanie 2–3 razy. Odpowiedzi się zmieniają.
 7. Zrób zrzuty ekranu z datą. Za miesiąc porównasz wynik.
 
-Ten sam test zrób w Gemini, Perplexity i w trybie AI Google. Każde narzędzie korzysta z innych źródeł.
+**Gotowe pytania do skopiowania** (zamiast wymyślać własne): 5 etapów decyzji klienta, po 4 pytania.
 
-**Wynik:** nie ma Cię na liście? Poniższe kroki pokazują, od czego zacząć.
+```
+1. Szuka kogoś:
+- Polecasz firmę od [usługa] w [miasto]? Podaj 3 nazwy.
+- Kto w [miasto] robi [usługa] najlepiej?
+- Gdzie w [miasto] zamówić [usługa]?
+- Jaką firmę od [usługa] polecają mieszkańcy [miasto]?
 
----
-
-## 6 kroków, żeby pojawić się w ChatGPT {#kroki}
-
-### 1. Sprawdź swoje miejsce w Mapach Google
-
-Wpisz w Mapach hasło z nazwą miasta, tak jak klient. Zobacz, na którym miejscu jest Twoja firma.
-
-Lista zależy od tego, gdzie stoisz. Poproś kogoś z innej części miasta o zrzut ekranu z tym samym hasłem. Uzupełnij wizytówkę: kategorię, usługi, godziny, zdjęcia i link do strony.
-
-### 2. Zbieraj prawdziwe opinie
-
-Proś o opinię w Google każdego klienta po wykonanej usłudze i wyślij bezpośredni link. Odpowiadaj na opinie.
-
-Nie kupuj opinii. 5 listopada 2026 UOKiK nałożył ponad 220 tys. zł kar na dwóch sprzedawców fałszywych opinii. Decyzje są nieprawomocne.
-
-### 3. Napisz w
+2. Porównuje:
+- Czym różnią się firm
 
 ---
 
