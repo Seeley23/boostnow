@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
 import { ArrowRight, CheckCircle, TrendingUp, CalendarDays, Clock, User, Lightbulb, CircleCheck, CircleX, Target } from "lucide-react";
+import Footer from "@/components/Footer";
 
 const I = "mr-1.5 inline-block h-4 w-4 align-[-2px] text-[#00c88a]";
 
@@ -431,6 +432,7 @@ export default function BlogArticleKonwersja() {
           </section>
         </div>
       </article>
+      <Footer />
     </>
   );
 }

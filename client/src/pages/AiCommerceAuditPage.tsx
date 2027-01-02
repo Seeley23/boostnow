@@ -19,6 +19,7 @@ import AuditAnswers from "@/components/audit/AuditAnswers";
 import { BOOKING_URL, CREDIBILITY, FAQ, METHOD, SEO, SUCCESS } from "@/components/audit/auditCopy";
 import { getAttribution, getLandingVariant, sourceKey, trackAudit } from "@/components/audit/auditTracking";
 import { ui } from "@/components/audit/auditUi";
+import Footer from "@/components/Footer";
 
 function Header() {
   return (
@@ -237,17 +238,7 @@ export default function AiCommerceAuditPage() {
         )}
       </main>
 
-      <footer className="px-4 sm:px-6 py-8">
-        <div className={`${ui.wide} flex flex-wrap gap-x-6 gap-y-2 text-sm text-[#555a66]`}>
-          <span>© BoostNow</span>
-          <Link href="/polityka-prywatnosci" className={`underline underline-offset-2 ${ui.focus}`}>
-            Polityka prywatności
-          </Link>
-          <Link href="/regulamin" className={`underline underline-offset-2 ${ui.focus}`}>
-            Regulamin
-          </Link>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

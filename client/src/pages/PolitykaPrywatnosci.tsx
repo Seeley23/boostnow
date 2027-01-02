@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import Footer from "@/components/Footer";
 
 export default function PolitykaPrywatnosci() {
   return (
@@ -184,6 +185,7 @@ export default function PolitykaPrywatnosci() {
           </p>
         </div>
       </div>
+      <Footer />
     </div>
   );
 }
