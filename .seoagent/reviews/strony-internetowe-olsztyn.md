@@ -52,3 +52,27 @@ Przegląd `editorial-seo-review`, widok 390 px, zgoda GM na wdrożenie.
 
 ### Zmiany w treści
 Nowy hero, sekcja bólów z badania 464 stron (z ograniczeniami i linkiem do /olsztyn), usługi jako „strona, która nie traci klientów”, 6 korzyści, dwa pasy CTA, nowe pytanie FAQ o wycenę przed startem. Cena 1000 zł bez zmian.
+
+
+## Top 1: analiza i wdrożenie (2.01.2027)
+
+**Tytuł, H1 i meta: bez zmian** (cel: nie stracić obecnej pozycji). Wersje ze skilli są wyżej. Propozycja do testu po 4 tygodniach: dopisać „od 5 dni” do meta (wymaga skilla `meta-description`).
+
+### Co było sprawdzone
+Hosty konkurentów są zablokowane w środowisku wątku (403 z proxy). Analiza opiera się na zrzucie wyników od GM z 2.01.2027 (w nim pełny tekst stron Artneo, Artimo i Artura Kosińskiego oraz Przegląd od AI) i na wcześniejszej analizie z 29.12.2026. Ahrefs: brak dostępu w planie („Insufficient plan”).
+
+### Porównanie (dane ze zrzutu GM)
+| | Cena | Czas | Opinie / liczby | FAQ | Lokalnie |
+|---|---|---|---|---|---|
+| Strony Olsztyn | od 1000 zł netto (w tytule) | brak | od 2009 | – | Aura Centrum |
+| Artimo | brak ceny | 7–14 dni | „345+ projektów”, „99% zadowolonych” (deklaracje) | 5 pytań, bez liczb | adres, 14 miejscowości |
+| A. Kosiński | brak ceny na stronie głównej | brak | 5,0 w Mapach (84 opinie), 493+ stron | tak | telefon |
+| Artneo | brak | brak | „20 lat” | brak | adres, 2 telefony |
+| Virtual Media (wg AI) | od 1500 zł netto | brak | – | – | – |
+| BoostNow przed zmianą | od 1000 zł | brak | brak | 5 pytań | Dobre Miasto |
+| BoostNow po zmianie | od 1000 zł | od 5 dni roboczych | 2 realizacje do otwarcia | 8 pytań | adres, 20 km |
+
+Wnioski: większość top 10 nie podaje ceny ani terminu w tytule i na stronie głównej. Tekst o „na co uważać” (domena, hosting, SSL, kopie) pojawia się w Przeglądzie od AI i nie ma go u nikogo w zrzucie jako osobnej sekcji.
+
+### Zmiany w treści (tylko fakty od GM)
+Cena od 1000 zł i termin od 5 dni roboczych (potwierdził GM 30.12.2026), adres Dobre Miasto, dwie realizacje (annaubiuro.pl, kwiaciarniarose.pl), sekcja „6 pytań do wykonawcy” bez opisu cudzych ofert, 3 nowe pytania FAQ (termin, na co uważać, adres). Nie dodano opinii ani liczby realizacji: brak danych i zgód. GM 2.01.2027: 1000 zł to sama robocizna, domena, hosting, SSL i kopie NIE są w cenie (dopisane w ramce, cenie i FAQ). Koszty tych elementów i na kogo się rejestrują: brak danych, nie opisujemy. Cena: od 1000 zł NETTO (GM, 2.01.2027), dopisane w treści, pasku dowodów i schemie (valueAddedTaxIncluded: false). Title i meta bez „netto” (zmiana wymaga skilli seo-powerful-title i meta-description, decyzja GM).

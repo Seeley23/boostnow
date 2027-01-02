@@ -334,7 +334,7 @@ function localOfferSchema(o: LocalOffer) {
               { "@type": "AdministrativeArea", name: "Warmińsko-Mazurskie" },
             ],
         ...(o.offer.minPrice
-          ? { offers: { "@type": "Offer", name: o.offer.name, priceSpecification: { "@type": "UnitPriceSpecification", minPrice: o.offer.minPrice, priceCurrency: "PLN", ...(o.offer.oneTime ? {} : { unitText: "miesiąc" }) } } }
+          ? { offers: { "@type": "Offer", name: o.offer.name, priceSpecification: { "@type": "UnitPriceSpecification", minPrice: o.offer.minPrice, priceCurrency: "PLN", ...(o.offer.net ? { valueAddedTaxIncluded: false } : {}), ...(o.offer.oneTime ? {} : { unitText: "miesiąc" }) } } }
           : {}),
       },
       {

@@ -10,7 +10,7 @@ import { GeoForm } from "./GeoServicePage";
 import { StronaForm } from "@/components/service/StronaForm";
 import { GEO_FORM_ID } from "@shared/geoService";
 import type { LocalOffer } from "@shared/localOfferPages";
-import { CHART_AI, CHART_AIO_CTR, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, HERO_MICROCOPY, PROOF_AUDIT, PROOF_STRONY, PROOF_STRONY_DM } from "@shared/serviceBlocks";
+import { CHART_AI, CHART_AIO_CTR, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, HERO_MICROCOPY, PROOF_AUDIT, PROOF_STRONY, PROOF_STRONY_DM, PROOF_STRONY_OLSZTYN } from "@shared/serviceBlocks";
 import { HeroBuild, StepsTimeline, useOfferTracking } from "@/components/service/OfferMotion";
 import { BenefitsSection, CtaBand, DataChart, FormSection, GuideCards, PackageCards, PainSection, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 import Footer from "@/components/Footer";
@@ -166,7 +166,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
             {p.example && <HeroBuild example={p.example} />}
             {!isWebsiteOffer && <Globe />}
           </div>
-          <ProofStrip countUp={showBuild} items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
+          <ProofStrip countUp={showBuild} items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY_OLSZTYN : PROOF_AUDIT} />
         </section>
 
         <section className={`${ui.section} bg-white`} aria-labelledby="dm-answer">
