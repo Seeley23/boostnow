@@ -65,6 +65,8 @@ export default function AuthorPage() {
               <p className="text-muted-foreground leading-relaxed">
                 Jestem założycielem agencji <strong className="text-foreground">BoostNow</strong>. W marketingu pracuję ponad 4 lata,
                 od 3 lat pozycjonuję firmy w Google i w odpowiedziach ChatGPT, Gemini i Perplexity (GEO – Generative Engine Optimization).
+                Robimy też <Link href="/tworzenie-stron-internetowych" className="text-mint-ink hover:underline">strony internetowe</Link>:
+                strony firmowe i sklepy, od początku przygotowane pod Google i ChatGPT.
               </p>
               <p className="text-muted-foreground leading-relaxed mt-3">
                 Prowadziłem wdrożenia dla Carumy (cyfrowe paszporty produktów, B2B): między 20 lutego a 20 maja 2026 strona miała
@@ -93,6 +95,10 @@ export default function AuthorPage() {
                 <li>• <strong className="text-foreground">SEO</strong> – klasyczne pozycjonowanie w Google z naciskiem na dane strukturalne</li>
                 <li>• <strong className="text-foreground">AIO</strong> – AI Optimization dla sklepów e-commerce</li>
                 <li>• <strong className="text-foreground">Google AI Overviews</strong> – obecność sklepów w podsumowaniach AI nad wynikami Google</li>
+                <li>
+                  • <Link href="/tworzenie-stron-internetowych" className="text-mint-ink hover:underline font-semibold">Tworzenie stron internetowych</Link>{" "}
+                  – strony firmowe i sklepy pod SEO i GEO
+                </li>
               </ul>
             </div>
 

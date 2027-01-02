@@ -25,6 +25,7 @@ export const AUTHOR = {
     "Generative Engine Optimization (GEO)",
     "Answer Engine Optimization (AEO)",
     "pozycjonowanie w ChatGPT",
+    "tworzenie stron internetowych",
     "marketing cyfrowy",
     "social media w biznesie",
     "AI w rozwoju biznesu",
