@@ -9,6 +9,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Check } from "lucide-react";
 import { Link } from "wouter";
 import { ui } from "@/components/audit/auditUi";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import { GEO_FORM_ID } from "@shared/geoService";
 import { CountUp } from "./OfferMotion";
 import {
@@ -43,7 +44,14 @@ export function ServiceHeader({ links, cta }: { links: { href: string; label: st
             alt="BoostNow"
             width="288"
             height="72"
-            className="h-12 w-auto sm:h-14 lg:h-16"
+            className="h-12 w-auto sm:h-14 lg:h-16 dark:hidden"
+          />
+          <img
+            src="/images/logo.svg"
+            alt="BoostNow"
+            width="288"
+            height="72"
+            className="hidden h-12 w-auto sm:h-14 lg:h-16 dark:block"
           />
         </Link>
         {links.length > 0 && (
@@ -53,9 +61,12 @@ export function ServiceHeader({ links, cta }: { links: { href: string; label: st
             ))}
           </nav>
         )}
-        <a href={`#${GEO_FORM_ID}`} className={`inline-flex min-h-10 items-center rounded-lg bg-[#0b1020] px-4 py-2 text-sm font-semibold text-[#00c88a] hover:bg-[#1c2340] ${ui.focus}`}>
-          {cta}
-        </a>
+        <div className="flex items-center gap-3">
+          <ThemeToggle />
+          <a href={`#${GEO_FORM_ID}`} className={`inline-flex min-h-10 items-center rounded-lg bg-[#0b1020] px-4 py-2 text-sm font-semibold text-[#00c88a] hover:bg-[#1c2340] ${ui.focus}`}>
+            {cta}
+          </a>
+        </div>
       </div>
     </header>
   );

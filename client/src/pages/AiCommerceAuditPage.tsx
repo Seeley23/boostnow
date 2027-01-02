@@ -18,7 +18,7 @@ import AuditFinalCta from "@/components/audit/AuditFinalCta";
 import AuditAnswers from "@/components/audit/AuditAnswers";
 import { BOOKING_URL, CREDIBILITY, FAQ, METHOD, SEO, SUCCESS } from "@/components/audit/auditCopy";
 import { getAttribution, getLandingVariant, sourceKey, trackAudit } from "@/components/audit/auditTracking";
-import { PAPER, ui } from "@/components/audit/auditUi";
+import { ui } from "@/components/audit/auditUi";
 
 function Header() {
   return (
@@ -197,7 +197,7 @@ export default function AiCommerceAuditPage() {
   };
 
   return (
-    <div style={{ background: PAPER, colorScheme: "light" }} className="min-h-screen font-body text-[#14161c]">
+    <div className="svc-page min-h-screen font-body text-[#14161c]">
       <Helmet>
         <title>{SEO.title}</title>
         <meta name="description" content={SEO.description} />

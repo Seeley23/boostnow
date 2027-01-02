@@ -2,7 +2,10 @@
 import { useEffect, useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
-import { PAPER, ui } from "@/components/audit/auditUi";
+import { ui } from "@/components/audit/auditUi";
+import ResultsSection from "@/components/ResultsSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import { Globe } from "@/components/ui/globe";
 import { GeoForm } from "./GeoServicePage";
 import { StronaForm } from "@/components/service/StronaForm";
 import { GEO_FORM_ID } from "@shared/geoService";
@@ -115,7 +118,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
     </>
   );
   return (
-    <div style={{ background: PAPER, colorScheme: "light" }} className="min-h-screen font-body text-[#14161c]">
+    <div className="svc-page min-h-screen font-body text-[#14161c]">
       <Helmet>
         <title>{p.seo.title}</title>
         <meta name="description" content={p.seo.description} />
@@ -135,7 +138,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
       <main>
         <section className="px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20">
-          <div className={showBuild ? `${ui.wide} grid gap-10 lg:grid-cols-[minmax(0,1fr)_21rem] lg:items-center` : ui.container}>
+          <div className={showBuild ? `${ui.wide} grid gap-10 lg:grid-cols-[minmax(0,1fr)_21rem] lg:items-center` : `${ui.wide} grid gap-10 md:grid-cols-[minmax(0,1fr)_16rem] md:items-center lg:grid-cols-[minmax(0,1fr)_22rem]`}>
             <div className={showBuild ? "max-w-3xl" : undefined}>
               <p className={ui.eyebrow}>{p.hero.eyebrow}</p>
               <h1 className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight">
@@ -151,6 +154,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
               <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
             </div>
             {p.example && <HeroBuild example={p.example} />}
+            {!showBuild && <Globe />}
           </div>
           <ProofStrip countUp={showBuild} items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
         </section>
@@ -239,6 +243,9 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
         {!showBuild && portfolioBlock}
 
         {!showBuild && areaBlock}
+
+        <ResultsSection />
+        <TestimonialsSection />
 
         <section className={`${ui.section}`} aria-labelledby="dm-steps">
           <div className={ui.container}>

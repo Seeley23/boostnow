@@ -10,7 +10,10 @@ import { Link } from "wouter";
 import { submitForm } from "@/lib/submitForm";
 import { FormSuccess } from "@/components/FormSuccess";
 import { trackFormSubmit } from "@/lib/analytics";
-import { PAPER, ui } from "@/components/audit/auditUi";
+import { ui } from "@/components/audit/auditUi";
+import ResultsSection from "@/components/ResultsSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import { Globe } from "@/components/ui/globe";
 import {
   GEO_AGENCY,
   GEO_ANSWER,
@@ -169,7 +172,7 @@ export function GeoForm({ location = "pozycjonowanie_geo" }: { location?: string
 
 export default function GeoServicePage() {
   return (
-    <div style={{ background: PAPER, colorScheme: "light" }} className="min-h-screen font-body text-[#14161c]">
+    <div className="svc-page min-h-screen font-body text-[#14161c]">
       <Helmet>
         <title>{GEO_SEO.title}</title>
         <meta name="description" content={GEO_SEO.description} />
@@ -187,21 +190,24 @@ export default function GeoServicePage() {
 
       <main>
         <section className="px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20">
-          <div className={ui.container}>
-            <p className={ui.eyebrow}>{GEO_HERO.eyebrow}</p>
-            <h1 className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight">
-              {GEO_HERO.h1}
-            </h1>
-            <p className={`mt-5 ${ui.body}`}>{GEO_HERO.lead}</p>
-            <p className="mt-5 text-lg font-semibold">
-              <mark className="bg-[#00c88a] px-1 text-[#14161c]">{GEO_HERO.price}</mark>
-            </p>
-            <div className="mt-8">
-              <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>
-                {GEO_HERO.cta}
-              </a>
-              <p className={`mt-3 ${ui.muted}`}>{GEO_HERO.microcopy}</p>
+          <div className={`${ui.wide} grid gap-10 md:grid-cols-[minmax(0,1fr)_16rem] md:items-center lg:grid-cols-[minmax(0,1fr)_22rem]`}>
+            <div>
+              <p className={ui.eyebrow}>{GEO_HERO.eyebrow}</p>
+              <h1 className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight">
+                {GEO_HERO.h1}
+              </h1>
+              <p className={`mt-5 ${ui.body}`}>{GEO_HERO.lead}</p>
+              <p className="mt-5 text-lg font-semibold">
+                <mark className="bg-[#00c88a] px-1 text-[#14161c]">{GEO_HERO.price}</mark>
+              </p>
+              <div className="mt-8">
+                <a href={`#${GEO_FORM_ID}`} className={`${ui.cta} ${ui.focus}`}>
+                  {GEO_HERO.cta}
+                </a>
+                <p className={`mt-3 ${ui.muted}`}>{GEO_HERO.microcopy}</p>
+              </div>
             </div>
+            <Globe />
           </div>
           <ProofStrip items={PROOF_AUDIT} />
         </section>
@@ -353,6 +359,9 @@ export default function GeoServicePage() {
             <strong>{GEO_PRICE.start}</strong>, potem {GEO_PRICE.monthly}. {GEO_PRICE.body}
           </p>
         </PackageCards>
+
+        <ResultsSection />
+        <TestimonialsSection />
 
         <section className={`${ui.section} bg-white`} aria-labelledby="geo-steps">
           <div className={ui.container}>
