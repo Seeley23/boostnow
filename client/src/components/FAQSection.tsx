@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { PulsatingButton } from "@/components/ui/pulsating-button";
 import { ChevronDown } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -201,9 +202,9 @@ export default function FAQSection({ title, description }: FAQSectionProps = {})
           {/* CTA */}
           <div className="mt-16 text-center">
             <p className="text-muted-foreground mb-6">Nie ma tu Twojego pytania? Napisz: kontakt@boostnow.pl</p>
-            <a href="/audyt-ai-dla-sklepu" className="inline-block px-8 py-4 bg-lime-400 text-black font-bold rounded-lg hover:bg-lime-300 transition-colors">
-              Zamów bezpłatny audyt
-            </a>
+            <PulsatingButton asChild className="px-8 py-4 font-bold rounded-lg">
+              <a href="/audyt-ai-dla-sklepu">Zamów bezpłatny audyt</a>
+            </PulsatingButton>
           </div>
         </div>
       </section>
