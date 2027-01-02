@@ -21,7 +21,7 @@
 - Do wpisu dodano z szkicu „jak przygotować sklep na zakupy przez AI”: sekcje „Czy agenci zakupowi AI kupują już w polskich sklepach?” (status Polski, SE Ranking, badanie Minds&Roses), lista produktów (specyfikacja Google i OpenAI), opis w kodzie strony, roboty OpenAI (OAI-SearchBot, GPTBot, ChatGPT-User), protokoły ACP/UCP/AP2, „Czego dziś nie wiemy”, FAQ rozszerzone do 7, źródła (10). Lista TAK/NIE i tabela „sam/zlecić” zostały, uzupełnione.
 - Tytuł, H1 i meta bez zmian (wybrane skillami 23.12): zmiana treści nie zmienia frazy „sklep gotowy na zakupy przez AI”. Do rozważenia przez GM: title „Jak przygotować sklep na zakupy przez AI: 5 kroków” NIE jest użyty, bo wpis ma teraz 8 pytań, nie 5 kroków. Meta „8 punktów w 20 minut” nadal prawdziwe.
 - Nowy hak: „Agent AI nie ogląda Twojego sklepu. Czyta go warstwa po warstwie.” Wstęp ze sklepem rowerowym w Olsztynie (wymyślony, oznaczony).
-- Otwarty punkt dla GM: komentarz `<!-- BRAK (autor) -->` we wstępie (test w pierwszej osobie z datą i zrzutem).
+- Komentarz BRAK (autor) zastąpiony 1.01.2027 zdaniem z testu na boostnow.pl (na polecenie GM „dopisz”): 29.12.2026 i 1.01.2027 curl z podszytym UA: GPTBot, ClaudeBot, PerplexityBot 403; OAI-SearchBot, ChatGPT-User 200; robots.txt: Allow dla wszystkich. Zastrzeżenie o adresie IP jest w tekście. Brak zrzutu ekranu (wynik curl w wątku). Do potwierdzenia przez Mateusza i sprawdzenia logów hostingu.
 - Usunięto ze szkicu zdanie o karach UOKiK (źródło nieotwarte w sesji).
 - Do wdrożenia: Airtable (wiersz przygotowanie-sklepu-na-agentow-ai) dopiero po zatwierdzeniu GM; FAQPage 7 pytań; dateModified; sekcja Źródła.
 
