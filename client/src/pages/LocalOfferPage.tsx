@@ -166,7 +166,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
             {p.example && <HeroBuild example={p.example} />}
             {!isWebsiteOffer && <Globe />}
           </div>
-          <ProofStrip countUp={showBuild} items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
+          <ProofStrip countUp={showBuild} items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY_DM : PROOF_AUDIT} />
         </section>
 
         <section className={`${ui.section} bg-white`} aria-labelledby="dm-answer">

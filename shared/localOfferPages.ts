@@ -73,11 +73,11 @@ export const STRONY_OLSZTYN: LocalOffer = {
     eyebrow: "Strony internetowe · Olsztyn",
     h1: "Strona firmowa w Olsztynie, na której klient od razu znajdzie cenę i kontakt",
     lead: "Klient szuka usługi w Olsztynie i otwiera kilka stron. Zostaje na tej, która mówi, co robisz, ile to kosztuje i jak się skontaktować. Czy to jest Twoja?",
-    price: "Strona firmowa od 1000 zł. Start: bezpłatna rozmowa.",
+    price: "Strona firmowa od 1000 zł, gotowa od 5 dni roboczych. Start: bezpłatna rozmowa.",
     cta: "Umów bezpłatną rozmowę o stronie",
   },
   answer:
-    "BoostNow tworzy strony internetowe dla firm z Olsztyna i okolic od początku przygotowane pod Google, Mapy Google i odpowiedzi ChatGPT: z krótką odpowiedzią na pytania klientów, cennikiem, danymi firmy i opiniami. Strona kosztuje od 1000 zł, a dokładną cenę podajemy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. Nikt nie może zagwarantować miejsca w Google, dlatego sama strona to dobry start, a pozycjonowanie to osobna decyzja.",
+    "BoostNow tworzy strony internetowe dla firm z Olsztyna i okolic. Strona firmowa kosztuje od 1000 zł i jest gotowa od 5 dni roboczych. Strony od początku przygotowujemy pod Google, Mapy Google i odpowiedzi ChatGPT: z krótką odpowiedzią na pytania klientów, cennikiem, danymi firmy i opiniami. Najpierw bezpłatna rozmowa, potem wycena z ceną i terminem, a pracę zaczynamy dopiero po Twojej zgodzie. Cena zależy od liczby podstron i funkcji. Mieścimy się w Dobrym Mieście, przy ul. Marii Konopnickiej 11, 20 km od Olsztyna. Nikt nie może zagwarantować miejsca w Google, dlatego sama strona to dobry start, a pozycjonowanie to osobna decyzja.",
   pain: {
     h2: "Co sprawia, że klient wychodzi ze strony firmy z Olsztyna?",
     intro: "Sprawdziliśmy 464 strony firm z Olsztyna i powiatu (29.12.2026). Odpowiedziało 328 stron i tylko od nich liczymy odsetki. W tej próbie:",
@@ -121,6 +121,27 @@ export const STRONY_OLSZTYN: LocalOffer = {
     body: "Podaj adres obecnej strony albo nazwę firmy. Powiemy, co zmienić.",
     cta: "Umów bezpłatną rozmowę",
   },
+  portfolio: {
+    h2: "Jakie strony zrobiliśmy dla firm z okolic Olsztyna?",
+    intro: "Dwie strony lokalnych firm z Dobrego Miasta (20 km od Olsztyna), które zrobiliśmy. Możesz je otworzyć i sprawdzić sam.",
+    items: [
+      { name: "Biuro rachunkowe Anna Uszler", href: "https://www.annaubiuro.pl/", desc: "Księgowość dla przedsiębiorców z Dobrego Miasta, Olsztyna i okolic." },
+      { name: "Kwiaciarnia Rose", href: "https://kwiaciarniarose.pl/", desc: "Rodzinna kwiaciarnia przy ul. Warszawskiej 11, od 1983 roku." },
+    ],
+  },
+  criteria: {
+    h2: "Jak wybrać wykonawcę strony w Olsztynie? 6 pytań przed podpisaniem umowy",
+    intro: "Te pytania zadaj każdemu wykonawcy, także nam. Odpowiedzi na nie często kosztują później więcej niż sama strona.",
+    items: [
+      { title: "1. Na kogo będzie zarejestrowana domena?", body: "Domena to adres strony. Powinna być na Twoją firmę, żebyś mógł ją zabrać, gdy zmienisz wykonawcę." },
+      { title: "2. Na czyje konto jest hosting?", body: "Hosting to serwer, na którym stoi strona. Poproś o dane dostępowe albo o konto założone na Twoją firmę." },
+      { title: "3. Czy w cenie jest certyfikat SSL?", body: "SSL to kłódka przy adresie strony. Bez niej przeglądarka pisze, że strona jest niezabezpieczona, a klienci uciekają." },
+      { title: "4. Kto robi kopie zapasowe i jak często?", body: "Kopia pozwala przywrócić stronę po awarii albo ataku. Zapytaj, gdzie ją trzymają i jak szybko ją odtworzą." },
+      { title: "5. Ile kosztuje strona po starcie?", body: "Zapytaj o miesięczną opłatę za utrzymanie, aktualizacje i pomoc. Porównuj cenę za cały rok, nie tylko za wykonanie." },
+      { title: "6. Ile trwa wykonanie i kiedy płacisz?", body: "Poproś o termin i cenę na piśmie, przed startem prac. Unikaj wykonawcy, który nie podaje żadnej kwoty do rozmowy." },
+    ],
+    note: "To lista pytań, nie opis cudzych ofert. Warunki BoostNow (domena, hosting, kopie, utrzymanie) ustalamy w wycenie, przed startem prac.",
+  },
   market: {
     h2: "Rynek lokalny w liczbach: ilu masz konkurentów w Olsztynie i czy mają stronę?",
     intro: "W Olsztynie jest 26 367 podmiotów zarejestrowanych w REGON. W całym kraju własną stronę internetową ma 70,7% firm, czyli prawie 3 na 10 nie ma żadnej.",
@@ -133,7 +154,7 @@ export const STRONY_OLSZTYN: LocalOffer = {
   },
   price: {
     h2: "Ile kosztuje strona internetowa w Olsztynie?",
-    start: "Strona firmowa",
+    start: "Strona firmowa, gotowa od 5 dni roboczych",
     monthly: "od 1000 zł",
     body: "Ostateczna cena zależy od liczby podstron, sklepu lub rezerwacji online i od tego, czy potrzebujesz tekstów. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac. Dla porównania: w 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres, więc tylko orientacja.",
     more: { href: "/blog/ile-kosztuje-pozycjonowanie", label: "Ile kosztuje pozycjonowanie: porównanie cenników →" },
@@ -153,8 +174,10 @@ export const STRONY_OLSZTYN: LocalOffer = {
   },
   faq: [
     { q: "Ile kosztuje strona internetowa w Olsztynie?", a: "Strony firmowe w BoostNow kosztują od 1000 zł. Dokładną cenę ustalamy po bezpłatnej rozmowie, bo zależy od liczby podstron i funkcji. W 8 publicznych cennikach z regionu (29.12.2026) strony wizytówkowe zaczynały się od około 900 do 1500 zł, a sklepy od około 4000 zł. To ceny ofertowe i różny zakres." },
+    { q: "Ile trwa zrobienie strony internetowej w Olsztynie?", a: "Strona firmowa w BoostNow jest gotowa od 5 dni roboczych. Dokładny termin podajemy w wycenie, przed startem prac. Zależy od liczby podstron i od tego, kiedy dostaniemy od Ciebie materiały, na przykład zdjęcia i teksty." },
+    { q: "Na co uważać, wybierając wykonawcę strony w Olsztynie?", a: "Zapytaj, na kogo będą zarejestrowane domena i hosting, czy w cenie jest certyfikat SSL (kłódka przy adresie), kto robi kopie zapasowe i ile kosztuje utrzymanie po starcie. Poproś o cenę i termin na piśmie przed startem prac." },
     { q: "Czy strona od BoostNow będzie widoczna w Google?", a: "Przygotowujemy ją pod Google, Mapy i AI, ale nikt nie może zagwarantować miejsca w wynikach. Widoczność w czasie to osobna usługa, czyli pozycjonowanie." },
-    { q: "Czy pracujecie z firmami spoza Olsztyna?", a: "Tak. Siedziba BoostNow jest w Dobrym Mieście, 20 km od Olsztyna, a firmy z innych miast obsługujemy zdalnie." },
+    { q: "Gdzie mieści się BoostNow i czy pracujecie z firmami spoza Olsztyna?", a: "Mieścimy się w Dobrym Mieście, przy ul. Marii Konopnickiej 11, 20 km od Olsztyna. Spotkasz się z nami na miejscu albo online. Firmy z innych miast obsługujemy zdalnie." },
     { q: "Czy dostanę wycenę, zanim zacznie się praca?", a: "Tak. Po bezpłatnej rozmowie dostajesz wycenę z zakresem prac. Projektujemy i uruchamiamy stronę dopiero po Twojej akceptacji." },
     { q: "Czy potrzebuję strony, skoro mam profil w mediach społecznościowych?", a: "Własną stronę ma 70,7% firm w Polsce, a z mediów społecznościowych korzysta 48,6% (GUS, 2026). Strona to jedyne miejsce, nad którym masz pełną kontrolę, i z niej korzystają Google oraz asystenci AI." },
   ],
