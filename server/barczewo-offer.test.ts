@@ -28,7 +28,9 @@ describe("/agencja-seo-barczewo sales page", () => {
     expect((html.match(/href="#formularz"/g) ?? []).length).toBeGreaterThanOrEqual(3);
   });
   it("has no guarantees and none of the unsourced numbers from the old article", () => {
-    expect(html).not.toMatch(/gwarantujemy|GSC|78%|42%|1 500|3 000|monopol|Princeton|\bRUD\b/i);
+    // Sekcje wspólne (Mierzalne dowody, opinie) mają własne dane klientów: sprawdzamy tylko treść oferty.
+    const own = html.split('<section id="results"')[0];
+    expect(own).not.toMatch(/gwarantujemy|GSC|78%|42%|1 500|3 000|monopol|Princeton|\bRUD\b/i);
   });
   it("title <= 60, meta <= 135, schema matches FAQ, routed, prerendered, in sitemaps", () => {
     expect(o.seo.title.length).toBeLessThanOrEqual(60);
