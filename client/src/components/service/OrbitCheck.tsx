@@ -9,8 +9,20 @@ import { OrbitingCircles } from "@/components/ui/orbiting-circles";
 const OUTER = ["google", "mapy", "profil", "bing", "facebook"] as const;
 const INNER = ["chatgpt", "gemini", "perplexity", "claude"] as const;
 
+/* Marki, których zasady nie pozwalają pokazać logo bez licencji (OpenAI, Microsoft):
+   pokazujemy samą nazwę. Wordmark w opisie jest dozwolony, logo nie. */
+const TEXT_ONLY: Partial<Record<keyof typeof BRAND_ICONS, string>> = { chatgpt: "ChatGPT", bing: "Bing" };
+
 function Bubble({ id }: { id: keyof typeof BRAND_ICONS }) {
   const b = BRAND_ICONS[id];
+  const text = TEXT_ONLY[id];
+  if (text) {
+    return (
+      <span className="orbit-bubble flex h-full w-full items-center justify-center rounded-full border text-[0.6rem] font-bold shadow-sm" title={b.name}>
+        {text}
+      </span>
+    );
+  }
   return (
     <span className="orbit-bubble flex h-full w-full items-center justify-center rounded-full border shadow-sm" title={b.name}>
       <svg viewBox="0 0 24 24" className="h-[55%] w-[55%]" fill={b.hex} role="img" aria-hidden="true">
