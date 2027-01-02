@@ -53,7 +53,8 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
       <div className={ui.container}>
         <h2 id="dm-portfolio" className={ui.h2}>{p.portfolio.h2}</h2>
         <p className={`mt-3 ${ui.body}`}>{p.portfolio.intro}</p>
-        <ul className="mt-4 space-y-3">
+        {showBuild && p.example && <div className="mt-8"><HeroBuild example={p.example} /></div>}
+        <ul className="mt-8 space-y-3">
           {p.portfolio.items.map((it) => (
             <li key={it.href} className="reveal">
               <a href={it.href} target="_blank" rel="noopener" className={linkCls}>{it.name}</a>
@@ -63,6 +64,13 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
         </ul>
       </div>
     </section>
+  );
+  // Proof (client results, founder's recommendations). On the website offer it comes right after the service list.
+  const proofBlocks = (
+    <>
+      <ResultsSection />
+      <TestimonialsSection />
+    </>
   );
   const areaBlock = (
     <section className={`${ui.section} bg-white`} aria-labelledby="dm-area">
@@ -138,7 +146,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
       <main>
         <section className="px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20">
-          <div className={showBuild ? `${ui.wide} grid gap-10 lg:grid-cols-[minmax(0,1fr)_21rem] lg:items-center` : `${ui.wide} grid gap-10 md:grid-cols-[minmax(0,1fr)_16rem] md:items-center lg:grid-cols-[minmax(0,1fr)_22rem]`}>
+          <div className={showBuild ? `${ui.wide} grid gap-10 md:grid-cols-[minmax(0,1fr)_16rem] md:items-center lg:grid-cols-[minmax(0,1fr)_22rem]` : `${ui.wide} grid gap-10 md:grid-cols-[minmax(0,1fr)_16rem] md:items-center lg:grid-cols-[minmax(0,1fr)_22rem]`}>
             <div className={showBuild ? "max-w-3xl" : undefined}>
               <p className={ui.eyebrow}>{p.hero.eyebrow}</p>
               <h1 className="mt-4 font-heading text-[2.25rem] leading-[1.08] sm:text-5xl font-bold tracking-tight">
@@ -153,8 +161,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
               </div>
               <p className="mt-3 text-sm text-[#555a66]">{HERO_MICROCOPY}</p>
             </div>
-            {p.example && <HeroBuild example={p.example} />}
-            {!showBuild && <Globe />}
+            <Globe />
           </div>
           <ProofStrip countUp={showBuild} items={p.id === "strony-dobre-miasto" ? PROOF_STRONY_DM : p.id === "strony-olsztyn" ? PROOF_STRONY : PROOF_AUDIT} />
         </section>
@@ -184,6 +191,8 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
             </ol>
           </div>
         </section>
+
+        {showBuild && proofBlocks}
 
         <BenefitsSection id="dm-benefits" benefits={p.benefits} tone="paper" />
 
@@ -244,8 +253,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         {!showBuild && areaBlock}
 
-        <ResultsSection />
-        <TestimonialsSection />
+        {!showBuild && proofBlocks}
 
         <section className={`${ui.section}`} aria-labelledby="dm-steps">
           <div className={ui.container}>
