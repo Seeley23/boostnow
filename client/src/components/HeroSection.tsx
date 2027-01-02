@@ -79,24 +79,9 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.6 }}
-              className="border-t border-border pt-6"
+              className="border-t border-border pt-8"
             >
-              <a href="/mateusz-nowotka" className="inline-flex items-center gap-3 mb-6 group">
-                <img
-                  src="/images/mateusz-nowotka-160.webp"
-                  alt="Założyciel BoostNow"
-                  width={56}
-                  height={56}
-                  loading="lazy"
-                  decoding="async"
-                  className="w-14 h-14 rounded-full object-cover border-2 border-primary/40 ring-2 ring-background shadow-sm"
-                />
-                <span className="text-sm text-muted-foreground leading-snug">
-                  <span className="block font-heading font-semibold text-foreground group-hover:text-mint-ink transition-colors">Mateusz Nowotka</span>
-                  Założyciel BoostNow
-                </span>
-              </a>
-              <div className="grid grid-cols-3 gap-4 sm:gap-8">
+              <div className="grid grid-cols-3 sm:grid-cols-[1fr_1fr_1fr_auto] gap-4 sm:gap-8 items-start">
               <div>
                 <div className="flex items-center gap-2 mb-1">
                   <TrendingUp className="w-4 h-4 text-mint-ink" />
@@ -118,6 +103,21 @@ export default function HeroSection({ title, subtitle }: HeroProps) {
                 </div>
                 <span className="text-xs sm:text-sm text-muted-foreground">Doświadczenia w marketingu</span>
               </div>
+              <a href="/mateusz-nowotka" className="col-span-3 sm:col-span-1 flex items-center gap-3 group sm:pl-6 sm:border-l sm:border-border">
+                <img
+                  src="/images/mateusz-nowotka-160.webp"
+                  alt="Założyciel BoostNow"
+                  width={56}
+                  height={56}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-14 h-14 rounded-full object-cover border-2 border-primary/40 ring-2 ring-background shadow-sm"
+                />
+                <span className="text-sm text-muted-foreground leading-snug">
+                  <span className="block font-heading font-semibold text-foreground group-hover:text-mint-ink transition-colors">Mateusz Nowotka</span>
+                  Założyciel BoostNow
+                </span>
+              </a>
               </div>
             </motion.div>
           </div>
