@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
+import { PulsatingButton } from "@/components/ui/pulsating-button";
 import { BorderBeam } from "@/components/ui/border-beam";
 import { useInView } from "framer-motion";
 import { useRef, useState } from "react";
@@ -148,7 +148,7 @@ export default function ContactSection({ title, description }: ContactSectionPro
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <div className="rounded-2xl bg-card border border-border p-4 sm:p-6 lg:p-8">
+            <div className="relative overflow-hidden rounded-2xl bg-card border border-border p-4 sm:p-6 lg:p-8">
               {/* Always in the page so the change of text is announced */}
               {isSubmitted ? (
                 <FormSuccess className="text-center py-12" as="h3" messageClassName="font-heading font-bold text-2xl text-foreground mb-2">
@@ -256,16 +256,14 @@ export default function ContactSection({ title, description }: ContactSectionPro
                     </p>
                   </div>
 
-                  <Button
+                  <PulsatingButton
                     type="submit"
                     disabled={isSubmitting}
                     aria-busy={isSubmitting}
                     data-mcp-action="request-quote"
                     data-mcp-input="contact-form"
                     data-mcp-service="geo-audit"
-                    variant="outline"
-                    size="lg"
-                    className="relative overflow-hidden w-full group h-auto px-6 py-3 sm:px-8 sm:py-4 bg-transparent border-primary/40 hover:bg-primary/10 text-foreground font-heading font-semibold text-base sm:text-lg rounded-lg transition-all duration-300 hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 min-h-12"
+                    className="w-full group px-6 py-3 sm:px-8 sm:py-4 font-heading font-semibold text-base sm:text-lg rounded-lg transition-transform duration-300 hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 min-h-12"
                   >
                     {isSubmitting ? (
                       <>
@@ -278,20 +276,21 @@ export default function ContactSection({ title, description }: ContactSectionPro
                         <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                       </>
                     )}
-                    <BorderBeam
-                      size={40}
-                      initialOffset={20}
-                      borderWidth={2}
-                      className="from-transparent via-primary to-transparent"
-                      transition={{ type: "spring", stiffness: 60, damping: 20 }}
-                    />
-                  </Button>
+                  </PulsatingButton>
 
                   <p className="text-xs text-center text-muted-foreground">
                     Wysyłając formularz, zgadzasz się na przetwarzanie danych w celu kontaktu.
                   </p>
                 </form>
               )}
+              <BorderBeam
+                size={160}
+                duration={10}
+                initialOffset={20}
+                borderWidth={2}
+                className="from-transparent via-primary to-transparent"
+                transition={{ type: "spring", stiffness: 60, damping: 20 }}
+              />
             </div>
           </motion.div>
         </div>
