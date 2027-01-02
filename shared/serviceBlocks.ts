@@ -38,7 +38,7 @@ export const PROOF_AUDIT: ProofItem[] = [
 ];
 
 export const PROOF_STRONY: ProofItem[] = [
-  { value: "od 1000 zł", label: "strona firmowa" },
+  { value: "od 1000 zł netto", label: "strona firmowa" },
   { value: "0 zł", label: "bezpłatna rozmowa na start" },
   { value: "24 h", label: "odpowiadamy na zgłoszenie" },
   { value: "Telefon najpierw", label: "stronę projektujemy na telefon" },
@@ -52,7 +52,7 @@ export const PROOF_STRONY_OLSZTYN: ProofItem[] = [
 ];
 
 export const PROOF_STRONY_DM: ProofItem[] = [
-  { value: "od 1000 zł", label: "strona firmowa" },
+  { value: "od 1000 zł netto", label: "strona firmowa" },
   { value: "od 5 dni roboczych", label: "tyle zajmuje zrobienie strony" },
   { value: "0 zł", label: "rozmowa i wycena przed startem" },
   { value: "24 h", label: "odpowiadamy na zgłoszenie" },
@@ -196,8 +196,8 @@ export const PACKS: Pack[] = [
   {
     id: "strona",
     name: "Strona firmowa",
-    price: "od 1000 zł",
-    priceNote: "wycena po bezpłatnej rozmowie",
+    price: "od 1000 zł netto",
+    priceNote: "sama praca nad stroną, wycena po bezpłatnej rozmowie",
     body: "Strona, która odpowiada klientom i jest gotowa pod Google, Mapy i ChatGPT.",
     bullets: ["Projekt najpierw na telefon", "Usługi, ceny i opinie w jednym miejscu", "Dane firmy takie same jak w wizytówce Google"],
     cta: "Umów bezpłatną rozmowę",

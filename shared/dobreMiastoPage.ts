@@ -150,7 +150,7 @@ export const DOBRE_MIASTO_AREA = {
   h2: "Gdzie jeszcze działamy?",
   body: "Dobre Miasto, Olsztyn i gminy wokół. Firmy z innych miast obsługujemy zdalnie.",
   links: [
-    { href: "/strony-internetowe-dobre-miasto", label: "Strony internetowe w Dobrym Mieście od 1000 zł" },
+    { href: "/strony-internetowe-dobre-miasto", label: "Strony internetowe w Dobrym Mieście od 1000 zł netto" },
     { href: "/olsztyn", label: "Pozycjonowanie w Olsztynie" },
     { href: "/blog/pozycjonowanie-jonkowo", label: "Pozycjonowanie w Jonkowie" },
     { href: "/blog/pozycjonowanie-biskupiec-lidzbark-warminski", label: "Pozycjonowanie w Biskupcu i Lidzbarku Warmińskim" },
