@@ -11,13 +11,15 @@ interface OrbitingCirclesProps {
   radius?: number;
   /** Icon bubble size in px. */
   iconSize?: number;
+  /** Item width in px when items are wider than tall (text chips). Defaults to iconSize. */
+  itemWidth?: number;
   /** Seconds per full turn. */
   duration?: number;
   reverse?: boolean;
   className?: string;
 }
 
-export function OrbitingCircles({ children, radius = 160, iconSize = 44, duration = 30, reverse = false, className }: OrbitingCirclesProps) {
+export function OrbitingCircles({ children, radius = 160, iconSize = 44, itemWidth, duration = 30, reverse = false, className }: OrbitingCirclesProps) {
   const items = Children.toArray(children);
   return (
     <>
@@ -34,9 +36,9 @@ export function OrbitingCircles({ children, radius = 160, iconSize = 44, duratio
             className={cn("orbit-item absolute left-1/2 top-1/2 flex items-center justify-center rounded-full", className)}
             style={
               {
-                width: iconSize,
+                width: itemWidth ?? iconSize,
                 height: iconSize,
-                marginLeft: -iconSize / 2,
+                marginLeft: -(itemWidth ?? iconSize) / 2,
                 marginTop: -iconSize / 2,
                 transform: `rotate(${angle}deg) translateY(${radius}px) rotate(${-angle}deg)`,
                 "--radius": radius,
