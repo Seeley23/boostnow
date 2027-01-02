@@ -2,7 +2,7 @@ import { useState, useMemo } from "react";
 import { motion } from "framer-motion";
 import { Slider } from "@/components/ui/slider";
 import { Card } from "@/components/ui/card";
-import { ChartColumn, TrendingUp, Wallet, TriangleAlert, Users, TrendingDown, HeartCrack, Rocket, type LucideIcon } from "lucide-react";
+import { ChartColumn, TrendingUp, Wallet, TriangleAlert, Users, TrendingDown, HeartCrack, type LucideIcon } from "lucide-react";
 
 const LabelIcon = ({ icon: Icon }: { icon: LucideIcon }) => (
   <Icon className="mr-2 inline-block h-4 w-4 align-[-2px] text-[#00c88a]" strokeWidth={1.75} aria-hidden="true" />
@@ -50,17 +50,12 @@ export default function LossCalculator() {
     const totalMonthlyLoss = conversionLossMonthly + churnLossMonthly + timeWasteMonthly;
     const totalAnnualLoss = totalMonthlyLoss * 12;
 
-    // Potential recovery with BoostNow (average 380% conversion increase)
-    const recoveryPercent = 380;
-    const potentialRecovery = (totalMonthlyLoss * recoveryPercent / 100);
-
     return {
       conversionLossMonthly: Math.round(conversionLossMonthly),
       churnLossMonthly: Math.round(churnLossMonthly),
       timeWasteMonthly: Math.round(timeWasteMonthly),
       totalMonthlyLoss: Math.round(totalMonthlyLoss),
       totalAnnualLoss: Math.round(totalAnnualLoss),
-      potentialRecovery: Math.round(potentialRecovery),
     };
   }, [monthlyRevenue, conversionRate, avgOrderValue, customerChurnRate, teamSize]);
 
@@ -245,19 +240,6 @@ export default function LossCalculator() {
               </div>
             </Card>
 
-            {/* Recovery Potential */}
-            <Card className="p-6 bg-gradient-to-br from-lime-900/40 to-lime-900/20 border-lime-800/50">
-              <div className="text-center">
-                <p className="text-muted-foreground text-sm mb-2"><LabelIcon icon={Rocket} />Potencjalny zwrot z BoostNow</p>
-                <p className="text-3xl font-bold text-mint-ink mb-2">
-                  {formatCurrency(calculations.potentialRecovery)}/msc
-                </p>
-                <p className="text-muted-foreground text-sm">
-                  Średni wzrost konwersji +380% = {formatCurrency(calculations.potentialRecovery * 12)} rocznie
-                </p>
-              </div>
-            </Card>
-
             {/* CTA */}
             <motion.button
               whileHover={{ scale: 1.02 }}
@@ -274,8 +256,7 @@ export default function LossCalculator() {
                       customer_churn_rate: customerChurnRate,
                       team_size: teamSize,
                       total_monthly_loss: calculations.totalMonthlyLoss,
-                      total_annual_loss: calculations.totalAnnualLoss,
-                      potential_recovery: calculations.potentialRecovery
+                      total_annual_loss: calculations.totalAnnualLoss
                     }
                   });
                 }
@@ -300,8 +281,7 @@ export default function LossCalculator() {
           viewport={{ once: true }}
           className="text-center text-muted-foreground text-sm mt-12"
         >
-          * Kalkulator bazuje na średnich branżowych i danych z 47 klientów BoostNow.
-          Rzeczywiste straty mogą się różnić w zależności od branży i modelu biznesu.
+          * To szacunek z Twoich danych i naszych założeń: 60% niższa konwersja przy przeciążeniu, 30% czasu zespołu na nieskuteczną komunikację, 4 000 zł średniej pensji. Założenia nie pochodzą z badania ani z wyników klientów. Rzeczywiste straty zależą od branży i modelu biznesu.
         </motion.p>
       </div>
     </section>

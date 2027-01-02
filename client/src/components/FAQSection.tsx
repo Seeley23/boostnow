@@ -68,7 +68,7 @@ const faqItems: FAQItem[] = [
     id: "general-1",
     category: "general",
     question: "Ile kosztuje pozycjonowanie w Google i w AI?",
-    answer: "Audyt jest bezpłatny. Stała praca nad widocznością w Google i w AI kosztuje od 800 zł netto miesięcznie. Dokładną cenę ustalamy po audycie, zależnie od wielkości sklepu i konkurencji.",
+    answer: "Audyt jest bezpłatny. Stała praca nad widocznością w Google i w AI kosztuje od 800 zł netto miesięcznie. Co miesiąc poprawiamy strony produktów, kategorii i oferty, sprawdzamy, czy ChatGPT, Gemini i Perplexity polecają Twój sklep, i mierzymy wyniki w Google Search Console i Google Analytics. Dokładną cenę ustalamy po audycie, zależnie od wielkości sklepu i konkurencji.",
   },
   {
     id: "general-2",

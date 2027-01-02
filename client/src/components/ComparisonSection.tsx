@@ -116,7 +116,7 @@ export default function ComparisonSection() {
               Bez długich umów
             </h3>
             <p className="text-muted-foreground text-sm">
-              Bezpłatny audyt, potem od 800 zł netto miesięcznie. Nie obiecujemy miejsc, pokazujemy liczby.
+              Bezpłatny audyt, potem od 800 zł netto miesięcznie. Co miesiąc poprawiamy strony tak, żeby odpowiadały na pytania klientów, sprawdzamy, czy ChatGPT, Gemini i Perplexity polecają Twoją firmę, i mierzymy wyniki w Google. Nie obiecujemy miejsc, pokazujemy liczby.
             </p>
           </div>
         </motion.div>
