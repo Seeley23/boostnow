@@ -38,6 +38,7 @@ RewriteRule ^blog/agencja-seo-barczewo-pozycjonowanie/?$ /agencja-seo-barczewo [
 # Pozostałe numeryczne adresy /blog/N wskazywały kolejne wpisy, które zmieniły kolejność.
 RewriteRule ^blog/[0-9]+/?$ /blog [R=301,L]
 # Strony-duplikaty z dawnego CMS (pusty szablon) -> prawdziwe odpowiedniki
+RewriteRule ^strony-dobre-miasto/?$ /strony-internetowe-dobre-miasto [R=301,L]
 RewriteRule ^aio-ecommerce/?$ /audyt-ai-dla-sklepu [R=301,L]
 RewriteRule ^oblicz-straty/?$ /calculator [R=301,L]
 RewriteRule ^slownik/?$ /glossary [R=301,L]
