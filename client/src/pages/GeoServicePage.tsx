@@ -13,6 +13,7 @@ import { trackFormSubmit } from "@/lib/analytics";
 import { ui } from "@/components/audit/auditUi";
 import ResultsSection from "@/components/ResultsSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
+import { BorderTrail } from "@/components/core/border-trail";
 import { Globe } from "@/components/ui/globe";
 import {
   GEO_AGENCY,
@@ -306,14 +307,30 @@ export default function GeoServicePage() {
           <div className={ui.container}>
             <h2 id="geo-names" className={ui.h2}>{GEO_NAMES.h2}</h2>
             <p className={`mt-5 ${ui.body}`}>{GEO_NAMES.intro}</p>
-            <dl className="mt-6 space-y-4">
-              {GEO_NAMES.items.map((n) => (
-                <div key={n.term}>
-                  <dt className="font-semibold">{n.term}</dt>
-                  <dd className="text-[#3a3e48]">{n.body}</dd>
-                </div>
-              ))}
-            </dl>
+            <div className="relative mt-6 overflow-hidden rounded-xl border border-[#dcd8cf] bg-white">
+              <div className="overflow-x-auto">
+                <table className="w-full border-collapse text-left text-sm sm:text-[1.0625rem] leading-relaxed">
+                  <caption className="sr-only">{GEO_NAMES.h2}</caption>
+                  <thead>
+                    <tr className="bg-[#f7f5f0] text-sm">
+                      <th scope="col" className="px-2.5 py-3 sm:px-4 font-semibold">{GEO_NAMES.head.name}</th>
+                      <th scope="col" className="px-2.5 py-3 sm:px-4 font-semibold">{GEO_NAMES.head.full}</th>
+                      <th scope="col" className="px-2.5 py-3 sm:px-4 font-semibold">{GEO_NAMES.head.focus}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {GEO_NAMES.items.map((n) => (
+                      <tr key={n.abbr} className="border-t border-[#dcd8cf] align-top">
+                        <th scope="row" className="whitespace-nowrap px-2.5 py-3 sm:px-4 font-heading font-bold">{n.abbr}</th>
+                        <td className="px-2.5 py-3 sm:px-4 text-[#3a3e48]">{n.full}</td>
+                        <td className="px-2.5 py-3 sm:px-4 text-[#3a3e48]">{n.focus}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <BorderTrail size={120} duration={7} className="bg-gradient-to-l from-[#b8f0dc] via-[#00c88a] to-[#b8f0dc]" />
+            </div>
             <p className={`mt-6 ${ui.body}`}>{GEO_NAMES.outro}</p>
           </div>
         </section>
