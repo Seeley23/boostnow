@@ -97,6 +97,18 @@ jobs:
           protocol: ftps
           port: 21
 
+      - name: Notify IndexNow (Bing and others) about new and changed URLs
+        # Runs only after a successful FTPS deploy. A failure here must not fail the deploy.
+        continue-on-error: true
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          BASE="$BEFORE_SHA"
+          if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            BASE=HEAD
+          fi
+          node scripts/indexnow.mjs --base "$BASE"
+
       - name: Commit synced CMS data back to repository
         run: |
           git config user.name "github-actions[bot]"
