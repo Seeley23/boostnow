@@ -552,3 +552,22 @@ html.theme-transition *::after {
 
 /* Kafelki z logo klientów zostają jasne w ciemnym motywie (logo są ciemne). */
 .dark .svc-page .logo-tile.bg-white { background-color: #fff; }
+
+/* ---------------------------------------------------------------------------
+   PulsatingButton (przyciski CTA): miętowa fala wokół przycisku.
+   Nazwy keyframes mają prefiks, żeby nie nadpisać tailwindowego `pulse`.
+   Domyślnie brak animacji; włącza się tylko bez prefers-reduced-motion: reduce.
+   --------------------------------------------------------------------------- */
+@keyframes pulsating-cta-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--pulse-color) 55%, transparent); }
+  50% { box-shadow: 0 0 0 var(--distance) color-mix(in srgb, var(--pulse-color) 0%, transparent); }
+}
+@keyframes pulsating-cta-ripple {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--pulse-color) 70%, transparent); }
+  100% { box-shadow: 0 0 0 var(--distance) color-mix(in srgb, var(--pulse-color) 0%, transparent); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pulsating-cta[data-variant="pulse"] { animation: pulsating-cta-pulse var(--duration, 1.8s) ease-out infinite; }
+  .pulsating-cta[data-variant="ripple"] { animation: pulsating-cta-ripple var(--duration, 1.8s) cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+  .pulsating-cta:hover { animation-play-state: paused; }
+}

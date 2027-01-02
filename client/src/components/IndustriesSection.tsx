@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { PulsatingButton } from "@/components/ui/pulsating-button";
 import { ChevronRight, ShoppingBag, Sparkles, Building2, MapPin, type LucideIcon } from 'lucide-react';
 import { motion } from 'framer-motion';
 import industries from '@/data/industries.json';
@@ -133,10 +134,12 @@ export default function IndustriesSection() {
 
         {/* CTA */}
         <div className="text-center">
-          <a href="/audyt-ai-dla-sklepu" className="inline-flex items-center gap-2 px-8 py-4 bg-lime-400 text-black font-semibold rounded-lg hover:bg-lime-500 transition-colors">
-            Bezpłatny audyt widoczności w AI
-            <ChevronRight className="w-5 h-5" />
-          </a>
+          <PulsatingButton asChild className="px-8 py-4 font-semibold rounded-lg">
+            <a href="/audyt-ai-dla-sklepu">
+              Bezpłatny audyt widoczności w AI
+              <ChevronRight className="w-5 h-5" />
+            </a>
+          </PulsatingButton>
           <p className="text-sm text-muted-foreground mt-4">
             Nie widzisz swojej branży? Napisz na kontakt@boostnow.pl. Sprawdzimy, czy AI poleca Twoją firmę.
           </p>

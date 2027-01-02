@@ -1,4 +1,6 @@
 import { motion } from "framer-motion";
+import { Button } from "@/components/ui/button";
+import { BorderBeam } from "@/components/ui/border-beam";
 import { useInView } from "framer-motion";
 import { useRef, useState } from "react";
 import { Mail, ArrowRight, CheckCircle, Zap, Clock, Shield, AlertCircle } from "lucide-react";
@@ -254,14 +256,16 @@ export default function ContactSection({ title, description }: ContactSectionPro
                     </p>
                   </div>
 
-                  <button
+                  <Button
                     type="submit"
                     disabled={isSubmitting}
                     aria-busy={isSubmitting}
                     data-mcp-action="request-quote"
                     data-mcp-input="contact-form"
                     data-mcp-service="geo-audit"
-                    className="w-full group inline-flex items-center justify-center gap-2 px-6 py-3 sm:px-8 sm:py-4 bg-primary text-primary-foreground font-heading font-semibold text-base sm:text-lg rounded-lg transition-all duration-300 hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 glow-lime hover:glow-lime-strong disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 min-h-12"
+                    variant="outline"
+                    size="lg"
+                    className="relative overflow-hidden w-full group h-auto px-6 py-3 sm:px-8 sm:py-4 bg-transparent border-primary/40 hover:bg-primary/10 text-foreground font-heading font-semibold text-base sm:text-lg rounded-lg transition-all duration-300 hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 min-h-12"
                   >
                     {isSubmitting ? (
                       <>
@@ -274,7 +278,14 @@ export default function ContactSection({ title, description }: ContactSectionPro
                         <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                       </>
                     )}
-                  </button>
+                    <BorderBeam
+                      size={40}
+                      initialOffset={20}
+                      borderWidth={2}
+                      className="from-transparent via-primary to-transparent"
+                      transition={{ type: "spring", stiffness: 60, damping: 20 }}
+                    />
+                  </Button>
 
                   <p className="text-xs text-center text-muted-foreground">
                     Wysyłając formularz, zgadzasz się na przetwarzanie danych w celu kontaktu.
