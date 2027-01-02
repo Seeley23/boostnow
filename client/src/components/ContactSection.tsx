@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { PulsatingButton } from "@/components/ui/pulsating-button";
+import { Card } from "@/components/ui/card";
 import { BorderBeam } from "@/components/ui/border-beam";
 import { useInView } from "framer-motion";
 import { useRef, useState } from "react";
@@ -148,7 +149,7 @@ export default function ContactSection({ title, description }: ContactSectionPro
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <div className="relative overflow-hidden rounded-2xl bg-card border border-border p-4 sm:p-6 lg:p-8">
+            <Card className="relative overflow-hidden gap-0 rounded-2xl border-border p-4 sm:p-6 lg:p-8 shadow-none">
               {/* Always in the page so the change of text is announced */}
               {isSubmitted ? (
                 <FormSuccess className="text-center py-12" as="h3" messageClassName="font-heading font-bold text-2xl text-foreground mb-2">
@@ -284,14 +285,12 @@ export default function ContactSection({ title, description }: ContactSectionPro
                 </form>
               )}
               <BorderBeam
-                size={160}
-                duration={20}
-                initialOffset={20}
+                size={100}
+                duration={30}
                 borderWidth={2}
                 className="from-transparent via-primary to-transparent"
-                transition={{ type: "spring", stiffness: 60, damping: 20 }}
               />
-            </div>
+            </Card>
           </motion.div>
         </div>
       </div>
