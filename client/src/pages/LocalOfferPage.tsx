@@ -11,7 +11,7 @@ import { StronaForm } from "@/components/service/StronaForm";
 import { GEO_FORM_ID } from "@shared/geoService";
 import type { LocalOffer } from "@shared/localOfferPages";
 import { CHART_AI, CHART_AIO_CTR, CHART_MENTIONS, CHART_REVIEWS, CHART_TOP10, CHART_WEBSITE, HERO_MICROCOPY, PROOF_AUDIT, PROOF_STRONY, PROOF_STRONY_DM } from "@shared/serviceBlocks";
-import { StepsTimeline, useOfferTracking } from "@/components/service/OfferMotion";
+import { HeroBuild, StepsTimeline, useOfferTracking } from "@/components/service/OfferMotion";
 import { BenefitsSection, CtaBand, DataChart, FormSection, GuideCards, PackageCards, PainSection, ProofStrip, SampleAudit, ServiceHeader } from "@/components/service/ServiceBlocks";
 
 const linkCls = `underline underline-offset-2 ${ui.focus}`;
@@ -53,7 +53,8 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
       <div className={ui.container}>
         <h2 id="dm-portfolio" className={ui.h2}>{p.portfolio.h2}</h2>
         <p className={`mt-3 ${ui.body}`}>{p.portfolio.intro}</p>
-        <ul className="mt-4 space-y-3">
+        {showBuild && p.example && <div className="mt-8"><HeroBuild example={p.example} /></div>}
+        <ul className="mt-8 space-y-3">
           {p.portfolio.items.map((it) => (
             <li key={it.href} className="reveal">
               <a href={it.href} target="_blank" rel="noopener" className={linkCls}>{it.name}</a>
@@ -63,6 +64,13 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
         </ul>
       </div>
     </section>
+  );
+  // Proof (client results, founder's recommendations). On the website offer it comes right after the service list.
+  const proofBlocks = (
+    <>
+      <ResultsSection />
+      <TestimonialsSection />
+    </>
   );
   const areaBlock = (
     <section className={`${ui.section} bg-white`} aria-labelledby="dm-area">
@@ -184,6 +192,8 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
           </div>
         </section>
 
+        {showBuild && proofBlocks}
+
         <BenefitsSection id="dm-benefits" benefits={p.benefits} tone="paper" />
 
         {p.criteria && (
@@ -243,8 +253,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         {!showBuild && areaBlock}
 
-        <ResultsSection />
-        <TestimonialsSection />
+        {!showBuild && proofBlocks}
 
         <section className={`${ui.section}`} aria-labelledby="dm-steps">
           <div className={ui.container}>
