@@ -32,6 +32,7 @@ describe("Smarthost static deployment contract", () => {
     const live = new Set<string>([
       "/blog",
       "/olsztyn",
+      "/agencja-seo-barczewo",
       ...articles.map((a: { slug: string }) => `/blog/${a.slug}`),
     ]);
     const targets = Array.from(htaccess.matchAll(/^RewriteRule \^blog\/\S+ (\/\S*) \[R=301,L\]$/gm), (m) => m[1]);

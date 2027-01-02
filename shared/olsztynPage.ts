@@ -157,9 +157,18 @@ export const OLSZTYN_ARTICLE_LINK = {
   href: OLSZTYN_PATH,
 };
 
-/** Which local link box an article gets: Dobre Miasto articles go to /dobre-miasto. */
+/** Link box under the Barczewo articles: they point to the Barczewo sales page. */
+export const BARCZEWO_ARTICLE_LINK = {
+  match: /barczewo/,
+  text: "Szukasz agencji SEO w Barczewie?",
+  cta: "Agencja SEO Barczewo: pozycjonowanie od 800 zł, audyt za 0 zł →",
+  href: "/agencja-seo-barczewo",
+};
+
+/** Which local link box an article gets: Dobre Miasto articles go to /dobre-miasto, Barczewo ones to /agencja-seo-barczewo. */
 export function localArticleLink(slug: string) {
   if (DOBRE_MIASTO_ARTICLE_LINK.match.test(slug)) return DOBRE_MIASTO_ARTICLE_LINK;
+  if (BARCZEWO_ARTICLE_LINK.match.test(slug)) return BARCZEWO_ARTICLE_LINK;
   if (OLSZTYN_ARTICLE_LINK.match.test(slug)) return OLSZTYN_ARTICLE_LINK;
   return null;
 }

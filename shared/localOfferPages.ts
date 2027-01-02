@@ -39,6 +39,8 @@ export interface LocalOffer {
   areaCity?: string;
   /** Service sold to firms all over Poland (schema areaServed = Poland). */
   nationwide?: boolean;
+  /** Optional "how to choose a provider" block (used on the Barczewo page; text kept from the old article). */
+  criteria?: { h2: string; intro: string; items: { title: string; body: string }[]; note?: string };
   /** Optional case block (numbers from our own client data, already published on /pozycjonowanie-geo). */
   proof?: { h2: string; name: string; period: string; points: string[]; link: { href: string; label: string } };
 }
@@ -985,6 +987,137 @@ export const POZYCJONOWANIE_STRON: LocalOffer = {
     { href: "/pozycjonowanie-geo", label: "Pozycjonowanie w AI (GEO)" },
   ],
   offer: { name: "Pozycjonowanie stron internetowych", minPrice: 800 },
+};
+
+/**
+ * /agencja-seo-barczewo: sales page that replaces the article
+ * /blog/agencja-seo-barczewo-pozycjonowanie (301). The blocks on profile, region page,
+ * NAP, AI visibility, cost and time, and the "5 kryteriów" keep the wording the article
+ * was cited for in Google's AI Overview. Only numbers already used elsewhere on the site.
+ */
+export const SEO_BARCZEWO: LocalOffer = {
+  id: "agencja-seo-barczewo",
+  path: "/agencja-seo-barczewo",
+  seo: {
+    title: "Agencja SEO Barczewo: pozycjonowanie od 800 zł | BoostNow",
+    description: "Szukasz agencji SEO w Barczewie? Bezpłatny audyt, potem od 800 zł netto/mies. Google, Mapy i ChatGPT, bez długich umów.",
+    canonical: "https://boostnow.pl/agencja-seo-barczewo",
+  },
+  schemaName: "Agencja SEO Barczewo: pozycjonowanie w Google, Mapach i ChatGPT",
+  breadcrumb: "Agencja SEO Barczewo",
+  areaCity: "Barczewo",
+  hero: {
+    eyebrow: "Agencja SEO · Barczewo i okolice",
+    h1: "Agencja SEO Barczewo: niech klient z okolicy znajdzie Twoją firmę",
+    lead: "Ktoś z Barczewa wpisuje w Google „fryzjer Barczewo” albo pyta ChatGPT o dobrego fachowca. Widzi kilka firm i dzwoni do jednej z nich. Sprawimy, żeby to była Twoja.",
+    price: "Start: bezpłatny audyt. Potem od 800 zł netto miesięcznie.",
+    cta: "Zamów bezpłatny audyt",
+  },
+  answer:
+    "Pozycjonowanie firmy z Barczewa opiera się na czterech rzeczach: kompletnej wizytówce w Google (Profilu Firmy), stronie z osobnymi podstronami usług dla Barczewa i okolic, takich samych danych firmy (nazwa, adres, telefon) w katalogach oraz odpowiedziach na pytania klientów, z których korzystają też ChatGPT i inne asystenty AI. BoostNow zaczyna od bezpłatnego audytu, potem pozycjonowanie kosztuje od 800 zł netto miesięcznie. Nikt nie może zagwarantować miejsca w Google, dlatego co miesiąc pokazujemy, co zmieniliśmy i co się stało.",
+  pain: {
+    h2: "Dlaczego klient z Barczewa nie trafia do Twojej firmy?",
+    intro: "Nowi mieszkańcy nie znają lokalnych firm, a młodsi klienci rzadziej pytają znajomych. Szukają w Google, w Mapach i u asystenta AI. Najczęstsze powody, że Cię tam nie ma, są cztery.",
+    items: [
+      { title: "Wizytówka Google jest niepełna", body: "W Mapach klient widzi kategorię, godziny otwarcia, zdjęcia i opinie. Jeśli czegoś brakuje, wybierze firmę z pełną wizytówką." },
+      { title: "Strona nie mówi nic o Barczewie", body: "Strona ma jedną ofertę dla wszystkich. Klient z Barczewa szuka firmy, która jasno pisze, co robi i gdzie działa." },
+      { title: "Dane firmy różnią się w katalogach", body: "Inny numer telefonu albo adres w jednym katalogu osłabia zaufanie Google do danych firmy." },
+      { title: "Strona nie odpowiada na pytania klientów", body: "W naszym badaniu 464 stron firm z Olsztyna i powiatu (29.12.2026) 60,7% z 328 stron, które odpowiedziały, nie pokazywało ceny. Klient i asystent AI dostają wtedy mniej odpowiedzi." },
+    ],
+    note: "Badanie to jedna próba z jednego dnia, adresy z OpenStreetMap, wynik robi automat. Próba obejmuje Olsztyn i powiat, nie samo Barczewo. Brak ceny na stronie nie znaczy, że firma jej nie podaje: może robić to przez telefon.",
+    more: { href: "/olsztyn", label: "Pełne badanie, metoda i ograniczenia →" },
+    bridge: "Każdą z tych przyczyn sprawdzamy w bezpłatnym audycie.",
+  },
+  services: {
+    h2: "Co robimy dla firm z Barczewa?",
+    items: [
+      { title: "Profil Firmy w Google (wizytówka)", body: "W małych miejscowościach klienci szukają usług od razu w Mapach Google, na przykład „mechanik Barczewo”. Uzupełniamy kategorie, godziny otwarcia i zdjęcia oraz pomagamy zbierać opinie od lokalnych klientów." },
+      { title: "Strona zoptymalizowana pod region", body: "Osobne podstrony usług z Barczewem w treści. Jeśli obsługujesz szerszy obszar, także z Olsztynem i sąsiednimi gminami." },
+      { title: "Lokalne katalogi i spójne dane (NAP)", body: "Nazwa, adres i telefon takie same na stronie, w wizytówce i w katalogach firm z województwa warmińsko-mazurskiego. To wzmacnia wiarygodność Twojej strony." },
+      { title: "Widoczność w odpowiedziach AI (GEO)", body: "Coraz więcej osób szuka wykonawcy przez asystentów AI. Treści na stronie odpowiadają wprost na pytania klientów o usługi, obszar działania i cennik." },
+      { title: "Raport co miesiąc", body: "Co zmieniliśmy, wyświetlenia i kliknięcia z Google Search Console oraz to, czy ChatGPT wymienia Twoją firmę. Dostęp do danych masz Ty." },
+    ],
+  },
+  benefits: {
+    h2: "Co dostajesz, zamawiając pozycjonowanie w BoostNow?",
+    items: [
+      { title: "Bezpłatny audyt na start", body: "Wiesz, co blokuje Twoją firmę w Google i Mapach, zanim zapłacisz złotówkę." },
+      { title: "Jasna cena", body: "Od 800 zł netto miesięcznie. Dokładną cenę podajemy po audycie, bo zależy od branży, liczby usług i obszaru, który ma obejmować pozycjonowanie." },
+      { title: "Google, Mapy i ChatGPT w jednej usłudze", body: "Ta sama praca poprawia widoczność w Google i w odpowiedziach asystentów AI." },
+      { title: "Bez długich umów", body: "Nie wiążemy klientów długimi umowami. Zostajesz, jeśli widzisz efekt." },
+      { title: "Pełny dostęp do danych", body: "Google Search Console i Google Analytics widzisz Ty, nie tylko my." },
+      { title: "Uczciwie o efektach", body: "Nie obiecujemy miejsca w Google ani polecenia w ChatGPT. Pokazujemy zmiany i wyniki z datami." },
+    ],
+  },
+  criteria: {
+    h2: "Jak wybrać agencję SEO w Barczewie? 5 kryteriów",
+    intro: "Zanim podpiszesz umowę z jakąkolwiek agencją, także z nami, sprawdź pięć rzeczy.",
+    items: [
+      { title: "1. Zna lokalny rynek", body: "Strategia dla Barczewa to nie to samo co dla Olsztyna. Zapytaj, jak agencja potraktuje Twoje miasto, a nie tylko największe miasto obok." },
+      { title: "2. Łączy SEO z widocznością w AI", body: "Zapytaj wprost, co robi, żeby ChatGPT i Gemini znały Twoją firmę, i jak to sprawdza." },
+      { title: "3. Pokazuje sprawdzalne wyniki", body: "„Mamy doświadczenie” to nie wynik. Poproś o przykłady z datą i źródłem, najlepiej z Google Search Console." },
+      { title: "4. Nie wiąże długą umową", body: "Umowa na lata z karą za wypowiedzenie to sygnał ostrzegawczy. Agencja, która widzi efekt, nie musi trzymać klienta umową." },
+      { title: "5. Raportuje co miesiąc i daje dostęp", body: "Dostęp do Search Console i Google Analytics powinien mieć właściciel firmy. Raport ma pokazywać, co zrobiono i co się zmieniło." },
+    ],
+    note: "Te same pytania zadaj każdej agencji, z którą rozmawiasz.",
+  },
+  proof: {
+    h2: "Jakie wyniki dało pozycjonowanie firmie Caruma?",
+    name: "Caruma (cyfrowe paszporty produktów, B2B)",
+    period: "90 dni",
+    points: [
+      "cytowania w Przeglądzie od AI Google obok KPMG i Komisji Europejskiej",
+      "41 sesji z Gemini i 9 z Perplexity (Google Analytics 4)",
+      "151 795 wyświetleń w Google (wcześniej 1 209 w 90 dni)",
+    ],
+    link: { href: "/blog/case-study-caruma", label: "Pełne case study z danymi z Search Console →" },
+  },
+  cta: {
+    h2: "Sprawdź, czy klient z Barczewa Cię znajdzie",
+    body: "Bezpłatny audyt wizytówki, strony i odpowiedzi ChatGPT. Odpowiadamy w ciągu 24 godzin.",
+    cta: "Zamów bezpłatny audyt",
+  },
+  cta2: {
+    h2: "Niech firma z Barczewa będzie tą, do której klient dzwoni",
+    body: "Podaj adres strony albo nazwę firmy. Powiemy, co poprawić najpierw.",
+    cta: "Zamów bezpłatny audyt",
+  },
+  price: {
+    h2: "Ile kosztuje pozycjonowanie w Barczewie i kiedy będą efekty?",
+    start: "Bezpłatny audyt na start",
+    monthly: "od 800 zł netto miesięcznie",
+    body: "Cena zależy od branży, liczby usług i obszaru, który ma obejmować pozycjonowanie (samo Barczewo albo także Olsztyn i sąsiednie gminy). Dokładną kwotę podajemy po audycie. Czas do pierwszych efektów zależy od frazy i konkurencji, realną prognozę dajemy po audycie. Z naszych wdrożeń: pierwsze cytowania w Perplexity pojawiają się po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. To obserwacje z kilku wdrożeń, nie obietnica.",
+    more: { href: "/blog/ile-kosztuje-pozycjonowanie", label: "Ile biorą agencje w Polsce: porównanie cenników →" },
+  },
+  steps: {
+    h2: "Jak zacząć?",
+    steps: [
+      "Wypełniasz formularz. Zajmie Ci to 2 minuty.",
+      "Robimy bezpłatny audyt: wizytówka, strona i ChatGPT.",
+      "Rozmawiamy o planie i cenie.",
+      "Startujemy. Co miesiąc dostajesz raport.",
+    ],
+  },
+  form: {
+    h2: "Zamów bezpłatny audyt dla firmy z Barczewa",
+    body: "Podaj adres strony lub nazwę firmy. Odezwiemy się w ciągu 24 godzin.",
+  },
+  faq: [
+    { q: "Jaka jest najlepsza agencja SEO w Barczewie?", a: "Najlepsza jest ta, która spełnia pięć kryteriów: zna lokalny rynek, łączy SEO z widocznością w AI, pokazuje sprawdzalne wyniki, nie wiąże długą umową i daje dostęp do Search Console i Analytics. BoostNow działa tak, a audyt na start jest bezpłatny." },
+    { q: "Ile kosztuje pozycjonowanie firmy z Barczewa?", a: "Po bezpłatnym audycie pozycjonowanie w BoostNow kosztuje od 800 zł netto miesięcznie i obejmuje Google, Mapy oraz widoczność w ChatGPT. Dokładną cenę podajemy po audycie, bo zależy od branży, liczby usług i obszaru." },
+    { q: "Jak długo trwa pozycjonowanie firmy z Barczewa?", a: "Zależy od frazy i konkurencji. Realną prognozę podajemy po bezpłatnym audycie. Z naszych wdrożeń: pierwsze cytowania w Perplexity po około 30 dniach, w Przeglądzie od AI Google zwykle po 60–90 dniach. Nikt nie może zagwarantować miejsca w Google." },
+    { q: "Czy zamiast agencji mogę zatrudnić freelancera SEO?", a: "Tak, freelancer może zrobić część prac, na przykład poprawki na stronie i teksty. Zapytaj go o te same pięć rzeczy co agencję: lokalny rynek, widoczność w AI, wyniki z datą, umowę i dostęp do danych." },
+    { q: "Czy obsługujecie też okolice Barczewa?", a: "Tak. Działamy w Barczewie, Olsztynie i gminach wokół, na przykład w Dywitach, Dobrym Mieście, Stawigudzie i Olsztynku. Firmy z innych miast obsługujemy zdalnie." },
+    { q: "Czy wiążecie klientów długą umową?", a: "Nie. Nie wiążemy klientów długimi umowami." },
+  ],
+  links: [
+    { href: "/blog/seo-dla-firm-barczewo-strategia-pozycjonowania-malych-firm-2026", label: "SEO dla firm z Barczewa: strategia krok po kroku" },
+    { href: "/blog/tworzenie-stron-internetowych-barczewo-strony-dla-firm-lokalnych-2026", label: "Strony internetowe dla firm z Barczewa" },
+    { href: "/blog/pozycjonowanie-lokalne", label: "Pozycjonowanie lokalne: jak działa" },
+    { href: "/olsztyn", label: "Pozycjonowanie w Olsztynie" },
+    { href: "/pozycjonowanie-stron", label: "Pozycjonowanie stron" },
+  ],
+  offer: { name: "Pozycjonowanie firm z Barczewa (Google, Mapy, ChatGPT)", minPrice: 800 },
 };
 
 export const LOCAL_OFFERS: LocalOffer[] = [STRONY_OLSZTYN, STRONY_DOBRE_MIASTO, AI_OLSZTYN];

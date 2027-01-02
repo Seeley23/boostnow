@@ -75,7 +75,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
   );
   const dataBlocks = (
     <>
-        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : p.id === "wizytowka-google" ? CHART_REVIEWS : p.id === "sklepy-internetowe" || p.id === "pozycjonowanie-stron" ? CHART_TOP10 : p.id === "audyt-seo" ? CHART_AIO_CTR : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
+        <DataChart id="dm-chart" chart={p.id === "ai-olsztyn" ? CHART_AI : p.id === "wizytowka-google" ? CHART_REVIEWS : p.id === "sklepy-internetowe" || p.id === "pozycjonowanie-stron" || p.id === "agencja-seo-barczewo" ? CHART_TOP10 : p.id === "audyt-seo" ? CHART_AIO_CTR : CHART_WEBSITE} tone={p.id === "ai-olsztyn" ? "paper" : "white"} />
 
         {p.id === "ai-olsztyn" && <DataChart id="dm-chart2" chart={CHART_REVIEWS} tone="white" />}
 
@@ -183,6 +183,24 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         <BenefitsSection id="dm-benefits" benefits={p.benefits} tone="paper" />
 
+        {p.criteria && (
+          <section className={`${ui.section} bg-white`} aria-labelledby="dm-criteria">
+            <div className={ui.container}>
+              <h2 id="dm-criteria" className={ui.h2}>{p.criteria.h2}</h2>
+              <p className={`mt-3 ${ui.body}`}>{p.criteria.intro}</p>
+              <ol className="mt-6 space-y-5">
+                {p.criteria.items.map((it) => (
+                  <li key={it.title} className="reveal">
+                    <h3 className="font-heading text-xl font-bold">{it.title}</h3>
+                    <p className={`mt-1 ${ui.body}`}>{it.body}</p>
+                  </li>
+                ))}
+              </ol>
+              {p.criteria.note && <p className="mt-5 text-sm text-[#555a66]">{p.criteria.note}</p>}
+            </div>
+          </section>
+        )}
+
         {p.proof && (
           <section className={`${ui.section} bg-white`} aria-labelledby="dm-proof">
             <div className={`${ui.container} reveal`}>
@@ -211,7 +229,7 @@ export default function LocalOfferPage({ page: p }: { page: LocalOffer }) {
 
         {!showBuild && <CtaBand copy={p.cta2} />}
 
-        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "audyt-seo" ? "audyt" : p.id === "ai-olsztyn" || p.id === "wizytowka-google" || p.id === "sklepy-internetowe" || p.id === "pozycjonowanie-stron" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"} lead={p.priceLead} only={p.priceLead ? ["strona"] : undefined}>
+        <PackageCards id="dm-price" h2={p.price.h2} featured={p.id === "audyt-seo" ? "audyt" : p.id === "ai-olsztyn" || p.id === "wizytowka-google" || p.id === "sklepy-internetowe" || p.id === "pozycjonowanie-stron" || p.id === "agencja-seo-barczewo" ? "geo" : "strona"} tone={p.id === "ai-olsztyn" ? "paper" : "white"} lead={p.priceLead} only={p.priceLead ? ["strona"] : undefined}>
           <p className={ui.body}>{p.price.body}</p>
           <p className="mt-4">
             <Link href={p.price.more.href} className={linkCls}>{p.price.more.label}</Link>
